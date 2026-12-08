@@ -1,0 +1,132 @@
+{
+  "jobId": "J-20261122-Z3B",
+  "parentJobId": "J-20261118-A1K",
+  "hfJobId": "2880fa0d-57b1-4ba5-8da8-3ab8390c84ec",
+  "attempt": 3,
+  "stage": "draft",
+  "label": "PLAN 05",
+  "target": "SHM-EP017-SC005-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP017/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "BEGIN PROMPT\r\nPLAN 05 | THE CIRCLE CLOSES | THE WEIGHT OF THE MACE\r\nDURATION: 20 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTER REFERENCES\r\n{{CHAR_ZAHHAK}} @Zahhak (look 8)  — Zahhak, with his established mask, limp and living shoulder serpents.\r\n{{CHAR_FEREYDUN_ADULT}} @Fereydoun (look 3)  — Fereydun, holding the bull-headed mace.\r\n{{CHAR_WARRIOR_LEFT}} @Kiyanoush (look 3) — eastern warrior, empty-handed.\r\n{{CHAR_WARRIOR_RIGHT}} @Pormayeh (look 2)  — western warrior, empty-handed.\r\n\r\nLOCATION REFERENCE\r\n{{LOC_ROYAL_BEDCHAMBER}}\r\n\r\nPROP REFERENCES\r\n{{PROP_STAFF}} — Zahhak’s walking staff; remains planted beside him.\r\n{{PROP_BULL_MACE}} — Fereydun’s massive, rigid bull-headed mace. Its metal head rests on stone at the start.\r\n\r\nLIGHTING REFERENCES\r\n{{LIGHT_REF_ISOLATED_POOL}} {{LIGHT_REF_EYE_IN_DARKNESS}} {{LIGHT_REF_PARTIAL_FACE}}\r\n\r\nSTART BLOCK\r\n\r\nThe entire 20 seconds take place inside the dream. Exactly four people appear. The upper rim of the room is uninterrupted black.\r\n\r\nZahhak stands on the lower floor, just NORTH of the moonlit patch, facing SOUTH toward Fereydun. Fereydun faces him from the SOUTH. The eastern warrior stands on Zahhak’s left, facing WEST; the western warrior stands on his right, facing EAST. From behind Zahhak, the eastern warrior is screen-left, Fereydun ahead, the western warrior screen-right. They begin with space between them and close that space through visible steps. Zahhak remains on his feet throughout. Keep his staff in his established support hand and his serpents subtly alive.\r\n\r\nDeep night. One narrow, fixed shaft of cold silver-blue moonlight falls vertically onto the center of the sunken floor. Its edge catches a boot, low cloth or a small plane of metal. Most of the frame remains black. The warriors’ masks and eyes are never identifiable. A trace of reflected light occasionally catches Zahhak’s eye. Lock exposure through every cut. Keep the camera handheld and close to Zahhak, including when looking toward Fereydun.\r\n\r\nSHOT 05-01 | 00–02s | ON HIS FEET\r\n28mm handheld from WEST, looking EAST. Full side view of Zahhak facing screen-right: head, hips, both feet and planted staff tip in the same frame. Beyond him, the eastern warrior takes a step closer. Zahhak hears it and turns his head. His weight shifts onto the staff; his knees stay well clear of the floor.\r\n\r\nSHOT 05-02 | 02–04s | THE LEFT GAP CLOSES\r\n24mm from behind Zahhak’s right shoulder looking SOUTH. On screen-left, the eastern warrior’s boot covers a narrow strip of lit carpet that separated them. Zahhak turns toward the opening on his right. The operator turns with him, briefly losing the warrior behind Zahhak’s mask.\r\n\r\nSHOT 05-03 | 04–06s | THE RIGHT GAP CLOSES\r\nCut to Zahhak’s standing eyeline looking WEST. The western warrior steps into the opening. His dark shoulder stops close enough to interrupt Zahhak’s view. Zahhak’s free hand rises between them. A short focus correction finds his fingers, then the shoulder beyond. He looks back toward Fereydun.\r\n\r\nSHOT 05-04 | 06–08s | THE LAST STEP\r\nHigh, close oblique reverse from just SOUTHWEST of Zahhak. The two flankers’ shoulders crowd the edges. Between them Zahhak tries half a step back and catches his weight on the staff. From directly in front of him comes a deep scrape: Fereydun has taken his last step, dragging the bull head along the narrow strip of exposed stone. The footsteps stop. Carry the scrape across the cut.\r\n\r\nSHOT 05-05 | 08–13s | BREAKING CONTACT WITH THE FLOOR\r\nFive uninterrupted seconds. Low 35mm handheld beside Zahhak’s hip, looking SOUTH. Frame Fereydun’s hands, torso and the grounded bull head together. A fingers-only insert would hide the effort; stay wide enough to see where the weight goes.\r\n\r\nAt first, only the angle of the handle changes. The metal head rolls slightly onto one edge and still bears against the stone. Fereydun’s hands are already loaded; a fold across his back pulls taut before the head has cleared the floor. Hold long enough to see that delay. Then his body straightens and a narrow line of black opens between metal and stone. At precisely that instant the scrape stops. Let the lens stay low for a fraction as the head clears it, then tilt up with the same deliberate lift. End with the bull head at chest height, still rising. The shaft and head move as one solid object.\r\n\r\nSHOT 05-06 | 13–17s | THE WEIGHT OVERHEAD\r\nFour seconds. Hard cut on the continuing upward motion to a 24mm low angle from beside Zahhak’s standing shoulder, looking SOUTH and up. Begin with the bull head already at Fereydun’s chest. His dark torso occupies one side of the frame; the recognizable bull-head outline rises beside it against the narrow shaft of moonlight.\r\n\r\nThe final part of the lift takes effort. Its upward speed diminishes as it passes his head. Fereydun’s shoulders stay engaged as the mace settles overhead; there is a small correction under the load before it becomes still. Hold on that stillness for the final beat. His face remains black. The camera sways slightly with Zahhak’s breathing. The mace itself never floats or spins.\r\n\r\nSHOT 05-07 | 17–20s | THE FIRST DOWNWARD MOVEMENT\r\nThree seconds. Tight oblique two-plane composition from just behind Zahhak’s WEST shoulder, at standing head height. A sliver of Zahhak’s profile fills the near edge. Beyond him, Fereydun faces him; the raised bull head is still visible near the top of frame. Begin with the weight suspended exactly where the preceding shot left it.\r\n\r\nFor one beat, Zahhak keeps looking up. The room is quiet enough to hear his breath stop. Then the bull head tips out of its overhead silhouette and begins a single downward arc. It starts slowly from rest and gathers speed. Zahhak reacts to that first visible drop: his free forearm snaps up across his eye. The lens recoils with him and his dark sleeve cuts across the image, hiding the remaining distance.\r\n\r\nEND THE CLIP ON THAT MOVING SLEEVE AT 20 SECONDS. Zahhak is still standing. Cut before contact. No impact, fall, aftermath, wide shot, or transition to reality.\r\n\r\nSOUND\r\nThree sets of approaching footsteps become still. Metal grinding against stone stops when the bull head leaves the floor. During the lift, only loaded cloth, Fereydun’s restrained exhale and Zahhak’s close breathing. The last sound is Zahhak’s sleeve brushing past the camera. No strike sound. No dialogue, narration or music.\r\n\r\nEND BLOCK\r\nEND PROMPT\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Zahhak (CHR-001 V08); match it wherever Zahhak appears.\n<<<image_2>>> is Kiyanoush (CHR-016 V03); match it wherever Kiyanoush appears.\n<<<image_3>>> is Pormayeh (CHR-017 V02); match it wherever Pormayeh appears.\n<<<image_4>>> is Zahhak Bedroom (LOC-044 V02); match it wherever Zahhak Bedroom appears.\n<<<image_5>>> is Staff - Bronze Cobra (PRP-001 V01); match it wherever Staff - Bronze Cobra appears.\n<<<image_6>>> is Fereydoun (CHR-015 V03); match it wherever Fereydoun appears.",
+  "basePrompt": "BEGIN PROMPT\r\nPLAN 05 | THE CIRCLE CLOSES | THE WEIGHT OF THE MACE\r\nDURATION: 20 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTER REFERENCES\r\n{{CHAR_ZAHHAK}} @Zahhak (look 8)  — Zahhak, with his established mask, limp and living shoulder serpents.\r\n{{CHAR_FEREYDUN_ADULT}} @Fereydoun (look 3)  — Fereydun, holding the bull-headed mace.\r\n{{CHAR_WARRIOR_LEFT}} @Kiyanoush (look 3) — eastern warrior, empty-handed.\r\n{{CHAR_WARRIOR_RIGHT}} @Pormayeh (look 2)  — western warrior, empty-handed.\r\n\r\nLOCATION REFERENCE\r\n{{LOC_ROYAL_BEDCHAMBER}}\r\n\r\nPROP REFERENCES\r\n{{PROP_STAFF}} — Zahhak’s walking staff; remains planted beside him.\r\n{{PROP_BULL_MACE}} — Fereydun’s massive, rigid bull-headed mace. Its metal head rests on stone at the start.\r\n\r\nLIGHTING REFERENCES\r\n{{LIGHT_REF_ISOLATED_POOL}} {{LIGHT_REF_EYE_IN_DARKNESS}} {{LIGHT_REF_PARTIAL_FACE}}\r\n\r\nSTART BLOCK\r\n\r\nThe entire 20 seconds take place inside the dream. Exactly four people appear. The upper rim of the room is uninterrupted black.\r\n\r\nZahhak stands on the lower floor, just NORTH of the moonlit patch, facing SOUTH toward Fereydun. Fereydun faces him from the SOUTH. The eastern warrior stands on Zahhak’s left, facing WEST; the western warrior stands on his right, facing EAST. From behind Zahhak, the eastern warrior is screen-left, Fereydun ahead, the western warrior screen-right. They begin with space between them and close that space through visible steps. Zahhak remains on his feet throughout. Keep his staff in his established support hand and his serpents subtly alive.\r\n\r\nDeep night. One narrow, fixed shaft of cold silver-blue moonlight falls vertically onto the center of the sunken floor. Its edge catches a boot, low cloth or a small plane of metal. Most of the frame remains black. The warriors’ masks and eyes are never identifiable. A trace of reflected light occasionally catches Zahhak’s eye. Lock exposure through every cut. Keep the camera handheld and close to Zahhak, including when looking toward Fereydun.\r\n\r\nSHOT 05-01 | 00–02s | ON HIS FEET\r\n28mm handheld from WEST, looking EAST. Full side view of Zahhak facing screen-right: head, hips, both feet and planted staff tip in the same frame. Beyond him, the eastern warrior takes a step closer. Zahhak hears it and turns his head. His weight shifts onto the staff; his knees stay well clear of the floor.\r\n\r\nSHOT 05-02 | 02–04s | THE LEFT GAP CLOSES\r\n24mm from behind Zahhak’s right shoulder looking SOUTH. On screen-left, the eastern warrior’s boot covers a narrow strip of lit carpet that separated them. Zahhak turns toward the opening on his right. The operator turns with him, briefly losing the warrior behind Zahhak’s mask.\r\n\r\nSHOT 05-03 | 04–06s | THE RIGHT GAP CLOSES\r\nCut to Zahhak’s standing eyeline looking WEST. The western warrior steps into the opening. His dark shoulder stops close enough to interrupt Zahhak’s view. Zahhak’s free hand rises between them. A short focus correction finds his fingers, then the shoulder beyond. He looks back toward Fereydun.\r\n\r\nSHOT 05-04 | 06–08s | THE LAST STEP\r\nHigh, close oblique reverse from just SOUTHWEST of Zahhak. The two flankers’ shoulders crowd the edges. Between them Zahhak tries half a step back and catches his weight on the staff. From directly in front of him comes a deep scrape: Fereydun has taken his last step, dragging the bull head along the narrow strip of exposed stone. The footsteps stop. Carry the scrape across the cut.\r\n\r\nSHOT 05-05 | 08–13s | BREAKING CONTACT WITH THE FLOOR\r\nFive uninterrupted seconds. Low 35mm handheld beside Zahhak’s hip, looking SOUTH. Frame Fereydun’s hands, torso and the grounded bull head together. A fingers-only insert would hide the effort; stay wide enough to see where the weight goes.\r\n\r\nAt first, only the angle of the handle changes. The metal head rolls slightly onto one edge and still bears against the stone. Fereydun’s hands are already loaded; a fold across his back pulls taut before the head has cleared the floor. Hold long enough to see that delay. Then his body straightens and a narrow line of black opens between metal and stone. At precisely that instant the scrape stops. Let the lens stay low for a fraction as the head clears it, then tilt up with the same deliberate lift. End with the bull head at chest height, still rising. The shaft and head move as one solid object.\r\n\r\nSHOT 05-06 | 13–17s | THE WEIGHT OVERHEAD\r\nFour seconds. Hard cut on the continuing upward motion to a 24mm low angle from beside Zahhak’s standing shoulder, looking SOUTH and up. Begin with the bull head already at Fereydun’s chest. His dark torso occupies one side of the frame; the recognizable bull-head outline rises beside it against the narrow shaft of moonlight.\r\n\r\nThe final part of the lift takes effort. Its upward speed diminishes as it passes his head. Fereydun’s shoulders stay engaged as the mace settles overhead; there is a small correction under the load before it becomes still. Hold on that stillness for the final beat. His face remains black. The camera sways slightly with Zahhak’s breathing. The mace itself never floats or spins.\r\n\r\nSHOT 05-07 | 17–20s | THE FIRST DOWNWARD MOVEMENT\r\nThree seconds. Tight oblique two-plane composition from just behind Zahhak’s WEST shoulder, at standing head height. A sliver of Zahhak’s profile fills the near edge. Beyond him, Fereydun faces him; the raised bull head is still visible near the top of frame. Begin with the weight suspended exactly where the preceding shot left it.\r\n\r\nFor one beat, Zahhak keeps looking up. The room is quiet enough to hear his breath stop. Then the bull head tips out of its overhead silhouette and begins a single downward arc. It starts slowly from rest and gathers speed. Zahhak reacts to that first visible drop: his free forearm snaps up across his eye. The lens recoils with him and his dark sleeve cuts across the image, hiding the remaining distance.\r\n\r\nEND THE CLIP ON THAT MOVING SLEEVE AT 20 SECONDS. Zahhak is still standing. Cut before contact. No impact, fall, aftermath, wide shot, or transition to reality.\r\n\r\nSOUND\r\nThree sets of approaching footsteps become still. Metal grinding against stone stops when the bull head leaves the floor. During the lift, only loaded cloth, Fereydun’s restrained exhale and Zahhak’s close breathing. The last sound is Zahhak’s sleeve brushing past the camera. No strike sound. No dialogue, narration or music.\r\n\r\nEND BLOCK\r\nEND PROMPT",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 20,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-001/V08",
+    "@CHR-016",
+    "@CHR-017",
+    "@LOC-044/V02",
+    "@PRP-001/V01",
+    "@CHR-015/V03"
+  ],
+  "sentRefs": [
+    "@CHR-001/V08",
+    "@CHR-016",
+    "@CHR-017",
+    "@LOC-044/V02",
+    "@PRP-001/V01",
+    "@CHR-015/V03"
+  ],
+  "hfDraft": true,
+  "createdAt": "2026-11-22T08:00:41.865Z",
+  "costCredits": 60,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261122_075856_2880fa0d-57b1-4ba5-8da8-3ab8390c84ec.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-11-22T07:58:56.365166Z",
+      "display_name": "Seedance 2.5",
+      "id": "2880fa0d-57b1-4ba5-8da8-3ab8390c84ec",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": true,
+        "draft_job_id": null,
+        "duration": 20,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 480,
+        "medias": [
+          {
+            "data": {
+              "id": "8134b2fa-4a54-4138-b0b7-6ccb370b8554",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/8134b2fa-4a54-4138-b0b7-6ccb370b8554.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "e3ffb262-9aec-4c42-9775-c414859186a9",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/e3ffb262-9aec-4c42-9775-c414859186a9.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "5a442f69-2a15-483e-9581-39cc7518732f",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/5a442f69-2a15-483e-9581-39cc7518732f_resize.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "e19f9b80-9d93-4c05-831a-b1c82de3539f",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/e19f9b80-9d93-4c05-831a-b1c82de3539f.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "5f06e25b-0213-4352-8b00-da556da9b328",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/5f06e25b-0213-4352-8b00-da556da9b328.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "84b8fdc6-5327-4018-988e-23e9a1ea2381",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/84b8fdc6-5327-4018-988e-23e9a1ea2381.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "BEGIN PROMPT\r\nPLAN 05 | THE CIRCLE CLOSES | THE WEIGHT OF THE MACE\r\nDURATION: 20 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTER REFERENCES\r\n{{CHAR_ZAHHAK}} @Zahhak (look 8)  — Zahhak, with his established mask, limp and living shoulder serpents.\r\n{{CHAR_FEREYDUN_ADULT}} @Fereydoun (look 3)  — Fereydun, holding the bull-headed mace.\r\n{{CHAR_WARRIOR_LEFT}} @Kiyanoush (look 3) — eastern warrior, empty-handed.\r\n{{CHAR_WARRIOR_RIGHT}} @Pormayeh (look 2)  — western warrior, empty-handed.\r\n\r\nLOCATION REFERENCE\r\n{{LOC_ROYAL_BEDCHAMBER}}\r\n\r\nPROP REFERENCES\r\n{{PROP_STAFF}} — Zahhak’s walking staff; remains planted beside him.\r\n{{PROP_BULL_MACE}} — Fereydun’s massive, rigid bull-headed mace. Its metal head rests on stone at the start.\r\n\r\nLIGHTING REFERENCES\r\n{{LIGHT_REF_ISOLATED_POOL}} {{LIGHT_REF_EYE_IN_DARKNESS}} {{LIGHT_REF_PARTIAL_FACE}}\r\n\r\nSTART BLOCK\r\n\r\nThe entire 20 seconds take place inside the dream. Exactly four people appear. The upper rim of the room is uninterrupted black.\r\n\r\nZahhak stands on the lower floor, just NORTH of the moonlit patch, facing SOUTH toward Fereydun. Fereydun faces him from the SOUTH. The eastern warrior stands on Zahhak’s left, facing WEST; the western warrior stands on his right, facing EAST. From behind Zahhak, the eastern warrior is screen-left, Fereydun ahead, the western warrior screen-right. They begin with space between them and close that space through visible steps. Zahhak remains on his feet throughout. Keep his staff in his established support hand and his serpents subtly alive.\r\n\r\nDeep night. One narrow, fixed shaft of cold silver-blue moonlight falls vertically onto the center of the sunken floor. Its edge catches a boot, low cloth or a small plane of metal. Most of the frame remains black. The warriors’ masks and eyes are never identifiable. A trace of reflected light occasionally catches Zahhak’s eye. Lock exposure through every cut. Keep the camera handheld and close to Zahhak, including when looking toward Fereydun.\r\n\r\nSHOT 05-01 | 00–02s | ON HIS FEET\r\n28mm handheld from WEST, looking EAST. Full side view of Zahhak facing screen-right: head, hips, both feet and planted staff tip in the same frame. Beyond him, the eastern warrior takes a step closer. Zahhak hears it and turns his head. His weight shifts onto the staff; his knees stay well clear of the floor.\r\n\r\nSHOT 05-02 | 02–04s | THE LEFT GAP CLOSES\r\n24mm from behind Zahhak’s right shoulder looking SOUTH. On screen-left, the eastern warrior’s boot covers a narrow strip of lit carpet that separated them. Zahhak turns toward the opening on his right. The operator turns with him, briefly losing the warrior behind Zahhak’s mask.\r\n\r\nSHOT 05-03 | 04–06s | THE RIGHT GAP CLOSES\r\nCut to Zahhak’s standing eyeline looking WEST. The western warrior steps into the opening. His dark shoulder stops close enough to interrupt Zahhak’s view. Zahhak’s free hand rises between them. A short focus correction finds his fingers, then the shoulder beyond. He looks back toward Fereydun.\r\n\r\nSHOT 05-04 | 06–08s | THE LAST STEP\r\nHigh, close oblique reverse from just SOUTHWEST of Zahhak. The two flankers’ shoulders crowd the edges. Between them Zahhak tries half a step back and catches his weight on the staff. From directly in front of him comes a deep scrape: Fereydun has taken his last step, dragging the bull head along the narrow strip of exposed stone. The footsteps stop. Carry the scrape across the cut.\r\n\r\nSHOT 05-05 | 08–13s | BREAKING CONTACT WITH THE FLOOR\r\nFive uninterrupted seconds. Low 35mm handheld beside Zahhak’s hip, looking SOUTH. Frame Fereydun’s hands, torso and the grounded bull head together. A fingers-only insert would hide the effort; stay wide enough to see where the weight goes.\r\n\r\nAt first, only the angle of the handle changes. The metal head rolls slightly onto one edge and still bears against the stone. Fereydun’s hands are already loaded; a fold across his back pulls taut before the head has cleared the floor. Hold long enough to see that delay. Then his body straightens and a narrow line of black opens between metal and stone. At precisely that instant the scrape stops. Let the lens stay low for a fraction as the head clears it, then tilt up with the same deliberate lift. End with the bull head at chest height, still rising. The shaft and head move as one solid object.\r\n\r\nSHOT 05-06 | 13–17s | THE WEIGHT OVERHEAD\r\nFour seconds. Hard cut on the continuing upward motion to a 24mm low angle from beside Zahhak’s standing shoulder, looking SOUTH and up. Begin with the bull head already at Fereydun’s chest. His dark torso occupies one side of the frame; the recognizable bull-head outline rises beside it against the narrow shaft of moonlight.\r\n\r\nThe final part of the lift takes effort. Its upward speed diminishes as it passes his head. Fereydun’s shoulders stay engaged as the mace settles overhead; there is a small correction under the load before it becomes still. Hold on that stillness for the final beat. His face remains black. The camera sways slightly with Zahhak’s breathing. The mace itself never floats or spins.\r\n\r\nSHOT 05-07 | 17–20s | THE FIRST DOWNWARD MOVEMENT\r\nThree seconds. Tight oblique two-plane composition from just behind Zahhak’s WEST shoulder, at standing head height. A sliver of Zahhak’s profile fills the near edge. Beyond him, Fereydun faces him; the raised bull head is still visible near the top of frame. Begin with the weight suspended exactly where the preceding shot left it.\r\n\r\nFor one beat, Zahhak keeps looking up. The room is quiet enough to hear his breath stop. Then the bull head tips out of its overhead silhouette and begins a single downward arc. It starts slowly from rest and gathers speed. Zahhak reacts to that first visible drop: his free forearm snaps up across his eye. The lens recoils with him and his dark sleeve cuts across the image, hiding the remaining distance.\r\n\r\nEND THE CLIP ON THAT MOVING SLEEVE AT 20 SECONDS. Zahhak is still standing. Cut before contact. No impact, fall, aftermath, wide shot, or transition to reality.\r\n\r\nSOUND\r\nThree sets of approaching footsteps become still. Metal grinding against stone stops when the bull head leaves the floor. During the lift, only loaded cloth, Fereydun’s restrained exhale and Zahhak’s close breathing. The last sound is Zahhak’s sleeve brushing past the camera. No strike sound. No dialogue, narration or music.\r\n\r\nEND BLOCK\r\nEND PROMPT\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Zahhak (CHR-001 V08); match it wherever Zahhak appears.\n<<<image_2>>> is Kiyanoush (CHR-016 V03); match it wherever Kiyanoush appears.\n<<<image_3>>> is Pormayeh (CHR-017 V02); match it wherever Pormayeh appears.\n<<<image_4>>> is Zahhak Bedroom (LOC-044 V02); match it wherever Zahhak Bedroom appears.\n<<<image_5>>> is Staff - Bronze Cobra (PRP-001 V01); match it wherever Staff - Bronze Cobra appears.\n<<<image_6>>> is Fereydoun (CHR-015 V03); match it wherever Fereydoun appears.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "480p",
+        "seed": 1303076808,
+        "speedramp": "auto",
+        "width": 854
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261122_075856_2880fa0d-57b1-4ba5-8da8-3ab8390c84ec.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261122_075856_2880fa0d-57b1-4ba5-8da8-3ab8390c84ec_thumbnail.webp"
+    }
+  ]
+}

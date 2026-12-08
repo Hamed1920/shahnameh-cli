@@ -1,0 +1,132 @@
+{
+  "jobId": "J-20261206-UDT",
+  "parentJobId": null,
+  "hfJobId": "53c1de3e-51cf-4bfc-97a6-fdd7dcbc97cf",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 07",
+  "target": "SHM-EP018-SC007-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP018/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 07 | FAMILY 2: THE WOMAN WHO STAYS\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\nCHARACTER REFERENCES\n{{FAMILY_2_PREGNANT_WOMAN}}  {{FAMILY_2_HUSBAND}}  {{FAMILY_2_ELDERLY_WOMAN}}  {{ZAHHAK_GUARD}}\nLOCATION REFERENCES\n{{LOC_HOUSE_2}}\nSTART BLOCK\nCONTINUITY AND BLOCKING\nThe pregnant woman sits deep inside; her husband and the elderly woman are nearer the offset door. Two guards remain in the room. This woman is not Faranak. Everyone visible wears the assigned rigid handmade mask.\nLIGHT\nCool spill turns around the offset jamb; the street side is brighter than where she sits.\nCAMERA RHYTHM\nUse the jamb as the reference in both directions. Cut from the woman's seated height to the pair at the threshold, then back to her.\nSHOT 07-01 | 0–5s\nIdentified. The arriving guards notice the woman's palm at her belly. Her husband and the elderly woman turn back toward her.\nSHOT 07-02 | 5–10s\nAt the threshold. They are ushered outside. The older woman's hand comes to rest against the wall; the husband leans back toward the room.\nSHOT 07-03 | 10–15s\nStay. Inside, the pregnant woman starts to rise. A guard motions for her to stay seated; the other holds at the door. Finish on her hand and breath.\nSOUND\nShoes, palm against wall, measured breathing. No dialogue, narration or music.\nEND STATE\nThe woman remains inside with two guards. The other two stay outside.\nEND BLOCK\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Family Two Pregnant Woman (CHR-023 V01); match it wherever Family Two Pregnant Woman appears.\n<<<image_2>>> is Family Two Elderly Woman (CHR-024 V01); match it wherever Family Two Elderly Woman appears.\n<<<image_3>>> is Family Two Father (CHR-022 V01); match it wherever Family Two Father appears.\n<<<image_4>>> is Palace Guards (GRP-005 V01); match it wherever Palace Guards appears.\n<<<image_5>>> is Family Two House (LOC-046 V01); match it wherever Family Two House appears.\n<<<image_6>>> is City Head Communicator (PRP-028 V01); match it wherever City Head Communicator appears.",
+  "basePrompt": "PLAN 07 | FAMILY 2: THE WOMAN WHO STAYS\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\nCHARACTER REFERENCES\n{{FAMILY_2_PREGNANT_WOMAN}}  {{FAMILY_2_HUSBAND}}  {{FAMILY_2_ELDERLY_WOMAN}}  {{ZAHHAK_GUARD}}\nLOCATION REFERENCES\n{{LOC_HOUSE_2}}\nSTART BLOCK\nCONTINUITY AND BLOCKING\nThe pregnant woman sits deep inside; her husband and the elderly woman are nearer the offset door. Two guards remain in the room. This woman is not Faranak. Everyone visible wears the assigned rigid handmade mask.\nLIGHT\nCool spill turns around the offset jamb; the street side is brighter than where she sits.\nCAMERA RHYTHM\nUse the jamb as the reference in both directions. Cut from the woman's seated height to the pair at the threshold, then back to her.\nSHOT 07-01 | 0–5s\nIdentified. The arriving guards notice the woman's palm at her belly. Her husband and the elderly woman turn back toward her.\nSHOT 07-02 | 5–10s\nAt the threshold. They are ushered outside. The older woman's hand comes to rest against the wall; the husband leans back toward the room.\nSHOT 07-03 | 10–15s\nStay. Inside, the pregnant woman starts to rise. A guard motions for her to stay seated; the other holds at the door. Finish on her hand and breath.\nSOUND\nShoes, palm against wall, measured breathing. No dialogue, narration or music.\nEND STATE\nThe woman remains inside with two guards. The other two stay outside.\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-023/V01",
+    "@CHR-024/V01",
+    "@CHR-022/V01",
+    "@GRP-005/V01",
+    "@LOC-046/V01",
+    "@PRP-028/V01"
+  ],
+  "sentRefs": [
+    "@CHR-023/V01",
+    "@CHR-024/V01",
+    "@CHR-022/V01",
+    "@GRP-005/V01",
+    "@LOC-046/V01",
+    "@PRP-028/V01"
+  ],
+  "hfDraft": true,
+  "createdAt": "2026-12-06T09:15:40.569Z",
+  "costCredits": 45,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261206_091405_53c1de3e-51cf-4bfc-97a6-fdd7dcbc97cf.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-06T09:14:05.158032Z",
+      "display_name": "Seedance 2.5",
+      "id": "53c1de3e-51cf-4bfc-97a6-fdd7dcbc97cf",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": true,
+        "draft_job_id": null,
+        "duration": 15,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 480,
+        "medias": [
+          {
+            "data": {
+              "id": "9bcdf686-b1b7-4631-ba0d-421660e7f391",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/9bcdf686-b1b7-4631-ba0d-421660e7f391.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "84ab4ce9-c45a-4301-b84e-c007a4fad4d1",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/84ab4ce9-c45a-4301-b84e-c007a4fad4d1.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "a85d452f-5e78-45d2-93b4-a1fad0451d88",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/a85d452f-5e78-45d2-93b4-a1fad0451d88.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "4a90199f-7b74-45b2-bbeb-2f27d3bccdf7",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/4a90199f-7b74-45b2-bbeb-2f27d3bccdf7.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "629037c4-df36-4a1a-ad4c-9ae69aaa6f10",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/629037c4-df36-4a1a-ad4c-9ae69aaa6f10.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "5821b8ca-3cf5-4f72-85e4-6f9a9722cffd",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/5821b8ca-3cf5-4f72-85e4-6f9a9722cffd.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "PLAN 07 | FAMILY 2: THE WOMAN WHO STAYS\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\nCHARACTER REFERENCES\n{{FAMILY_2_PREGNANT_WOMAN}}  {{FAMILY_2_HUSBAND}}  {{FAMILY_2_ELDERLY_WOMAN}}  {{ZAHHAK_GUARD}}\nLOCATION REFERENCES\n{{LOC_HOUSE_2}}\nSTART BLOCK\nCONTINUITY AND BLOCKING\nThe pregnant woman sits deep inside; her husband and the elderly woman are nearer the offset door. Two guards remain in the room. This woman is not Faranak. Everyone visible wears the assigned rigid handmade mask.\nLIGHT\nCool spill turns around the offset jamb; the street side is brighter than where she sits.\nCAMERA RHYTHM\nUse the jamb as the reference in both directions. Cut from the woman's seated height to the pair at the threshold, then back to her.\nSHOT 07-01 | 0–5s\nIdentified. The arriving guards notice the woman's palm at her belly. Her husband and the elderly woman turn back toward her.\nSHOT 07-02 | 5–10s\nAt the threshold. They are ushered outside. The older woman's hand comes to rest against the wall; the husband leans back toward the room.\nSHOT 07-03 | 10–15s\nStay. Inside, the pregnant woman starts to rise. A guard motions for her to stay seated; the other holds at the door. Finish on her hand and breath.\nSOUND\nShoes, palm against wall, measured breathing. No dialogue, narration or music.\nEND STATE\nThe woman remains inside with two guards. The other two stay outside.\nEND BLOCK\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Family Two Pregnant Woman (CHR-023 V01); match it wherever Family Two Pregnant Woman appears.\n<<<image_2>>> is Family Two Elderly Woman (CHR-024 V01); match it wherever Family Two Elderly Woman appears.\n<<<image_3>>> is Family Two Father (CHR-022 V01); match it wherever Family Two Father appears.\n<<<image_4>>> is Palace Guards (GRP-005 V01); match it wherever Palace Guards appears.\n<<<image_5>>> is Family Two House (LOC-046 V01); match it wherever Family Two House appears.\n<<<image_6>>> is City Head Communicator (PRP-028 V01); match it wherever City Head Communicator appears.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "480p",
+        "seed": 1899413104,
+        "speedramp": "auto",
+        "width": 854
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261206_091405_53c1de3e-51cf-4bfc-97a6-fdd7dcbc97cf.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261206_091405_53c1de3e-51cf-4bfc-97a6-fdd7dcbc97cf_thumbnail.webp"
+    }
+  ]
+}

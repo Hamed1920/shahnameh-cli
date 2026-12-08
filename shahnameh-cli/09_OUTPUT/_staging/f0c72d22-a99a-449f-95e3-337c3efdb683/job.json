@@ -1,0 +1,116 @@
+{
+  "jobId": "J-20261124-FEP",
+  "parentJobId": null,
+  "hfJobId": "f0c72d22-a99a-449f-95e3-337c3efdb683",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 06A (web draft)",
+  "target": "SHM-EP017-SC015-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP017/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "BEGIN PROMPT\nPLAN 06A | HE CANNOT GET UP\nEDITORIAL INSERT | 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCES\n{{CHAR_ZAHHAK}} <<<image_1>>>{{CHAR_ARNAVAZ}} <<<image_2>>>{{CHAR_GUARD_A}} <<<image_5>>>{{CHAR_GUARD_B}} <<<image_5>>>\n{{CHAR_PRIEST_1}} <<<image_4>>>{{CHAR_PRIEST_2}} <<<image_4>>>{{CHAR_PRIEST_3}} <<<image_4>>>\n{{CHAR_ZIRAK}} <<<image_3>>>\n\nLOCATION REFERENCE\n{{LOC_ROYAL_BEDCHAMBER}} <<<image_6>>>\n\nPROP REFERENCE\n{{PROP_STAFF}}\n\nLIGHTING REFERENCES\n{{LIGHT_REF_ISOLATED_POOL}} {{LIGHT_REF_EYE_IN_DARKNESS}} {{LIGHT_REF_PARTIAL_FACE}}\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nContinue in reality just after Zahhak's initial effort to rise. On the first frame, one knee is still on the lower floor and the other foot is planted. He never reaches a fully upright stance in this block. Keep his established staff hand, weaker leg, rigid mask, costume and living shoulder serpents.\n\nThe existing witnesses stand at their established marks on the surrounding ledge of the SAME room, only 50–70 cm above the recessed floor. The shallow steps and ledge belong to one continuous space. Keep the difference in height modest. No balcony, upper storey or overhead viewpoint. Nobody descends. No dream warriors or mace.\n\nOne fixed shaft of cold silver-blue moonlight falls vertically onto the lower floor. Weak bounce reveals fragments of masks, hands and cloth. The witnesses remain mostly dark. Lock exposure.\n\nCAMERA RHYTHM\nNine shots with eight hard cuts. Use close, reactive handheld movement. Arc around Zahhak in short, uneven segments and cut while the camera is still moving. Let autofocus briefly grab a near sleeve, the staff or the ledge, then snap back to his mask. Keep these misses brief so his failed attempts to rise and his direction of travel stay clear. The room remains physically still.\n\nSHOT 06A-01 | 00–01.5s | FIRST FAILED RISE\n24mm handheld, low beside Zahhak. Follow his shoulder up as he presses on the staff. His hips lift, then his weaker leg gives and the same knee drops back to stone. The camera keeps rising a fraction after he falls out of frame, then dips after him.\n\nSHOT 06A-02 | 01.5–03s | THE FLOOR AGAIN\nTight on the free palm catching his weight. The staff tip scrapes against stone in the same frame. Autofocus grabs his sleeve and then snaps to his knuckles. Cut as his arm jolts.\n\nSHOT 06A-03 | 03–04.5s | WRONG DIRECTION\n28mm close handheld arc from his west side toward his southwest shoulder. He looks sharply one way, then back, unable to place himself. The dark rim slides across the background. Focus slips off his mask during the turn and catches one eye as he stops.\n\nSHOT 06A-04 | 04.5–06s | THEIR EYES\nFrom Zahhak's low eyeline, whip toward the north ledge. Priest 1 and Guard A look down from just beyond the shallow step. Keep the edge of the step in frame to establish the actual height. Autofocus catches the stone first, then Priest 1's downward gaze for one sharp beat.\n\nSHOT 06A-05 | 06–07.5s | HE TRIES AGAIN\nClose oblique view from the north ledge, camera lowered near the witnesses' waist height. A witness's blurred sleeve edges the frame. Zahhak sees the gaze and tries to straighten. His upper body gets halfway up, stalls, then folds over the staff. The witness stays still.\n\nSHOT 06A-06 | 07.5–09s | NO BALANCE\nCut close beside Zahhak's other shoulder. The camera arcs with his sudden sideways sway, briefly overshoots him, then catches his free hand going back to the floor. His breathing breaks. He cannot take his weight off the staff.\n\nSHOT 06A-07 | 09–10.5s | THEY SAW HIM\nFrom low beside Zahhak's mask, find another still face on the same shallow rim. Hold the downward gaze for less than a second. Keep a sliver of Zahhak's mask in the foreground. His eye flicks away first. No sneering or laughter.\n\nSHOT 06A-08 | 10.5–12s | HE CHOOSES A DIRECTION\nHandheld close on his profile. His head turns toward Priest 1 at the north step. His gaze finally holds. He shifts the staff forward and plants it closer to the ledge. Stay with the motion and cut as the tip touches down.\n\nSHOT 06A-09 | 12–15s | TOWARD THEM\nLow, close handheld follow from behind and slightly to the west. Still folded low over the staff, Zahhak pulls himself forward. His planted foot shuffles toward the north ledge and his weaker leg drags after it. Show him actually cross a short stretch of floor toward the witnesses. His eye stays on Priest 1. End mid-advance, still hunched and unsteady, before he reaches the step.\n\nSOUND\nFast, uneven breathing, a knee meeting stone, a palm sliding, short staff scrapes and a dragging foot. Carry the breath across the hard cuts. The witnesses stay silent. No dialogue, music or artificial dizziness effects.\n\nEND BLOCK\nEND PROMPT",
+  "basePrompt": "BEGIN PROMPT\nPLAN 06A | HE CANNOT GET UP\nEDITORIAL INSERT | 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCES\n{{CHAR_ZAHHAK}} <<<image_1>>>{{CHAR_ARNAVAZ}} <<<image_2>>>{{CHAR_GUARD_A}} <<<image_5>>>{{CHAR_GUARD_B}} <<<image_5>>>\n{{CHAR_PRIEST_1}} <<<image_4>>>{{CHAR_PRIEST_2}} <<<image_4>>>{{CHAR_PRIEST_3}} <<<image_4>>>\n{{CHAR_ZIRAK}} <<<image_3>>>\n\nLOCATION REFERENCE\n{{LOC_ROYAL_BEDCHAMBER}} <<<image_6>>>\n\nPROP REFERENCE\n{{PROP_STAFF}}\n\nLIGHTING REFERENCES\n{{LIGHT_REF_ISOLATED_POOL}} {{LIGHT_REF_EYE_IN_DARKNESS}} {{LIGHT_REF_PARTIAL_FACE}}\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nContinue in reality just after Zahhak's initial effort to rise. On the first frame, one knee is still on the lower floor and the other foot is planted. He never reaches a fully upright stance in this block. Keep his established staff hand, weaker leg, rigid mask, costume and living shoulder serpents.\n\nThe existing witnesses stand at their established marks on the surrounding ledge of the SAME room, only 50–70 cm above the recessed floor. The shallow steps and ledge belong to one continuous space. Keep the difference in height modest. No balcony, upper storey or overhead viewpoint. Nobody descends. No dream warriors or mace.\n\nOne fixed shaft of cold silver-blue moonlight falls vertically onto the lower floor. Weak bounce reveals fragments of masks, hands and cloth. The witnesses remain mostly dark. Lock exposure.\n\nCAMERA RHYTHM\nNine shots with eight hard cuts. Use close, reactive handheld movement. Arc around Zahhak in short, uneven segments and cut while the camera is still moving. Let autofocus briefly grab a near sleeve, the staff or the ledge, then snap back to his mask. Keep these misses brief so his failed attempts to rise and his direction of travel stay clear. The room remains physically still.\n\nSHOT 06A-01 | 00–01.5s | FIRST FAILED RISE\n24mm handheld, low beside Zahhak. Follow his shoulder up as he presses on the staff. His hips lift, then his weaker leg gives and the same knee drops back to stone. The camera keeps rising a fraction after he falls out of frame, then dips after him.\n\nSHOT 06A-02 | 01.5–03s | THE FLOOR AGAIN\nTight on the free palm catching his weight. The staff tip scrapes against stone in the same frame. Autofocus grabs his sleeve and then snaps to his knuckles. Cut as his arm jolts.\n\nSHOT 06A-03 | 03–04.5s | WRONG DIRECTION\n28mm close handheld arc from his west side toward his southwest shoulder. He looks sharply one way, then back, unable to place himself. The dark rim slides across the background. Focus slips off his mask during the turn and catches one eye as he stops.\n\nSHOT 06A-04 | 04.5–06s | THEIR EYES\nFrom Zahhak's low eyeline, whip toward the north ledge. Priest 1 and Guard A look down from just beyond the shallow step. Keep the edge of the step in frame to establish the actual height. Autofocus catches the stone first, then Priest 1's downward gaze for one sharp beat.\n\nSHOT 06A-05 | 06–07.5s | HE TRIES AGAIN\nClose oblique view from the north ledge, camera lowered near the witnesses' waist height. A witness's blurred sleeve edges the frame. Zahhak sees the gaze and tries to straighten. His upper body gets halfway up, stalls, then folds over the staff. The witness stays still.\n\nSHOT 06A-06 | 07.5–09s | NO BALANCE\nCut close beside Zahhak's other shoulder. The camera arcs with his sudden sideways sway, briefly overshoots him, then catches his free hand going back to the floor. His breathing breaks. He cannot take his weight off the staff.\n\nSHOT 06A-07 | 09–10.5s | THEY SAW HIM\nFrom low beside Zahhak's mask, find another still face on the same shallow rim. Hold the downward gaze for less than a second. Keep a sliver of Zahhak's mask in the foreground. His eye flicks away first. No sneering or laughter.\n\nSHOT 06A-08 | 10.5–12s | HE CHOOSES A DIRECTION\nHandheld close on his profile. His head turns toward Priest 1 at the north step. His gaze finally holds. He shifts the staff forward and plants it closer to the ledge. Stay with the motion and cut as the tip touches down.\n\nSHOT 06A-09 | 12–15s | TOWARD THEM\nLow, close handheld follow from behind and slightly to the west. Still folded low over the staff, Zahhak pulls himself forward. His planted foot shuffles toward the north ledge and his weaker leg drags after it. Show him actually cross a short stretch of floor toward the witnesses. His eye stays on Priest 1. End mid-advance, still hunched and unsteady, before he reaches the step.\n\nSOUND\nFast, uneven breathing, a knee meeting stone, a palm sliding, short staff scrapes and a dragging foot. Carry the breath across the hard cuts. The witnesses stay silent. No dialogue, music or artificial dizziness effects.\n\nEND BLOCK\nEND PROMPT",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "resolution": "480p",
+    "generate_audio": true
+  },
+  "refs": [],
+  "sentRefs": [],
+  "hfDraft": true,
+  "createdAt": "2026-11-24T07:49:25.191Z",
+  "costCredits": 45,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261123_074748_f0c72d22-a99a-449f-95e3-337c3efdb683.mp4"
+    }
+  ],
+  "rawResponse": {
+    "created_at": "2026-11-23T07:47:48.746323Z",
+    "display_name": "Seedance 2.5",
+    "id": "f0c72d22-a99a-449f-95e3-337c3efdb683",
+    "job_type": "seedance_2_5",
+    "min_result_url": null,
+    "params": {
+      "aspect_ratio": "16:9",
+      "bitrate_mode": "high",
+      "draft": true,
+      "draft_job_id": null,
+      "duration": 15,
+      "extension_mode": null,
+      "generate_audio": true,
+      "genre": "auto",
+      "height": 480,
+      "medias": [
+        {
+          "data": {
+            "id": "82e6aaa5-2590-4c22-ba7c-09d457bfbc9b",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/82e6aaa5-2590-4c22-ba7c-09d457bfbc9b.png"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "f121d69c-6f95-4cb5-808b-c58c027ebcd2",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/f121d69c-6f95-4cb5-808b-c58c027ebcd2.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "5c39991d-cbee-43d0-b724-0f566e390bde",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/5c39991d-cbee-43d0-b724-0f566e390bde_resize.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "9e4a58cb-af06-49f9-a8c0-7756fbc10e49",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/9e4a58cb-af06-49f9-a8c0-7756fbc10e49.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "c6b8d196-878e-4c19-b90a-2d2f0d91699a",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/c6b8d196-878e-4c19-b90a-2d2f0d91699a.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "46ab3609-9be7-40b7-905b-f86323924a0f",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/46ab3609-9be7-40b7-905b-f86323924a0f.jpg"
+          },
+          "role": "image"
+        }
+      ],
+      "model": "default",
+      "multi_prompt": [],
+      "multi_shot_mode": "custom",
+      "multi_shots": false,
+      "prompt": "BEGIN PROMPT\nPLAN 06A | HE CANNOT GET UP\nEDITORIAL INSERT | 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCES\n{{CHAR_ZAHHAK}} <<<image_1>>>{{CHAR_ARNAVAZ}} <<<image_2>>>{{CHAR_GUARD_A}} <<<image_5>>>{{CHAR_GUARD_B}} <<<image_5>>>\n{{CHAR_PRIEST_1}} <<<image_4>>>{{CHAR_PRIEST_2}} <<<image_4>>>{{CHAR_PRIEST_3}} <<<image_4>>>\n{{CHAR_ZIRAK}} <<<image_3>>>\n\nLOCATION REFERENCE\n{{LOC_ROYAL_BEDCHAMBER}} <<<image_6>>>\n\nPROP REFERENCE\n{{PROP_STAFF}}\n\nLIGHTING REFERENCES\n{{LIGHT_REF_ISOLATED_POOL}} {{LIGHT_REF_EYE_IN_DARKNESS}} {{LIGHT_REF_PARTIAL_FACE}}\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nContinue in reality just after Zahhak's initial effort to rise. On the first frame, one knee is still on the lower floor and the other foot is planted. He never reaches a fully upright stance in this block. Keep his established staff hand, weaker leg, rigid mask, costume and living shoulder serpents.\n\nThe existing witnesses stand at their established marks on the surrounding ledge of the SAME room, only 50–70 cm above the recessed floor. The shallow steps and ledge belong to one continuous space. Keep the difference in height modest. No balcony, upper storey or overhead viewpoint. Nobody descends. No dream warriors or mace.\n\nOne fixed shaft of cold silver-blue moonlight falls vertically onto the lower floor. Weak bounce reveals fragments of masks, hands and cloth. The witnesses remain mostly dark. Lock exposure.\n\nCAMERA RHYTHM\nNine shots with eight hard cuts. Use close, reactive handheld movement. Arc around Zahhak in short, uneven segments and cut while the camera is still moving. Let autofocus briefly grab a near sleeve, the staff or the ledge, then snap back to his mask. Keep these misses brief so his failed attempts to rise and his direction of travel stay clear. The room remains physically still.\n\nSHOT 06A-01 | 00–01.5s | FIRST FAILED RISE\n24mm handheld, low beside Zahhak. Follow his shoulder up as he presses on the staff. His hips lift, then his weaker leg gives and the same knee drops back to stone. The camera keeps rising a fraction after he falls out of frame, then dips after him.\n\nSHOT 06A-02 | 01.5–03s | THE FLOOR AGAIN\nTight on the free palm catching his weight. The staff tip scrapes against stone in the same frame. Autofocus grabs his sleeve and then snaps to his knuckles. Cut as his arm jolts.\n\nSHOT 06A-03 | 03–04.5s | WRONG DIRECTION\n28mm close handheld arc from his west side toward his southwest shoulder. He looks sharply one way, then back, unable to place himself. The dark rim slides across the background. Focus slips off his mask during the turn and catches one eye as he stops.\n\nSHOT 06A-04 | 04.5–06s | THEIR EYES\nFrom Zahhak's low eyeline, whip toward the north ledge. Priest 1 and Guard A look down from just beyond the shallow step. Keep the edge of the step in frame to establish the actual height. Autofocus catches the stone first, then Priest 1's downward gaze for one sharp beat.\n\nSHOT 06A-05 | 06–07.5s | HE TRIES AGAIN\nClose oblique view from the north ledge, camera lowered near the witnesses' waist height. A witness's blurred sleeve edges the frame. Zahhak sees the gaze and tries to straighten. His upper body gets halfway up, stalls, then folds over the staff. The witness stays still.\n\nSHOT 06A-06 | 07.5–09s | NO BALANCE\nCut close beside Zahhak's other shoulder. The camera arcs with his sudden sideways sway, briefly overshoots him, then catches his free hand going back to the floor. His breathing breaks. He cannot take his weight off the staff.\n\nSHOT 06A-07 | 09–10.5s | THEY SAW HIM\nFrom low beside Zahhak's mask, find another still face on the same shallow rim. Hold the downward gaze for less than a second. Keep a sliver of Zahhak's mask in the foreground. His eye flicks away first. No sneering or laughter.\n\nSHOT 06A-08 | 10.5–12s | HE CHOOSES A DIRECTION\nHandheld close on his profile. His head turns toward Priest 1 at the north step. His gaze finally holds. He shifts the staff forward and plants it closer to the ledge. Stay with the motion and cut as the tip touches down.\n\nSHOT 06A-09 | 12–15s | TOWARD THEM\nLow, close handheld follow from behind and slightly to the west. Still folded low over the staff, Zahhak pulls himself forward. His planted foot shuffles toward the north ledge and his weaker leg drags after it. Show him actually cross a short stretch of floor toward the witnesses. His eye stays on Priest 1. End mid-advance, still hunched and unsteady, before he reaches the step.\n\nSOUND\nFast, uneven breathing, a knee meeting stone, a palm sliding, short staff scrapes and a dragging foot. Carry the breath across the hard cuts. The witnesses stay silent. No dialogue, music or artificial dizziness effects.\n\nEND BLOCK\nEND PROMPT",
+      "prompt_language": "en",
+      "reference_elements": [],
+      "resolution": "480p",
+      "seed": 1283875284,
+      "speedramp": "auto",
+      "width": 854
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261123_074748_f0c72d22-a99a-449f-95e3-337c3efdb683.mp4",
+    "status": "completed",
+    "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261123_074748_f0c72d22-a99a-449f-95e3-337c3efdb683_thumbnail.webp"
+  }
+}

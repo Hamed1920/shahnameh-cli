@@ -588,6 +588,7 @@ export type JobRequest =
   | (JobRequestBase & { type: 'job.dismiss'; jobId: string })
   /** A failed job's take that Higgsfield made anyway: fetched, not generated again. */
   | (JobRequestBase & { type: 'job.adopt'; jobId: string; hfJobId: string })
+  | (JobRequestBase & { type: 'job.import'; items: { hfJobId: string; target: string; cost: number; label?: string; variant?: string }[] })
   // The reference studio (worker/lib/studio.mjs).
   | (JobRequestBase & {
       type: 'studio.price'

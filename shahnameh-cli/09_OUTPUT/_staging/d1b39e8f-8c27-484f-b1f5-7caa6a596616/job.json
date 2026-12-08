@@ -1,0 +1,132 @@
+{
+  "jobId": "J-20261206-ELN",
+  "parentJobId": null,
+  "hfJobId": "d1b39e8f-8c27-484f-b1f5-7caa6a596616",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 06",
+  "target": "SHM-EP018-SC006-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP018/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 06 | FAMILY 1: THE GAP IN THE DOOR\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\nCHARACTER REFERENCES\n{{FAMILY_1_FATHER}}  {{FAMILY_1_MOTHER}}  {{FAMILY_1_CHILD_AGE_5}}  {{ZAHHAK_GUARD}}\nLOCATION REFERENCES\n{{LOC_HOUSE_1}}\nSTART BLOCK\nCONTINUITY AND BLOCKING\nOne family only. Child stays in the room. The parents begin beside the child and end in the street. One guard remains inside. In side view, street left, room right. Keep the straight jamb and the same half-open door across cuts. Everyone visible wears the assigned rigid handmade mask.\nLIGHT\nA stripe of cool daylight through the opening narrows as the door swings toward closed. The rest of the room stays dim.\nCAMERA RHYTHM\nBegin at the child's height inside; cut to the mother's side outside; return low inside for the child. Keep their eyelines joined by the slit.\nSHOT 06-01 | 0–5s\nShield. Guards enter. Father moves in front of the child; the parents are ushered through the doorway.\nSHOT 06-02 | 5–10s\nThe slit. Outside, the mother turns back to find the child through the gap; the father stays behind her. A guard remains between the child and the opening.\nSHOT 06-03 | 10–15s\nStill waiting. The child withdraws both hands into the sleeves. The guard shifts weight toward the device. Keep the child breathing after the crying stops.\nSOUND\nBoots, wood, cloth, a child's breath. No dialogue, narration or music.\nEND STATE\nParents outside; child inside. The next order has not arrived.\nEND BLOCK\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Family One Father (CHR-019 V01); match it wherever Family One Father appears.\n<<<image_2>>> is Family One Mother (CHR-020 V01); match it wherever Family One Mother appears.\n<<<image_3>>> is Family One Child (CHR-021 V01); match it wherever Family One Child appears.\n<<<image_4>>> is Palace Guards (GRP-005 V01); match it wherever Palace Guards appears.\n<<<image_5>>> is Family One House (LOC-045 V01); match it wherever Family One House appears.\n<<<image_6>>> is City Head Communicator (PRP-028 V01); match it wherever City Head Communicator appears.",
+  "basePrompt": "PLAN 06 | FAMILY 1: THE GAP IN THE DOOR\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\nCHARACTER REFERENCES\n{{FAMILY_1_FATHER}}  {{FAMILY_1_MOTHER}}  {{FAMILY_1_CHILD_AGE_5}}  {{ZAHHAK_GUARD}}\nLOCATION REFERENCES\n{{LOC_HOUSE_1}}\nSTART BLOCK\nCONTINUITY AND BLOCKING\nOne family only. Child stays in the room. The parents begin beside the child and end in the street. One guard remains inside. In side view, street left, room right. Keep the straight jamb and the same half-open door across cuts. Everyone visible wears the assigned rigid handmade mask.\nLIGHT\nA stripe of cool daylight through the opening narrows as the door swings toward closed. The rest of the room stays dim.\nCAMERA RHYTHM\nBegin at the child's height inside; cut to the mother's side outside; return low inside for the child. Keep their eyelines joined by the slit.\nSHOT 06-01 | 0–5s\nShield. Guards enter. Father moves in front of the child; the parents are ushered through the doorway.\nSHOT 06-02 | 5–10s\nThe slit. Outside, the mother turns back to find the child through the gap; the father stays behind her. A guard remains between the child and the opening.\nSHOT 06-03 | 10–15s\nStill waiting. The child withdraws both hands into the sleeves. The guard shifts weight toward the device. Keep the child breathing after the crying stops.\nSOUND\nBoots, wood, cloth, a child's breath. No dialogue, narration or music.\nEND STATE\nParents outside; child inside. The next order has not arrived.\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-019/V01",
+    "@CHR-020/V01",
+    "@CHR-021/V01",
+    "@GRP-005/V01",
+    "@LOC-045/V01",
+    "@PRP-028/V01"
+  ],
+  "sentRefs": [
+    "@CHR-019/V01",
+    "@CHR-020/V01",
+    "@CHR-021/V01",
+    "@GRP-005/V01",
+    "@LOC-045/V01",
+    "@PRP-028/V01"
+  ],
+  "hfDraft": true,
+  "createdAt": "2026-12-06T09:15:13.626Z",
+  "costCredits": 45,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261206_091343_d1b39e8f-8c27-484f-b1f5-7caa6a596616.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-06T09:13:43.169708Z",
+      "display_name": "Seedance 2.5",
+      "id": "d1b39e8f-8c27-484f-b1f5-7caa6a596616",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": true,
+        "draft_job_id": null,
+        "duration": 15,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 480,
+        "medias": [
+          {
+            "data": {
+              "id": "5d0e90a6-9f06-493c-952b-3b3d395f61b6",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/5d0e90a6-9f06-493c-952b-3b3d395f61b6.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "c0ae51b0-930a-4b8d-acdc-5c65dddf1b5a",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/c0ae51b0-930a-4b8d-acdc-5c65dddf1b5a.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "1103c6ae-1a9d-48f8-90cf-3bce21755321",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/1103c6ae-1a9d-48f8-90cf-3bce21755321.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "5a68fdff-fc56-4c7e-bb05-1735bb5e73aa",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/5a68fdff-fc56-4c7e-bb05-1735bb5e73aa.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "3a854a5b-5375-4a01-8f05-ab2d770cbaa3",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/3a854a5b-5375-4a01-8f05-ab2d770cbaa3.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "cb681522-97bf-4200-9a05-cea66f67ff7c",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/cb681522-97bf-4200-9a05-cea66f67ff7c.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "PLAN 06 | FAMILY 1: THE GAP IN THE DOOR\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\nCHARACTER REFERENCES\n{{FAMILY_1_FATHER}}  {{FAMILY_1_MOTHER}}  {{FAMILY_1_CHILD_AGE_5}}  {{ZAHHAK_GUARD}}\nLOCATION REFERENCES\n{{LOC_HOUSE_1}}\nSTART BLOCK\nCONTINUITY AND BLOCKING\nOne family only. Child stays in the room. The parents begin beside the child and end in the street. One guard remains inside. In side view, street left, room right. Keep the straight jamb and the same half-open door across cuts. Everyone visible wears the assigned rigid handmade mask.\nLIGHT\nA stripe of cool daylight through the opening narrows as the door swings toward closed. The rest of the room stays dim.\nCAMERA RHYTHM\nBegin at the child's height inside; cut to the mother's side outside; return low inside for the child. Keep their eyelines joined by the slit.\nSHOT 06-01 | 0–5s\nShield. Guards enter. Father moves in front of the child; the parents are ushered through the doorway.\nSHOT 06-02 | 5–10s\nThe slit. Outside, the mother turns back to find the child through the gap; the father stays behind her. A guard remains between the child and the opening.\nSHOT 06-03 | 10–15s\nStill waiting. The child withdraws both hands into the sleeves. The guard shifts weight toward the device. Keep the child breathing after the crying stops.\nSOUND\nBoots, wood, cloth, a child's breath. No dialogue, narration or music.\nEND STATE\nParents outside; child inside. The next order has not arrived.\nEND BLOCK\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Family One Father (CHR-019 V01); match it wherever Family One Father appears.\n<<<image_2>>> is Family One Mother (CHR-020 V01); match it wherever Family One Mother appears.\n<<<image_3>>> is Family One Child (CHR-021 V01); match it wherever Family One Child appears.\n<<<image_4>>> is Palace Guards (GRP-005 V01); match it wherever Palace Guards appears.\n<<<image_5>>> is Family One House (LOC-045 V01); match it wherever Family One House appears.\n<<<image_6>>> is City Head Communicator (PRP-028 V01); match it wherever City Head Communicator appears.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "480p",
+        "seed": 421241963,
+        "speedramp": "auto",
+        "width": 854
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261206_091343_d1b39e8f-8c27-484f-b1f5-7caa6a596616.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261206_091343_d1b39e8f-8c27-484f-b1f5-7caa6a596616_thumbnail.webp"
+    }
+  ]
+}

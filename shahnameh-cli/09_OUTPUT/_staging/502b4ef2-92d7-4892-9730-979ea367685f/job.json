@@ -1,0 +1,142 @@
+{
+  "jobId": "J-20261206-I7Q",
+  "parentJobId": null,
+  "hfJobId": "502b4ef2-92d7-4892-9730-979ea367685f",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 08",
+  "target": "SHM-EP018-SC008-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP018/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 08 | FAMILY 3: LISTENING THROUGH THE WALL\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\nCHARACTER REFERENCES\n{{FAMILY_3_MOTHER}}  {{FAMILY_3_FATHER}}  {{FAMILY_3_YOUNGER_CHILD}}  {{FAMILY_3_OLDER_CHILD}}  {{ZAHHAK_GUARD}}\nLOCATION REFERENCES\n{{LOC_HOUSE_3}}\nSTART BLOCK\nCONTINUITY AND BLOCKING\nMother holds younger child on her left; older child moves to her right. Father is nearer the broad opening and then remains outside with the guard. The family never exchanges sides after the cut. Everyone visible wears the assigned rigid handmade mask.\nLIGHT\nCool spill at the broad opening, dimmer toward the children. Same direction on both sides of the wall.\nCAMERA RHYTHM\nStart beside the room opening. Cut to the father's ear at the exterior wall, then back to the mother's hands inside.\nSHOT 08-01 | 0–5s\nA guard crosses the opening. The older child presses against the mother's free side; the younger stays in her arms.\nSHOT 08-02 | 5–10s\nFather at the wall. On the outside of that same doorway, he listens; the guard remains at the edge. Father cannot see inside.\nSHOT 08-03 | 10–15s\nStill together. The mother squeezes the older child's hand as the younger shifts against her. The older one listens toward the door.\nSOUND\nMuffled shoes, breath and fabric. No dialogue, narration or music.\nEND STATE\nFather outside; mother and both children inside.\nEND BLOCK\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Family Three Younger Child (CHR-028 V01); match it wherever Family Three Younger Child appears.\n<<<image_2>>> is Family Three Father (CHR-025 V01); match it wherever Family Three Father appears.\n<<<image_3>>> is Family Three Mother (CHR-026 V01); match it wherever Family Three Mother appears.\n<<<image_4>>> is Family Three Elder Child (CHR-027 V01); match it wherever Family Three Elder Child appears.\n<<<image_5>>> is Palace Guards (GRP-005 V01); match it wherever Palace Guards appears.\n<<<image_6>>> is Family Three House (LOC-047 V01); match it wherever Family Three House appears.\n<<<image_7>>> is City Head Communicator (PRP-028 V01); match it wherever City Head Communicator appears.",
+  "basePrompt": "PLAN 08 | FAMILY 3: LISTENING THROUGH THE WALL\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\nCHARACTER REFERENCES\n{{FAMILY_3_MOTHER}}  {{FAMILY_3_FATHER}}  {{FAMILY_3_YOUNGER_CHILD}}  {{FAMILY_3_OLDER_CHILD}}  {{ZAHHAK_GUARD}}\nLOCATION REFERENCES\n{{LOC_HOUSE_3}}\nSTART BLOCK\nCONTINUITY AND BLOCKING\nMother holds younger child on her left; older child moves to her right. Father is nearer the broad opening and then remains outside with the guard. The family never exchanges sides after the cut. Everyone visible wears the assigned rigid handmade mask.\nLIGHT\nCool spill at the broad opening, dimmer toward the children. Same direction on both sides of the wall.\nCAMERA RHYTHM\nStart beside the room opening. Cut to the father's ear at the exterior wall, then back to the mother's hands inside.\nSHOT 08-01 | 0–5s\nA guard crosses the opening. The older child presses against the mother's free side; the younger stays in her arms.\nSHOT 08-02 | 5–10s\nFather at the wall. On the outside of that same doorway, he listens; the guard remains at the edge. Father cannot see inside.\nSHOT 08-03 | 10–15s\nStill together. The mother squeezes the older child's hand as the younger shifts against her. The older one listens toward the door.\nSOUND\nMuffled shoes, breath and fabric. No dialogue, narration or music.\nEND STATE\nFather outside; mother and both children inside.\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-028/V01",
+    "@CHR-025/V01",
+    "@CHR-026/V01",
+    "@CHR-027/V01",
+    "@GRP-005/V01",
+    "@LOC-047/V01",
+    "@PRP-028/V01"
+  ],
+  "sentRefs": [
+    "@CHR-028/V01",
+    "@CHR-025/V01",
+    "@CHR-026/V01",
+    "@CHR-027/V01",
+    "@GRP-005/V01",
+    "@LOC-047/V01",
+    "@PRP-028/V01"
+  ],
+  "hfDraft": true,
+  "createdAt": "2026-12-06T09:15:52.737Z",
+  "costCredits": 45,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261206_091417_502b4ef2-92d7-4892-9730-979ea367685f.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-06T09:14:17.377834Z",
+      "display_name": "Seedance 2.5",
+      "id": "502b4ef2-92d7-4892-9730-979ea367685f",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": true,
+        "draft_job_id": null,
+        "duration": 15,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 480,
+        "medias": [
+          {
+            "data": {
+              "id": "27b8d2ab-d4c9-4950-ac5d-1dc0fe26f12e",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/27b8d2ab-d4c9-4950-ac5d-1dc0fe26f12e.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "4518183d-ecaf-47b3-abce-5d4057f3b1c8",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/4518183d-ecaf-47b3-abce-5d4057f3b1c8.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "a37bb32d-53ca-41a8-8567-e5fdd7da1f5a",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/a37bb32d-53ca-41a8-8567-e5fdd7da1f5a.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "0be08d53-b753-4398-b99c-c4b4e5184a32",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/0be08d53-b753-4398-b99c-c4b4e5184a32.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "2c583cc7-c423-48e1-965b-4eae4824fa95",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/2c583cc7-c423-48e1-965b-4eae4824fa95.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "fc80bb29-5bf7-4e37-9ee0-af1be1a969a2",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/fc80bb29-5bf7-4e37-9ee0-af1be1a969a2.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "6e359fdb-d881-490a-a240-61310ddc2b82",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/6e359fdb-d881-490a-a240-61310ddc2b82.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "PLAN 08 | FAMILY 3: LISTENING THROUGH THE WALL\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\nCHARACTER REFERENCES\n{{FAMILY_3_MOTHER}}  {{FAMILY_3_FATHER}}  {{FAMILY_3_YOUNGER_CHILD}}  {{FAMILY_3_OLDER_CHILD}}  {{ZAHHAK_GUARD}}\nLOCATION REFERENCES\n{{LOC_HOUSE_3}}\nSTART BLOCK\nCONTINUITY AND BLOCKING\nMother holds younger child on her left; older child moves to her right. Father is nearer the broad opening and then remains outside with the guard. The family never exchanges sides after the cut. Everyone visible wears the assigned rigid handmade mask.\nLIGHT\nCool spill at the broad opening, dimmer toward the children. Same direction on both sides of the wall.\nCAMERA RHYTHM\nStart beside the room opening. Cut to the father's ear at the exterior wall, then back to the mother's hands inside.\nSHOT 08-01 | 0–5s\nA guard crosses the opening. The older child presses against the mother's free side; the younger stays in her arms.\nSHOT 08-02 | 5–10s\nFather at the wall. On the outside of that same doorway, he listens; the guard remains at the edge. Father cannot see inside.\nSHOT 08-03 | 10–15s\nStill together. The mother squeezes the older child's hand as the younger shifts against her. The older one listens toward the door.\nSOUND\nMuffled shoes, breath and fabric. No dialogue, narration or music.\nEND STATE\nFather outside; mother and both children inside.\nEND BLOCK\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Family Three Younger Child (CHR-028 V01); match it wherever Family Three Younger Child appears.\n<<<image_2>>> is Family Three Father (CHR-025 V01); match it wherever Family Three Father appears.\n<<<image_3>>> is Family Three Mother (CHR-026 V01); match it wherever Family Three Mother appears.\n<<<image_4>>> is Family Three Elder Child (CHR-027 V01); match it wherever Family Three Elder Child appears.\n<<<image_5>>> is Palace Guards (GRP-005 V01); match it wherever Palace Guards appears.\n<<<image_6>>> is Family Three House (LOC-047 V01); match it wherever Family Three House appears.\n<<<image_7>>> is City Head Communicator (PRP-028 V01); match it wherever City Head Communicator appears.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "480p",
+        "seed": 1299855652,
+        "speedramp": "auto",
+        "width": 854
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261206_091417_502b4ef2-92d7-4892-9730-979ea367685f.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261206_091417_502b4ef2-92d7-4892-9730-979ea367685f_thumbnail.webp"
+    }
+  ]
+}

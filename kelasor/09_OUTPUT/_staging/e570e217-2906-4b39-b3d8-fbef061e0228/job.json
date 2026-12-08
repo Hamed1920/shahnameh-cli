@@ -1,0 +1,122 @@
+{
+  "jobId": "J-20261124-WW7",
+  "parentJobId": "J-20261110-9U1",
+  "hfJobId": "e570e217-2906-4b39-b3d8-fbef061e0228",
+  "attempt": 2,
+  "stage": "draft",
+  "label": "PROMPT 03",
+  "target": "KEL-EP001-SC003-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/KEL-EP001/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "HORIZONTAL 16:9 | DURATION 15 SECONDS\r\n\r\nZahhak @Zahhak (look 1) \r\nHamed @Hamed (look 1) \r\nThe Guards @Palace Guards (look 1) \r\nthe petitioner @Az (look 1) \r\n\r\nContinue the fast active montage style. No static shots.\r\nStill no visible theater or location reveal. The surrounding world remains an undefined black void around the working image.\r\nThis block contains the oversized Zahhak gag, its correction, and the construction of the practical raised throne solution.\r\nDo not make it feel like a literal backstage documentary. Keep the sensation subjective, kinetic, half-glimpsed.\r\n\r\nSHOT B03-01 | 30s–32s | 2 SECONDS\r\n35mm moving three-quarter angle on Zahhak as Hamed tries an exaggerated increase in Zahhak’s physical scale.\r\nZahhak becomes absurdly too large for the frame.\r\nThe effect must read clearly and comically, but briefly.\r\n\r\nSHOT B03-02 | 32s–34s | 2 SECONDS\r\n24mm upward-skewed moving angle.\r\nZahhak’s head is cut by the top of frame, overwhelming the image.\r\nThis is visually wrong.\r\nThe camera itself struggles to contain him.\r\n\r\nSHOT B03-03 | 34s–35s | 1 SECOND\r\n50mm on Hamed reacting instantly: not this.\r\nA quick cutting gesture ends the failed attempt.\r\n\r\nSHOT B03-04 | 35s–38s | 3 SECONDS\r\n28mm kinetic montage: the exaggerated scale disappears; two figures carry in a practical platform element; another brings the chair or throne; Hamed points where the platform should land.\r\nCamera slips between bodies and hardware, never stopping.\r\n\r\nSHOT B03-05 | 38s–41s | 3 SECONDS\r\n32mm circling half-orbit.\r\nHands lock the platform, the chair is set on top, a cable is lifted out of the way, a light stand is angled, Zahhak is guided upward to sit on the elevated position.\r\nAll of this plays as a rush of coordinated shaping.\r\n\r\nSHOT B03-06 | 41s–45s | 4 SECONDS\r\n35mm flowing move from behind one guard to reveal the improved hierarchy: elevated Zahhak, petitioner below, guards being placed as a pressure wall.\r\nIt is not finished yet, but for the first time the image begins to acquire force.\r\nCut while the work is still actively continuing.\r\n\r\nSOUND\r\nDiegetic only: platform pieces set down, wood or metal knocks, chair scrape, clothing movement, cable handling, heavier breaths, quick steps, the small settling sound as Zahhak sits on the raised position.\r\nNo speech.\n\n<<<image_1>>> is Hamed (CHR-001 V01); match it wherever Hamed appears.\n<<<image_2>>> is Zahhak (CHR-002 V01); match it wherever Zahhak appears.\n<<<image_3>>> is Palace Guards (GRP-001 V01); match it wherever Palace Guards appears.\n<<<image_4>>> is Az (CHR-004 V01); match it wherever Az appears.\n<<<image_5>>> is Gilded Lion Armchair (PRP-001 V01); match it wherever Gilded Lion Armchair appears.",
+  "basePrompt": "HORIZONTAL 16:9 | DURATION 15 SECONDS\r\n\r\nZahhak @Zahhak (look 1) \r\nHamed @Hamed (look 1) \r\nThe Guards @Palace Guards (look 1) \r\nthe petitioner @Az (look 1) \r\n\r\nContinue the fast active montage style. No static shots.\r\nStill no visible theater or location reveal. The surrounding world remains an undefined black void around the working image.\r\nThis block contains the oversized Zahhak gag, its correction, and the construction of the practical raised throne solution.\r\nDo not make it feel like a literal backstage documentary. Keep the sensation subjective, kinetic, half-glimpsed.\r\n\r\nSHOT B03-01 | 30s–32s | 2 SECONDS\r\n35mm moving three-quarter angle on Zahhak as Hamed tries an exaggerated increase in Zahhak’s physical scale.\r\nZahhak becomes absurdly too large for the frame.\r\nThe effect must read clearly and comically, but briefly.\r\n\r\nSHOT B03-02 | 32s–34s | 2 SECONDS\r\n24mm upward-skewed moving angle.\r\nZahhak’s head is cut by the top of frame, overwhelming the image.\r\nThis is visually wrong.\r\nThe camera itself struggles to contain him.\r\n\r\nSHOT B03-03 | 34s–35s | 1 SECOND\r\n50mm on Hamed reacting instantly: not this.\r\nA quick cutting gesture ends the failed attempt.\r\n\r\nSHOT B03-04 | 35s–38s | 3 SECONDS\r\n28mm kinetic montage: the exaggerated scale disappears; two figures carry in a practical platform element; another brings the chair or throne; Hamed points where the platform should land.\r\nCamera slips between bodies and hardware, never stopping.\r\n\r\nSHOT B03-05 | 38s–41s | 3 SECONDS\r\n32mm circling half-orbit.\r\nHands lock the platform, the chair is set on top, a cable is lifted out of the way, a light stand is angled, Zahhak is guided upward to sit on the elevated position.\r\nAll of this plays as a rush of coordinated shaping.\r\n\r\nSHOT B03-06 | 41s–45s | 4 SECONDS\r\n35mm flowing move from behind one guard to reveal the improved hierarchy: elevated Zahhak, petitioner below, guards being placed as a pressure wall.\r\nIt is not finished yet, but for the first time the image begins to acquire force.\r\nCut while the work is still actively continuing.\r\n\r\nSOUND\r\nDiegetic only: platform pieces set down, wood or metal knocks, chair scrape, clothing movement, cable handling, heavier breaths, quick steps, the small settling sound as Zahhak sits on the raised position.\r\nNo speech.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-001/V01",
+    "@CHR-002/V01",
+    "@GRP-001/V01",
+    "@CHR-004/V01",
+    "@PRP-001/V01"
+  ],
+  "sentRefs": [
+    "@CHR-001/V01",
+    "@CHR-002/V01",
+    "@GRP-001/V01",
+    "@CHR-004/V01",
+    "@PRP-001/V01"
+  ],
+  "hfDraft": true,
+  "createdAt": "2026-11-24T11:10:35.825Z",
+  "costCredits": 45,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261124_110850_e570e217-2906-4b39-b3d8-fbef061e0228.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-11-24T11:08:50.033427Z",
+      "display_name": "Seedance 2.5",
+      "id": "e570e217-2906-4b39-b3d8-fbef061e0228",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": true,
+        "draft_job_id": null,
+        "duration": 15,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 480,
+        "medias": [
+          {
+            "data": {
+              "id": "2f6c749b-5419-4210-b69e-2a13da48b615",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/2f6c749b-5419-4210-b69e-2a13da48b615.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "a6737f19-4033-42ef-9ac6-98a520fe6e09",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/a6737f19-4033-42ef-9ac6-98a520fe6e09.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "bb508a11-3251-448a-beb5-8a202f703ab2",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/bb508a11-3251-448a-beb5-8a202f703ab2.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "e36de320-762e-470f-be95-fdfcc5352526",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/e36de320-762e-470f-be95-fdfcc5352526.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "d2e3ef5f-7019-4f70-8980-e65a450ca754",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/d2e3ef5f-7019-4f70-8980-e65a450ca754.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "HORIZONTAL 16:9 | DURATION 15 SECONDS\r\n\r\nZahhak @Zahhak (look 1) \r\nHamed @Hamed (look 1) \r\nThe Guards @Palace Guards (look 1) \r\nthe petitioner @Az (look 1) \r\n\r\nContinue the fast active montage style. No static shots.\r\nStill no visible theater or location reveal. The surrounding world remains an undefined black void around the working image.\r\nThis block contains the oversized Zahhak gag, its correction, and the construction of the practical raised throne solution.\r\nDo not make it feel like a literal backstage documentary. Keep the sensation subjective, kinetic, half-glimpsed.\r\n\r\nSHOT B03-01 | 30s–32s | 2 SECONDS\r\n35mm moving three-quarter angle on Zahhak as Hamed tries an exaggerated increase in Zahhak’s physical scale.\r\nZahhak becomes absurdly too large for the frame.\r\nThe effect must read clearly and comically, but briefly.\r\n\r\nSHOT B03-02 | 32s–34s | 2 SECONDS\r\n24mm upward-skewed moving angle.\r\nZahhak’s head is cut by the top of frame, overwhelming the image.\r\nThis is visually wrong.\r\nThe camera itself struggles to contain him.\r\n\r\nSHOT B03-03 | 34s–35s | 1 SECOND\r\n50mm on Hamed reacting instantly: not this.\r\nA quick cutting gesture ends the failed attempt.\r\n\r\nSHOT B03-04 | 35s–38s | 3 SECONDS\r\n28mm kinetic montage: the exaggerated scale disappears; two figures carry in a practical platform element; another brings the chair or throne; Hamed points where the platform should land.\r\nCamera slips between bodies and hardware, never stopping.\r\n\r\nSHOT B03-05 | 38s–41s | 3 SECONDS\r\n32mm circling half-orbit.\r\nHands lock the platform, the chair is set on top, a cable is lifted out of the way, a light stand is angled, Zahhak is guided upward to sit on the elevated position.\r\nAll of this plays as a rush of coordinated shaping.\r\n\r\nSHOT B03-06 | 41s–45s | 4 SECONDS\r\n35mm flowing move from behind one guard to reveal the improved hierarchy: elevated Zahhak, petitioner below, guards being placed as a pressure wall.\r\nIt is not finished yet, but for the first time the image begins to acquire force.\r\nCut while the work is still actively continuing.\r\n\r\nSOUND\r\nDiegetic only: platform pieces set down, wood or metal knocks, chair scrape, clothing movement, cable handling, heavier breaths, quick steps, the small settling sound as Zahhak sits on the raised position.\r\nNo speech.\n\n<<<image_1>>> is Hamed (CHR-001 V01); match it wherever Hamed appears.\n<<<image_2>>> is Zahhak (CHR-002 V01); match it wherever Zahhak appears.\n<<<image_3>>> is Palace Guards (GRP-001 V01); match it wherever Palace Guards appears.\n<<<image_4>>> is Az (CHR-004 V01); match it wherever Az appears.\n<<<image_5>>> is Gilded Lion Armchair (PRP-001 V01); match it wherever Gilded Lion Armchair appears.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "480p",
+        "seed": 1508564932,
+        "speedramp": "auto",
+        "width": 854
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261124_110850_e570e217-2906-4b39-b3d8-fbef061e0228.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261124_110850_e570e217-2906-4b39-b3d8-fbef061e0228_thumbnail.webp"
+    }
+  ]
+}

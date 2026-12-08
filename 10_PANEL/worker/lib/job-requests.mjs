@@ -1,7 +1,7 @@
 import fs from 'node:fs/promises'
 import path from 'node:path'
 import {
-  CODE, P, appendJsonl, currentShotId, failedAnywhere, loadEntities, log, readCsv, readJsonl, readText, resolveRef, restoreText,
+  CODE, P, appendJsonl, currentShotId, failedAnywhere, isShotId, loadEntities, log, readCsv, readJsonl, readText, resolveRef, restoreText,
   spentWithin, usedShotIds, writeCsv,
 } from './project.mjs'
 import { parseCsv } from './csv.mjs'
@@ -515,6 +515,64 @@ const HANDLERS = {
   },
 
   /**
+   * Bring in generations made on Higgsfield's own website (outside the panel), so
+   * their takes reach Review and their real cost reaches the ledger and the spend
+   * ceiling. Each item names the Higgsfield job, the shot it belongs to and the
+   * credits the account was charged (from `account transactions`). Queued as an
+   * adoption (see 'job.adopt'): the worker fetches the finished job instead of
+   * creating one, so nothing new is spent; `importedCost` is what its ledger row
+   * records, and `originalAt` dates that row when Higgsfield made the job, so old
+   * spend does not count as spend from this minute. Refused per item unless the
+   * job finished, and when the ledger or the queue already has it.
+   */
+  async 'job.import'(req, { dry }) {
+    const items = Array.isArray(req.items) ? req.items : []
+    if (items.length === 0) fail('nothing to import')
+    const queue = await readJsonl(P.queue)
+    const { rows } = await readCsv(P.ledger)
+    const seen = new Set([...queue.map((q) => q.adoptHfJobId), ...rows.map((r) => r.hf_job_id)].filter(Boolean))
+    const made = []
+    for (const it of items) {
+      const hfJobId = String(it.hfJobId ?? '').trim()
+      if (!/^[0-9a-f-]{16,}$/i.test(hfJobId)) fail(`'${hfJobId}' is not a Higgsfield job id`)
+      if (seen.has(hfJobId)) { await log(`IMPORT ${hfJobId} skipped: already in the queue or the ledger`); continue }
+      if (!isShotId(it.target)) fail(`${hfJobId}: '${it.target}' is not a shot id`)
+      const cost = Number(it.cost)
+      if (!Number.isFinite(cost) || cost < 0) fail(`${hfJobId}: no credit cost given`)
+      const got = await hfJson(['generate', 'get', hfJobId], { timeoutMs: 60_000 })
+      if (got.code !== 0) fail(`Higgsfield does not know job ${hfJobId}: ${(got.stderr || got.stdout).trim().slice(0, 200)}`)
+      const hf = got.json ?? {}
+      if (String(hf.status ?? '').toLowerCase() !== 'completed') fail(`${hfJobId} is ${hf.status}, not completed, so there is no take to bring in`)
+      const hp = hf.params ?? {}
+      const prompt = String(hp.prompt ?? '')
+      made.push({
+        jobId: newJobId(), parentJobId: null, attempt: 1,
+        stage: hp.draft ? 'draft' : 'final',
+        target: it.target, variant: it.variant ?? 'V01', model: hf.job_type,
+        prompt, basePrompt: prompt, sentPrompt: prompt,
+        params: {
+          ...(hp.aspect_ratio && { aspect_ratio: hp.aspect_ratio }),
+          ...(hp.duration && { duration: hp.duration }),
+          ...(hp.resolution && { resolution: hp.resolution }),
+          ...(typeof hp.generate_audio === 'boolean' && { generate_audio: hp.generate_audio }),
+        },
+        refs: [], revisionNotes: [], label: it.label ?? null,
+        adoptHfJobId: hfJobId, importedCost: cost, originalAt: hf.created_at ?? null,
+        enqueuedAt: new Date().toISOString(), enqueuedBy: 'panel:import',
+      })
+      seen.add(hfJobId)
+    }
+    if (dry) { await log(`DRY-RUN would import ${made.length} Higgsfield job(s)`); return }
+    const jobIds = {}
+    for (const j of made) {
+      await appendJsonl(P.queue, j)
+      jobIds[j.adoptHfJobId] = j.jobId
+      await log(`IMPORT QUEUED ${j.adoptHfJobId} -> ${j.jobId} ${j.target} ${j.importedCost} credits`)
+    }
+    await emit({ batchId: null, reqId: req.id, event: 'queued', jobIds, assigned: [], total: null })
+  },
+
+  /**
    * Take a failed generation off the Queue page. Nothing to do here: the panel
    * hides a failure once this request is in the log, on every machine. Kept as
    * a handler so it is settled, not retried as an unknown type.
@@ -560,7 +618,7 @@ export async function runJobRequests(state, { dry = false } = {}) {
       await handler(req, { state, dry })
       // In dry mode an approve or regenerate is only described; leave it for a real run.
       // A dry run only describes what spends or files; leave those for a real run.
-      const spendsOrFiles = ['batch.approve', 'regenerate', 'job.retry', 'job.adopt', 'studio.approve', 'studio.pick', 'studio.close'].includes(req.type)
+      const spendsOrFiles = ['batch.approve', 'regenerate', 'job.retry', 'job.adopt', 'job.import', 'studio.approve', 'studio.pick', 'studio.close'].includes(req.type)
       if (dry && spendsOrFiles) continue
       state.processedRequests.push(req.id)
       retrying.delete(req.id)

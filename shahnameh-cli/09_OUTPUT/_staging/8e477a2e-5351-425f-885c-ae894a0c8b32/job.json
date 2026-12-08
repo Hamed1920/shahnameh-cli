@@ -1,0 +1,92 @@
+{
+  "jobId": "J-20261124-RM6",
+  "parentJobId": null,
+  "hfJobId": "8e477a2e-5351-425f-885c-ae894a0c8b32",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "TEASER THE CRADLE (web draft)",
+  "target": "SHM-EP017-SC016-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP017/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "BEGIN PROMPT\nTEASER | THE CRADLE\n15 SECONDS | HORIZONTAL 16:9 | ONE CONTINUOUS LIVE-ACTION SHOT\n\nREFERENCE 1 — Match the wide stage image: tall off-white curtains arranged in a circle with an open gap at the front, black space beyond, and one fixed overhead spotlight forming a circular pool around the cradle.\nREFERENCE 2 — Match the cradle exactly: curved muted turquoise shell, coral-pink lining and rounded ochre rocker base. Preserve its proportions, color and orientation.\n\n00–05s | Start on the wide, centered composition of Reference 1. Slowly move forward through the opening between the curtains, with the camera low enough for the near wall of the cradle to hide its contents. The cradle and curtains remain still.\n\n05–11s | Continue forward. Gradually raise the camera, then tilt it down just enough to see over the turquoise rim. Reveal a small child lying on his side, facing away from the approaching camera. A plain white sheet covers his body up to the shoulders. His head is uncovered, but we see only the back of it. The sheet rises and falls slightly with his breathing. The face, mask and pacifier remain hidden by his position.\n\n11–15s | As the lens reaches the rim, the child slowly turns only his head toward the camera, keeping his body still under the sheet. The fixed overhead light catches the recognizable contours of Zahhak’s handmade mask, fitted to his young face and leaving the mouth uncovered. A plain pacifier rests between his lips. His visible eye is still closed. In the final instant it opens sharply and fixes on the lens. Hard cut to black as the eye opens, with the pacifier still in place.\n\nKeep the same overhead light and exposure from the wide shot to the reveal. The camera follows one continuous forward path. No cuts before the eye opens.\n\nSOUND\nA softly sung, unaccompanied children’s rhyme plays from the first frame. Keep the voice gentle through the reveal. Cut it mid-phrase with the picture. No dialogue or horror sting.\n\nEND PROMPT",
+  "basePrompt": "BEGIN PROMPT\nTEASER | THE CRADLE\n15 SECONDS | HORIZONTAL 16:9 | ONE CONTINUOUS LIVE-ACTION SHOT\n\nREFERENCE 1 — Match the wide stage image: tall off-white curtains arranged in a circle with an open gap at the front, black space beyond, and one fixed overhead spotlight forming a circular pool around the cradle.\nREFERENCE 2 — Match the cradle exactly: curved muted turquoise shell, coral-pink lining and rounded ochre rocker base. Preserve its proportions, color and orientation.\n\n00–05s | Start on the wide, centered composition of Reference 1. Slowly move forward through the opening between the curtains, with the camera low enough for the near wall of the cradle to hide its contents. The cradle and curtains remain still.\n\n05–11s | Continue forward. Gradually raise the camera, then tilt it down just enough to see over the turquoise rim. Reveal a small child lying on his side, facing away from the approaching camera. A plain white sheet covers his body up to the shoulders. His head is uncovered, but we see only the back of it. The sheet rises and falls slightly with his breathing. The face, mask and pacifier remain hidden by his position.\n\n11–15s | As the lens reaches the rim, the child slowly turns only his head toward the camera, keeping his body still under the sheet. The fixed overhead light catches the recognizable contours of Zahhak’s handmade mask, fitted to his young face and leaving the mouth uncovered. A plain pacifier rests between his lips. His visible eye is still closed. In the final instant it opens sharply and fixes on the lens. Hard cut to black as the eye opens, with the pacifier still in place.\n\nKeep the same overhead light and exposure from the wide shot to the reveal. The camera follows one continuous forward path. No cuts before the eye opens.\n\nSOUND\nA softly sung, unaccompanied children’s rhyme plays from the first frame. Keep the voice gentle through the reveal. Cut it mid-phrase with the picture. No dialogue or horror sting.\n\nEND PROMPT",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "resolution": "480p",
+    "generate_audio": true
+  },
+  "refs": [],
+  "sentRefs": [],
+  "hfDraft": true,
+  "createdAt": "2026-11-24T07:49:26.945Z",
+  "costCredits": 45,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261123_083311_8e477a2e-5351-425f-885c-ae894a0c8b32.mp4"
+    }
+  ],
+  "rawResponse": {
+    "created_at": "2026-11-23T08:33:11.021259Z",
+    "display_name": "Seedance 2.5",
+    "id": "8e477a2e-5351-425f-885c-ae894a0c8b32",
+    "job_type": "seedance_2_5",
+    "min_result_url": null,
+    "params": {
+      "aspect_ratio": "16:9",
+      "bitrate_mode": "high",
+      "draft": true,
+      "draft_job_id": null,
+      "duration": 15,
+      "extension_mode": null,
+      "generate_audio": true,
+      "genre": "auto",
+      "height": 480,
+      "medias": [
+        {
+          "data": {
+            "id": "7bd8e76b-81a7-4bf1-bbad-582043301e52",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/7bd8e76b-81a7-4bf1-bbad-582043301e52.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "5548c9eb-b905-4a08-8ce4-a2d4e8c33cbf",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/5548c9eb-b905-4a08-8ce4-a2d4e8c33cbf.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "4771be6f-0fc6-4699-97a5-1814c068c60b",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/4771be6f-0fc6-4699-97a5-1814c068c60b.jpg"
+          },
+          "role": "image"
+        }
+      ],
+      "model": "default",
+      "multi_prompt": [],
+      "multi_shot_mode": "custom",
+      "multi_shots": false,
+      "prompt": "BEGIN PROMPT\nTEASER | THE CRADLE\n15 SECONDS | HORIZONTAL 16:9 | ONE CONTINUOUS LIVE-ACTION SHOT\n\nREFERENCE 1 — Match the wide stage image: tall off-white curtains arranged in a circle with an open gap at the front, black space beyond, and one fixed overhead spotlight forming a circular pool around the cradle.\nREFERENCE 2 — Match the cradle exactly: curved muted turquoise shell, coral-pink lining and rounded ochre rocker base. Preserve its proportions, color and orientation.\n\n00–05s | Start on the wide, centered composition of Reference 1. Slowly move forward through the opening between the curtains, with the camera low enough for the near wall of the cradle to hide its contents. The cradle and curtains remain still.\n\n05–11s | Continue forward. Gradually raise the camera, then tilt it down just enough to see over the turquoise rim. Reveal a small child lying on his side, facing away from the approaching camera. A plain white sheet covers his body up to the shoulders. His head is uncovered, but we see only the back of it. The sheet rises and falls slightly with his breathing. The face, mask and pacifier remain hidden by his position.\n\n11–15s | As the lens reaches the rim, the child slowly turns only his head toward the camera, keeping his body still under the sheet. The fixed overhead light catches the recognizable contours of Zahhak’s handmade mask, fitted to his young face and leaving the mouth uncovered. A plain pacifier rests between his lips. His visible eye is still closed. In the final instant it opens sharply and fixes on the lens. Hard cut to black as the eye opens, with the pacifier still in place.\n\nKeep the same overhead light and exposure from the wide shot to the reveal. The camera follows one continuous forward path. No cuts before the eye opens.\n\nSOUND\nA softly sung, unaccompanied children’s rhyme plays from the first frame. Keep the voice gentle through the reveal. Cut it mid-phrase with the picture. No dialogue or horror sting.\n\nEND PROMPT",
+      "prompt_language": "en",
+      "reference_elements": [],
+      "resolution": "480p",
+      "seed": 1522955430,
+      "speedramp": "auto",
+      "width": 854
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261123_083311_8e477a2e-5351-425f-885c-ae894a0c8b32.mp4",
+    "status": "completed",
+    "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261123_083311_8e477a2e-5351-425f-885c-ae894a0c8b32_thumbnail.webp"
+  }
+}

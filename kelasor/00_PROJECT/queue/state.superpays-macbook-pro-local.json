@@ -5,10 +5,23 @@
     "J-20261110-EST",
     "J-20261110-9U1",
     "J-20261110-DIM",
-    "J-20261110-8KV"
+    "J-20261110-8KV",
+    "J-20261124-ME8",
+    "J-20261124-T93",
+    "J-20261124-PTH",
+    "J-20261124-WW7",
+    "J-20261124-HFO",
+    "J-20261124-ES5"
   ],
-  "processedDecisions": [],
-  "spentCredits": 225,
+  "processedDecisions": [
+    "rev_mwuk24tkw48l",
+    "rev_mwukvv72w6y9",
+    "rev_mwul9z2edz2l",
+    "rev_mwulcdi1mygn",
+    "rev_mwuldok28bh7",
+    "rev_mwulfdsbdr0e"
+  ],
+  "spentCredits": 495,
   "processedOps": [
     "op_kelhamed01",
     "op_copyshmmway9go60",
@@ -25,7 +38,7 @@
   "failedDecisions": {},
   "held": {},
   "learnWatermark": "",
-  "updatedAt": "2026-11-10T17:58:34.137Z",
+  "updatedAt": "2026-11-24T11:12:53.658Z",
   "failedJobs": {
     "J-20261110-1H2": {
       "reason": "Error: Higgsfield API error (HTTP 520). failed to PUT media bytes to upload_url: 520",

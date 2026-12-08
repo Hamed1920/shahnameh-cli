@@ -1,0 +1,116 @@
+{
+  "jobId": "J-20261124-ARM",
+  "parentJobId": null,
+  "hfJobId": "d80ddea7-79bd-4cf3-a183-15b0faf588e9",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 06A (web draft)",
+  "target": "SHM-EP017-SC015-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP017/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "BEGIN PROMPT\nPLAN 06A | THE WEIGHT OF THEIR GAZE\nEDITORIAL INSERT | 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCES\n{{CHAR_ZAHHAK}} <<<image_1>>>{{CHAR_ARNAVAZ}} <<<image_2>>>{{CHAR_GUARD_A}} <<<image_5>>>{{CHAR_GUARD_B}} <<<image_5>>>\n{{CHAR_PRIEST_1}}  <<<image_4>>>{{CHAR_PRIEST_2}} <<<image_4>>>{{CHAR_PRIEST_3}} <<<image_4>>> \n{{CHAR_ZIRAK}} <<<image_3>>>\n\nLOCATION REFERENCE\n{{LOC_ROYAL_BEDCHAMBER}} <<<image_5>>>\n\nPROP REFERENCE\n{{PROP_STAFF}}\n\nLIGHTING REFERENCES\n{{LIGHT_REF_ISOLATED_POOL}} {{LIGHT_REF_EYE_IN_DARKNESS}} {{LIGHT_REF_PARTIAL_FACE}}\n\nSTART BLOCK\n\nCONTINUITY AND LIGHT\nReality, immediately after the first two shots of Zahhak getting up. He is upright on the lower floor at the edge of the moonlit patch, his weight still on his planted staff. Keep his rigid mask, established support hand, weaker leg, costume and living shoulder serpents.\n\nThe witnesses stay at their established positions on the upper rim, above Zahhak. Keep them in the same places between cuts. Only partial silhouettes and occasional eye or mask-edge details are visible. Nobody descends, speaks, laughs or gestures at him. No dream warriors or mace.\n\nDeep night. One fixed vertical shaft of cold silver-blue moonlight falls onto the center of the recessed floor. The upper rim and the rest of the bedroom remain almost black. Weak reflected light catches fragments of hands and masks. Keep exposure fixed even when the camera tilts into shadow. All dizziness comes from handheld movement, changes in framing and brief focus loss. The room itself never spins or warps.\n\nSHOT 06A-01 | 00–03s | UPRIGHT, STILL UNSTEADY\n28mm handheld at Zahhak’s chest height. Start on his hand bearing down on the staff, then rise to his mask. He is already on both feet. His weak knee gives slightly and he catches himself without going back down. His head turns as if something moved beside him. The camera follows a fraction too late; his eye briefly slips out of focus.\n\nSHOT 06A-02 | 03–06s | NO FIXED POINT\n24mm, close handheld arc from beside Zahhak’s west shoulder toward his southwest side. Keep the planted staff in the lower frame long enough to anchor his position. Behind his mask, the dark rim and the stationary witnesses slide laterally through frame. Zahhak searches left, then right, trying to find a fixed point. Focus slips from his mask to the rim, overshoots, then recovers as he stops turning.\n\nSHOT 06A-03 | 06–09s | SOMEONE SAW\nCut to Zahhak’s low, unsteady eyeline looking NORTH toward the stair lip. An indistinct dark figure comes into focus just enough to register Priest 1’s eyes angled down through the mask. Guard A stays barely visible beside him. Hold on that downward gaze for the last beat. The priest remains still; no expression of contempt is played.\n\nSHOT 06A-04 | 09–12s | SMALL BELOW THEM\nCut to a high oblique angle from the NORTH upper rim, over a blurred witness’s shoulder. Look down at Zahhak, standing alone on the lower level. The hand that had risen to steady himself hangs awkwardly for a beat. He realizes it is still raised and slowly lowers it. His fingers tighten on the staff. Hold the height difference; do not move closer to rescue him from the frame.\n\nSHOT 06A-05 | 12–15s | BEFORE THE FIRST STEP\n35mm handheld close from beside Zahhak’s west cheek. Begin slightly soft. As he turns toward Priest 1 above the stairs, recover a thin edge of his mask and one eye. For the first time his gaze stays in one place. His breathing is still uneven. He shifts his weight forward against the staff, ready to move, but both feet remain planted through the cut. The next shot begins his approach.\n\nSOUND\nClose uneven breath, a small staff creak under his weight, cloth settling and faint room tone. In his upward eyeline, let the breath momentarily drop out so the silence of the witnesses registers. No dialogue, music or stylized dizziness effects.\n\nEND BLOCK\nEND PROMPT",
+  "basePrompt": "BEGIN PROMPT\nPLAN 06A | THE WEIGHT OF THEIR GAZE\nEDITORIAL INSERT | 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCES\n{{CHAR_ZAHHAK}} <<<image_1>>>{{CHAR_ARNAVAZ}} <<<image_2>>>{{CHAR_GUARD_A}} <<<image_5>>>{{CHAR_GUARD_B}} <<<image_5>>>\n{{CHAR_PRIEST_1}}  <<<image_4>>>{{CHAR_PRIEST_2}} <<<image_4>>>{{CHAR_PRIEST_3}} <<<image_4>>> \n{{CHAR_ZIRAK}} <<<image_3>>>\n\nLOCATION REFERENCE\n{{LOC_ROYAL_BEDCHAMBER}} <<<image_5>>>\n\nPROP REFERENCE\n{{PROP_STAFF}}\n\nLIGHTING REFERENCES\n{{LIGHT_REF_ISOLATED_POOL}} {{LIGHT_REF_EYE_IN_DARKNESS}} {{LIGHT_REF_PARTIAL_FACE}}\n\nSTART BLOCK\n\nCONTINUITY AND LIGHT\nReality, immediately after the first two shots of Zahhak getting up. He is upright on the lower floor at the edge of the moonlit patch, his weight still on his planted staff. Keep his rigid mask, established support hand, weaker leg, costume and living shoulder serpents.\n\nThe witnesses stay at their established positions on the upper rim, above Zahhak. Keep them in the same places between cuts. Only partial silhouettes and occasional eye or mask-edge details are visible. Nobody descends, speaks, laughs or gestures at him. No dream warriors or mace.\n\nDeep night. One fixed vertical shaft of cold silver-blue moonlight falls onto the center of the recessed floor. The upper rim and the rest of the bedroom remain almost black. Weak reflected light catches fragments of hands and masks. Keep exposure fixed even when the camera tilts into shadow. All dizziness comes from handheld movement, changes in framing and brief focus loss. The room itself never spins or warps.\n\nSHOT 06A-01 | 00–03s | UPRIGHT, STILL UNSTEADY\n28mm handheld at Zahhak’s chest height. Start on his hand bearing down on the staff, then rise to his mask. He is already on both feet. His weak knee gives slightly and he catches himself without going back down. His head turns as if something moved beside him. The camera follows a fraction too late; his eye briefly slips out of focus.\n\nSHOT 06A-02 | 03–06s | NO FIXED POINT\n24mm, close handheld arc from beside Zahhak’s west shoulder toward his southwest side. Keep the planted staff in the lower frame long enough to anchor his position. Behind his mask, the dark rim and the stationary witnesses slide laterally through frame. Zahhak searches left, then right, trying to find a fixed point. Focus slips from his mask to the rim, overshoots, then recovers as he stops turning.\n\nSHOT 06A-03 | 06–09s | SOMEONE SAW\nCut to Zahhak’s low, unsteady eyeline looking NORTH toward the stair lip. An indistinct dark figure comes into focus just enough to register Priest 1’s eyes angled down through the mask. Guard A stays barely visible beside him. Hold on that downward gaze for the last beat. The priest remains still; no expression of contempt is played.\n\nSHOT 06A-04 | 09–12s | SMALL BELOW THEM\nCut to a high oblique angle from the NORTH upper rim, over a blurred witness’s shoulder. Look down at Zahhak, standing alone on the lower level. The hand that had risen to steady himself hangs awkwardly for a beat. He realizes it is still raised and slowly lowers it. His fingers tighten on the staff. Hold the height difference; do not move closer to rescue him from the frame.\n\nSHOT 06A-05 | 12–15s | BEFORE THE FIRST STEP\n35mm handheld close from beside Zahhak’s west cheek. Begin slightly soft. As he turns toward Priest 1 above the stairs, recover a thin edge of his mask and one eye. For the first time his gaze stays in one place. His breathing is still uneven. He shifts his weight forward against the staff, ready to move, but both feet remain planted through the cut. The next shot begins his approach.\n\nSOUND\nClose uneven breath, a small staff creak under his weight, cloth settling and faint room tone. In his upward eyeline, let the breath momentarily drop out so the silence of the witnesses registers. No dialogue, music or stylized dizziness effects.\n\nEND BLOCK\nEND PROMPT",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "resolution": "480p",
+    "generate_audio": true
+  },
+  "refs": [],
+  "sentRefs": [],
+  "hfDraft": true,
+  "createdAt": "2026-11-24T07:49:24.544Z",
+  "costCredits": 45,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261123_074217_d80ddea7-79bd-4cf3-a183-15b0faf588e9.mp4"
+    }
+  ],
+  "rawResponse": {
+    "created_at": "2026-11-23T07:42:17.623579Z",
+    "display_name": "Seedance 2.5",
+    "id": "d80ddea7-79bd-4cf3-a183-15b0faf588e9",
+    "job_type": "seedance_2_5",
+    "min_result_url": null,
+    "params": {
+      "aspect_ratio": "16:9",
+      "bitrate_mode": "high",
+      "draft": true,
+      "draft_job_id": null,
+      "duration": 15,
+      "extension_mode": null,
+      "generate_audio": true,
+      "genre": "auto",
+      "height": 480,
+      "medias": [
+        {
+          "data": {
+            "id": "82e6aaa5-2590-4c22-ba7c-09d457bfbc9b",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/82e6aaa5-2590-4c22-ba7c-09d457bfbc9b.png"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "f121d69c-6f95-4cb5-808b-c58c027ebcd2",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/f121d69c-6f95-4cb5-808b-c58c027ebcd2.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "5c39991d-cbee-43d0-b724-0f566e390bde",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/5c39991d-cbee-43d0-b724-0f566e390bde_resize.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "9e4a58cb-af06-49f9-a8c0-7756fbc10e49",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/9e4a58cb-af06-49f9-a8c0-7756fbc10e49.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "c6b8d196-878e-4c19-b90a-2d2f0d91699a",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/c6b8d196-878e-4c19-b90a-2d2f0d91699a.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "46ab3609-9be7-40b7-905b-f86323924a0f",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/46ab3609-9be7-40b7-905b-f86323924a0f.jpg"
+          },
+          "role": "image"
+        }
+      ],
+      "model": "default",
+      "multi_prompt": [],
+      "multi_shot_mode": "custom",
+      "multi_shots": false,
+      "prompt": "BEGIN PROMPT\nPLAN 06A | THE WEIGHT OF THEIR GAZE\nEDITORIAL INSERT | 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCES\n{{CHAR_ZAHHAK}} <<<image_1>>>{{CHAR_ARNAVAZ}} <<<image_2>>>{{CHAR_GUARD_A}} <<<image_5>>>{{CHAR_GUARD_B}} <<<image_5>>>\n{{CHAR_PRIEST_1}}  <<<image_4>>>{{CHAR_PRIEST_2}} <<<image_4>>>{{CHAR_PRIEST_3}} <<<image_4>>> \n{{CHAR_ZIRAK}} <<<image_3>>>\n\nLOCATION REFERENCE\n{{LOC_ROYAL_BEDCHAMBER}} <<<image_5>>>\n\nPROP REFERENCE\n{{PROP_STAFF}}\n\nLIGHTING REFERENCES\n{{LIGHT_REF_ISOLATED_POOL}} {{LIGHT_REF_EYE_IN_DARKNESS}} {{LIGHT_REF_PARTIAL_FACE}}\n\nSTART BLOCK\n\nCONTINUITY AND LIGHT\nReality, immediately after the first two shots of Zahhak getting up. He is upright on the lower floor at the edge of the moonlit patch, his weight still on his planted staff. Keep his rigid mask, established support hand, weaker leg, costume and living shoulder serpents.\n\nThe witnesses stay at their established positions on the upper rim, above Zahhak. Keep them in the same places between cuts. Only partial silhouettes and occasional eye or mask-edge details are visible. Nobody descends, speaks, laughs or gestures at him. No dream warriors or mace.\n\nDeep night. One fixed vertical shaft of cold silver-blue moonlight falls onto the center of the recessed floor. The upper rim and the rest of the bedroom remain almost black. Weak reflected light catches fragments of hands and masks. Keep exposure fixed even when the camera tilts into shadow. All dizziness comes from handheld movement, changes in framing and brief focus loss. The room itself never spins or warps.\n\nSHOT 06A-01 | 00–03s | UPRIGHT, STILL UNSTEADY\n28mm handheld at Zahhak’s chest height. Start on his hand bearing down on the staff, then rise to his mask. He is already on both feet. His weak knee gives slightly and he catches himself without going back down. His head turns as if something moved beside him. The camera follows a fraction too late; his eye briefly slips out of focus.\n\nSHOT 06A-02 | 03–06s | NO FIXED POINT\n24mm, close handheld arc from beside Zahhak’s west shoulder toward his southwest side. Keep the planted staff in the lower frame long enough to anchor his position. Behind his mask, the dark rim and the stationary witnesses slide laterally through frame. Zahhak searches left, then right, trying to find a fixed point. Focus slips from his mask to the rim, overshoots, then recovers as he stops turning.\n\nSHOT 06A-03 | 06–09s | SOMEONE SAW\nCut to Zahhak’s low, unsteady eyeline looking NORTH toward the stair lip. An indistinct dark figure comes into focus just enough to register Priest 1’s eyes angled down through the mask. Guard A stays barely visible beside him. Hold on that downward gaze for the last beat. The priest remains still; no expression of contempt is played.\n\nSHOT 06A-04 | 09–12s | SMALL BELOW THEM\nCut to a high oblique angle from the NORTH upper rim, over a blurred witness’s shoulder. Look down at Zahhak, standing alone on the lower level. The hand that had risen to steady himself hangs awkwardly for a beat. He realizes it is still raised and slowly lowers it. His fingers tighten on the staff. Hold the height difference; do not move closer to rescue him from the frame.\n\nSHOT 06A-05 | 12–15s | BEFORE THE FIRST STEP\n35mm handheld close from beside Zahhak’s west cheek. Begin slightly soft. As he turns toward Priest 1 above the stairs, recover a thin edge of his mask and one eye. For the first time his gaze stays in one place. His breathing is still uneven. He shifts his weight forward against the staff, ready to move, but both feet remain planted through the cut. The next shot begins his approach.\n\nSOUND\nClose uneven breath, a small staff creak under his weight, cloth settling and faint room tone. In his upward eyeline, let the breath momentarily drop out so the silence of the witnesses registers. No dialogue, music or stylized dizziness effects.\n\nEND BLOCK\nEND PROMPT",
+      "prompt_language": "en",
+      "reference_elements": [],
+      "resolution": "480p",
+      "seed": 1883320766,
+      "speedramp": "auto",
+      "width": 854
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261123_074217_d80ddea7-79bd-4cf3-a183-15b0faf588e9.mp4",
+    "status": "completed",
+    "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261123_074217_d80ddea7-79bd-4cf3-a183-15b0faf588e9_thumbnail.webp"
+  }
+}

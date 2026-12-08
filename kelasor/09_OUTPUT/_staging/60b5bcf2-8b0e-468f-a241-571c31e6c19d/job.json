@@ -1,0 +1,112 @@
+{
+  "jobId": "J-20261124-ME8",
+  "parentJobId": "J-20261110-W9U",
+  "hfJobId": "60b5bcf2-8b0e-468f-a241-571c31e6c19d",
+  "attempt": 2,
+  "stage": "draft",
+  "label": "PROMPT 01",
+  "target": "KEL-EP001-SC001-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/KEL-EP001/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "HORIZONTAL 16:9 | DURATION 15 SECONDS\r\n\r\nCHARACTER REFERENCES\r\n{{CHAR_HAMED}} @Hamed (look 1) \r\n{{CHAR_ZAHHAK}} @Zahhak (look 1) \r\n{{CHAR_PETITIONER}} \r\n{{CHAR_GUARDS}} @Palace Guards (look 1) \r\n\r\nUse Hamed as the active director figure inside the image.\r\nUse one seated Zahhak, one standing petitioner, and four guards.\r\nPreserve the established handmade mask logic and costume identity for Zahhak and the guards.\r\nThe petitioner must remain human, vulnerable and readable.\r\n\r\nLOCATION AND WORLD RULES\r\nDo not show any recognizable location. No walls. No visible ceiling. No architecture. No curtain. No seats. No audience. No proscenium. No doorway. No horizon line.\r\nEverything happens in a liminal layer of solitude: a continuous dark floor disappearing into blackness, with separated islands of light and deep surrounding darkness.\r\nThe floor can be matte, slightly dusty, slightly reflective, but spatial boundaries must remain unknown.\r\nThis block establishes the main raw tableau and the exact camera frame that will return in Block 04.\r\n\r\nDIRECTION AND INTENTION\r\nShow an unresolved dramatic image: Zahhak seated too low, guards too scattered, the petitioner readable but not yet under enough pressure, the light too broad and flat.\r\nHamed studies this raw image and realizes it must change.\r\nThis realization must read through natural behavior, not theatrical overacting.\r\nNo dialogue. No narration. No music. No text.\r\n\r\nSHOT B01-01 | 0s–5s | 5 SECONDS\r\n35mm locked frontal medium-wide. This is the key master frame.\r\nZahhak sits in the background or mid-background on a low chair or simple seat.\r\nThe petitioner stands lower and forward, facing Zahhak.\r\nFour guards are present but loosely scattered, not yet forming a meaningful pressure line.\r\nThe general work light is too even. The composition feels raw, open and unresolved.\r\nHold long enough for the viewer to understand the dramatic situation.\r\n\r\nSHOT B01-02 | 5s–9s | 4 SECONDS\r\nDirect cut to a 50mm medium of Hamed at the edge of the same space, three-quarter profile.\r\nA slow push-in begins.\r\nHe studies the tableau in silence, looking from Zahhak to the petitioner to the guards.\r\nNatural thinking behavior only: a small pause, hand to chin, slight weight shift, faint dissatisfaction.\r\nHe understands that something must be done.\r\n\r\nSHOT B01-03 | 9s–12s | 3 SECONDS\r\n40mm over Hamed’s shoulder back toward the raw tableau.\r\nHamed’s hand enters frame, indicating parts of the composition: first the guards, then Zahhak, then the petitioner.\r\nHe does not yet start moving them. This is the moment of diagnosis.\r\nKeep the liminal void around the tableau; do not reveal location edges.\r\n\r\nSHOT B01-04 | 12s–15s | 3 SECONDS\r\n28mm moving in with Hamed as he steps decisively toward the tableau.\r\nThe camera follows with immediate energy, signaling that the process is about to begin.\r\nEnd with Hamed entering the composition as the first guard turns toward him, ready to receive direction.\r\n\r\nSOUND\r\nOnly diegetic sound: roomless dark ambience, soft shoe movement on the floor, cloth rustle, a faint electrical hum from work lights, Hamed’s breathing, small foot adjustments from the waiting figures.\r\nNo speech, no applause, no audience sound.\n\n<<<image_1>>> is Hamed (CHR-001 V01); match it wherever Hamed appears.\n<<<image_2>>> is Zahhak (CHR-002 V01); match it wherever Zahhak appears.\n<<<image_3>>> is Palace Guards (GRP-001 V01); match it wherever Palace Guards appears.\n<<<image_4>>> is Gilded Lion Armchair (PRP-001 V01); match it wherever Gilded Lion Armchair appears.",
+  "basePrompt": "HORIZONTAL 16:9 | DURATION 15 SECONDS\r\n\r\nCHARACTER REFERENCES\r\n{{CHAR_HAMED}} @Hamed (look 1) \r\n{{CHAR_ZAHHAK}} @Zahhak (look 1) \r\n{{CHAR_PETITIONER}} \r\n{{CHAR_GUARDS}} @Palace Guards (look 1) \r\n\r\nUse Hamed as the active director figure inside the image.\r\nUse one seated Zahhak, one standing petitioner, and four guards.\r\nPreserve the established handmade mask logic and costume identity for Zahhak and the guards.\r\nThe petitioner must remain human, vulnerable and readable.\r\n\r\nLOCATION AND WORLD RULES\r\nDo not show any recognizable location. No walls. No visible ceiling. No architecture. No curtain. No seats. No audience. No proscenium. No doorway. No horizon line.\r\nEverything happens in a liminal layer of solitude: a continuous dark floor disappearing into blackness, with separated islands of light and deep surrounding darkness.\r\nThe floor can be matte, slightly dusty, slightly reflective, but spatial boundaries must remain unknown.\r\nThis block establishes the main raw tableau and the exact camera frame that will return in Block 04.\r\n\r\nDIRECTION AND INTENTION\r\nShow an unresolved dramatic image: Zahhak seated too low, guards too scattered, the petitioner readable but not yet under enough pressure, the light too broad and flat.\r\nHamed studies this raw image and realizes it must change.\r\nThis realization must read through natural behavior, not theatrical overacting.\r\nNo dialogue. No narration. No music. No text.\r\n\r\nSHOT B01-01 | 0s–5s | 5 SECONDS\r\n35mm locked frontal medium-wide. This is the key master frame.\r\nZahhak sits in the background or mid-background on a low chair or simple seat.\r\nThe petitioner stands lower and forward, facing Zahhak.\r\nFour guards are present but loosely scattered, not yet forming a meaningful pressure line.\r\nThe general work light is too even. The composition feels raw, open and unresolved.\r\nHold long enough for the viewer to understand the dramatic situation.\r\n\r\nSHOT B01-02 | 5s–9s | 4 SECONDS\r\nDirect cut to a 50mm medium of Hamed at the edge of the same space, three-quarter profile.\r\nA slow push-in begins.\r\nHe studies the tableau in silence, looking from Zahhak to the petitioner to the guards.\r\nNatural thinking behavior only: a small pause, hand to chin, slight weight shift, faint dissatisfaction.\r\nHe understands that something must be done.\r\n\r\nSHOT B01-03 | 9s–12s | 3 SECONDS\r\n40mm over Hamed’s shoulder back toward the raw tableau.\r\nHamed’s hand enters frame, indicating parts of the composition: first the guards, then Zahhak, then the petitioner.\r\nHe does not yet start moving them. This is the moment of diagnosis.\r\nKeep the liminal void around the tableau; do not reveal location edges.\r\n\r\nSHOT B01-04 | 12s–15s | 3 SECONDS\r\n28mm moving in with Hamed as he steps decisively toward the tableau.\r\nThe camera follows with immediate energy, signaling that the process is about to begin.\r\nEnd with Hamed entering the composition as the first guard turns toward him, ready to receive direction.\r\n\r\nSOUND\r\nOnly diegetic sound: roomless dark ambience, soft shoe movement on the floor, cloth rustle, a faint electrical hum from work lights, Hamed’s breathing, small foot adjustments from the waiting figures.\r\nNo speech, no applause, no audience sound.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-001/V01",
+    "@CHR-002/V01",
+    "@GRP-001/V01",
+    "@PRP-001/V01"
+  ],
+  "sentRefs": [
+    "@CHR-001/V01",
+    "@CHR-002/V01",
+    "@GRP-001/V01",
+    "@PRP-001/V01"
+  ],
+  "hfDraft": true,
+  "createdAt": "2026-11-24T10:34:24.536Z",
+  "costCredits": 45,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261124_103243_60b5bcf2-8b0e-468f-a241-571c31e6c19d.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-11-24T10:32:43.737653Z",
+      "display_name": "Seedance 2.5",
+      "id": "60b5bcf2-8b0e-468f-a241-571c31e6c19d",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": true,
+        "draft_job_id": null,
+        "duration": 15,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 480,
+        "medias": [
+          {
+            "data": {
+              "id": "863dd355-f7ba-4284-9ddc-9c4fb6ca87fe",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/863dd355-f7ba-4284-9ddc-9c4fb6ca87fe.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "6662ef69-f7bf-43d7-8771-a83495c9bc13",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/6662ef69-f7bf-43d7-8771-a83495c9bc13.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "36b78d57-fb9f-41a1-a2d7-cf095bdfac2e",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/36b78d57-fb9f-41a1-a2d7-cf095bdfac2e.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "d5598525-d99b-457c-8693-a80da5423c3d",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/d5598525-d99b-457c-8693-a80da5423c3d.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "HORIZONTAL 16:9 | DURATION 15 SECONDS\r\n\r\nCHARACTER REFERENCES\r\n{{CHAR_HAMED}} @Hamed (look 1) \r\n{{CHAR_ZAHHAK}} @Zahhak (look 1) \r\n{{CHAR_PETITIONER}} \r\n{{CHAR_GUARDS}} @Palace Guards (look 1) \r\n\r\nUse Hamed as the active director figure inside the image.\r\nUse one seated Zahhak, one standing petitioner, and four guards.\r\nPreserve the established handmade mask logic and costume identity for Zahhak and the guards.\r\nThe petitioner must remain human, vulnerable and readable.\r\n\r\nLOCATION AND WORLD RULES\r\nDo not show any recognizable location. No walls. No visible ceiling. No architecture. No curtain. No seats. No audience. No proscenium. No doorway. No horizon line.\r\nEverything happens in a liminal layer of solitude: a continuous dark floor disappearing into blackness, with separated islands of light and deep surrounding darkness.\r\nThe floor can be matte, slightly dusty, slightly reflective, but spatial boundaries must remain unknown.\r\nThis block establishes the main raw tableau and the exact camera frame that will return in Block 04.\r\n\r\nDIRECTION AND INTENTION\r\nShow an unresolved dramatic image: Zahhak seated too low, guards too scattered, the petitioner readable but not yet under enough pressure, the light too broad and flat.\r\nHamed studies this raw image and realizes it must change.\r\nThis realization must read through natural behavior, not theatrical overacting.\r\nNo dialogue. No narration. No music. No text.\r\n\r\nSHOT B01-01 | 0s–5s | 5 SECONDS\r\n35mm locked frontal medium-wide. This is the key master frame.\r\nZahhak sits in the background or mid-background on a low chair or simple seat.\r\nThe petitioner stands lower and forward, facing Zahhak.\r\nFour guards are present but loosely scattered, not yet forming a meaningful pressure line.\r\nThe general work light is too even. The composition feels raw, open and unresolved.\r\nHold long enough for the viewer to understand the dramatic situation.\r\n\r\nSHOT B01-02 | 5s–9s | 4 SECONDS\r\nDirect cut to a 50mm medium of Hamed at the edge of the same space, three-quarter profile.\r\nA slow push-in begins.\r\nHe studies the tableau in silence, looking from Zahhak to the petitioner to the guards.\r\nNatural thinking behavior only: a small pause, hand to chin, slight weight shift, faint dissatisfaction.\r\nHe understands that something must be done.\r\n\r\nSHOT B01-03 | 9s–12s | 3 SECONDS\r\n40mm over Hamed’s shoulder back toward the raw tableau.\r\nHamed’s hand enters frame, indicating parts of the composition: first the guards, then Zahhak, then the petitioner.\r\nHe does not yet start moving them. This is the moment of diagnosis.\r\nKeep the liminal void around the tableau; do not reveal location edges.\r\n\r\nSHOT B01-04 | 12s–15s | 3 SECONDS\r\n28mm moving in with Hamed as he steps decisively toward the tableau.\r\nThe camera follows with immediate energy, signaling that the process is about to begin.\r\nEnd with Hamed entering the composition as the first guard turns toward him, ready to receive direction.\r\n\r\nSOUND\r\nOnly diegetic sound: roomless dark ambience, soft shoe movement on the floor, cloth rustle, a faint electrical hum from work lights, Hamed’s breathing, small foot adjustments from the waiting figures.\r\nNo speech, no applause, no audience sound.\n\n<<<image_1>>> is Hamed (CHR-001 V01); match it wherever Hamed appears.\n<<<image_2>>> is Zahhak (CHR-002 V01); match it wherever Zahhak appears.\n<<<image_3>>> is Palace Guards (GRP-001 V01); match it wherever Palace Guards appears.\n<<<image_4>>> is Gilded Lion Armchair (PRP-001 V01); match it wherever Gilded Lion Armchair appears.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "480p",
+        "seed": 478968270,
+        "speedramp": "auto",
+        "width": 854
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261124_103243_60b5bcf2-8b0e-468f-a241-571c31e6c19d.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261124_103243_60b5bcf2-8b0e-468f-a241-571c31e6c19d_thumbnail.webp"
+    }
+  ]
+}

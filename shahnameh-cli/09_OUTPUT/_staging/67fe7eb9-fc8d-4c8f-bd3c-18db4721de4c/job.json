@@ -1,0 +1,122 @@
+{
+  "jobId": "J-20261206-7SO",
+  "parentJobId": null,
+  "hfJobId": "67fe7eb9-fc8d-4c8f-bd3c-18db4721de4c",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 03",
+  "target": "SHM-EP018-SC003-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP018/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 03 | THE ACTOR BREAKS\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\nCHARACTER REFERENCES\n{{ZAHHAK}}  {{COMMAND_LIAISON}}\nLOCATION REFERENCES\n{{LOC_TERRACE}}\nSTART BLOCK\nCONTINUITY AND BLOCKING\nOpen on the stopped right hand. Staff is at his left. Liaison behind/right, waiting. Photograph the actor only from behind or below the neck once the mask comes off. Preserve the design of his rigid handmade mask, left-hand staff and subtly moving black shoulder serpents from his reference. When walking: staff, weight transfer, weaker leg.\nLIGHT\nSame cool terrace light. No exposure lift or reflection that reveals skin above the neck.\nCAMERA RHYTHM\nBegin controlled; at the instant the mask comes free the operator misses focus and follows the actor a fraction too late.\nSHOT 03-01 | 0–4s\nSecond failure. He tries the order again. His hand fails him. He leaves the staff at the mark and reaches behind his mask.\nSHOT 03-02 | 4–9s\nMask hits stone. From strictly behind, he pulls the mask off and throws it down. The camera follows his shoulder instead of the falling mask and dips late.\nSHOT 03-03 | 9–15s\nOff his mark. He folds forward, breathing hard. Recover the mask on stone; keep his turned back at the edge. The liaison stays where he was.\nSOUND\nRaw breath, the mask hitting stone, a footstep and slight camera handling. No dialogue, narration or music.\nEND STATE\nMask on the floor beside the staff. No command has gone out.\nEND BLOCK\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Zahhak (CHR-001 V08); match it wherever Zahhak appears.\n<<<image_2>>> is Liaison Agent (CHR-030 V01); match it wherever Liaison Agent appears.\n<<<image_3>>> is Zahhak Balcony Terrace (LOC-051 V01); match it wherever Zahhak Balcony Terrace appears.\n<<<image_4>>> is Staff - Bronze Cobra (PRP-001 V01); match it wherever Staff - Bronze Cobra appears.\n<<<image_5>>> is Liaison Agent Communicator (PRP-027 V01); match it wherever Liaison Agent Communicator appears.",
+  "basePrompt": "PLAN 03 | THE ACTOR BREAKS\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\nCHARACTER REFERENCES\n{{ZAHHAK}}  {{COMMAND_LIAISON}}\nLOCATION REFERENCES\n{{LOC_TERRACE}}\nSTART BLOCK\nCONTINUITY AND BLOCKING\nOpen on the stopped right hand. Staff is at his left. Liaison behind/right, waiting. Photograph the actor only from behind or below the neck once the mask comes off. Preserve the design of his rigid handmade mask, left-hand staff and subtly moving black shoulder serpents from his reference. When walking: staff, weight transfer, weaker leg.\nLIGHT\nSame cool terrace light. No exposure lift or reflection that reveals skin above the neck.\nCAMERA RHYTHM\nBegin controlled; at the instant the mask comes free the operator misses focus and follows the actor a fraction too late.\nSHOT 03-01 | 0–4s\nSecond failure. He tries the order again. His hand fails him. He leaves the staff at the mark and reaches behind his mask.\nSHOT 03-02 | 4–9s\nMask hits stone. From strictly behind, he pulls the mask off and throws it down. The camera follows his shoulder instead of the falling mask and dips late.\nSHOT 03-03 | 9–15s\nOff his mark. He folds forward, breathing hard. Recover the mask on stone; keep his turned back at the edge. The liaison stays where he was.\nSOUND\nRaw breath, the mask hitting stone, a footstep and slight camera handling. No dialogue, narration or music.\nEND STATE\nMask on the floor beside the staff. No command has gone out.\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-001/V08",
+    "@CHR-030/V01",
+    "@LOC-051/V01",
+    "@PRP-001/V01",
+    "@PRP-027/V01"
+  ],
+  "sentRefs": [
+    "@CHR-001/V08",
+    "@CHR-030/V01",
+    "@LOC-051/V01",
+    "@PRP-001/V01",
+    "@PRP-027/V01"
+  ],
+  "hfDraft": true,
+  "createdAt": "2026-12-06T09:14:37.043Z",
+  "costCredits": 45,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261206_091306_67fe7eb9-fc8d-4c8f-bd3c-18db4721de4c.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-06T09:13:06.489186Z",
+      "display_name": "Seedance 2.5",
+      "id": "67fe7eb9-fc8d-4c8f-bd3c-18db4721de4c",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": true,
+        "draft_job_id": null,
+        "duration": 15,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 480,
+        "medias": [
+          {
+            "data": {
+              "id": "33110de4-af91-46ba-9f3d-0a443a0e764a",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/33110de4-af91-46ba-9f3d-0a443a0e764a.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "636a12cf-8d12-42dd-8c69-17e6e4358f00",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/636a12cf-8d12-42dd-8c69-17e6e4358f00.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "a33c0295-9af4-4cb4-8529-e7e23d175257",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/a33c0295-9af4-4cb4-8529-e7e23d175257.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "76077922-0983-4dda-b331-286c99052761",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/76077922-0983-4dda-b331-286c99052761.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "03269463-3128-4525-ba1e-93caebf43ec7",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/03269463-3128-4525-ba1e-93caebf43ec7.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "PLAN 03 | THE ACTOR BREAKS\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\nCHARACTER REFERENCES\n{{ZAHHAK}}  {{COMMAND_LIAISON}}\nLOCATION REFERENCES\n{{LOC_TERRACE}}\nSTART BLOCK\nCONTINUITY AND BLOCKING\nOpen on the stopped right hand. Staff is at his left. Liaison behind/right, waiting. Photograph the actor only from behind or below the neck once the mask comes off. Preserve the design of his rigid handmade mask, left-hand staff and subtly moving black shoulder serpents from his reference. When walking: staff, weight transfer, weaker leg.\nLIGHT\nSame cool terrace light. No exposure lift or reflection that reveals skin above the neck.\nCAMERA RHYTHM\nBegin controlled; at the instant the mask comes free the operator misses focus and follows the actor a fraction too late.\nSHOT 03-01 | 0–4s\nSecond failure. He tries the order again. His hand fails him. He leaves the staff at the mark and reaches behind his mask.\nSHOT 03-02 | 4–9s\nMask hits stone. From strictly behind, he pulls the mask off and throws it down. The camera follows his shoulder instead of the falling mask and dips late.\nSHOT 03-03 | 9–15s\nOff his mark. He folds forward, breathing hard. Recover the mask on stone; keep his turned back at the edge. The liaison stays where he was.\nSOUND\nRaw breath, the mask hitting stone, a footstep and slight camera handling. No dialogue, narration or music.\nEND STATE\nMask on the floor beside the staff. No command has gone out.\nEND BLOCK\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Zahhak (CHR-001 V08); match it wherever Zahhak appears.\n<<<image_2>>> is Liaison Agent (CHR-030 V01); match it wherever Liaison Agent appears.\n<<<image_3>>> is Zahhak Balcony Terrace (LOC-051 V01); match it wherever Zahhak Balcony Terrace appears.\n<<<image_4>>> is Staff - Bronze Cobra (PRP-001 V01); match it wherever Staff - Bronze Cobra appears.\n<<<image_5>>> is Liaison Agent Communicator (PRP-027 V01); match it wherever Liaison Agent Communicator appears.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "480p",
+        "seed": 1386093672,
+        "speedramp": "auto",
+        "width": 854
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261206_091306_67fe7eb9-fc8d-4c8f-bd3c-18db4721de4c.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261206_091306_67fe7eb9-fc8d-4c8f-bd3c-18db4721de4c_thumbnail.webp"
+    }
+  ]
+}

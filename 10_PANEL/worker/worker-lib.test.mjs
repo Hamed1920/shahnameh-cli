@@ -62,18 +62,35 @@ test('a lock held by a dead pid is reclaimed; one this process holds is kept', a
   assert.equal(fs.existsSync(file), false)
 })
 
-test('a heartbeat lock nobody touched for minutes is stale even when its pid is alive', async () => {
-  const { lockIsStale, readLock, STALE_MS } = lib.locks
+test('a live pid holds its lock however long since its heartbeat (the machine slept)', async () => {
+  const { lockIsStale, readLock } = lib.locks
   const file = path.join(TMP, 'b.lock')
-  // process.pid is alive: only the missed heartbeat can make this stale.
-  fs.writeFileSync(file, `${process.pid}\nstarted=1 heartbeat=30\n`)
-  const old = new Date(Date.now() - STALE_MS - 60_000)
-  fs.utimesSync(file, old, old)
-  assert.equal(lockIsStale(await readLock(file)), true)
-  // The same age without the heartbeat line (older code) is judged by the pid alone.
-  fs.writeFileSync(file, `${process.pid}\n`)
+  // Taken a minute ago, then untouched for ten hours of sleep: still held.
+  fs.writeFileSync(file, `${process.pid}\nstarted=${Date.now() - 60_000} heartbeat=30\n`)
+  const old = new Date(Date.now() - 10 * 3600_000)
   fs.utimesSync(file, old, old)
   assert.equal(lockIsStale(await readLock(file)), false)
+  // A second worker must not take it over.
+  assert.equal(await lib.locks.acquireFileLock(file), true, 'its own holder keeps it')
+  await lib.locks.releaseFileLock(file)
+})
+
+test('a lock taken before this boot is stale even when its pid is alive (pid reused)', async () => {
+  const { lockIsStale, readLock, bootMs } = lib.locks
+  const file = path.join(TMP, 'b2.lock')
+  fs.writeFileSync(file, `${process.pid}\nstarted=${bootMs() - 3600_000} heartbeat=30\n`)
+  assert.equal(lockIsStale(await readLock(file)), true)
+})
+
+test('a lock another live process holds is refused, and holdsLock tells its old holder', async () => {
+  const { acquireFileLock, holdsLock } = lib.locks
+  const file = path.join(TMP, 'b3.lock')
+  // The test runner's parent is alive and is not this process; started now, so not from before the boot.
+  fs.writeFileSync(file, `${process.ppid} other-worker\nstarted=${Date.now()} heartbeat=30\n`)
+  const old = new Date(Date.now() - 10 * 3600_000)
+  fs.utimesSync(file, old, old)
+  assert.equal(await acquireFileLock(file), false)
+  assert.equal(await holdsLock(file), false)
 })
 
 test('the start time comes from the lock, not its mtime (the heartbeat moves the mtime)', async () => {

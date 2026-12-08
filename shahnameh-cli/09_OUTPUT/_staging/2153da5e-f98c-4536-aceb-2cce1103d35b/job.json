@@ -1,0 +1,152 @@
+{
+  "jobId": "J-20261122-17C",
+  "parentJobId": null,
+  "hfJobId": "2153da5e-f98c-4536-aceb-2cce1103d35b",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 05A",
+  "target": "SHM-EP017-SC014-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP017/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 05A | FEREYDUN AND THE BULL-HEADED MACE\nEDITORIAL INSERT | 20 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCE\n{{CHAR_FEREYDUN_ADULT}} — Fereydun is the only person visible in the entire sequence. Preserve his exact costume, proportions and rigid handmade mask.\n\nLOCATION REFERENCE\n{{LOC_ROYAL_BEDCHAMBER}} — the lower floor of the square sunken seating area. A narrow strip of exposed stone borders the central carpet.\n\nPROP REFERENCE\n{{PROP_BULL_MACE}} — one heavy bull-headed mace. Preserve its exact silhouette, scale and material. It stays in Fereydun’s possession throughout.\n\nLIGHTING REFERENCES\n{{LIGHT_REF_ISOLATED_POOL}} {{LIGHT_REF_EYE_IN_DARKNESS}} {{LIGHT_REF_PARTIAL_FACE}}\nUse these images for contrast and light falloff only. Fereydun’s eyes and identifying mask details remain concealed.\n\nSTART BLOCK\n\nBLOCKING AND LIGHT\nDeep night. Fereydun stands at the SOUTH edge of a single small pool of cold silver-blue moonlight, facing NORTH into empty darkness. The light falls vertically from one opening in the ceiling. The bull head rests on the strip of stone at the edge of the light. Fereydun’s upper body is just outside the shaft. Most of the bedroom disappears into black.\n\nKeep the camera on his WEST side or just northwest of him, even when circling. His attention stays fixed NORTH, past the camera. The changes of angle reveal different fragments — a shoulder seam, fingers, the edge of the bull’s horn — because those surfaces turn through the same fixed light. Never add a moving rim light or brighten his face for a close-up. No other person, foreground shoulder, reflection, target or witness appears.\n\nSHOT 05A-01 | 00–03s | THE DRAG\n65mm, handheld at floor level, moving alongside the bull head. Begin with one metal horn just touching the edge of the moonlit stone; the rest of the frame is almost black. Fereydun moves NORTH. The heavy head drags behind his step, scraping rather than bouncing. A narrow highlight travels across the bull’s brow as it crosses the fixed pool. His boot stops. The metal grinds a final few centimeters and settles. Keep the bull head large enough to recognize in the edit.\n\nSHOT 05A-02 | 03–07s | THE LOOK\n75mm close-up at Fereydun’s shoulder height. Begin just behind his WEST shoulder. Make a short handheld arc around that shoulder toward his left profile, keeping the lens close. A fold of dark cloth initially blocks the view; the move uncovers the thin side contour of his mask against the distant shaft.\n\nFereydun does not turn to meet the lens. His chin lifts a fraction toward one fixed point NORTH and stops. His chest has been rising with a breath; now it holds. Keep the last beat on that arrested breath and unchanging eyeline. The direction of his look is clear from his profile; the eye openings themselves stay black. No growl, head shake or facial reveal.\n\nSHOT 05A-03 | 07–10s | THE GRIP\n85mm close on his hands and the mace handle, filmed from the WEST. Start close enough to see a little slack in the fabric at his wrist. His fingers close. The slack pulls into a tight diagonal crease, yet the bull head below remains on the stone for another beat. Only then does the handle tilt and the scraping cease. Follow the tightening wrist a short distance upward. The anger is in how long he holds the pressure.\n\nSHOT 05A-04 | 10–15s | THE HERO FRAME\n28mm low three-quarter angle from NORTHWEST, close to Fereydun. Pick up the same lift with the bull head already clear of the floor. Frame Fereydun off-center, his planted body on one side and the rising bull profile on the other. Make a short physical arc toward his WEST flank as he straightens under the load. The camera finds a point where a narrow strip of moonlight is visible BETWEEN the bull head and his masked head. Let the movement settle there.\n\nHold the final second. The bull head has come to rest overhead. Its full outline reads for the first time. His shoulders and gathered sleeve still carry the weight; the iron is still, but holding it costs him effort. Keep his face black and leave the space he is looking into empty.\n\nSHOTS 05A-05 THROUGH 05A-08 | 15–19s | ONE STRIKE, THREE HARD CUTS\nFour successive views of ONE continuous downward movement, in real time. Match the position of the mace at every cut. It only descends once.\n\n05A-05 | 15.0–16.0s | 65mm low side detail.\nThe bull head hangs high in the shaft. Hold its stillness for half a beat. Then its brow tips forward and the first horn leaves the light. Cut on that first movement.\n\n05A-06 | 16.0–17.0s | 40mm rear three-quarter from SOUTHWEST.\nMatch the tilt in progress. His near shoulder drops and his back turns beneath the dark cloth. The handle passes from above his head to beside his shoulder. His masked profile stays aimed NORTH. Cut as the shaft crosses the shoulder seam.\n\n05A-07 | 17.0–18.0s | 85mm tight from WEST at chest height.\nPick up the shaft just below that seam. His hands and the worn handle cross the narrow light together, now faster. The camera is a fraction late catching them; let the sleeve briefly wipe the edge of the lens. Cut as the hands pass below chest height.\n\n05A-08 | 18.0–19.0s | 32mm low oblique from NORTHWEST.\nCatch the bull head already low, continuing down and out through the bottom of frame. The camera stays on Fereydun as his torso follows through. The space below frame is never shown. No contact or recipient is visible.\n\nSHOT 05A-09 | 19–20s | AFTER THE MOTION\nHard cut to a close side detail of his lowered hand. The handle has stopped. A fold of sleeve settles against his knuckles. His fingers remain tightly closed. Hold that image to the end; no return to the room or another character.\n\nSOUND\nClose stone scrape, a brief silence when the metal lifts clear, one held breath, fabric taking strain, then a single rush of cloth and air across the four strike angles. Keep the sound continuous across all three cuts. No repeated impacts. Leave space for narration to be added in the edit. Generate no words, music or trailer sting.\n\nEND BLOCK\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Fereydoun (CHR-015 V03); match it wherever Fereydoun appears.\n<<<image_2>>> is Townsfolk Masked (GRP-009 V01); match it wherever Townsfolk Masked appears.\n<<<image_3>>> is Zahhak Bedroom (LOC-044 V02); match it wherever Zahhak Bedroom appears.\n<<<image_4>>> is Slaughter Prep Room (LOC-026 V01); match it wherever Slaughter Prep Room appears.\n<<<image_5>>> is Narrow Escape Passage (LOC-030 V01); match it wherever Narrow Escape Passage appears.\n<<<image_6>>> is Zahhak Citadel Distant View (LOC-033 V01); match it wherever Zahhak Citadel Distant View appears.\n<<<image_7>>> is China Port Night Dock (LOC-038 V01); match it wherever China Port Night Dock appears.\n<<<image_8>>> is Gorze Gav Sar (PRP-026 V02); match it wherever Gorze Gav Sar appears.",
+  "basePrompt": "PLAN 05A | FEREYDUN AND THE BULL-HEADED MACE\nEDITORIAL INSERT | 20 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCE\n{{CHAR_FEREYDUN_ADULT}} — Fereydun is the only person visible in the entire sequence. Preserve his exact costume, proportions and rigid handmade mask.\n\nLOCATION REFERENCE\n{{LOC_ROYAL_BEDCHAMBER}} — the lower floor of the square sunken seating area. A narrow strip of exposed stone borders the central carpet.\n\nPROP REFERENCE\n{{PROP_BULL_MACE}} — one heavy bull-headed mace. Preserve its exact silhouette, scale and material. It stays in Fereydun’s possession throughout.\n\nLIGHTING REFERENCES\n{{LIGHT_REF_ISOLATED_POOL}} {{LIGHT_REF_EYE_IN_DARKNESS}} {{LIGHT_REF_PARTIAL_FACE}}\nUse these images for contrast and light falloff only. Fereydun’s eyes and identifying mask details remain concealed.\n\nSTART BLOCK\n\nBLOCKING AND LIGHT\nDeep night. Fereydun stands at the SOUTH edge of a single small pool of cold silver-blue moonlight, facing NORTH into empty darkness. The light falls vertically from one opening in the ceiling. The bull head rests on the strip of stone at the edge of the light. Fereydun’s upper body is just outside the shaft. Most of the bedroom disappears into black.\n\nKeep the camera on his WEST side or just northwest of him, even when circling. His attention stays fixed NORTH, past the camera. The changes of angle reveal different fragments — a shoulder seam, fingers, the edge of the bull’s horn — because those surfaces turn through the same fixed light. Never add a moving rim light or brighten his face for a close-up. No other person, foreground shoulder, reflection, target or witness appears.\n\nSHOT 05A-01 | 00–03s | THE DRAG\n65mm, handheld at floor level, moving alongside the bull head. Begin with one metal horn just touching the edge of the moonlit stone; the rest of the frame is almost black. Fereydun moves NORTH. The heavy head drags behind his step, scraping rather than bouncing. A narrow highlight travels across the bull’s brow as it crosses the fixed pool. His boot stops. The metal grinds a final few centimeters and settles. Keep the bull head large enough to recognize in the edit.\n\nSHOT 05A-02 | 03–07s | THE LOOK\n75mm close-up at Fereydun’s shoulder height. Begin just behind his WEST shoulder. Make a short handheld arc around that shoulder toward his left profile, keeping the lens close. A fold of dark cloth initially blocks the view; the move uncovers the thin side contour of his mask against the distant shaft.\n\nFereydun does not turn to meet the lens. His chin lifts a fraction toward one fixed point NORTH and stops. His chest has been rising with a breath; now it holds. Keep the last beat on that arrested breath and unchanging eyeline. The direction of his look is clear from his profile; the eye openings themselves stay black. No growl, head shake or facial reveal.\n\nSHOT 05A-03 | 07–10s | THE GRIP\n85mm close on his hands and the mace handle, filmed from the WEST. Start close enough to see a little slack in the fabric at his wrist. His fingers close. The slack pulls into a tight diagonal crease, yet the bull head below remains on the stone for another beat. Only then does the handle tilt and the scraping cease. Follow the tightening wrist a short distance upward. The anger is in how long he holds the pressure.\n\nSHOT 05A-04 | 10–15s | THE HERO FRAME\n28mm low three-quarter angle from NORTHWEST, close to Fereydun. Pick up the same lift with the bull head already clear of the floor. Frame Fereydun off-center, his planted body on one side and the rising bull profile on the other. Make a short physical arc toward his WEST flank as he straightens under the load. The camera finds a point where a narrow strip of moonlight is visible BETWEEN the bull head and his masked head. Let the movement settle there.\n\nHold the final second. The bull head has come to rest overhead. Its full outline reads for the first time. His shoulders and gathered sleeve still carry the weight; the iron is still, but holding it costs him effort. Keep his face black and leave the space he is looking into empty.\n\nSHOTS 05A-05 THROUGH 05A-08 | 15–19s | ONE STRIKE, THREE HARD CUTS\nFour successive views of ONE continuous downward movement, in real time. Match the position of the mace at every cut. It only descends once.\n\n05A-05 | 15.0–16.0s | 65mm low side detail.\nThe bull head hangs high in the shaft. Hold its stillness for half a beat. Then its brow tips forward and the first horn leaves the light. Cut on that first movement.\n\n05A-06 | 16.0–17.0s | 40mm rear three-quarter from SOUTHWEST.\nMatch the tilt in progress. His near shoulder drops and his back turns beneath the dark cloth. The handle passes from above his head to beside his shoulder. His masked profile stays aimed NORTH. Cut as the shaft crosses the shoulder seam.\n\n05A-07 | 17.0–18.0s | 85mm tight from WEST at chest height.\nPick up the shaft just below that seam. His hands and the worn handle cross the narrow light together, now faster. The camera is a fraction late catching them; let the sleeve briefly wipe the edge of the lens. Cut as the hands pass below chest height.\n\n05A-08 | 18.0–19.0s | 32mm low oblique from NORTHWEST.\nCatch the bull head already low, continuing down and out through the bottom of frame. The camera stays on Fereydun as his torso follows through. The space below frame is never shown. No contact or recipient is visible.\n\nSHOT 05A-09 | 19–20s | AFTER THE MOTION\nHard cut to a close side detail of his lowered hand. The handle has stopped. A fold of sleeve settles against his knuckles. His fingers remain tightly closed. Hold that image to the end; no return to the room or another character.\n\nSOUND\nClose stone scrape, a brief silence when the metal lifts clear, one held breath, fabric taking strain, then a single rush of cloth and air across the four strike angles. Keep the sound continuous across all three cuts. No repeated impacts. Leave space for narration to be added in the edit. Generate no words, music or trailer sting.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-015/V03",
+    "@GRP-009/V01",
+    "@LOC-044/V02",
+    "@LOC-026/V01",
+    "@LOC-030/V01",
+    "@LOC-033/V01",
+    "@LOC-038/V01",
+    "@PRP-026/V02"
+  ],
+  "sentRefs": [
+    "@CHR-015/V03",
+    "@GRP-009/V01",
+    "@LOC-044/V02",
+    "@LOC-026/V01",
+    "@LOC-030/V01",
+    "@LOC-033/V01",
+    "@LOC-038/V01",
+    "@PRP-026/V02"
+  ],
+  "hfDraft": true,
+  "createdAt": "2026-11-22T08:12:55.317Z",
+  "costCredits": 45,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261122_081059_2153da5e-f98c-4536-aceb-2cce1103d35b.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-11-22T08:10:59.722578Z",
+      "display_name": "Seedance 2.5",
+      "id": "2153da5e-f98c-4536-aceb-2cce1103d35b",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": true,
+        "draft_job_id": null,
+        "duration": 15,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 480,
+        "medias": [
+          {
+            "data": {
+              "id": "337dfdcf-8a86-4fd4-9980-19e9133e16df",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/337dfdcf-8a86-4fd4-9980-19e9133e16df.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "6e442c10-a42d-4fc1-be56-8a626fc1c052",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/6e442c10-a42d-4fc1-be56-8a626fc1c052.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "94dac69d-a0b0-48d1-b81d-77adaf08301d",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/94dac69d-a0b0-48d1-b81d-77adaf08301d.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "620dd210-5f7a-4e66-bea4-4f95d6ce23f0",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/620dd210-5f7a-4e66-bea4-4f95d6ce23f0.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "86a40ad7-1815-4405-b145-5c2e05b26acd",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/86a40ad7-1815-4405-b145-5c2e05b26acd.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "08c5e1df-feec-44cd-95f2-f93e38e208b7",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/08c5e1df-feec-44cd-95f2-f93e38e208b7.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "f6010847-97ed-44f2-9a83-129c73e067dc",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/f6010847-97ed-44f2-9a83-129c73e067dc.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "1946c6ff-8c80-4c5d-ae3e-2d12d93fca96",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/1946c6ff-8c80-4c5d-ae3e-2d12d93fca96_resize.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "PLAN 05A | FEREYDUN AND THE BULL-HEADED MACE\nEDITORIAL INSERT | 20 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCE\n{{CHAR_FEREYDUN_ADULT}} — Fereydun is the only person visible in the entire sequence. Preserve his exact costume, proportions and rigid handmade mask.\n\nLOCATION REFERENCE\n{{LOC_ROYAL_BEDCHAMBER}} — the lower floor of the square sunken seating area. A narrow strip of exposed stone borders the central carpet.\n\nPROP REFERENCE\n{{PROP_BULL_MACE}} — one heavy bull-headed mace. Preserve its exact silhouette, scale and material. It stays in Fereydun’s possession throughout.\n\nLIGHTING REFERENCES\n{{LIGHT_REF_ISOLATED_POOL}} {{LIGHT_REF_EYE_IN_DARKNESS}} {{LIGHT_REF_PARTIAL_FACE}}\nUse these images for contrast and light falloff only. Fereydun’s eyes and identifying mask details remain concealed.\n\nSTART BLOCK\n\nBLOCKING AND LIGHT\nDeep night. Fereydun stands at the SOUTH edge of a single small pool of cold silver-blue moonlight, facing NORTH into empty darkness. The light falls vertically from one opening in the ceiling. The bull head rests on the strip of stone at the edge of the light. Fereydun’s upper body is just outside the shaft. Most of the bedroom disappears into black.\n\nKeep the camera on his WEST side or just northwest of him, even when circling. His attention stays fixed NORTH, past the camera. The changes of angle reveal different fragments — a shoulder seam, fingers, the edge of the bull’s horn — because those surfaces turn through the same fixed light. Never add a moving rim light or brighten his face for a close-up. No other person, foreground shoulder, reflection, target or witness appears.\n\nSHOT 05A-01 | 00–03s | THE DRAG\n65mm, handheld at floor level, moving alongside the bull head. Begin with one metal horn just touching the edge of the moonlit stone; the rest of the frame is almost black. Fereydun moves NORTH. The heavy head drags behind his step, scraping rather than bouncing. A narrow highlight travels across the bull’s brow as it crosses the fixed pool. His boot stops. The metal grinds a final few centimeters and settles. Keep the bull head large enough to recognize in the edit.\n\nSHOT 05A-02 | 03–07s | THE LOOK\n75mm close-up at Fereydun’s shoulder height. Begin just behind his WEST shoulder. Make a short handheld arc around that shoulder toward his left profile, keeping the lens close. A fold of dark cloth initially blocks the view; the move uncovers the thin side contour of his mask against the distant shaft.\n\nFereydun does not turn to meet the lens. His chin lifts a fraction toward one fixed point NORTH and stops. His chest has been rising with a breath; now it holds. Keep the last beat on that arrested breath and unchanging eyeline. The direction of his look is clear from his profile; the eye openings themselves stay black. No growl, head shake or facial reveal.\n\nSHOT 05A-03 | 07–10s | THE GRIP\n85mm close on his hands and the mace handle, filmed from the WEST. Start close enough to see a little slack in the fabric at his wrist. His fingers close. The slack pulls into a tight diagonal crease, yet the bull head below remains on the stone for another beat. Only then does the handle tilt and the scraping cease. Follow the tightening wrist a short distance upward. The anger is in how long he holds the pressure.\n\nSHOT 05A-04 | 10–15s | THE HERO FRAME\n28mm low three-quarter angle from NORTHWEST, close to Fereydun. Pick up the same lift with the bull head already clear of the floor. Frame Fereydun off-center, his planted body on one side and the rising bull profile on the other. Make a short physical arc toward his WEST flank as he straightens under the load. The camera finds a point where a narrow strip of moonlight is visible BETWEEN the bull head and his masked head. Let the movement settle there.\n\nHold the final second. The bull head has come to rest overhead. Its full outline reads for the first time. His shoulders and gathered sleeve still carry the weight; the iron is still, but holding it costs him effort. Keep his face black and leave the space he is looking into empty.\n\nSHOTS 05A-05 THROUGH 05A-08 | 15–19s | ONE STRIKE, THREE HARD CUTS\nFour successive views of ONE continuous downward movement, in real time. Match the position of the mace at every cut. It only descends once.\n\n05A-05 | 15.0–16.0s | 65mm low side detail.\nThe bull head hangs high in the shaft. Hold its stillness for half a beat. Then its brow tips forward and the first horn leaves the light. Cut on that first movement.\n\n05A-06 | 16.0–17.0s | 40mm rear three-quarter from SOUTHWEST.\nMatch the tilt in progress. His near shoulder drops and his back turns beneath the dark cloth. The handle passes from above his head to beside his shoulder. His masked profile stays aimed NORTH. Cut as the shaft crosses the shoulder seam.\n\n05A-07 | 17.0–18.0s | 85mm tight from WEST at chest height.\nPick up the shaft just below that seam. His hands and the worn handle cross the narrow light together, now faster. The camera is a fraction late catching them; let the sleeve briefly wipe the edge of the lens. Cut as the hands pass below chest height.\n\n05A-08 | 18.0–19.0s | 32mm low oblique from NORTHWEST.\nCatch the bull head already low, continuing down and out through the bottom of frame. The camera stays on Fereydun as his torso follows through. The space below frame is never shown. No contact or recipient is visible.\n\nSHOT 05A-09 | 19–20s | AFTER THE MOTION\nHard cut to a close side detail of his lowered hand. The handle has stopped. A fold of sleeve settles against his knuckles. His fingers remain tightly closed. Hold that image to the end; no return to the room or another character.\n\nSOUND\nClose stone scrape, a brief silence when the metal lifts clear, one held breath, fabric taking strain, then a single rush of cloth and air across the four strike angles. Keep the sound continuous across all three cuts. No repeated impacts. Leave space for narration to be added in the edit. Generate no words, music or trailer sting.\n\nEND BLOCK\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Fereydoun (CHR-015 V03); match it wherever Fereydoun appears.\n<<<image_2>>> is Townsfolk Masked (GRP-009 V01); match it wherever Townsfolk Masked appears.\n<<<image_3>>> is Zahhak Bedroom (LOC-044 V02); match it wherever Zahhak Bedroom appears.\n<<<image_4>>> is Slaughter Prep Room (LOC-026 V01); match it wherever Slaughter Prep Room appears.\n<<<image_5>>> is Narrow Escape Passage (LOC-030 V01); match it wherever Narrow Escape Passage appears.\n<<<image_6>>> is Zahhak Citadel Distant View (LOC-033 V01); match it wherever Zahhak Citadel Distant View appears.\n<<<image_7>>> is China Port Night Dock (LOC-038 V01); match it wherever China Port Night Dock appears.\n<<<image_8>>> is Gorze Gav Sar (PRP-026 V02); match it wherever Gorze Gav Sar appears.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "480p",
+        "seed": 852142364,
+        "speedramp": "auto",
+        "width": 854
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261122_081059_2153da5e-f98c-4536-aceb-2cce1103d35b.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261122_081059_2153da5e-f98c-4536-aceb-2cce1103d35b_thumbnail.webp"
+    }
+  ]
+}

@@ -1,4 +1,5 @@
 import fs from 'node:fs/promises'
+import os from 'node:os'
 import path from 'node:path'
 
 /**
@@ -12,15 +13,21 @@ import path from 'node:path'
  *   <pid> [note]                         who holds it (the note is for a person)
  *   started=<ms> heartbeat=<seconds>     when it was taken, and how often it is touched
  *
- * The holder touches the file every HEARTBEAT_S while it holds it. A pid alone is
- * not enough on Windows: after a crash and a reboot the old pid can belong to some
- * other process, and the lock would look held forever. A lock that says it has a
- * heartbeat and has not been touched for STALE_MS is stale whatever its pid.
- * A lock without the second line (written by older code) is judged by its pid only.
+ * A lock is held while its pid is alive. A pid alone is not enough after a crash
+ * and a reboot: the old pid can belong to some other process, and the lock would
+ * look held forever. So a lock taken before this machine last booted is stale
+ * whatever its pid.
+ *
+ * A missed heartbeat is NOT a sign of death. A laptop that sleeps stops every
+ * timer, and on waking its live worker's lock looks hours old. Judging that stale
+ * (as this once did) let the panel start a second worker beside the first after
+ * every sleep, and each one generated every queued job: five workers, five paid
+ * takes of each shot (2026-12-06). The holder still touches the file every
+ * HEARTBEAT_S, which shows a person it is alive, and stops touching it once
+ * another process holds it (holdsLock).
  */
 
 export const HEARTBEAT_S = 30
-export const STALE_MS = 3 * 60_000
 
 export function pidAlive(pid) {
   if (!Number.isFinite(pid) || pid <= 0) return false
@@ -47,18 +54,36 @@ export async function readLock(file) {
   }
 }
 
-/** A lock whose owner is gone: dead pid, or a heartbeat lock nobody has touched for STALE_MS. */
+/** When this machine last booted, in ms (os.uptime counts time asleep, so a wake does not move it). */
+export function bootMs(now = Date.now()) {
+  return now - os.uptime() * 1000
+}
+
+/**
+ * A lock whose owner is gone: no lock, a dead pid, or a lock taken before this boot
+ * (its pid now names some other process). A live pid that has not touched its lock
+ * for a while is a sleeping machine, not a dead owner: never stale for that alone.
+ * A minute of slack on the boot time: uptime and the lock's clock are read apart.
+ */
 export function lockIsStale(lock, now = Date.now()) {
   if (!lock) return true
   if (!pidAlive(lock.pid)) return true
-  return lock.heartbeat && now - lock.mtimeMs > STALE_MS
+  return lock.startedMs < bootMs(now) - 60_000
+}
+
+/** True while this process holds the lock: another may have taken it since. */
+export async function holdsLock(file) {
+  const held = await readLock(file)
+  return !!held && held.pid === process.pid
 }
 
 const beats = new Map()
 
 function startHeartbeat(file) {
   stopHeartbeat(file)
-  const timer = setInterval(() => {
+  const timer = setInterval(async () => {
+    // Never keep alive a lock another process holds now: touch only our own.
+    if (!(await holdsLock(file))) { stopHeartbeat(file); return }
     const t = new Date()
     fs.utimes(file, t, t).catch(() => {})
   }, HEARTBEAT_S * 1000)

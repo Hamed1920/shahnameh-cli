@@ -1,0 +1,122 @@
+{
+  "jobId": "J-20261206-QNM",
+  "parentJobId": null,
+  "hfJobId": "ad7e43a7-768b-4348-ae77-0413e23ae105",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 04",
+  "target": "SHM-EP018-SC004-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP018/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 04 | HE CHOOSES THE MASK\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\nCHARACTER REFERENCES\n{{ZAHHAK}}  {{COMMAND_LIAISON}}\nLOCATION REFERENCES\n{{LOC_TERRACE}}\nSTART BLOCK\nCONTINUITY AND BLOCKING\nThe same mask and staff are on the same terrace mark. The actor approaches from the same side he left. Liaison holds behind/right. The actor's uncovered face remains out of frame until the mask is fully on. Preserve the design of his rigid handmade mask, left-hand staff and subtly moving black shoulder serpents from his reference. When walking: staff, weight transfer, weaker leg.\nLIGHT\nMatch the terrace exposure and angle of light.\nCAMERA RHYTHM\nStart low and slightly unstable. Focus lands and the horizon levels as the mask seats. Hold the final gesture in a steady frame.\nSHOT 04-01 | 0–5s\nHe picks up his own mask and pauses with it in his hands, back to camera.\nSHOT 04-02 | 5–9s\nThe mask seats. He takes the staff in his left hand and reclaims the mark facing the city.\nSHOT 04-03 | 9–15s\nFinal order. His right hand repeats the gesture and finishes it. The liaison relays it immediately.\nSOUND\nMask, staff, device latch, terrace wind. No dialogue, narration or music.\nEND STATE\nFinal order transmitted.\nEND BLOCK\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Zahhak (CHR-001 V08); match it wherever Zahhak appears.\n<<<image_2>>> is Liaison Agent (CHR-030 V01); match it wherever Liaison Agent appears.\n<<<image_3>>> is Zahhak Balcony Terrace (LOC-051 V01); match it wherever Zahhak Balcony Terrace appears.\n<<<image_4>>> is Staff - Bronze Cobra (PRP-001 V01); match it wherever Staff - Bronze Cobra appears.\n<<<image_5>>> is Liaison Agent Communicator (PRP-027 V01); match it wherever Liaison Agent Communicator appears.",
+  "basePrompt": "PLAN 04 | HE CHOOSES THE MASK\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\nCHARACTER REFERENCES\n{{ZAHHAK}}  {{COMMAND_LIAISON}}\nLOCATION REFERENCES\n{{LOC_TERRACE}}\nSTART BLOCK\nCONTINUITY AND BLOCKING\nThe same mask and staff are on the same terrace mark. The actor approaches from the same side he left. Liaison holds behind/right. The actor's uncovered face remains out of frame until the mask is fully on. Preserve the design of his rigid handmade mask, left-hand staff and subtly moving black shoulder serpents from his reference. When walking: staff, weight transfer, weaker leg.\nLIGHT\nMatch the terrace exposure and angle of light.\nCAMERA RHYTHM\nStart low and slightly unstable. Focus lands and the horizon levels as the mask seats. Hold the final gesture in a steady frame.\nSHOT 04-01 | 0–5s\nHe picks up his own mask and pauses with it in his hands, back to camera.\nSHOT 04-02 | 5–9s\nThe mask seats. He takes the staff in his left hand and reclaims the mark facing the city.\nSHOT 04-03 | 9–15s\nFinal order. His right hand repeats the gesture and finishes it. The liaison relays it immediately.\nSOUND\nMask, staff, device latch, terrace wind. No dialogue, narration or music.\nEND STATE\nFinal order transmitted.\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-001/V08",
+    "@CHR-030/V01",
+    "@LOC-051/V01",
+    "@PRP-001/V01",
+    "@PRP-027/V01"
+  ],
+  "sentRefs": [
+    "@CHR-001/V08",
+    "@CHR-030/V01",
+    "@LOC-051/V01",
+    "@PRP-001/V01",
+    "@PRP-027/V01"
+  ],
+  "hfDraft": true,
+  "createdAt": "2026-12-06T09:14:50.905Z",
+  "costCredits": 45,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261206_091320_ad7e43a7-768b-4348-ae77-0413e23ae105.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-06T09:13:20.287952Z",
+      "display_name": "Seedance 2.5",
+      "id": "ad7e43a7-768b-4348-ae77-0413e23ae105",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": true,
+        "draft_job_id": null,
+        "duration": 15,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 480,
+        "medias": [
+          {
+            "data": {
+              "id": "aa513881-7c8a-45de-981f-d45bf4564bac",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/aa513881-7c8a-45de-981f-d45bf4564bac.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "a8872e04-6179-43a5-91d0-a57df404ad6d",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/a8872e04-6179-43a5-91d0-a57df404ad6d.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "de173ae9-877e-4753-9159-22fb87a91ccb",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/de173ae9-877e-4753-9159-22fb87a91ccb.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "9dbcc980-9d63-49b0-b1b0-da593fcc6195",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/9dbcc980-9d63-49b0-b1b0-da593fcc6195.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "58ab6cbb-3dc0-405a-a7c9-19708ae382e4",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/58ab6cbb-3dc0-405a-a7c9-19708ae382e4.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "PLAN 04 | HE CHOOSES THE MASK\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\nCHARACTER REFERENCES\n{{ZAHHAK}}  {{COMMAND_LIAISON}}\nLOCATION REFERENCES\n{{LOC_TERRACE}}\nSTART BLOCK\nCONTINUITY AND BLOCKING\nThe same mask and staff are on the same terrace mark. The actor approaches from the same side he left. Liaison holds behind/right. The actor's uncovered face remains out of frame until the mask is fully on. Preserve the design of his rigid handmade mask, left-hand staff and subtly moving black shoulder serpents from his reference. When walking: staff, weight transfer, weaker leg.\nLIGHT\nMatch the terrace exposure and angle of light.\nCAMERA RHYTHM\nStart low and slightly unstable. Focus lands and the horizon levels as the mask seats. Hold the final gesture in a steady frame.\nSHOT 04-01 | 0–5s\nHe picks up his own mask and pauses with it in his hands, back to camera.\nSHOT 04-02 | 5–9s\nThe mask seats. He takes the staff in his left hand and reclaims the mark facing the city.\nSHOT 04-03 | 9–15s\nFinal order. His right hand repeats the gesture and finishes it. The liaison relays it immediately.\nSOUND\nMask, staff, device latch, terrace wind. No dialogue, narration or music.\nEND STATE\nFinal order transmitted.\nEND BLOCK\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Zahhak (CHR-001 V08); match it wherever Zahhak appears.\n<<<image_2>>> is Liaison Agent (CHR-030 V01); match it wherever Liaison Agent appears.\n<<<image_3>>> is Zahhak Balcony Terrace (LOC-051 V01); match it wherever Zahhak Balcony Terrace appears.\n<<<image_4>>> is Staff - Bronze Cobra (PRP-001 V01); match it wherever Staff - Bronze Cobra appears.\n<<<image_5>>> is Liaison Agent Communicator (PRP-027 V01); match it wherever Liaison Agent Communicator appears.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "480p",
+        "seed": 505991869,
+        "speedramp": "auto",
+        "width": 854
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261206_091320_ad7e43a7-768b-4348-ae77-0413e23ae105.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261206_091320_ad7e43a7-768b-4348-ae77-0413e23ae105_thumbnail.webp"
+    }
+  ]
+}

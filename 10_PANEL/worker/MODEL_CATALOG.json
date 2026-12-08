@@ -1,6 +1,6 @@
 {
  "_comment": "Written by the worker from `higgsfield model list` / `model get` (worker/lib/models.mjs). Do not edit by hand; refresh from the Prompts page or restart a worker once it is a day old.",
- "fetchedAt": "2026-11-19T21:43:41.421Z",
+ "fetchedAt": "2026-12-06T00:36:57.536Z",
  "models": {
   "3d_jutsu_angles": {
    "job_type": "3d_jutsu_angles",
@@ -815,6 +815,115 @@
     "param": "image_references",
     "max": 1,
     "min": 1
+   },
+   "sound": null,
+   "stages": null
+  },
+  "flux_3_1_image": {
+   "job_type": "flux_3_1_image",
+   "display_name": "FLUX 3.1 Image",
+   "type": "image",
+   "usable": true,
+   "params": [
+    {
+     "name": "aspect_ratio",
+     "type": "string",
+     "default": "auto",
+     "required": false,
+     "enum": [
+      "auto",
+      "match_first_image",
+      "21:9",
+      "2:1",
+      "16:9",
+      "3:2",
+      "7:5",
+      "4:3",
+      "5:4",
+      "1:1",
+      "4:5",
+      "3:4",
+      "5:7",
+      "2:3",
+      "9:16",
+      "1:2",
+      "9:21"
+     ]
+    },
+    {
+     "name": "batch_size",
+     "type": "integer",
+     "default": 1,
+     "required": false
+    },
+    {
+     "name": "bounding_boxes",
+     "type": "array",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "folder_id",
+     "type": "string|null",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "image_references",
+     "type": "array",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "mask",
+     "type": "object|null",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "mode",
+     "type": "string",
+     "default": "quality",
+     "required": false,
+     "enum": [
+      "fast",
+      "quality"
+     ]
+    },
+    {
+     "name": "output_format",
+     "type": "string",
+     "default": "jpeg",
+     "required": false,
+     "enum": [
+      "jpeg",
+      "png"
+     ]
+    },
+    {
+     "name": "prompt",
+     "type": "string",
+     "default": null,
+     "required": true
+    },
+    {
+     "name": "resolution",
+     "type": "string",
+     "default": "1k",
+     "required": false,
+     "enum": [
+      "1k",
+      "2k",
+      "4k"
+     ]
+    }
+   ],
+   "rules": [],
+   "ruleDetails": [],
+   "refs": {
+    "param": "image_references",
+    "max": 12,
+    "min": 0
    },
    "sound": null,
    "stages": null
@@ -2570,7 +2679,8 @@
      "required": false,
      "enum": [
       "720p",
-      "1080p"
+      "1080p",
+      "4k"
      ]
     },
     {
@@ -2602,10 +2712,11 @@
    "sound": null,
    "stages": {
     "draft": "720p",
-    "final": "1080p",
+    "final": "4k",
     "options": [
      "720p",
-     "1080p"
+     "1080p",
+     "4k"
     ]
    }
   },
@@ -3992,6 +4103,16 @@
      "max": 30
     },
     {
+     "name": "dynamic_range",
+     "type": "string",
+     "default": "sdr",
+     "required": false,
+     "enum": [
+      "sdr",
+      "hdr"
+     ]
+    },
+    {
      "name": "end_image",
      "type": "object|null",
      "default": null,
@@ -4034,7 +4155,8 @@
      "required": false,
      "enum": [
       "720p",
-      "1080p"
+      "1080p",
+      "4k"
      ]
     },
     {
@@ -4051,6 +4173,7 @@
     }
    ],
    "rules": [
+    "params.dynamic_range != \"hdr\" || params.resolution != \"720p\"",
     "(size(params.image_references) + (params.start_image == null ? 0 : 1) + (params.end_image == null ? 0 : 1)) <= 10",
     "((size(params.image_references) + (params.start_image == null ? 0 : 1) + (params.end_image == null ? 0 : 1)) + size(params.video_references) + size(params.kling_element_ids)) <= 15",
     "params.mode == \"image-to-video\" || params.prompt.matches(\"\\\\S\")",
@@ -4061,6 +4184,10 @@
     "params.mode != \"video-edit\" || size(params.video_references) > 0"
    ],
    "ruleDetails": [
+    {
+     "cel": "params.dynamic_range != \"hdr\" || params.resolution != \"720p\"",
+     "message": "HDR output requires 1080p or 4K resolution."
+    },
     {
      "cel": "(size(params.image_references) + (params.start_image == null ? 0 : 1) + (params.end_image == null ? 0 : 1)) <= 10",
      "message": "At most 10 images are allowed, including the first and last frames."
@@ -4102,12 +4229,130 @@
    "sound": null,
    "stages": {
     "draft": "720p",
-    "final": "1080p",
+    "final": "4k",
     "options": [
      "720p",
-     "1080p"
+     "1080p",
+     "4k"
     ]
    }
+  },
+  "magi_2": {
+   "job_type": "magi_2",
+   "display_name": "MAGI-2",
+   "type": "video",
+   "usable": true,
+   "params": [
+    {
+     "name": "aspect_ratio",
+     "type": "string",
+     "default": "16:9",
+     "required": false,
+     "enum": [
+      "21:9",
+      "16:9",
+      "4:3",
+      "1:1",
+      "3:4",
+      "9:16"
+     ]
+    },
+    {
+     "name": "audio_references",
+     "type": "array",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "duration",
+     "type": "integer",
+     "default": 5,
+     "required": false,
+     "min": 4,
+     "max": 30
+    },
+    {
+     "name": "end_image",
+     "type": "object|null",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "enhance_prompt",
+     "type": "boolean",
+     "default": false,
+     "required": false
+    },
+    {
+     "name": "generate_audio",
+     "type": "boolean",
+     "default": true,
+     "required": false
+    },
+    {
+     "name": "image_references",
+     "type": "array",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "prompt",
+     "type": "string",
+     "default": null,
+     "required": true
+    },
+    {
+     "name": "resolution",
+     "type": "string",
+     "default": "1080p",
+     "required": false,
+     "enum": [
+      "1080p"
+     ]
+    },
+    {
+     "name": "seed",
+     "type": "integer|null",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "start_image",
+     "type": "object|null",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "video_references",
+     "type": "array",
+     "default": null,
+     "required": false
+    }
+   ],
+   "rules": [
+    "params.end_image == null || !(params.start_image == null)",
+    "(params.start_image == null && params.end_image == null) || size(params.image_references) + size(params.video_references) + size(params.audio_references) == 0"
+   ],
+   "ruleDetails": [
+    {
+     "cel": "params.end_image == null || !(params.start_image == null)",
+     "message": "end_image requires start_image"
+    },
+    {
+     "cel": "(params.start_image == null && params.end_image == null) || size(params.image_references) + size(params.video_references) + size(params.audio_references) == 0",
+     "message": "start_image and end_image cannot be combined with reference media"
+    }
+   ],
+   "refs": {
+    "param": "image_references",
+    "max": 12,
+    "min": 0
+   },
+   "sound": {
+    "param": "generate_audio",
+    "kind": "bool"
+   },
+   "stages": null
   },
   "minimax_h3": {
    "job_type": "minimax_h3",
@@ -5284,6 +5529,625 @@
    "sound": null,
    "stages": null
   },
+  "realtor_studio_render_still": {
+   "job_type": "realtor_studio_render_still",
+   "display_name": "Property Studio room picture",
+   "type": "image",
+   "usable": true,
+   "params": [
+    {
+     "name": "aspect_ratio",
+     "type": "string",
+     "default": "1:1",
+     "required": false,
+     "enum": [
+      "auto",
+      "1:1",
+      "3:2",
+      "2:3",
+      "4:3",
+      "3:4",
+      "16:9",
+      "9:16",
+      "21:9",
+      "27:16",
+      "16:27",
+      "9:8",
+      "8:9",
+      "4:5",
+      "5:4"
+     ]
+    },
+    {
+     "name": "background",
+     "type": "string|null",
+     "default": null,
+     "required": false,
+     "enum": [
+      "auto",
+      "opaque",
+      "transparent"
+     ]
+    },
+    {
+     "name": "batch_size",
+     "type": "integer",
+     "default": 1,
+     "required": false
+    },
+    {
+     "name": "frame_count",
+     "type": "integer|null",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "frame_duration_ms",
+     "type": "integer|null",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "image_references",
+     "type": "array",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "output_format",
+     "type": "string",
+     "default": "png",
+     "required": false,
+     "enum": [
+      "png",
+      "jpeg",
+      "webp",
+      "gif",
+      "svg"
+     ]
+    },
+    {
+     "name": "prompt",
+     "type": "string",
+     "default": null,
+     "required": true
+    },
+    {
+     "name": "quality",
+     "type": "string",
+     "default": "low",
+     "required": false,
+     "enum": [
+      "auto",
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+     ]
+    },
+    {
+     "name": "resolution",
+     "type": "string",
+     "default": "1k",
+     "required": false,
+     "enum": [
+      "1k",
+      "2k",
+      "4k"
+     ]
+    },
+    {
+     "name": "size",
+     "type": "string|null",
+     "default": null,
+     "required": false
+    }
+   ],
+   "rules": [
+    "params.output_format == \"gif\" || (params.frame_count == null && params.frame_duration_ms == null)",
+    "params.output_format != \"svg\" || size(params.image_references) == 0"
+   ],
+   "ruleDetails": [
+    {
+     "cel": "params.output_format == \"gif\" || (params.frame_count == null && params.frame_duration_ms == null)",
+     "message": "Frame parameters are only supported for GIF output."
+    },
+    {
+     "cel": "params.output_format != \"svg\" || size(params.image_references) == 0",
+     "message": "SVG output is only supported without reference images."
+    }
+   ],
+   "refs": {
+    "param": "image_references",
+    "max": 12,
+    "min": 0
+   },
+   "sound": null,
+   "stages": null
+  },
+  "realtor_studio_still": {
+   "job_type": "realtor_studio_still",
+   "display_name": "Property Studio still",
+   "type": "image",
+   "usable": true,
+   "params": [
+    {
+     "name": "aspect_ratio",
+     "type": "string",
+     "default": "1:1",
+     "required": false,
+     "enum": [
+      "1:1",
+      "4:3",
+      "3:4",
+      "16:9",
+      "9:16",
+      "3:2",
+      "2:3",
+      "21:9"
+     ]
+    },
+    {
+     "name": "height",
+     "type": "integer|null",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "image_references",
+     "type": "array",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "is_inpaint",
+     "type": "boolean",
+     "default": false,
+     "required": false
+    },
+    {
+     "name": "prompt",
+     "type": "string",
+     "default": null,
+     "required": true
+    },
+    {
+     "name": "remove_bg",
+     "type": "boolean",
+     "default": false,
+     "required": false
+    },
+    {
+     "name": "resolution",
+     "type": "string",
+     "default": "2k",
+     "required": false,
+     "enum": [
+      "1k",
+      "1.5k",
+      "2k"
+     ]
+    },
+    {
+     "name": "width",
+     "type": "integer|null",
+     "default": null,
+     "required": false
+    }
+   ],
+   "rules": [
+    "size(params.image_references) <= 10"
+   ],
+   "ruleDetails": [
+    {
+     "cel": "size(params.image_references) <= 10",
+     "message": "at most 10 image_references are allowed"
+    }
+   ],
+   "refs": {
+    "param": "image_references",
+    "max": 10,
+    "min": 0
+   },
+   "sound": null,
+   "stages": null
+  },
+  "realtor_studio_still_5_5": {
+   "job_type": "realtor_studio_still_5_5",
+   "display_name": "Property Studio still",
+   "type": "image",
+   "usable": true,
+   "params": [
+    {
+     "name": "aspect_ratio",
+     "type": "string",
+     "default": "4:3",
+     "required": false,
+     "enum": [
+      "auto",
+      "1:1",
+      "4:3",
+      "3:4",
+      "16:9",
+      "9:16",
+      "3:2",
+      "2:3",
+      "21:9"
+     ]
+    },
+    {
+     "name": "background",
+     "type": "string",
+     "default": "auto",
+     "required": false,
+     "enum": [
+      "auto",
+      "transparent",
+      "opaque"
+     ]
+    },
+    {
+     "name": "image_references",
+     "type": "array",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "prompt",
+     "type": "string",
+     "default": null,
+     "required": true
+    },
+    {
+     "name": "resolution",
+     "type": "string",
+     "default": "2k",
+     "required": false,
+     "enum": [
+      "1k",
+      "1.5k",
+      "2k",
+      "4k"
+     ]
+    }
+   ],
+   "rules": [
+    "size(params.image_references) <= 10"
+   ],
+   "ruleDetails": [
+    {
+     "cel": "size(params.image_references) <= 10",
+     "message": "at most 10 image_references are allowed"
+    }
+   ],
+   "refs": {
+    "param": "image_references",
+    "max": 10,
+    "min": 0
+   },
+   "sound": null,
+   "stages": null
+  },
+  "realtor_studio_video": {
+   "job_type": "realtor_studio_video",
+   "display_name": "Property Studio video",
+   "type": "video",
+   "usable": true,
+   "params": [
+    {
+     "name": "aspect_ratio",
+     "type": "string",
+     "default": "16:9",
+     "required": false,
+     "enum": [
+      "auto",
+      "21:9",
+      "16:9",
+      "4:3",
+      "1:1",
+      "3:4",
+      "9:16"
+     ]
+    },
+    {
+     "name": "audio_references",
+     "type": "array",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "bitrate_mode",
+     "type": "string",
+     "default": "standard",
+     "required": false,
+     "enum": [
+      "standard",
+      "high"
+     ]
+    },
+    {
+     "name": "draft",
+     "type": "boolean",
+     "default": false,
+     "required": false
+    },
+    {
+     "name": "draft_job_id",
+     "type": "string|null",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "duration",
+     "type": "integer",
+     "default": 5,
+     "required": false,
+     "min": 4,
+     "max": 30
+    },
+    {
+     "name": "end_image",
+     "type": "object|null",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "extension_mode",
+     "type": "string|null",
+     "default": null,
+     "required": false,
+     "enum": [
+      "backward",
+      "forward"
+     ]
+    },
+    {
+     "name": "generate_audio",
+     "type": "boolean",
+     "default": true,
+     "required": false
+    },
+    {
+     "name": "image_references",
+     "type": "array",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "mode",
+     "type": "string",
+     "default": "t2v",
+     "required": false,
+     "enum": [
+      "t2v",
+      "omni_reference",
+      "video_edit",
+      "video_extension"
+     ]
+    },
+    {
+     "name": "prompt",
+     "type": "string",
+     "default": null,
+     "required": true
+    },
+    {
+     "name": "resolution",
+     "type": "string",
+     "default": "720p",
+     "required": false,
+     "enum": [
+      "480p",
+      "720p",
+      "1080p",
+      "4k"
+     ]
+    },
+    {
+     "name": "start_image",
+     "type": "object|null",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "video_references",
+     "type": "array",
+     "default": null,
+     "required": false
+    }
+   ],
+   "rules": [
+    "params.mode != \"t2v\" || size(params.image_references) + size(params.video_references) + size(params.audio_references) + (params.start_image == null ? 0 : 1) + (params.end_image == null ? 0 : 1) == 0",
+    "params.mode != \"omni_reference\" || size(params.image_references) + size(params.video_references) + size(params.audio_references) + (params.start_image == null ? 0 : 1) + (params.end_image == null ? 0 : 1) > 0",
+    "size(params.image_references) + size(params.video_references) + size(params.audio_references) + (params.start_image == null ? 0 : 1) + (params.end_image == null ? 0 : 1) <= 50",
+    "params.mode != \"video_edit\" || size(params.video_references) == 1",
+    "params.mode != \"video_extension\" || size(params.video_references) >= 1",
+    "params.mode != \"video_extension\" || !(params.extension_mode == null)",
+    "params.mode == \"video_extension\" || params.extension_mode == null",
+    "size(params.image_references) + (params.start_image == null ? 0 : 1) + (params.end_image == null ? 0 : 1) <= 30",
+    "params.mode == \"omni_reference\" || (params.start_image == null && params.end_image == null)",
+    "!params.draft || params.draft_job_id == null"
+   ],
+   "ruleDetails": [
+    {
+     "cel": "params.mode != \"t2v\" || size(params.image_references) + size(params.video_references) + size(params.audio_references) + (params.start_image == null ? 0 : 1) + (params.end_image == null ? 0 : 1) == 0",
+     "message": "mode 't2v' does not accept reference media"
+    },
+    {
+     "cel": "params.mode != \"omni_reference\" || size(params.image_references) + size(params.video_references) + size(params.audio_references) + (params.start_image == null ? 0 : 1) + (params.end_image == null ? 0 : 1) > 0",
+     "message": "mode 'omni_reference' requires at least one reference media item"
+    },
+    {
+     "cel": "size(params.image_references) + size(params.video_references) + size(params.audio_references) + (params.start_image == null ? 0 : 1) + (params.end_image == null ? 0 : 1) <= 50",
+     "message": "at most 50 reference media items are allowed in total"
+    },
+    {
+     "cel": "params.mode != \"video_edit\" || size(params.video_references) == 1",
+     "message": "mode 'video_edit' requires exactly one video reference"
+    },
+    {
+     "cel": "params.mode != \"video_extension\" || size(params.video_references) >= 1",
+     "message": "mode 'video_extension' requires at least one video reference"
+    },
+    {
+     "cel": "params.mode != \"video_extension\" || !(params.extension_mode == null)",
+     "message": "'extension_mode' is required for mode 'video_extension'"
+    },
+    {
+     "cel": "params.mode == \"video_extension\" || params.extension_mode == null",
+     "message": "'extension_mode' is only allowed for mode 'video_extension'"
+    },
+    {
+     "cel": "size(params.image_references) + (params.start_image == null ? 0 : 1) + (params.end_image == null ? 0 : 1) <= 30",
+     "message": "at most 30 images are allowed (counting start_image and end_image)"
+    },
+    {
+     "cel": "params.mode == \"omni_reference\" || (params.start_image == null && params.end_image == null)",
+     "message": "start_image and end_image are only allowed for mode 'omni_reference'"
+    },
+    {
+     "cel": "!params.draft || params.draft_job_id == null",
+     "message": "draft and draft_job_id are mutually exclusive"
+    }
+   ],
+   "refs": {
+    "param": "image_references",
+    "max": 30,
+    "min": 0
+   },
+   "sound": {
+    "param": "generate_audio",
+    "kind": "bool"
+   },
+   "stages": {
+    "draft": "480p",
+    "final": "4k",
+    "options": [
+     "480p",
+     "720p",
+     "1080p",
+     "4k"
+    ]
+   }
+  },
+  "realtor_studio_video_lite": {
+   "job_type": "realtor_studio_video_lite",
+   "display_name": "Property Studio video",
+   "type": "video",
+   "usable": true,
+   "params": [
+    {
+     "name": "aspect_ratio",
+     "type": "string",
+     "default": "16:9",
+     "required": false,
+     "enum": [
+      "21:9",
+      "16:9",
+      "4:3",
+      "1:1",
+      "3:4",
+      "9:16"
+     ]
+    },
+    {
+     "name": "audio_references",
+     "type": "array",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "duration",
+     "type": "integer",
+     "default": 5,
+     "required": false,
+     "min": 4,
+     "max": 30
+    },
+    {
+     "name": "end_image",
+     "type": "object|null",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "enhance_prompt",
+     "type": "boolean",
+     "default": false,
+     "required": false
+    },
+    {
+     "name": "generate_audio",
+     "type": "boolean",
+     "default": true,
+     "required": false
+    },
+    {
+     "name": "image_references",
+     "type": "array",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "prompt",
+     "type": "string",
+     "default": null,
+     "required": true
+    },
+    {
+     "name": "resolution",
+     "type": "string",
+     "default": "1080p",
+     "required": false,
+     "enum": [
+      "1080p"
+     ]
+    },
+    {
+     "name": "seed",
+     "type": "integer|null",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "start_image",
+     "type": "object|null",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "video_references",
+     "type": "array",
+     "default": null,
+     "required": false
+    }
+   ],
+   "rules": [
+    "params.end_image == null || !(params.start_image == null)",
+    "(params.start_image == null && params.end_image == null) || size(params.image_references) + size(params.video_references) + size(params.audio_references) == 0"
+   ],
+   "ruleDetails": [
+    {
+     "cel": "params.end_image == null || !(params.start_image == null)",
+     "message": "end_image requires start_image"
+    },
+    {
+     "cel": "(params.start_image == null && params.end_image == null) || size(params.image_references) + size(params.video_references) + size(params.audio_references) == 0",
+     "message": "start_image and end_image cannot be combined with reference media"
+    }
+   ],
+   "refs": {
+    "param": "image_references",
+    "max": 12,
+    "min": 0
+   },
+   "sound": {
+    "param": "generate_audio",
+    "kind": "bool"
+   },
+   "stages": null
+  },
   "recraft_v4_1": {
    "job_type": "recraft_v4_1",
    "display_name": "Recraft V4.1",
@@ -6138,7 +7002,8 @@
      "enum": [
       "1k",
       "1.5k",
-      "2k"
+      "2k",
+      "4k"
      ]
     }
    ],

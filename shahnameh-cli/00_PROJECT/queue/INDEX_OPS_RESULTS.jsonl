@@ -81,3 +81,23 @@
 {"opId":"op_mwmeqcltr8k1","ok":true,"summary":"CHR-016 main look -> V03","ts":"2026-11-18T17:40:45.794Z"}
 {"opId":"op_mwmeqh0nnis7","ok":true,"summary":"archived CHR-016/V02","ts":"2026-11-18T17:40:51.957Z"}
 {"opId":"op_rootintakemwnrmg49","ok":true,"summary":"added @CRT-005/V03","ts":"2026-11-19T16:29:27.581Z"}
+{"opId":"op_rootintakemxaedkmr","ok":true,"summary":"added @CHR-019/V01, @CHR-020/V01, @CHR-021/V01, @CHR-022/V01, @CHR-023/V01, @CHR-024/V01, @CHR-025/V01, @CHR-026/V01, @CHR-027/V01, @CHR-028/V01","ts":"2026-12-05T12:37:19.148Z"}
+{"opId":"op_rootintakemxaedkmr","ok":false,"reason":"u1: uploaded file is missing (09_OUTPUT/_uploads/op_rootintakemxaedkmr/u1.jpg)","ts":"2026-12-05T12:37:19.407Z"}
+{"opId":"op_rootintakemxaedkmr","ok":false,"reason":"u1: uploaded file is missing (09_OUTPUT/_uploads/op_rootintakemxaedkmr/u1.jpg)","ts":"2026-12-05T12:37:19.409Z"}
+{"opId":"op_rootintakemxawucqr","ok":false,"reason":"u1: uploaded file is missing (09_OUTPUT/_uploads/op_rootintakemxawucqr/u1.jpg)","ts":"2026-12-05T21:14:16.393Z"}
+{"opId":"op_rootintakemxawucqr","ok":true,"summary":"added @LOC-045/V01, @LOC-046/V01, @LOC-047/V01, @PRP-027/V01, @PRP-028/V01, @PRP-029/V01, @CHR-029/V01, @LOC-048/V01, @LOC-049/V01, @PRP-030/V01, @LOC-050/V01, @LOC-050/V02, @LOC-050/V03","ts":"2026-12-05T21:14:16.407Z"}
+{"opId":"op_rootintakemxawucqr","ok":false,"reason":"u1: uploaded file is missing (09_OUTPUT/_uploads/op_rootintakemxawucqr/u1.jpg)","ts":"2026-12-05T21:14:16.457Z"}
+{"opId":"op_rootintakemxawucqr","ok":false,"reason":"u1: uploaded file is missing (09_OUTPUT/_uploads/op_rootintakemxawucqr/u1.jpg)","ts":"2026-12-05T21:14:16.743Z"}
+{"opId":"op_rootintakemxaxbnc3","ok":true,"summary":"added @LOC-051/V01","ts":"2026-12-05T21:27:42.769Z"}
+{"opId":"op_rootintakemxaxbnc3","ok":false,"reason":"u1: uploaded file is missing (09_OUTPUT/_uploads/op_rootintakemxaxbnc3/u1.jpg)","ts":"2026-12-05T21:27:42.799Z"}
+{"opId":"op_rootintakemxaxbnc3","ok":false,"reason":"u1: uploaded file is missing (09_OUTPUT/_uploads/op_rootintakemxaxbnc3/u1.jpg)","ts":"2026-12-05T21:27:43.191Z"}
+{"opId":"op_rootintakemxaxbnc3","ok":false,"reason":"u1: uploaded file is missing (09_OUTPUT/_uploads/op_rootintakemxaxbnc3/u1.jpg)","ts":"2026-12-05T21:27:43.649Z"}
+{"opId":"op_rootintakemxaxn0l5","ok":true,"summary":"added @CHR-030/V01","ts":"2026-12-05T21:36:32.571Z"}
+{"opId":"op_rootintakemxaxn0l5","ok":false,"reason":"u1: uploaded file is missing (09_OUTPUT/_uploads/op_rootintakemxaxn0l5/u1.jpg)","ts":"2026-12-05T21:36:32.598Z"}
+{"opId":"op_rootintakemxaxn0l5","ok":false,"reason":"u1: uploaded file is missing (09_OUTPUT/_uploads/op_rootintakemxaxn0l5/u1.jpg)","ts":"2026-12-05T21:36:33.121Z"}
+{"opId":"op_rootintakemxaxn0l5","ok":false,"reason":"u1: uploaded file is missing (09_OUTPUT/_uploads/op_rootintakemxaxn0l5/u1.jpg)","ts":"2026-12-05T21:36:33.892Z"}
+{"opId":"op_rootintake1796547869nb","ok":true,"summary":"added @CHR-031/V01","ts":"2026-12-06T09:04:32.193Z"}
+{"opId":"op_rootintake1796547869nb","ok":false,"reason":"u1: uploaded file is missing (09_OUTPUT/_uploads/op_rootintake1796547869nb/u1.png)","ts":"2026-12-06T09:04:32.263Z"}
+{"opId":"op_rootintake1796547869nb","ok":false,"reason":"u1: uploaded file is missing (09_OUTPUT/_uploads/op_rootintake1796547869nb/u1.png)","ts":"2026-12-06T09:04:32.328Z"}
+{"opId":"op_rootintake1796547869nb","ok":false,"reason":"u1: uploaded file is missing (09_OUTPUT/_uploads/op_rootintake1796547869nb/u1.png)","ts":"2026-12-06T09:04:32.413Z"}
+{"opId":"op_rootintake1796547869nb","ok":false,"reason":"u1: uploaded file is missing (09_OUTPUT/_uploads/op_rootintake1796547869nb/u1.png)","ts":"2026-12-06T09:04:32.446Z"}

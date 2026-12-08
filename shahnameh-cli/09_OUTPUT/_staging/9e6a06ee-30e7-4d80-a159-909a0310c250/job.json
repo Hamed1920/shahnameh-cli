@@ -1,0 +1,102 @@
+{
+  "jobId": "J-20261206-AIB",
+  "parentJobId": null,
+  "hfJobId": "9e6a06ee-30e7-4d80-a159-909a0310c250",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 09",
+  "target": "SHM-EP018-SC009-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP018/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 09 | ONE MORE STEP\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\nCHARACTER REFERENCES\n{{FARANAK}}  {{ABTIN}}\nLOCATION REFERENCES\n{{LOC_CITY_LANES}}\nSTART BLOCK\nCONTINUITY AND BLOCKING\nA separate lane, away from the guards. Abtin supports the dusty, heavily pregnant Faranak on her right. Both face along the same route. Everyone visible wears the assigned rigid handmade mask.\nLIGHT\nSubdued, cool wall spill. Their faces stay behind rigid masks.\nCAMERA RHYTHM\nTrack at waist height, then cut lower to her hand. Slow as her step fails.\nSHOT 09-01 | 0–8s\nHer step fails. A contraction interrupts her walk. She braces a sleeve against the wall while Abtin takes her weight.\nSHOT 09-02 | 8–15s\nShe signals to go on. A small hand movement urges Abtin forward. He checks the route and they continue at her pace.\nSOUND\nFootfalls, cloth on stone, close breathing. No dialogue, narration or music.\nEND STATE\nThey continue toward shelter.\nEND BLOCK\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Abtin (CHR-013 V01); match it wherever Abtin appears.\n<<<image_2>>> is Faranak (CHR-029 V01); match it wherever Faranak appears.\n<<<image_3>>> is City Streets (LOC-050 V03); match it wherever City Streets appears.",
+  "basePrompt": "PLAN 09 | ONE MORE STEP\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\nCHARACTER REFERENCES\n{{FARANAK}}  {{ABTIN}}\nLOCATION REFERENCES\n{{LOC_CITY_LANES}}\nSTART BLOCK\nCONTINUITY AND BLOCKING\nA separate lane, away from the guards. Abtin supports the dusty, heavily pregnant Faranak on her right. Both face along the same route. Everyone visible wears the assigned rigid handmade mask.\nLIGHT\nSubdued, cool wall spill. Their faces stay behind rigid masks.\nCAMERA RHYTHM\nTrack at waist height, then cut lower to her hand. Slow as her step fails.\nSHOT 09-01 | 0–8s\nHer step fails. A contraction interrupts her walk. She braces a sleeve against the wall while Abtin takes her weight.\nSHOT 09-02 | 8–15s\nShe signals to go on. A small hand movement urges Abtin forward. He checks the route and they continue at her pace.\nSOUND\nFootfalls, cloth on stone, close breathing. No dialogue, narration or music.\nEND STATE\nThey continue toward shelter.\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-013/V01",
+    "@CHR-029/V01",
+    "@LOC-050/V03"
+  ],
+  "sentRefs": [
+    "@CHR-013/V01",
+    "@CHR-029/V01",
+    "@LOC-050/V03"
+  ],
+  "hfDraft": true,
+  "createdAt": "2026-12-06T09:16:08.692Z",
+  "costCredits": 45,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261206_091443_9e6a06ee-30e7-4d80-a159-909a0310c250.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-06T09:14:43.047771Z",
+      "display_name": "Seedance 2.5",
+      "id": "9e6a06ee-30e7-4d80-a159-909a0310c250",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": true,
+        "draft_job_id": null,
+        "duration": 15,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 480,
+        "medias": [
+          {
+            "data": {
+              "id": "8ccbb4bd-a9f2-4feb-b7f8-4e6fc9795601",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/8ccbb4bd-a9f2-4feb-b7f8-4e6fc9795601.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "c864d6f9-75eb-4526-b4e0-982c3c542ad5",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/c864d6f9-75eb-4526-b4e0-982c3c542ad5.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "739faf26-62ba-48d0-bb6a-88347a5b2fd7",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/739faf26-62ba-48d0-bb6a-88347a5b2fd7.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "PLAN 09 | ONE MORE STEP\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\nCHARACTER REFERENCES\n{{FARANAK}}  {{ABTIN}}\nLOCATION REFERENCES\n{{LOC_CITY_LANES}}\nSTART BLOCK\nCONTINUITY AND BLOCKING\nA separate lane, away from the guards. Abtin supports the dusty, heavily pregnant Faranak on her right. Both face along the same route. Everyone visible wears the assigned rigid handmade mask.\nLIGHT\nSubdued, cool wall spill. Their faces stay behind rigid masks.\nCAMERA RHYTHM\nTrack at waist height, then cut lower to her hand. Slow as her step fails.\nSHOT 09-01 | 0–8s\nHer step fails. A contraction interrupts her walk. She braces a sleeve against the wall while Abtin takes her weight.\nSHOT 09-02 | 8–15s\nShe signals to go on. A small hand movement urges Abtin forward. He checks the route and they continue at her pace.\nSOUND\nFootfalls, cloth on stone, close breathing. No dialogue, narration or music.\nEND STATE\nThey continue toward shelter.\nEND BLOCK\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Abtin (CHR-013 V01); match it wherever Abtin appears.\n<<<image_2>>> is Faranak (CHR-029 V01); match it wherever Faranak appears.\n<<<image_3>>> is City Streets (LOC-050 V03); match it wherever City Streets appears.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "480p",
+        "seed": 723164429,
+        "speedramp": "auto",
+        "width": 854
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261206_091443_9e6a06ee-30e7-4d80-a159-909a0310c250.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261206_091443_9e6a06ee-30e7-4d80-a159-909a0310c250_thumbnail.webp"
+    }
+  ]
+}

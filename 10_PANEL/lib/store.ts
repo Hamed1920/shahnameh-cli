@@ -1048,7 +1048,8 @@ async function getLookUsage(
  * keeps running without it, which looks exactly like "the button does nothing".
  * Its lock file holds the pid and the time it started (worker/lib/locks.mjs), so
  * compare that time with the newest file in worker/. A lock whose pid is dead, or
- * whose heartbeat stopped, is a crashed worker, not a running one.
+ * taken before this boot, is a crashed worker, not a running one. A lock not touched
+ * for a while is a machine that slept, and its worker is still running (locks.mjs).
  */
 export async function getWorkerStatus(pr: Project): Promise<WorkerStatus> {
   const autostartOff = autostartBlockedReason()

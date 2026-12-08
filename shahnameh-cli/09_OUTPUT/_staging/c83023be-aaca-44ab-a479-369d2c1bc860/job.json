@@ -1,0 +1,132 @@
+{
+  "jobId": "J-20261206-8OB",
+  "parentJobId": null,
+  "hfJobId": "c83023be-aaca-44ab-a479-369d2c1bc860",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 01",
+  "target": "SHM-EP018-SC001-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP018/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 01 | THE THRESHOLD AND THE FIRST SIGNAL\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\nCHARACTER REFERENCES\n{{ZAHHAK}}  {{COMMAND_LIAISON}}\nLOCATION REFERENCES\n{{LOC_COMMAND_INTERIOR}}  {{LOC_TERRACE}}\nSTART BLOCK\nCONTINUITY AND BLOCKING\nZahhak begins inside the palace, walking toward the sill. The liaison keeps one pace behind his right shoulder. Outside, Zahhak faces the city with the staff in his left hand. Preserve the design of his rigid handmade mask, left-hand staff and subtly moving black shoulder serpents from his reference. When walking: staff, weight transfer, weaker leg.\nLIGHT\nThe corridor stays dim; cold city light appears through the opening and continues onto the terrace.\nCAMERA RHYTHM\nUse a level track inside and a still rear three-quarter frame outside. Cut only after he reaches the threshold.\nSHOT 01-01 | 0–8s\nAt the threshold. Keep pace with the staff, weight transfer and weaker leg. The doorway reveals the city only as they arrive.\nSHOT 01-02 | 8–15s\nFirst signal. Zahhak settles facing out and moves his right hand without turning. The liaison reads that gesture and relays it on the device.\nSOUND\nStaff, cloth, distant city, device click. No dialogue, narration or music.\nEND STATE\nThe first permission goes out.\nEND BLOCK\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Zahhak (CHR-001 V08); match it wherever Zahhak appears.\n<<<image_2>>> is Liaison Agent (CHR-030 V01); match it wherever Liaison Agent appears.\n<<<image_3>>> is Zahhak Command Interior (LOC-048 V01); match it wherever Zahhak Command Interior appears.\n<<<image_4>>> is Zahhak Balcony Terrace (LOC-051 V01); match it wherever Zahhak Balcony Terrace appears.\n<<<image_5>>> is Staff - Bronze Cobra (PRP-001 V01); match it wherever Staff - Bronze Cobra appears.\n<<<image_6>>> is Liaison Agent Communicator (PRP-027 V01); match it wherever Liaison Agent Communicator appears.",
+  "basePrompt": "PLAN 01 | THE THRESHOLD AND THE FIRST SIGNAL\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\nCHARACTER REFERENCES\n{{ZAHHAK}}  {{COMMAND_LIAISON}}\nLOCATION REFERENCES\n{{LOC_COMMAND_INTERIOR}}  {{LOC_TERRACE}}\nSTART BLOCK\nCONTINUITY AND BLOCKING\nZahhak begins inside the palace, walking toward the sill. The liaison keeps one pace behind his right shoulder. Outside, Zahhak faces the city with the staff in his left hand. Preserve the design of his rigid handmade mask, left-hand staff and subtly moving black shoulder serpents from his reference. When walking: staff, weight transfer, weaker leg.\nLIGHT\nThe corridor stays dim; cold city light appears through the opening and continues onto the terrace.\nCAMERA RHYTHM\nUse a level track inside and a still rear three-quarter frame outside. Cut only after he reaches the threshold.\nSHOT 01-01 | 0–8s\nAt the threshold. Keep pace with the staff, weight transfer and weaker leg. The doorway reveals the city only as they arrive.\nSHOT 01-02 | 8–15s\nFirst signal. Zahhak settles facing out and moves his right hand without turning. The liaison reads that gesture and relays it on the device.\nSOUND\nStaff, cloth, distant city, device click. No dialogue, narration or music.\nEND STATE\nThe first permission goes out.\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-001/V08",
+    "@CHR-030/V01",
+    "@LOC-048/V01",
+    "@LOC-051/V01",
+    "@PRP-001/V01",
+    "@PRP-027/V01"
+  ],
+  "sentRefs": [
+    "@CHR-001/V08",
+    "@CHR-030/V01",
+    "@LOC-048/V01",
+    "@LOC-051/V01",
+    "@PRP-001/V01",
+    "@PRP-027/V01"
+  ],
+  "hfDraft": true,
+  "createdAt": "2026-12-06T09:14:17.044Z",
+  "costCredits": 45,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261206_091251_c83023be-aaca-44ab-a479-369d2c1bc860.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-06T09:12:51.477019Z",
+      "display_name": "Seedance 2.5",
+      "id": "c83023be-aaca-44ab-a479-369d2c1bc860",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": true,
+        "draft_job_id": null,
+        "duration": 15,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 480,
+        "medias": [
+          {
+            "data": {
+              "id": "24c05111-f192-4f51-b5b1-19334e9fc142",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/24c05111-f192-4f51-b5b1-19334e9fc142.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "c21bb8b6-7e38-436e-960b-880c1b6330d4",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/c21bb8b6-7e38-436e-960b-880c1b6330d4.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "eee0fdf1-7c88-4da7-ae7d-50e153d1ee20",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/eee0fdf1-7c88-4da7-ae7d-50e153d1ee20.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "c2268995-8601-48e9-bb0d-0f17a77cb7d9",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/c2268995-8601-48e9-bb0d-0f17a77cb7d9.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "2938f6c8-2fff-4973-ab97-b541924aac04",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/2938f6c8-2fff-4973-ab97-b541924aac04.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "0126b6a6-2ddc-475b-90d2-39823dccd0dc",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/0126b6a6-2ddc-475b-90d2-39823dccd0dc.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "PLAN 01 | THE THRESHOLD AND THE FIRST SIGNAL\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\nCHARACTER REFERENCES\n{{ZAHHAK}}  {{COMMAND_LIAISON}}\nLOCATION REFERENCES\n{{LOC_COMMAND_INTERIOR}}  {{LOC_TERRACE}}\nSTART BLOCK\nCONTINUITY AND BLOCKING\nZahhak begins inside the palace, walking toward the sill. The liaison keeps one pace behind his right shoulder. Outside, Zahhak faces the city with the staff in his left hand. Preserve the design of his rigid handmade mask, left-hand staff and subtly moving black shoulder serpents from his reference. When walking: staff, weight transfer, weaker leg.\nLIGHT\nThe corridor stays dim; cold city light appears through the opening and continues onto the terrace.\nCAMERA RHYTHM\nUse a level track inside and a still rear three-quarter frame outside. Cut only after he reaches the threshold.\nSHOT 01-01 | 0–8s\nAt the threshold. Keep pace with the staff, weight transfer and weaker leg. The doorway reveals the city only as they arrive.\nSHOT 01-02 | 8–15s\nFirst signal. Zahhak settles facing out and moves his right hand without turning. The liaison reads that gesture and relays it on the device.\nSOUND\nStaff, cloth, distant city, device click. No dialogue, narration or music.\nEND STATE\nThe first permission goes out.\nEND BLOCK\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Zahhak (CHR-001 V08); match it wherever Zahhak appears.\n<<<image_2>>> is Liaison Agent (CHR-030 V01); match it wherever Liaison Agent appears.\n<<<image_3>>> is Zahhak Command Interior (LOC-048 V01); match it wherever Zahhak Command Interior appears.\n<<<image_4>>> is Zahhak Balcony Terrace (LOC-051 V01); match it wherever Zahhak Balcony Terrace appears.\n<<<image_5>>> is Staff - Bronze Cobra (PRP-001 V01); match it wherever Staff - Bronze Cobra appears.\n<<<image_6>>> is Liaison Agent Communicator (PRP-027 V01); match it wherever Liaison Agent Communicator appears.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "480p",
+        "seed": 74316811,
+        "speedramp": "auto",
+        "width": 854
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261206_091251_c83023be-aaca-44ab-a479-369d2c1bc860.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261206_091251_c83023be-aaca-44ab-a479-369d2c1bc860_thumbnail.webp"
+    }
+  ]
+}

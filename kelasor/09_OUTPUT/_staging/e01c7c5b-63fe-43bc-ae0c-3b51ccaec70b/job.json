@@ -1,0 +1,122 @@
+{
+  "jobId": "J-20261124-PTH",
+  "parentJobId": "J-20261110-EST",
+  "hfJobId": "e01c7c5b-63fe-43bc-ae0c-3b51ccaec70b",
+  "attempt": 2,
+  "stage": "draft",
+  "label": "PROMPT 02",
+  "target": "KEL-EP001-SC002-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/KEL-EP001/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "HORIZONTAL 16:9 | DURATION 15 SECONDS\r\n\r\nZahhak @Zahhak (look 1) \r\nHamed @Hamed (look 1) \r\nThe Guards @Palace Guards (look 1) \r\nthe petitioner @Az (look 1) \r\n\r\nDirect continuation of the previous action.\r\nPreserve the same liminal location rules: still no visible architecture or theater clues.\r\nThis block is a fast fluid montage. No static shot.\r\nCamera behavior is restless, close, mobile, reactive, always changing angle or distance.\r\nHamed is the undisputed center of command, like a conductor guiding an orchestra.\r\nDo not explain every action clearly. Show a rush of purposeful activity.\r\n\r\nSHOT B02-01 | 15s–17s | 2 SECONDS\r\n24mm handheld rushing with Hamed as he crosses between the guards, physically repositioning one with a quick gesture.\r\nCamera swings with him and almost loses the frame before recovering.\r\n\r\nSHOT B02-02 | 17s–19s | 2 SECONDS\r\n32mm circling move as two guards respond and step into a line between Zahhak and the petitioner.\r\nTheir new position blocks too much of the view.\r\nThe camera whips past shoulders and arms, giving only a partial reading.\r\n\r\nSHOT B02-03 | 19s–21s | 2 SECONDS\r\n40mm low moving angle across the obstructed composition.\r\nFor a moment neither Zahhak nor the petitioner reads properly because the guards now choke the image.\r\nThis is the first wrong attempt.\r\n\r\nSHOT B02-04 | 21s–23s | 2 SECONDS\r\n50mm on Hamed, moving, reacting immediately.\r\nHe cuts the air with his hand: no, wrong.\r\nHe redirects bodies with quick, precise gestures.\r\n\r\nSHOT B02-05 | 23s–25s | 2 SECONDS\r\n28mm fast pass behind a lighting stand and cable coil.\r\nCrew-like hands drag a cable, another hand lifts a light stand slightly higher, a guard pivots, the petitioner resets his stance.\r\nDo not make the workflow fully legible; let it feel like accelerated thought becoming action.\r\n\r\nSHOT B02-06 | 25s–27s | 2 SECONDS\r\n35mm moving around Zahhak as Hamed judges his presence in frame.\r\nHe signals upward with his hand, thinking about scale and dominance.\r\n\r\nSHOT B02-07 | 27s–30s | 3 SECONDS\r\n50mm restless medium on Hamed in profile as he keeps directing several things at once — one hand points, the other adjusts the rhythm of the people around him.\r\nThe camera slides around him like he is conducting multiple visual instruments at once.\r\nCut before any action fully resolves.\r\n\r\nSOUND\r\nFast diegetic construction and rearrangement sounds only: quick footwork, cloth, light stand friction, cable drag, chair scrape, small impacts, breathing, the soft thud of bodies repositioning, Hamed’s silent urgency.\r\nNo spoken orders.\n\n<<<image_1>>> is Hamed (CHR-001 V01); match it wherever Hamed appears.\n<<<image_2>>> is Zahhak (CHR-002 V01); match it wherever Zahhak appears.\n<<<image_3>>> is Palace Guards (GRP-001 V01); match it wherever Palace Guards appears.\n<<<image_4>>> is Az (CHR-004 V01); match it wherever Az appears.\n<<<image_5>>> is Gilded Lion Armchair (PRP-001 V01); match it wherever Gilded Lion Armchair appears.",
+  "basePrompt": "HORIZONTAL 16:9 | DURATION 15 SECONDS\r\n\r\nZahhak @Zahhak (look 1) \r\nHamed @Hamed (look 1) \r\nThe Guards @Palace Guards (look 1) \r\nthe petitioner @Az (look 1) \r\n\r\nDirect continuation of the previous action.\r\nPreserve the same liminal location rules: still no visible architecture or theater clues.\r\nThis block is a fast fluid montage. No static shot.\r\nCamera behavior is restless, close, mobile, reactive, always changing angle or distance.\r\nHamed is the undisputed center of command, like a conductor guiding an orchestra.\r\nDo not explain every action clearly. Show a rush of purposeful activity.\r\n\r\nSHOT B02-01 | 15s–17s | 2 SECONDS\r\n24mm handheld rushing with Hamed as he crosses between the guards, physically repositioning one with a quick gesture.\r\nCamera swings with him and almost loses the frame before recovering.\r\n\r\nSHOT B02-02 | 17s–19s | 2 SECONDS\r\n32mm circling move as two guards respond and step into a line between Zahhak and the petitioner.\r\nTheir new position blocks too much of the view.\r\nThe camera whips past shoulders and arms, giving only a partial reading.\r\n\r\nSHOT B02-03 | 19s–21s | 2 SECONDS\r\n40mm low moving angle across the obstructed composition.\r\nFor a moment neither Zahhak nor the petitioner reads properly because the guards now choke the image.\r\nThis is the first wrong attempt.\r\n\r\nSHOT B02-04 | 21s–23s | 2 SECONDS\r\n50mm on Hamed, moving, reacting immediately.\r\nHe cuts the air with his hand: no, wrong.\r\nHe redirects bodies with quick, precise gestures.\r\n\r\nSHOT B02-05 | 23s–25s | 2 SECONDS\r\n28mm fast pass behind a lighting stand and cable coil.\r\nCrew-like hands drag a cable, another hand lifts a light stand slightly higher, a guard pivots, the petitioner resets his stance.\r\nDo not make the workflow fully legible; let it feel like accelerated thought becoming action.\r\n\r\nSHOT B02-06 | 25s–27s | 2 SECONDS\r\n35mm moving around Zahhak as Hamed judges his presence in frame.\r\nHe signals upward with his hand, thinking about scale and dominance.\r\n\r\nSHOT B02-07 | 27s–30s | 3 SECONDS\r\n50mm restless medium on Hamed in profile as he keeps directing several things at once — one hand points, the other adjusts the rhythm of the people around him.\r\nThe camera slides around him like he is conducting multiple visual instruments at once.\r\nCut before any action fully resolves.\r\n\r\nSOUND\r\nFast diegetic construction and rearrangement sounds only: quick footwork, cloth, light stand friction, cable drag, chair scrape, small impacts, breathing, the soft thud of bodies repositioning, Hamed’s silent urgency.\r\nNo spoken orders.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-001/V01",
+    "@CHR-002/V01",
+    "@GRP-001/V01",
+    "@CHR-004/V01",
+    "@PRP-001/V01"
+  ],
+  "sentRefs": [
+    "@CHR-001/V01",
+    "@CHR-002/V01",
+    "@GRP-001/V01",
+    "@CHR-004/V01",
+    "@PRP-001/V01"
+  ],
+  "hfDraft": true,
+  "createdAt": "2026-11-24T11:08:41.383Z",
+  "costCredits": 45,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261124_110650_e01c7c5b-63fe-43bc-ae0c-3b51ccaec70b.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-11-24T11:06:50.260266Z",
+      "display_name": "Seedance 2.5",
+      "id": "e01c7c5b-63fe-43bc-ae0c-3b51ccaec70b",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": true,
+        "draft_job_id": null,
+        "duration": 15,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 480,
+        "medias": [
+          {
+            "data": {
+              "id": "443293ef-6a19-4b3f-95c3-5ba879b9b6f1",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/443293ef-6a19-4b3f-95c3-5ba879b9b6f1.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "b64c2433-dea2-4594-9b34-9542eb8efb84",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/b64c2433-dea2-4594-9b34-9542eb8efb84.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "9f423478-2b62-439b-b93b-90088246f483",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/9f423478-2b62-439b-b93b-90088246f483.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "8ccf9b2d-485a-4a01-8600-408fe46a799d",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/8ccf9b2d-485a-4a01-8600-408fe46a799d.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "48b06467-84e8-4151-873b-3b372c325641",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/48b06467-84e8-4151-873b-3b372c325641.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "HORIZONTAL 16:9 | DURATION 15 SECONDS\r\n\r\nZahhak @Zahhak (look 1) \r\nHamed @Hamed (look 1) \r\nThe Guards @Palace Guards (look 1) \r\nthe petitioner @Az (look 1) \r\n\r\nDirect continuation of the previous action.\r\nPreserve the same liminal location rules: still no visible architecture or theater clues.\r\nThis block is a fast fluid montage. No static shot.\r\nCamera behavior is restless, close, mobile, reactive, always changing angle or distance.\r\nHamed is the undisputed center of command, like a conductor guiding an orchestra.\r\nDo not explain every action clearly. Show a rush of purposeful activity.\r\n\r\nSHOT B02-01 | 15s–17s | 2 SECONDS\r\n24mm handheld rushing with Hamed as he crosses between the guards, physically repositioning one with a quick gesture.\r\nCamera swings with him and almost loses the frame before recovering.\r\n\r\nSHOT B02-02 | 17s–19s | 2 SECONDS\r\n32mm circling move as two guards respond and step into a line between Zahhak and the petitioner.\r\nTheir new position blocks too much of the view.\r\nThe camera whips past shoulders and arms, giving only a partial reading.\r\n\r\nSHOT B02-03 | 19s–21s | 2 SECONDS\r\n40mm low moving angle across the obstructed composition.\r\nFor a moment neither Zahhak nor the petitioner reads properly because the guards now choke the image.\r\nThis is the first wrong attempt.\r\n\r\nSHOT B02-04 | 21s–23s | 2 SECONDS\r\n50mm on Hamed, moving, reacting immediately.\r\nHe cuts the air with his hand: no, wrong.\r\nHe redirects bodies with quick, precise gestures.\r\n\r\nSHOT B02-05 | 23s–25s | 2 SECONDS\r\n28mm fast pass behind a lighting stand and cable coil.\r\nCrew-like hands drag a cable, another hand lifts a light stand slightly higher, a guard pivots, the petitioner resets his stance.\r\nDo not make the workflow fully legible; let it feel like accelerated thought becoming action.\r\n\r\nSHOT B02-06 | 25s–27s | 2 SECONDS\r\n35mm moving around Zahhak as Hamed judges his presence in frame.\r\nHe signals upward with his hand, thinking about scale and dominance.\r\n\r\nSHOT B02-07 | 27s–30s | 3 SECONDS\r\n50mm restless medium on Hamed in profile as he keeps directing several things at once — one hand points, the other adjusts the rhythm of the people around him.\r\nThe camera slides around him like he is conducting multiple visual instruments at once.\r\nCut before any action fully resolves.\r\n\r\nSOUND\r\nFast diegetic construction and rearrangement sounds only: quick footwork, cloth, light stand friction, cable drag, chair scrape, small impacts, breathing, the soft thud of bodies repositioning, Hamed’s silent urgency.\r\nNo spoken orders.\n\n<<<image_1>>> is Hamed (CHR-001 V01); match it wherever Hamed appears.\n<<<image_2>>> is Zahhak (CHR-002 V01); match it wherever Zahhak appears.\n<<<image_3>>> is Palace Guards (GRP-001 V01); match it wherever Palace Guards appears.\n<<<image_4>>> is Az (CHR-004 V01); match it wherever Az appears.\n<<<image_5>>> is Gilded Lion Armchair (PRP-001 V01); match it wherever Gilded Lion Armchair appears.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "480p",
+        "seed": 808578106,
+        "speedramp": "auto",
+        "width": 854
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261124_110650_e01c7c5b-63fe-43bc-ae0c-3b51ccaec70b.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261124_110650_e01c7c5b-63fe-43bc-ae0c-3b51ccaec70b_thumbnail.webp"
+    }
+  ]
+}

@@ -26,7 +26,7 @@ import {
   GENERATE_LOCK, GENERATE_SLOTS_DIR, P, PROJECT, ROOT, appendJsonl, currentShotId, loadEntities, log, processedAnywhere, readCsv, readJsonl, rel,
   readState, resolveRef, shotFolder, spentWithin, stateStartProblem, writeCsv, writeState,
 } from './lib/project.mjs'
-import { acquireFileLock, lockIsStale, readLock, releaseFileLock } from './lib/locks.mjs'
+import { acquireFileLock, holdsLock, lockIsStale, readLock, releaseFileLock } from './lib/locks.mjs'
 import { MACHINE, OLD_PANEL, ownerOf } from './lib/machine.mjs'
 import { cliProblem, cliReady, estimateCost, extractJobId, extractResultUrls, hfJson, paramsToArgs } from './lib/hf.mjs'
 import { FilingError, checkUploads, discard, fileUpload, promote, reject } from './lib/promote.mjs'
@@ -60,6 +60,28 @@ const acquireLock = () => acquireFileLock(P.lock, {
   onReclaim: (held) => log(`reclaiming stale lock from pid ${held || 'unknown'}`),
 })
 const releaseLock = () => releaseFileLock(P.lock)
+
+/**
+ * Another process took this project's lock: two workers would each generate every
+ * queued job (2026-12-06: five workers after five sleeps of the laptop, five paid
+ * takes of every shot). Start nothing more, let what is in flight finish (it is
+ * paid for), and exit. The state file is left to the worker that holds the lock.
+ * A lock file that is simply gone is taken back instead.
+ */
+let quitting = false
+async function lockLost() {
+  if (quitting) return true
+  if (await holdsLock(P.lock)) return false
+  if (!(await readLock(P.lock)) && (await acquireLock())) return false
+  quitting = true
+  const held = await readLock(P.lock)
+  await log(`LOCK LOST: pid ${held?.pid ?? 'unknown'} holds this project's worker lock, not this worker (pid ${process.pid}). Starting nothing more; finishing ${inFlight.size} generation(s) in flight, then exiting.`)
+  await settleInFlight()
+  await exclusive(async () => {})
+  await releaseGenerateLock()
+  await releaseAllSlots()
+  process.exit(0)
+}
 
 /** The panel asked this worker to stop. Checked between jobs, never mid-generation. */
 async function stopRequested() {
@@ -325,6 +347,23 @@ function ledgerAppendQueued(entry) {
 /** Higgsfield refused because this account is already at its parallel limit: nothing was made. */
 const AT_LIMIT_RX = /concurren|too many (?:requests|jobs|generations|tasks)|rate.?limit|\b429\b|parallel/i
 
+/**
+ * Has this job already been sent to Higgsfield, by any worker on this machine?
+ * A live slot naming it (running now), or a ledger row of this machine's for it
+ * (finished). A job id is sent once: a retry, a regenerate or an adoption is a new
+ * job id. Asked under GENERATE_LOCK, so two workers cannot both answer no.
+ */
+async function alreadySent(jobId) {
+  for (let i = 1; i <= MAX_PARALLEL; i++) {
+    const lock = await readLock(slotFile(i))
+    if (!lock || lockIsStale(lock)) continue
+    if (lock.text.split('\n')[0].trim().split(/\s+/)[2] === jobId) return `slot ${i} (pid ${lock.pid}) is generating it`
+  }
+  const { rows } = await readCsv(P.ledger)
+  const row = rows.find((r) => r.job_id === jobId && (!r.machine || r.machine === MACHINE))
+  return row ? `the ledger already has it (${row.state}, Higgsfield ${row.hf_job_id || 'no id'})` : null
+}
+
 async function runQueue(state) {
   try { return await drainQueue(state) } finally { await releaseGenerateLock() }
 }
@@ -373,6 +412,7 @@ async function drainQueue(state) {
     await releaseGenerateLock()
     // A stop lets what is in flight finish (main loop), but starts nothing new.
     if (await stopRequested()) break
+    if (!DRY && await lockLost()) break
     if (!DRY && (heldUntil.get(job.jobId) ?? 0) > Date.now()) continue
     if (!DRY && inFlight.size >= MAX_PARALLEL) break
 
@@ -392,7 +432,10 @@ async function drainQueue(state) {
     // Sound as the model took it (generate_audio, or Kling's sound on|off); undefined for images.
     const sound = isVideoModel(model) ? soundOf(entry, params) : undefined
 
-    const { credits, error: priceError } = await estimateCost(model, params)
+    const priced = await estimateCost(model, params)
+    // An imported job (job.import) carries what the account was really charged; that, not today's price, is its ledger row.
+    const credits = Number.isFinite(job.importedCost) ? job.importedCost : priced.credits
+    const priceError = priced.error
     await log(`COST ${job.jobId} ${model} = ${credits ?? `unknown (${priceError})`}${credits != null ? ' credits' : ''}`)
     // A job Higgsfield already made and charged for (findLanded, job.adopt): only fetched,
     // so nothing is spent here and no ceiling applies. The price is for the ledger row.
@@ -424,6 +467,14 @@ async function drainQueue(state) {
     if (credits != null && recent + credits > cfg.costCeilingCredits && !adopting) {
       await releaseGenerateLock()
       await hold(state, job.jobId, `${credits} credits would pass costCeilingCredits ${cfg.costCeilingCredits} for the last ${COST_WINDOW_HOURS} h (${recent} spent or running across all projects); it runs once older spend leaves the window`, credits)
+      continue
+    }
+    // Never send one job twice, whatever another worker or an old state file says.
+    const sent = adopting ? null : await alreadySent(job.jobId)
+    if (sent) {
+      await releaseGenerateLock()
+      await log(`SKIP ${job.jobId}: already sent to Higgsfield, ${sent}; not generating it again`)
+      state.processedJobs.push(job.jobId)
       continue
     }
     const slot = await takeSlot(job.jobId, adopting ? 0 : credits)
@@ -475,7 +526,7 @@ async function runGeneration(state, job, plan, { credits, sound, adopting }) {
   const ledgerRow = (ledgerState, hfJobId) => ledgerAppendQueued({
     job_id: job.jobId, content_hash: '', author: job.enqueuedBy, type: ledgerType(model),
     target: job.target ?? '', resolved_target: targetId, variant: job.variant ?? '', engine: 'higgsfield',
-    state: ledgerState, ingested: new Date().toISOString(), source_file: 'queue',
+    state: ledgerState, ingested: job.originalAt ?? new Date().toISOString(), source_file: 'queue',
     parent_job_id: job.parentJobId ?? '', hf_job_id: hfJobId ?? '', attempt: String(job.attempt ?? 1),
     cost: String(credits ?? ''), machine: MACHINE,
   })
@@ -942,6 +993,7 @@ const WATCH_EVERY_MS = 3000
 function watch(name, fn) {
   const tick = async () => {
     try {
+      if (!DRY && await lockLost()) return
       await fn()
     } catch (e) {
       // A log that cannot be written (worker.log locked) must not end the watcher.
@@ -954,6 +1006,7 @@ function watch(name, fn) {
 }
 
 async function pass() {
+  if (!DRY && await lockLost()) return 0
   const generated = await runQueue(state)
   const decided = await exclusive(() => runDecisions(state))
   await writeState(state)

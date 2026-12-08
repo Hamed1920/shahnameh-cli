@@ -1,0 +1,67 @@
+{
+  "jobId": "J-20261124-NGD",
+  "parentJobId": null,
+  "hfJobId": "26df5bcd-8dc4-47c2-87dd-ecc180817ca3",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "Web test (romance short, 19 Nov) (web draft)",
+  "target": "SHM-EP017-SC017-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP017/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "A 30-second, 16:9 cinematic live-action romance short film with a twist: two young strangers who speak different languages fall in love through pencil sketches, then the camera reveals the whole story was a homemade film playing on a TV for the same couple, now elderly, on their 50th anniversary. Multi-shot sequence with clearly marked cuts.\nTHE YOUNG WOMAN: mid-20s, large dark-brown eyes, a small mole above her lip, wavy shoulder-length dark-brown hair, mustard-yellow knit cardigan over a cream blouse. THE YOUNG MAN: mid-20s, short messy black hair, round wire-rimmed glasses, navy-blue wool peacoat over a white shirt. THE OLD WOMAN: mid-70s, the same large dark-brown eyes and small mole above her lip, silver-grey wavy hair pinned up, mustard-yellow knit cardigan over a cream blouse. THE OLD MAN: mid-70s, thinning white hair, round wire-rimmed glasses, navy-blue knit sweater, graphite-smudged fingers.\n[0-3s] A seaside train station at night in heavy rain, one amber lamp backlighting the rain. Medium two-shot, slow push-in. The young woman holds a soggy paper map under an awning; the young man steps beside her and tilts his black umbrella over her. She says softly, apologetic, in Portuguese: \"Desculpa… não entendo.\" He answers gently in Japanese: \"Daijōbu.\" One soft piano note.\n[3-6s] Cut to a steamy café, warm tungsten light. Top-down close-up: his hand draws a sun, a bicycle and a question mark on a paper napkin. Cut to her face as she bursts out laughing. Piano melody begins.\n[6-9s] Cut to a coastal cliff road at golden hour. Side tracking shot: the two ride bicycles side by side, smiling. Pencil-line doodles of birds, waves and a heart sketch themselves over the footage. Wind, bicycle bells, soft strings.\n[9-12s] Cut to the station platform at dawn, cold blue light, mist. From inside a slowly departing train, she presses her palm to the window, her breath fogging the glass. Outside, he hurries along the platform and holds a napkin to the glass showing a drawn train and an arrow pointing back to him. Train horn; music holds one note.\n[12-15s] Cut to a top-down close-up: pages of a worn leather sketchbook turn in a heartbeat rhythm, showing pencil drawings: a wedding, an empty cradle by a window, a small house, two grey-haired figures on a bench. Music swells.\n[15-18s] Smooth pull-back from the last drawing: it is an image on a TV in a small lamp-lit living room. The old woman sits on a sofa, her hand over her mouth, eyes wet. Music falls to near silence; a wall clock ticks.\n[18-21s] Cut to a static two-shot: the old man beside her holds the same worn sketchbook; a laptop sits open on the coffee table. He leans close and whispers in careful, imperfect Portuguese: \"Cinquenta anos… meu amor.\"\n[21-24s] Cut to the TV: a pencil drawing of two old hands joins together. Cut to a close-up of their real hands: she takes his hand and kisses his graphite-smudged knuckles. Piano returns, one note at a time.\n[24-27s] Wide static shot: the couple on the sofa, her head on his shoulder, soft TV glow on their faces. Music resolves warmly.\n[27-30s] Cut to black: a thin pencil line draws itself to the centre of frame, curls into a simple loop and glows softly. Final piano chord, a pencil scratch on the last beat.\nLook: 35mm film grain, warm amber and soft blue palette, shallow depth of field, nostalgic and tender, main action kept in the centre of frame.\nAudio: dialogue exactly as written; rain, café murmur, wind, train horn, page flutter, clock ticking, pencil scratches; a single felt piano with soft strings.\nNo subtitles. No on-screen text. No watermark. No morphing between locations.",
+  "basePrompt": "A 30-second, 16:9 cinematic live-action romance short film with a twist: two young strangers who speak different languages fall in love through pencil sketches, then the camera reveals the whole story was a homemade film playing on a TV for the same couple, now elderly, on their 50th anniversary. Multi-shot sequence with clearly marked cuts.\nTHE YOUNG WOMAN: mid-20s, large dark-brown eyes, a small mole above her lip, wavy shoulder-length dark-brown hair, mustard-yellow knit cardigan over a cream blouse. THE YOUNG MAN: mid-20s, short messy black hair, round wire-rimmed glasses, navy-blue wool peacoat over a white shirt. THE OLD WOMAN: mid-70s, the same large dark-brown eyes and small mole above her lip, silver-grey wavy hair pinned up, mustard-yellow knit cardigan over a cream blouse. THE OLD MAN: mid-70s, thinning white hair, round wire-rimmed glasses, navy-blue knit sweater, graphite-smudged fingers.\n[0-3s] A seaside train station at night in heavy rain, one amber lamp backlighting the rain. Medium two-shot, slow push-in. The young woman holds a soggy paper map under an awning; the young man steps beside her and tilts his black umbrella over her. She says softly, apologetic, in Portuguese: \"Desculpa… não entendo.\" He answers gently in Japanese: \"Daijōbu.\" One soft piano note.\n[3-6s] Cut to a steamy café, warm tungsten light. Top-down close-up: his hand draws a sun, a bicycle and a question mark on a paper napkin. Cut to her face as she bursts out laughing. Piano melody begins.\n[6-9s] Cut to a coastal cliff road at golden hour. Side tracking shot: the two ride bicycles side by side, smiling. Pencil-line doodles of birds, waves and a heart sketch themselves over the footage. Wind, bicycle bells, soft strings.\n[9-12s] Cut to the station platform at dawn, cold blue light, mist. From inside a slowly departing train, she presses her palm to the window, her breath fogging the glass. Outside, he hurries along the platform and holds a napkin to the glass showing a drawn train and an arrow pointing back to him. Train horn; music holds one note.\n[12-15s] Cut to a top-down close-up: pages of a worn leather sketchbook turn in a heartbeat rhythm, showing pencil drawings: a wedding, an empty cradle by a window, a small house, two grey-haired figures on a bench. Music swells.\n[15-18s] Smooth pull-back from the last drawing: it is an image on a TV in a small lamp-lit living room. The old woman sits on a sofa, her hand over her mouth, eyes wet. Music falls to near silence; a wall clock ticks.\n[18-21s] Cut to a static two-shot: the old man beside her holds the same worn sketchbook; a laptop sits open on the coffee table. He leans close and whispers in careful, imperfect Portuguese: \"Cinquenta anos… meu amor.\"\n[21-24s] Cut to the TV: a pencil drawing of two old hands joins together. Cut to a close-up of their real hands: she takes his hand and kisses his graphite-smudged knuckles. Piano returns, one note at a time.\n[24-27s] Wide static shot: the couple on the sofa, her head on his shoulder, soft TV glow on their faces. Music resolves warmly.\n[27-30s] Cut to black: a thin pencil line draws itself to the centre of frame, curls into a simple loop and glows softly. Final piano chord, a pencil scratch on the last beat.\nLook: 35mm film grain, warm amber and soft blue palette, shallow depth of field, nostalgic and tender, main action kept in the centre of frame.\nAudio: dialogue exactly as written; rain, café murmur, wind, train horn, page flutter, clock ticking, pencil scratches; a single felt piano with soft strings.\nNo subtitles. No on-screen text. No watermark. No morphing between locations.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 30,
+    "resolution": "480p",
+    "generate_audio": true
+  },
+  "refs": [],
+  "sentRefs": [],
+  "hfDraft": true,
+  "createdAt": "2026-11-24T07:49:08.274Z",
+  "costCredits": 90,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261119_114823_26df5bcd-8dc4-47c2-87dd-ecc180817ca3.mp4"
+    }
+  ],
+  "rawResponse": {
+    "created_at": "2026-11-19T11:48:23.359493Z",
+    "display_name": "Seedance 2.5",
+    "id": "26df5bcd-8dc4-47c2-87dd-ecc180817ca3",
+    "job_type": "seedance_2_5",
+    "min_result_url": null,
+    "params": {
+      "aspect_ratio": "16:9",
+      "bitrate_mode": "standard",
+      "draft": true,
+      "draft_job_id": null,
+      "duration": 30,
+      "extension_mode": null,
+      "generate_audio": true,
+      "genre": "auto",
+      "height": 480,
+      "medias": [],
+      "model": "default",
+      "multi_prompt": [],
+      "multi_shot_mode": "custom",
+      "multi_shots": false,
+      "prompt": "A 30-second, 16:9 cinematic live-action romance short film with a twist: two young strangers who speak different languages fall in love through pencil sketches, then the camera reveals the whole story was a homemade film playing on a TV for the same couple, now elderly, on their 50th anniversary. Multi-shot sequence with clearly marked cuts.\nTHE YOUNG WOMAN: mid-20s, large dark-brown eyes, a small mole above her lip, wavy shoulder-length dark-brown hair, mustard-yellow knit cardigan over a cream blouse. THE YOUNG MAN: mid-20s, short messy black hair, round wire-rimmed glasses, navy-blue wool peacoat over a white shirt. THE OLD WOMAN: mid-70s, the same large dark-brown eyes and small mole above her lip, silver-grey wavy hair pinned up, mustard-yellow knit cardigan over a cream blouse. THE OLD MAN: mid-70s, thinning white hair, round wire-rimmed glasses, navy-blue knit sweater, graphite-smudged fingers.\n[0-3s] A seaside train station at night in heavy rain, one amber lamp backlighting the rain. Medium two-shot, slow push-in. The young woman holds a soggy paper map under an awning; the young man steps beside her and tilts his black umbrella over her. She says softly, apologetic, in Portuguese: \"Desculpa… não entendo.\" He answers gently in Japanese: \"Daijōbu.\" One soft piano note.\n[3-6s] Cut to a steamy café, warm tungsten light. Top-down close-up: his hand draws a sun, a bicycle and a question mark on a paper napkin. Cut to her face as she bursts out laughing. Piano melody begins.\n[6-9s] Cut to a coastal cliff road at golden hour. Side tracking shot: the two ride bicycles side by side, smiling. Pencil-line doodles of birds, waves and a heart sketch themselves over the footage. Wind, bicycle bells, soft strings.\n[9-12s] Cut to the station platform at dawn, cold blue light, mist. From inside a slowly departing train, she presses her palm to the window, her breath fogging the glass. Outside, he hurries along the platform and holds a napkin to the glass showing a drawn train and an arrow pointing back to him. Train horn; music holds one note.\n[12-15s] Cut to a top-down close-up: pages of a worn leather sketchbook turn in a heartbeat rhythm, showing pencil drawings: a wedding, an empty cradle by a window, a small house, two grey-haired figures on a bench. Music swells.\n[15-18s] Smooth pull-back from the last drawing: it is an image on a TV in a small lamp-lit living room. The old woman sits on a sofa, her hand over her mouth, eyes wet. Music falls to near silence; a wall clock ticks.\n[18-21s] Cut to a static two-shot: the old man beside her holds the same worn sketchbook; a laptop sits open on the coffee table. He leans close and whispers in careful, imperfect Portuguese: \"Cinquenta anos… meu amor.\"\n[21-24s] Cut to the TV: a pencil drawing of two old hands joins together. Cut to a close-up of their real hands: she takes his hand and kisses his graphite-smudged knuckles. Piano returns, one note at a time.\n[24-27s] Wide static shot: the couple on the sofa, her head on his shoulder, soft TV glow on their faces. Music resolves warmly.\n[27-30s] Cut to black: a thin pencil line draws itself to the centre of frame, curls into a simple loop and glows softly. Final piano chord, a pencil scratch on the last beat.\nLook: 35mm film grain, warm amber and soft blue palette, shallow depth of field, nostalgic and tender, main action kept in the centre of frame.\nAudio: dialogue exactly as written; rain, café murmur, wind, train horn, page flutter, clock ticking, pencil scratches; a single felt piano with soft strings.\nNo subtitles. No on-screen text. No watermark. No morphing between locations.",
+      "prompt_language": "en",
+      "reference_elements": [],
+      "resolution": "480p",
+      "seed": 1845659064,
+      "speedramp": "auto",
+      "width": 854
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261119_114823_26df5bcd-8dc4-47c2-87dd-ecc180817ca3.mp4",
+    "status": "completed",
+    "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261119_114823_26df5bcd-8dc4-47c2-87dd-ecc180817ca3_thumbnail.webp"
+  }
+}

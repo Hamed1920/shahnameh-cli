@@ -1,0 +1,132 @@
+{
+  "jobId": "J-20261124-ES5",
+  "parentJobId": "J-20261110-DIM",
+  "hfJobId": "6a9974ea-a965-46bb-b6cc-dd4fb4290f0e",
+  "attempt": 2,
+  "stage": "draft",
+  "label": "PROMPT 05",
+  "target": "KEL-EP001-SC005-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/KEL-EP001/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "HORIZONTAL 16:9 | DURATION 15 SECONDS\r\n\r\nZahhak @Zahhak (look 1) \r\nHamed @Hamed (look 1) \r\nThe Guards @Palace Guards (look 1) \r\nthe petitioner @Az (look 1) \r\n\r\nThis is the reveal and anti-climax.\r\nThe audience has always been present, but hidden in darkness beyond what we could see.\r\nDo not dissolve spectators into existence.\r\nReveal them only by switching on audience lights and expanding or reversing the view.\r\nAt first the emotional expectation is approval or applause. Immediately subvert that expectation.\r\nReactions are hostile, rude and physical. No spoken intelligible dialogue is needed; body language and agitation do the work.\r\nThe tomato beat must last longer than before.\r\nFinal image: a tomato traveling directly toward Hamed, tracked from behind as it flies toward the camera-facing Hamed. Cut before impact.\r\nDo not recreate Magritte literally; only borrow the uncanny frontal obstruction principle.\r\n\r\nSHOT B05-01 | 60s–63s | 3 SECONDS\r\nStart on the held final tableau.\r\nThen audience lights come up beyond the darkness.\r\nEither widen or pivot just enough to expose rows of seated spectators where there had seemed to be only void.\r\nFor one tiny beat, the situation resembles a curtain-call reveal.\r\n\r\nSHOT B05-02 | 63s–66s | 3 SECONDS\r\nA cluster of short close reactions: a spectator leans forward angrily, another throws hands up, another jeers silently, another starts shouting with visible mouth movement and aggressive body action.\r\nNo clapping.\r\nEverything turns unexpectedly hostile.\r\n\r\nSHOT B05-03 | 66s–69s | 3 SECONDS\r\nWider kinetic shot of the audience agitation growing.\r\nSomeone stands. Someone points accusingly. Someone makes an obscene or dismissive gesture. Another reaches for a tomato.\r\nHamed remains in the performance space, facing them, absorbing the reaction.\r\n\r\nSHOT B05-04 | 69s–72s | 3 SECONDS\r\nFront-facing medium-wide of Hamed in the space, now clearly exposed to the spectators.\r\nBehind or around camera, a tomato is thrown.\r\nTrack the tomato from behind as it flies toward Hamed’s face, centered in frame.\r\nThe tomato increasingly obscures him like a floating frontal object.\r\n\r\nSHOT B05-05 | 72s–75s | 3 SECONDS\r\nContinue following the tomato directly toward Hamed for a beat longer than expected.\r\nHamed stays still, frontal, readable behind the approaching tomato.\r\nCut to black just before impact.\r\n\r\nSOUND\r\nAudience lights click on, then restless hostile audience sound swells: seat movement, angry vocal texture without intelligible lines, hand slaps, boos, sharp reactions, shuffling, one or two objects being handled, then the soft aggressive throw of the tomato through air. Cut to silence on black.\n\n<<<image_1>>> is Hamed (CHR-001 V01); match it wherever Hamed appears.\n<<<image_2>>> is Zahhak (CHR-002 V01); match it wherever Zahhak appears.\n<<<image_3>>> is Palace Guards (GRP-001 V01); match it wherever Palace Guards appears.\n<<<image_4>>> is Theater Hall (LOC-002 V01); match it wherever Theater Hall appears.\n<<<image_5>>> is Gilded Lion Armchair (PRP-001 V01); match it wherever Gilded Lion Armchair appears.\n<<<image_6>>> is Az (CHR-004 V01); match it wherever Az appears.",
+  "basePrompt": "HORIZONTAL 16:9 | DURATION 15 SECONDS\r\n\r\nZahhak @Zahhak (look 1) \r\nHamed @Hamed (look 1) \r\nThe Guards @Palace Guards (look 1) \r\nthe petitioner @Az (look 1) \r\n\r\nThis is the reveal and anti-climax.\r\nThe audience has always been present, but hidden in darkness beyond what we could see.\r\nDo not dissolve spectators into existence.\r\nReveal them only by switching on audience lights and expanding or reversing the view.\r\nAt first the emotional expectation is approval or applause. Immediately subvert that expectation.\r\nReactions are hostile, rude and physical. No spoken intelligible dialogue is needed; body language and agitation do the work.\r\nThe tomato beat must last longer than before.\r\nFinal image: a tomato traveling directly toward Hamed, tracked from behind as it flies toward the camera-facing Hamed. Cut before impact.\r\nDo not recreate Magritte literally; only borrow the uncanny frontal obstruction principle.\r\n\r\nSHOT B05-01 | 60s–63s | 3 SECONDS\r\nStart on the held final tableau.\r\nThen audience lights come up beyond the darkness.\r\nEither widen or pivot just enough to expose rows of seated spectators where there had seemed to be only void.\r\nFor one tiny beat, the situation resembles a curtain-call reveal.\r\n\r\nSHOT B05-02 | 63s–66s | 3 SECONDS\r\nA cluster of short close reactions: a spectator leans forward angrily, another throws hands up, another jeers silently, another starts shouting with visible mouth movement and aggressive body action.\r\nNo clapping.\r\nEverything turns unexpectedly hostile.\r\n\r\nSHOT B05-03 | 66s–69s | 3 SECONDS\r\nWider kinetic shot of the audience agitation growing.\r\nSomeone stands. Someone points accusingly. Someone makes an obscene or dismissive gesture. Another reaches for a tomato.\r\nHamed remains in the performance space, facing them, absorbing the reaction.\r\n\r\nSHOT B05-04 | 69s–72s | 3 SECONDS\r\nFront-facing medium-wide of Hamed in the space, now clearly exposed to the spectators.\r\nBehind or around camera, a tomato is thrown.\r\nTrack the tomato from behind as it flies toward Hamed’s face, centered in frame.\r\nThe tomato increasingly obscures him like a floating frontal object.\r\n\r\nSHOT B05-05 | 72s–75s | 3 SECONDS\r\nContinue following the tomato directly toward Hamed for a beat longer than expected.\r\nHamed stays still, frontal, readable behind the approaching tomato.\r\nCut to black just before impact.\r\n\r\nSOUND\r\nAudience lights click on, then restless hostile audience sound swells: seat movement, angry vocal texture without intelligible lines, hand slaps, boos, sharp reactions, shuffling, one or two objects being handled, then the soft aggressive throw of the tomato through air. Cut to silence on black.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-001/V01",
+    "@CHR-002/V01",
+    "@GRP-001/V01",
+    "@LOC-002/V01",
+    "@PRP-001/V01",
+    "@CHR-004/V01"
+  ],
+  "sentRefs": [
+    "@CHR-001/V01",
+    "@CHR-002/V01",
+    "@GRP-001/V01",
+    "@LOC-002/V01",
+    "@PRP-001/V01",
+    "@CHR-004/V01"
+  ],
+  "hfDraft": true,
+  "createdAt": "2026-11-24T11:12:53.655Z",
+  "costCredits": 45,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261124_111102_6a9974ea-a965-46bb-b6cc-dd4fb4290f0e.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-11-24T11:11:02.734474Z",
+      "display_name": "Seedance 2.5",
+      "id": "6a9974ea-a965-46bb-b6cc-dd4fb4290f0e",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": true,
+        "draft_job_id": null,
+        "duration": 15,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 480,
+        "medias": [
+          {
+            "data": {
+              "id": "50e525f9-56f4-456b-bf5c-b3bdee527e79",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/50e525f9-56f4-456b-bf5c-b3bdee527e79.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "f7c34c87-70a6-4bb3-9897-80f6b44173ed",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/f7c34c87-70a6-4bb3-9897-80f6b44173ed.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "64093448-2e26-401d-aa23-b716fd9ca7bc",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/64093448-2e26-401d-aa23-b716fd9ca7bc.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "73f994b2-e8be-4ffe-9ca0-2755c4108e72",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/73f994b2-e8be-4ffe-9ca0-2755c4108e72.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "ca594158-f108-4842-8938-ba265e5954d0",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/ca594158-f108-4842-8938-ba265e5954d0.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "e421ea36-6cab-4f6c-9115-15219d8d0549",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/e421ea36-6cab-4f6c-9115-15219d8d0549.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "HORIZONTAL 16:9 | DURATION 15 SECONDS\r\n\r\nZahhak @Zahhak (look 1) \r\nHamed @Hamed (look 1) \r\nThe Guards @Palace Guards (look 1) \r\nthe petitioner @Az (look 1) \r\n\r\nThis is the reveal and anti-climax.\r\nThe audience has always been present, but hidden in darkness beyond what we could see.\r\nDo not dissolve spectators into existence.\r\nReveal them only by switching on audience lights and expanding or reversing the view.\r\nAt first the emotional expectation is approval or applause. Immediately subvert that expectation.\r\nReactions are hostile, rude and physical. No spoken intelligible dialogue is needed; body language and agitation do the work.\r\nThe tomato beat must last longer than before.\r\nFinal image: a tomato traveling directly toward Hamed, tracked from behind as it flies toward the camera-facing Hamed. Cut before impact.\r\nDo not recreate Magritte literally; only borrow the uncanny frontal obstruction principle.\r\n\r\nSHOT B05-01 | 60s–63s | 3 SECONDS\r\nStart on the held final tableau.\r\nThen audience lights come up beyond the darkness.\r\nEither widen or pivot just enough to expose rows of seated spectators where there had seemed to be only void.\r\nFor one tiny beat, the situation resembles a curtain-call reveal.\r\n\r\nSHOT B05-02 | 63s–66s | 3 SECONDS\r\nA cluster of short close reactions: a spectator leans forward angrily, another throws hands up, another jeers silently, another starts shouting with visible mouth movement and aggressive body action.\r\nNo clapping.\r\nEverything turns unexpectedly hostile.\r\n\r\nSHOT B05-03 | 66s–69s | 3 SECONDS\r\nWider kinetic shot of the audience agitation growing.\r\nSomeone stands. Someone points accusingly. Someone makes an obscene or dismissive gesture. Another reaches for a tomato.\r\nHamed remains in the performance space, facing them, absorbing the reaction.\r\n\r\nSHOT B05-04 | 69s–72s | 3 SECONDS\r\nFront-facing medium-wide of Hamed in the space, now clearly exposed to the spectators.\r\nBehind or around camera, a tomato is thrown.\r\nTrack the tomato from behind as it flies toward Hamed’s face, centered in frame.\r\nThe tomato increasingly obscures him like a floating frontal object.\r\n\r\nSHOT B05-05 | 72s–75s | 3 SECONDS\r\nContinue following the tomato directly toward Hamed for a beat longer than expected.\r\nHamed stays still, frontal, readable behind the approaching tomato.\r\nCut to black just before impact.\r\n\r\nSOUND\r\nAudience lights click on, then restless hostile audience sound swells: seat movement, angry vocal texture without intelligible lines, hand slaps, boos, sharp reactions, shuffling, one or two objects being handled, then the soft aggressive throw of the tomato through air. Cut to silence on black.\n\n<<<image_1>>> is Hamed (CHR-001 V01); match it wherever Hamed appears.\n<<<image_2>>> is Zahhak (CHR-002 V01); match it wherever Zahhak appears.\n<<<image_3>>> is Palace Guards (GRP-001 V01); match it wherever Palace Guards appears.\n<<<image_4>>> is Theater Hall (LOC-002 V01); match it wherever Theater Hall appears.\n<<<image_5>>> is Gilded Lion Armchair (PRP-001 V01); match it wherever Gilded Lion Armchair appears.\n<<<image_6>>> is Az (CHR-004 V01); match it wherever Az appears.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "480p",
+        "seed": 2124806200,
+        "speedramp": "auto",
+        "width": 854
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261124_111102_6a9974ea-a965-46bb-b6cc-dd4fb4290f0e.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261124_111102_6a9974ea-a965-46bb-b6cc-dd4fb4290f0e_thumbnail.webp"
+    }
+  ]
+}

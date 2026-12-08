@@ -1,0 +1,102 @@
+{
+  "jobId": "J-20261206-61L",
+  "parentJobId": null,
+  "hfJobId": "39dae65d-207e-4537-8ccc-94f35cb6c3d1",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 12",
+  "target": "SHM-EP018-SC012-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP018/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 12 | THE FIRST UNMASKED FACE\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\nCHARACTER REFERENCES\n{{FARANAK}}  {{NEWBORN_FEREYDUN}}\nLOCATION REFERENCES\n{{LOC_SERVICE_SHELTER}}\nSTART BLOCK\nCONTINUITY AND BLOCKING\nThe child has been born below frame and is already in rough cloth against masked Faranak. His uncovered face is the only visible unmasked face. Fereydun alone is visibly unmasked; all adults wear their fixed handmade masks.\nLIGHT\nSame weak side spill as the shelter. No special illumination at birth.\nCAMERA RHYTHM\nOne floor-height shot beside the mother. Focus settles on the child's ordinary face without a showy push.\nSHOT 12-01 | 0–15s\nThe newborn cries against her chest. Let rough cloth and the edge of her rigid mask frame his face. Hold and leave a clean stretch of breath and crying for the cut.\nSOUND\nRaw newborn cry, exhausted breath, cloth. No dialogue, narration or music.\nEND STATE\nKeep an unobstructed mother-and-infant frame for continuity into the exit.\nEND BLOCK\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Faranak (CHR-029 V01); match it wherever Faranak appears.\n<<<image_2>>> is Fereydoun Newborn (CHR-031 V01); match it wherever Fereydoun Newborn appears.\n<<<image_3>>> is Abtin Faranak Shelter (LOC-049 V01); match it wherever Abtin Faranak Shelter appears.",
+  "basePrompt": "PLAN 12 | THE FIRST UNMASKED FACE\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\nCHARACTER REFERENCES\n{{FARANAK}}  {{NEWBORN_FEREYDUN}}\nLOCATION REFERENCES\n{{LOC_SERVICE_SHELTER}}\nSTART BLOCK\nCONTINUITY AND BLOCKING\nThe child has been born below frame and is already in rough cloth against masked Faranak. His uncovered face is the only visible unmasked face. Fereydun alone is visibly unmasked; all adults wear their fixed handmade masks.\nLIGHT\nSame weak side spill as the shelter. No special illumination at birth.\nCAMERA RHYTHM\nOne floor-height shot beside the mother. Focus settles on the child's ordinary face without a showy push.\nSHOT 12-01 | 0–15s\nThe newborn cries against her chest. Let rough cloth and the edge of her rigid mask frame his face. Hold and leave a clean stretch of breath and crying for the cut.\nSOUND\nRaw newborn cry, exhausted breath, cloth. No dialogue, narration or music.\nEND STATE\nKeep an unobstructed mother-and-infant frame for continuity into the exit.\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-029/V01",
+    "@CHR-031/V01",
+    "@LOC-049/V01"
+  ],
+  "sentRefs": [
+    "@CHR-029/V01",
+    "@CHR-031/V01",
+    "@LOC-049/V01"
+  ],
+  "hfDraft": true,
+  "createdAt": "2026-12-06T09:16:24.031Z",
+  "costCredits": 45,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261206_091503_39dae65d-207e-4537-8ccc-94f35cb6c3d1.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-06T09:15:03.41942Z",
+      "display_name": "Seedance 2.5",
+      "id": "39dae65d-207e-4537-8ccc-94f35cb6c3d1",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": true,
+        "draft_job_id": null,
+        "duration": 15,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 480,
+        "medias": [
+          {
+            "data": {
+              "id": "51a97a43-7078-4ab9-900e-867abbbc8681",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/51a97a43-7078-4ab9-900e-867abbbc8681.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "4d0be5f4-6eef-45d1-8226-49fe55c870da",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/4d0be5f4-6eef-45d1-8226-49fe55c870da.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "742b531d-3e8f-4072-9d82-69730bf485a4",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/742b531d-3e8f-4072-9d82-69730bf485a4.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "PLAN 12 | THE FIRST UNMASKED FACE\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\nCHARACTER REFERENCES\n{{FARANAK}}  {{NEWBORN_FEREYDUN}}\nLOCATION REFERENCES\n{{LOC_SERVICE_SHELTER}}\nSTART BLOCK\nCONTINUITY AND BLOCKING\nThe child has been born below frame and is already in rough cloth against masked Faranak. His uncovered face is the only visible unmasked face. Fereydun alone is visibly unmasked; all adults wear their fixed handmade masks.\nLIGHT\nSame weak side spill as the shelter. No special illumination at birth.\nCAMERA RHYTHM\nOne floor-height shot beside the mother. Focus settles on the child's ordinary face without a showy push.\nSHOT 12-01 | 0–15s\nThe newborn cries against her chest. Let rough cloth and the edge of her rigid mask frame his face. Hold and leave a clean stretch of breath and crying for the cut.\nSOUND\nRaw newborn cry, exhausted breath, cloth. No dialogue, narration or music.\nEND STATE\nKeep an unobstructed mother-and-infant frame for continuity into the exit.\nEND BLOCK\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Faranak (CHR-029 V01); match it wherever Faranak appears.\n<<<image_2>>> is Fereydoun Newborn (CHR-031 V01); match it wherever Fereydoun Newborn appears.\n<<<image_3>>> is Abtin Faranak Shelter (LOC-049 V01); match it wherever Abtin Faranak Shelter appears.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "480p",
+        "seed": 2102061420,
+        "speedramp": "auto",
+        "width": 854
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261206_091503_39dae65d-207e-4537-8ccc-94f35cb6c3d1.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261206_091503_39dae65d-207e-4537-8ccc-94f35cb6c3d1_thumbnail.webp"
+    }
+  ]
+}

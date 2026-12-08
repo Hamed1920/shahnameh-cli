@@ -1,0 +1,92 @@
+{
+  "jobId": "J-20261124-1LB",
+  "parentJobId": null,
+  "hfJobId": "f0e4b7a0-f42b-4667-a5e5-e2f053334e62",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "TEASER THE CRADLE (web draft)",
+  "target": "SHM-EP017-SC016-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP017/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "BEGIN PROMPT\nTEASER | THE CRADLE\n15 SECONDS | HORIZONTAL 16:9 | ONE CONTINUOUS LIVE-ACTION SHOT\n\nREFERENCES\nUse Reference 1 <<<image_3>>>, the wide image, as the sole reference for the set: tall off-white curtains arranged in a circle with an opening at the front, black space beyond, and one fixed overhead spotlight forming a circular pool on the floor.\n\nUse Reference 2 <<<image_2>>>, the close image, only for the cradle’s shape, materials and colors: a curved muted turquoise shell, coral-pink lining and rounded ochre rocker base. Ignore its framing and background. The references are not start and end frames. No morphing, interpolation, cross-dissolve or transition between them. The same curtains, floor and light remain in place throughout. The view changes only because the camera physically moves closer.\n\nCRADLE MOTION — REQUIRED THROUGHOUT\nThe cradle is already rocking visibly on the first frame. The entire cradle tilts gently one way, passes through level, tilts the other way and repeats. Its curved base rolls against the floor at every tilt. The shell, bedding and child move together. Keep the cradle in place, with no sliding or spinning. The rim visibly rises and falls against the stationary curtains. The rocking remains visible during the final close-up and continues until the cut.\n\n00–05s | Begin on the wide, centered composition. Slowly move forward through the opening in the curtains. Infant Zahhak is already inside the cradle, lying on his side with his back to the camera. A plain white sheet already covers him up to his shoulders. The near wall of the cradle hides both the child and the sheet from this low angle.\n\n05–11s | Continue the same forward move, gradually raising the camera and tilting down just enough to see over the turquoise rim. Reveal the white sheet and the back of the sleeping child’s head. His face, mask and pacifier are still hidden. The rocking rim keeps rising and falling in the foreground.\n\n11–15s | As the camera reaches the rim, the child slowly turns his head toward the lens. His body stays on its side beneath the white sheet. Reveal Zahhak’s familiar handmade mask fitted to his small face, with the mouth uncovered and a plain pacifier between his lips. His visible eyelid stays closed until the final instant.\n\nOne eye opens behind the mask and looks into the lens. Show an ordinary human iris and pupil, partly in shadow, with natural eyelid movement. No glowing eye, flash, exaggerated catchlight or cartoon expression. The pacifier stays in place. Hard cut to black as the eye opens, while the cradle is still rocking. No cuts before this moment. Keep the overhead spotlight and exposure fixed for the entire take.\n\nSOUND EFFECTS ONLY\nSoft creaks from the rocker against the floor, synchronized with each sway. As the camera gets closer, faint sheet rustle and quiet breathing become audible. No music, lullaby, singing, dialogue, narration or horror sting. Cut the sound with the picture.\n\nEND PROMPT",
+  "basePrompt": "BEGIN PROMPT\nTEASER | THE CRADLE\n15 SECONDS | HORIZONTAL 16:9 | ONE CONTINUOUS LIVE-ACTION SHOT\n\nREFERENCES\nUse Reference 1 <<<image_3>>>, the wide image, as the sole reference for the set: tall off-white curtains arranged in a circle with an opening at the front, black space beyond, and one fixed overhead spotlight forming a circular pool on the floor.\n\nUse Reference 2 <<<image_2>>>, the close image, only for the cradle’s shape, materials and colors: a curved muted turquoise shell, coral-pink lining and rounded ochre rocker base. Ignore its framing and background. The references are not start and end frames. No morphing, interpolation, cross-dissolve or transition between them. The same curtains, floor and light remain in place throughout. The view changes only because the camera physically moves closer.\n\nCRADLE MOTION — REQUIRED THROUGHOUT\nThe cradle is already rocking visibly on the first frame. The entire cradle tilts gently one way, passes through level, tilts the other way and repeats. Its curved base rolls against the floor at every tilt. The shell, bedding and child move together. Keep the cradle in place, with no sliding or spinning. The rim visibly rises and falls against the stationary curtains. The rocking remains visible during the final close-up and continues until the cut.\n\n00–05s | Begin on the wide, centered composition. Slowly move forward through the opening in the curtains. Infant Zahhak is already inside the cradle, lying on his side with his back to the camera. A plain white sheet already covers him up to his shoulders. The near wall of the cradle hides both the child and the sheet from this low angle.\n\n05–11s | Continue the same forward move, gradually raising the camera and tilting down just enough to see over the turquoise rim. Reveal the white sheet and the back of the sleeping child’s head. His face, mask and pacifier are still hidden. The rocking rim keeps rising and falling in the foreground.\n\n11–15s | As the camera reaches the rim, the child slowly turns his head toward the lens. His body stays on its side beneath the white sheet. Reveal Zahhak’s familiar handmade mask fitted to his small face, with the mouth uncovered and a plain pacifier between his lips. His visible eyelid stays closed until the final instant.\n\nOne eye opens behind the mask and looks into the lens. Show an ordinary human iris and pupil, partly in shadow, with natural eyelid movement. No glowing eye, flash, exaggerated catchlight or cartoon expression. The pacifier stays in place. Hard cut to black as the eye opens, while the cradle is still rocking. No cuts before this moment. Keep the overhead spotlight and exposure fixed for the entire take.\n\nSOUND EFFECTS ONLY\nSoft creaks from the rocker against the floor, synchronized with each sway. As the camera gets closer, faint sheet rustle and quiet breathing become audible. No music, lullaby, singing, dialogue, narration or horror sting. Cut the sound with the picture.\n\nEND PROMPT",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "resolution": "480p",
+    "generate_audio": true
+  },
+  "refs": [],
+  "sentRefs": [],
+  "hfDraft": true,
+  "createdAt": "2026-11-24T07:49:34.143Z",
+  "costCredits": 45,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261123_085524_f0e4b7a0-f42b-4667-a5e5-e2f053334e62.mp4"
+    }
+  ],
+  "rawResponse": {
+    "created_at": "2026-11-23T08:55:24.996352Z",
+    "display_name": "Seedance 2.5",
+    "id": "f0e4b7a0-f42b-4667-a5e5-e2f053334e62",
+    "job_type": "seedance_2_5",
+    "min_result_url": null,
+    "params": {
+      "aspect_ratio": "16:9",
+      "bitrate_mode": "high",
+      "draft": true,
+      "draft_job_id": null,
+      "duration": 15,
+      "extension_mode": null,
+      "generate_audio": true,
+      "genre": "auto",
+      "height": 480,
+      "medias": [
+        {
+          "data": {
+            "id": "4771be6f-0fc6-4699-97a5-1814c068c60b",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/4771be6f-0fc6-4699-97a5-1814c068c60b.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "33acefcc-753a-4987-87f5-005cee857f77",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/33acefcc-753a-4987-87f5-005cee857f77.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "b62a0429-2339-4917-a8da-3f09e13bc9b5",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/b62a0429-2339-4917-a8da-3f09e13bc9b5.jpg"
+          },
+          "role": "image"
+        }
+      ],
+      "model": "default",
+      "multi_prompt": [],
+      "multi_shot_mode": "custom",
+      "multi_shots": false,
+      "prompt": "BEGIN PROMPT\nTEASER | THE CRADLE\n15 SECONDS | HORIZONTAL 16:9 | ONE CONTINUOUS LIVE-ACTION SHOT\n\nREFERENCES\nUse Reference 1 <<<image_3>>>, the wide image, as the sole reference for the set: tall off-white curtains arranged in a circle with an opening at the front, black space beyond, and one fixed overhead spotlight forming a circular pool on the floor.\n\nUse Reference 2 <<<image_2>>>, the close image, only for the cradle’s shape, materials and colors: a curved muted turquoise shell, coral-pink lining and rounded ochre rocker base. Ignore its framing and background. The references are not start and end frames. No morphing, interpolation, cross-dissolve or transition between them. The same curtains, floor and light remain in place throughout. The view changes only because the camera physically moves closer.\n\nCRADLE MOTION — REQUIRED THROUGHOUT\nThe cradle is already rocking visibly on the first frame. The entire cradle tilts gently one way, passes through level, tilts the other way and repeats. Its curved base rolls against the floor at every tilt. The shell, bedding and child move together. Keep the cradle in place, with no sliding or spinning. The rim visibly rises and falls against the stationary curtains. The rocking remains visible during the final close-up and continues until the cut.\n\n00–05s | Begin on the wide, centered composition. Slowly move forward through the opening in the curtains. Infant Zahhak is already inside the cradle, lying on his side with his back to the camera. A plain white sheet already covers him up to his shoulders. The near wall of the cradle hides both the child and the sheet from this low angle.\n\n05–11s | Continue the same forward move, gradually raising the camera and tilting down just enough to see over the turquoise rim. Reveal the white sheet and the back of the sleeping child’s head. His face, mask and pacifier are still hidden. The rocking rim keeps rising and falling in the foreground.\n\n11–15s | As the camera reaches the rim, the child slowly turns his head toward the lens. His body stays on its side beneath the white sheet. Reveal Zahhak’s familiar handmade mask fitted to his small face, with the mouth uncovered and a plain pacifier between his lips. His visible eyelid stays closed until the final instant.\n\nOne eye opens behind the mask and looks into the lens. Show an ordinary human iris and pupil, partly in shadow, with natural eyelid movement. No glowing eye, flash, exaggerated catchlight or cartoon expression. The pacifier stays in place. Hard cut to black as the eye opens, while the cradle is still rocking. No cuts before this moment. Keep the overhead spotlight and exposure fixed for the entire take.\n\nSOUND EFFECTS ONLY\nSoft creaks from the rocker against the floor, synchronized with each sway. As the camera gets closer, faint sheet rustle and quiet breathing become audible. No music, lullaby, singing, dialogue, narration or horror sting. Cut the sound with the picture.\n\nEND PROMPT",
+      "prompt_language": "en",
+      "reference_elements": [],
+      "resolution": "480p",
+      "seed": 1495522137,
+      "speedramp": "auto",
+      "width": 854
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261123_085524_f0e4b7a0-f42b-4667-a5e5-e2f053334e62.mp4",
+    "status": "completed",
+    "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261123_085524_f0e4b7a0-f42b-4667-a5e5-e2f053334e62_thumbnail.webp"
+  }
+}
