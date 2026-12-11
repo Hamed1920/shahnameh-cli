@@ -8,6 +8,7 @@ import { lockIsStale, readLock } from '../worker/lib/locks.mjs'
 import { STATE_FILE_RX, mergeStates } from './worker-state'
 import { listProjects, type Project } from './projects'
 import { parseCsv } from './csv'
+import { foldReopened } from './review-fold'
 import { autostartBlockedReason, stopFlagKind, workersPaused } from './worker-guard'
 import { priceKey } from './batch-rules'
 import { hasDraft, isVideoModel } from './models'
@@ -97,7 +98,7 @@ export async function getAssets(pr: Project): Promise<AssetRow[]> {
 }
 
 export async function getDecisions(pr: Project): Promise<ReviewDecision[]> {
-  return readJsonl<ReviewDecision>(pr.P.reviewLog)
+  return foldReopened(await readJsonl<ReviewDecision>(pr.P.reviewLog))
 }
 
 export async function getFilings(pr: Project): Promise<Filing[]> {

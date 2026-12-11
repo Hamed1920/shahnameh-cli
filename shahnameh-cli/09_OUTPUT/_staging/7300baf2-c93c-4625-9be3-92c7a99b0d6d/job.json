@@ -1,0 +1,102 @@
+{
+  "jobId": "J-20261209-7RX",
+  "parentJobId": "J-20261206-61L",
+  "hfJobId": "7300baf2-c93c-4625-9be3-92c7a99b0d6d",
+  "attempt": 2,
+  "stage": "draft",
+  "label": "PLAN 12",
+  "target": "SHM-EP018-SC012-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP018/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "BEGIN PROMPT\r\nPLAN 12 | THE FIRST UNMASKED FACE\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTER REFERENCES\r\n{{FARANAK}} @Faranak (look 1) {{NEWBORN_FEREYDUN}} @Fereydoun Newborn (look 1) \r\nLOCATION REFERENCE\r\n{{LOC_SERVICE_SHELTER}} @Abtin Faranak Shelter (look 1) \r\n\r\nSTART BLOCK\r\n\r\nCONTINUITY AND LIGHT\r\nInside the dim service shelter during daytime. Faranak is exhausted, lying back on the thin floor mattress. Her rigid handmade mask stays on. Her newborn is already wrapped in rough cloth against her upper chest; her hand supports him. He is the only visibly unmasked person. Weak daylight from the narrow slit falls across ordinary skin and cloth at the same intensity. No halo or special birth light.\r\n\r\nSHOT 12-01 | 0–15s | ONE UNBROKEN SLOW OPTICAL ZOOM\r\nCamera low beside the mattress at the infant’s level. Begin close enough to read Faranak’s masked cheek, her supporting hand, the cloth and the newborn's whole face in one composition. His face gathers into the effort of a real cry. Begin an almost imperceptible optical zoom toward him. Keep camera position fixed; no dolly, orbit or rack focus. Reach a closer framing through the cry without cropping his eyes or mouth. Let his breath catch between two cries. Stay with the ordinary movement of his face. No one looks into camera.\r\n\r\nEND STATE: The infant is still alive, crying and held against Faranak. Leave a clean stretch of his natural cry for the edit.\r\nSOUND: Raw newborn cry, tiny intake of breath, mother’s exhausted breathing and cloth. NO MUSIC, NO DIALOGUE, NO NARRATION.\r\nEND BLOCK\r\nEND PROMPT\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Faranak (CHR-029 V01); match it wherever Faranak appears.\n<<<image_2>>> is Fereydoun Newborn (CHR-031 V01); match it wherever Fereydoun Newborn appears.\n<<<image_3>>> is Abtin Faranak Shelter (LOC-049 V01); match it wherever Abtin Faranak Shelter appears.",
+  "basePrompt": "BEGIN PROMPT\r\nPLAN 12 | THE FIRST UNMASKED FACE\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTER REFERENCES\r\n{{FARANAK}} @Faranak (look 1) {{NEWBORN_FEREYDUN}} @Fereydoun Newborn (look 1) \r\nLOCATION REFERENCE\r\n{{LOC_SERVICE_SHELTER}} @Abtin Faranak Shelter (look 1) \r\n\r\nSTART BLOCK\r\n\r\nCONTINUITY AND LIGHT\r\nInside the dim service shelter during daytime. Faranak is exhausted, lying back on the thin floor mattress. Her rigid handmade mask stays on. Her newborn is already wrapped in rough cloth against her upper chest; her hand supports him. He is the only visibly unmasked person. Weak daylight from the narrow slit falls across ordinary skin and cloth at the same intensity. No halo or special birth light.\r\n\r\nSHOT 12-01 | 0–15s | ONE UNBROKEN SLOW OPTICAL ZOOM\r\nCamera low beside the mattress at the infant’s level. Begin close enough to read Faranak’s masked cheek, her supporting hand, the cloth and the newborn's whole face in one composition. His face gathers into the effort of a real cry. Begin an almost imperceptible optical zoom toward him. Keep camera position fixed; no dolly, orbit or rack focus. Reach a closer framing through the cry without cropping his eyes or mouth. Let his breath catch between two cries. Stay with the ordinary movement of his face. No one looks into camera.\r\n\r\nEND STATE: The infant is still alive, crying and held against Faranak. Leave a clean stretch of his natural cry for the edit.\r\nSOUND: Raw newborn cry, tiny intake of breath, mother’s exhausted breathing and cloth. NO MUSIC, NO DIALOGUE, NO NARRATION.\r\nEND BLOCK\r\nEND PROMPT",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-029/V01",
+    "@CHR-031/V01",
+    "@LOC-049/V01"
+  ],
+  "sentRefs": [
+    "@CHR-029/V01",
+    "@CHR-031/V01",
+    "@LOC-049/V01"
+  ],
+  "hfDraft": true,
+  "createdAt": "2026-12-09T13:47:15.323Z",
+  "costCredits": 45,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261209_134538_7300baf2-c93c-4625-9be3-92c7a99b0d6d.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-09T13:45:38.893902Z",
+      "display_name": "Seedance 2.5",
+      "id": "7300baf2-c93c-4625-9be3-92c7a99b0d6d",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": true,
+        "draft_job_id": null,
+        "duration": 15,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 480,
+        "medias": [
+          {
+            "data": {
+              "id": "c930cd22-ebaa-4cf2-ae35-53a1d860e7b4",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/c930cd22-ebaa-4cf2-ae35-53a1d860e7b4.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "ae062656-600a-43c4-9030-f53a65b920dc",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/ae062656-600a-43c4-9030-f53a65b920dc.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "30bd4464-58e5-42ac-b64a-f236cd364ec0",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/30bd4464-58e5-42ac-b64a-f236cd364ec0.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "BEGIN PROMPT\r\nPLAN 12 | THE FIRST UNMASKED FACE\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTER REFERENCES\r\n{{FARANAK}} @Faranak (look 1) {{NEWBORN_FEREYDUN}} @Fereydoun Newborn (look 1) \r\nLOCATION REFERENCE\r\n{{LOC_SERVICE_SHELTER}} @Abtin Faranak Shelter (look 1) \r\n\r\nSTART BLOCK\r\n\r\nCONTINUITY AND LIGHT\r\nInside the dim service shelter during daytime. Faranak is exhausted, lying back on the thin floor mattress. Her rigid handmade mask stays on. Her newborn is already wrapped in rough cloth against her upper chest; her hand supports him. He is the only visibly unmasked person. Weak daylight from the narrow slit falls across ordinary skin and cloth at the same intensity. No halo or special birth light.\r\n\r\nSHOT 12-01 | 0–15s | ONE UNBROKEN SLOW OPTICAL ZOOM\r\nCamera low beside the mattress at the infant’s level. Begin close enough to read Faranak’s masked cheek, her supporting hand, the cloth and the newborn's whole face in one composition. His face gathers into the effort of a real cry. Begin an almost imperceptible optical zoom toward him. Keep camera position fixed; no dolly, orbit or rack focus. Reach a closer framing through the cry without cropping his eyes or mouth. Let his breath catch between two cries. Stay with the ordinary movement of his face. No one looks into camera.\r\n\r\nEND STATE: The infant is still alive, crying and held against Faranak. Leave a clean stretch of his natural cry for the edit.\r\nSOUND: Raw newborn cry, tiny intake of breath, mother’s exhausted breathing and cloth. NO MUSIC, NO DIALOGUE, NO NARRATION.\r\nEND BLOCK\r\nEND PROMPT\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Faranak (CHR-029 V01); match it wherever Faranak appears.\n<<<image_2>>> is Fereydoun Newborn (CHR-031 V01); match it wherever Fereydoun Newborn appears.\n<<<image_3>>> is Abtin Faranak Shelter (LOC-049 V01); match it wherever Abtin Faranak Shelter appears.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "480p",
+        "seed": 1763208240,
+        "speedramp": "auto",
+        "width": 854
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261209_134538_7300baf2-c93c-4625-9be3-92c7a99b0d6d.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261209_134538_7300baf2-c93c-4625-9be3-92c7a99b0d6d_thumbnail.webp"
+    }
+  ]
+}

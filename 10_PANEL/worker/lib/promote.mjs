@@ -447,6 +447,30 @@ export async function reject(decision) {
  * failure -- a discard carries no note and teaches nothing. Never files,
  * never queues.
  */
+/**
+ * Put a discarded take back on Review (a 'reopened' decision): the reviewer
+ * changed their mind. Only a discarded take: an accepted one is filed and a
+ * denied one was regenerated. Its job.json never left _staging; only the file
+ * comes back. The discard stays in the review log -- that is what happened --
+ * and the reopen after it is what reads it forward.
+ */
+export async function reopen(decision) {
+  const dest = path.join(ROOT, decision.candidate)
+  const src = path.join(P.discarded, decision.hfJobId ?? '', path.basename(dest))
+  try {
+    await fs.access(src)
+  } catch {
+    // Applied once already (the same reopen sent twice): nothing to move.
+    try { await fs.access(dest); return rel(dest) } catch { /* not back either */ }
+    throw new FilingError(`${decision.candidate} is not in 09_OUTPUT/_discarded, so there is nothing to put back`)
+  }
+  await fs.mkdir(path.dirname(dest), { recursive: true })
+  await fs.copyFile(src, dest)
+  await fs.rm(src, { force: true })
+  await log(`REOPENED ${rel(src)} -> ${decision.candidate} (back on Review)`)
+  return rel(dest)
+}
+
 export async function discard(decision) {
   const src = path.join(ROOT, decision.candidate)
   const destDir = path.join(P.discarded, decision.hfJobId)

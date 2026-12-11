@@ -29,14 +29,14 @@ import {
 import { acquireFileLock, holdsLock, lockIsStale, readLock, releaseFileLock } from './lib/locks.mjs'
 import { MACHINE, OLD_PANEL, ownerOf } from './lib/machine.mjs'
 import { cliProblem, cliReady, estimateCost, extractJobId, extractResultUrls, hfJson, paramsToArgs } from './lib/hf.mjs'
-import { FilingError, checkUploads, discard, fileUpload, promote, reject } from './lib/promote.mjs'
+import { FilingError, checkUploads, discard, fileUpload, promote, reject, reopen } from './lib/promote.mjs'
 import { runIndexOps } from './lib/index-ops.mjs'
 import { planJob } from './lib/plan.mjs'
 import { looksLikeWholePrompt } from './lib/note-shape.mjs'
 import { hasDraftStage, isVideoModel, newJobId, stageResolution } from './lib/batch.mjs'
 import { finishesDraft, modelEntry, soundOf } from './lib/model-schema.mjs'
 import { ensureFreshCatalog, loadCatalog } from './lib/models.mjs'
-import { configure as configureRequests, priceBatches, priceStudioTries, runJobRequests } from './lib/job-requests.mjs'
+import { configure as configureRequests, configureRunning, priceBatches, priceStudioTries, runJobRequests } from './lib/job-requests.mjs'
 
 const HERE = path.dirname(fileURLToPath(import.meta.url))
 const argv = process.argv.slice(2)
@@ -45,6 +45,7 @@ const DRY = argv.includes('--dry-run')
 
 const cfg = JSON.parse(await fs.readFile(path.join(HERE, 'config.json'), 'utf8'))
 configureRequests(cfg)
+configureRunning((jobId) => inFlight.has(jobId))
 
 const LEDGER_HEADER = [
   'job_id', 'content_hash', 'author', 'type', 'target', 'resolved_target', 'variant',
@@ -364,6 +365,13 @@ async function alreadySent(jobId) {
   return row ? `the ledger already has it (${row.state}, Higgsfield ${row.hf_job_id || 'no id'})` : null
 }
 
+/** This machine has asked to cancel this job (job.cancel) and the request is not settled yet. */
+async function cancelPending(jobId) {
+  const done = new Set(state.processedRequests ?? [])
+  const reqs = await readJsonl(P.jobRequests)
+  return reqs.some((r) => r?.type === 'job.cancel' && r.jobId === jobId && !done.has(r.id) && (!r.machine || r.machine === MACHINE))
+}
+
 async function runQueue(state) {
   try { return await drainQueue(state) } finally { await releaseGenerateLock() }
 }
@@ -470,6 +478,15 @@ async function drainQueue(state) {
       continue
     }
     // Never send one job twice, whatever another worker or an old state file says.
+    // Cancelled (job.cancel) while this pass was pricing it: settled already, start nothing.
+    if (state.processedJobs.includes(job.jobId)) { await releaseGenerateLock(); continue }
+    // A cancel waiting in the request log wins too: a pass drains the queue before
+    // it reads new requests, and the request is settled by the next one.
+    if (await cancelPending(job.jobId)) {
+      await releaseGenerateLock()
+      await log(`HOLD ${job.jobId}: a cancel is waiting for it; not starting it`)
+      continue
+    }
     const sent = adopting ? null : await alreadySent(job.jobId)
     if (sent) {
       await releaseGenerateLock()
@@ -678,12 +695,37 @@ async function runDecisions(state) {
   // machine's applied decisions count, read from their state files.
   const failed = state.failedDecisions ?? {}
   const appliedAnywhere = (await processedAnywhere(state)).decisions
-  const decidedTakes = new Set(decisions.filter((d) => appliedAnywhere.has(d.id) && !failed[d.id]).map((d) => d.candidate))
+  // In log order: a reopen (a discarded take put back on Review) makes its take undecided again.
+  const decidedTakes = new Set()
+  const lastApplied = new Map()
+  for (const d of decisions.filter((x) => appliedAnywhere.has(x.id) && !failed[x.id])) {
+    if (d.verdict === 'reopened') { decidedTakes.delete(d.candidate); lastApplied.delete(d.candidate) } else { decidedTakes.add(d.candidate); lastApplied.set(d.candidate, d.verdict) }
+  }
 
   const entities = await loadEntities()
   let count = 0
 
   for (const d of fresh) {
+    // Put a discarded take back on Review. Only after a discard: an accepted take
+    // is filed and a denied one regenerated, and those are not undone here.
+    if (d.verdict === 'reopened') {
+      if (DRY) { await log(`DRY-RUN would reopen ${d.candidate}`); continue }
+      try {
+        if (lastApplied.get(d.candidate) !== 'discarded') {
+          throw new FilingError(`${d.candidate} was ${lastApplied.get(d.candidate) ?? 'never decided'}, not discarded; only a discarded take is put back`)
+        }
+        await reopen(d)
+        decidedTakes.delete(d.candidate)
+        lastApplied.delete(d.candidate)
+      } catch (e) {
+        if (!(e instanceof FilingError)) throw e
+        state.failedDecisions = { ...(state.failedDecisions ?? {}), [d.id]: e.message }
+        await log(`REOPEN ${d.id} refused: ${e.message}`)
+      }
+      state.processedDecisions.push(d.id)
+      count++
+      continue
+    }
     if (decidedTakes.has(d.candidate)) {
       if (!DRY) {
         await log(`SKIP decision ${d.id}: ${d.candidate} was already decided; the first decision stands`)
@@ -720,6 +762,7 @@ async function runDecisions(state) {
         await discard(d)
         state.processedDecisions.push(d.id)
         decidedTakes.add(d.candidate)
+        lastApplied.set(d.candidate, 'discarded')
         count++
         continue
       }

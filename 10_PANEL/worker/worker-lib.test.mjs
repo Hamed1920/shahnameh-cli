@@ -368,6 +368,42 @@ test('a take Higgsfield made for a failed job is adopted only for a failure, a r
   assert.ok(!queue.some((q) => q.adoptHfJobId), 'nothing adopted')
 })
 
+test('a queued job is cancelled only while it waits: never once it ran or is running', async () => {
+  const { P, appendJsonl } = lib.project
+  const { runJobRequests, configureRunning } = lib.requests
+  for (const id of ['J-WAIT', 'J-RAN', 'J-RUNNING']) await appendJsonl(P.queue, { jobId: id, target: 'SHM-EP001-SC001-SH0010', machine: 'test-a' })
+  await appendJsonl(P.jobRequests, { id: 'jr_cancel_wait', type: 'job.cancel', jobId: 'J-WAIT', reason: 'sent twice', machine: 'test-a' })
+  await appendJsonl(P.jobRequests, { id: 'jr_cancel_ran', type: 'job.cancel', jobId: 'J-RAN', machine: 'test-a' })
+  await appendJsonl(P.jobRequests, { id: 'jr_cancel_running', type: 'job.cancel', jobId: 'J-RUNNING', machine: 'test-a' })
+  await appendJsonl(P.jobRequests, { id: 'jr_cancel_none', type: 'job.cancel', jobId: 'J-NOWHERE', machine: 'test-a' })
+  configureRunning((id) => id === 'J-RUNNING')
+  const state = { processedRequests: [], processedJobs: ['J-RAN'], failedJobs: {} }
+  try { await runJobRequests(state) } finally { configureRunning(() => false) }
+  const results = fs.readFileSync(P.jobRequestResults, 'utf8').trim().split('\n').map((l) => JSON.parse(l))
+  const why = (id) => results.find((e) => e.reqId === id && e.event === 'rejected')?.reason ?? ''
+  assert.ok(state.processedJobs.includes('J-WAIT'), 'the waiting job is settled')
+  assert.match(state.failedJobs['J-WAIT'].reason, /cancelled before it ran: sent twice/)
+  assert.match(why('jr_cancel_ran'), /already run/)
+  assert.match(why('jr_cancel_running'), /generating now/)
+  assert.ok(!state.processedJobs.includes('J-RUNNING'))
+  assert.match(why('jr_cancel_none'), /not in the queue/)
+})
+
+test('a discarded take is put back on Review, once, and only from _discarded', async () => {
+  const { P } = lib.project
+  const { reopen, FilingError } = lib.promote
+  const hf = 'aaaabbbb-cccc-dddd-eeee-ffff00001111'
+  fs.mkdirSync(path.join(P.discarded, hf), { recursive: true })
+  fs.mkdirSync(path.join(P.staging, hf), { recursive: true })
+  fs.writeFileSync(path.join(P.discarded, hf, 'T01.mp4'), 'video')
+  const decision = { id: 'rev_re', verdict: 'reopened', hfJobId: hf, candidate: `09_OUTPUT/_staging/${hf}/T01.mp4` }
+  await reopen(decision)
+  assert.equal(fs.readFileSync(path.join(P.staging, hf, 'T01.mp4'), 'utf8'), 'video')
+  assert.equal(fs.existsSync(path.join(P.discarded, hf, 'T01.mp4')), false)
+  await reopen(decision) // the same reopen twice: already back, no error
+  await assert.rejects(() => reopen({ ...decision, hfJobId: 'nope', candidate: '09_OUTPUT/_staging/nope/T01.mp4' }), FilingError)
+})
+
 test('a voice (VOX) takes a recording and nothing else takes one', async () => {
   const { P } = lib.project
   const { checkUploads, FilingError } = lib.promote

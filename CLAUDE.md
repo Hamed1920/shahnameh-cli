@@ -171,6 +171,15 @@ Run `/project-log` at the start of a session, or read directly:
   unpulled changes to that index and, if there are some, holds with "pull first"
   (`worker/lib/git-guard.mjs`). Two machines numbering the same kind within a minute, both
   unpushed, can still clash — the validator reports it; push after each work session.
+- **Never more than one panel server, and never more than one worker per project, on a machine.**
+  The panel takes `.panel.lock` at the repo root when its server starts (`lib/panel-lock.ts`,
+  from `instrumentation.ts`); a second `npm run up` or `npm run dev` stops at once and says which
+  pid holds it. Each project's worker holds `queue/worker.lock`; a live pid holds its lock however
+  long since its heartbeat (a sleeping laptop is not a dead worker), so a second worker for the
+  same project refuses to start, and one that finds its lock taken starts nothing more and exits.
+  Five Shahnameh workers after five sleeps once generated every job of a batch five times
+  (2026-12-06). Before starting a server, check for one already running and use or stop it;
+  never start a second on another port. A job id is also sent to Higgsfield at most once.
 - **A worker refuses to start** if its machine's `queue/state.<machine>.json` is corrupt, or if
   that file does not exist yet and neither does a sound `queue/state.json` to seed it from, while
   the queue, review log, job requests or index ops have history — starting would replay them and
@@ -251,8 +260,9 @@ npm test           # panel lib + worker tests (Node 22.6+)
 
 **"start server" — HARD INSTRUCTION.** Every single time the user says "start server" in a chat,
 start the panel (`npm run up` from `10_PANEL`, in the background) **and open a new Google Chrome
-tab on `http://localhost:3000` yourself**. Never leave opening it to the user, and never skip it
-because the server was already running. On macOS: `open -a "Google Chrome" http://localhost:3000`;
+tab on `http://localhost:3000` yourself**. Never leave opening it to the user, and never skip
+opening the tab because the server was already running. Only one server runs: if one is up,
+stop it first (or keep it), never start a second. On macOS: `open -a "Google Chrome" http://localhost:3000`;
 on Windows: `Start-Process chrome "http://localhost:3000"`.
 
 Hamed's normal path for new prompts is the panel's **Prompts** page (paste or drop a document, fix
@@ -273,6 +283,7 @@ shahnameh-cli/  a project (code SHM). Any top-level folder with a project.json i
 .generate.lock  machine-wide: held while a worker reserves spend and a slot. Never committed.
 .generate-slots/ machine-wide: one lock per generation running. Never committed.
 .workers-paused "Stop all workers" on the Queue page is in force. Never committed.
+.panel.lock     machine-wide: held by the one panel server running. Never committed.
 ```
 
 Inside a project:

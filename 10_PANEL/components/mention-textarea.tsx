@@ -1,13 +1,13 @@
 'use client'
 
-import { useEffect, useId, useMemo, useRef, useState } from 'react'
+import { useEffect, useId, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { AnimatePresence, motion } from 'motion/react'
 import { AtSign, ImageOff, Search, TriangleAlert } from 'lucide-react'
 import { Lightbox } from '@/components/lightbox'
 import { Input, Textarea } from '@/components/ui/field'
 import { EASE } from '@/components/ui/motion-tokens'
-import { caretBox, type CaretBox } from '@/lib/caret'
+import { caretBox, caretLine, type CaretBox } from '@/lib/caret'
 import { cn } from '@/lib/cn'
 import { parseMentions } from '@/lib/mentions'
 import { displayOf, toDisplay, toToken } from '@/lib/mention-names'
@@ -120,15 +120,42 @@ export function MentionTextarea({
     setOpen({ at, caret, anchor })
   }
 
+  /**
+   * Where the caret goes once the box holds its new text, and how far the box was
+   * scrolled when the picker opened. Applied after React has written the value
+   * (useLayoutEffect below), never on a timer: writing a textarea's value moves
+   * its caret to the end and scrolls it to the bottom, and a caret put back
+   * before that write was lost -- the box jumped to the end after every pick.
+   */
+  const pending = useRef<{ caret: number; scrollTop: number } | null>(null)
+  function restoreCaret(caret: number) {
+    pending.current = { caret, scrollTop: area.current?.scrollTop ?? 0 }
+  }
+  useLayoutEffect(() => {
+    const want = pending.current
+    const el = area.current
+    if (!want || !el || open) return
+    pending.current = null
+    const caret = Math.min(want.caret, el.value.length)
+    // Keep the box where it was; scroll only as far as the caret needs to be seen.
+    const settle = () => {
+      const { top, height } = caretLine(el, caret)
+      let y = want.scrollTop
+      if (top < y) y = top
+      else if (top + height > y + el.clientHeight) y = top + height - el.clientHeight
+      el.scrollTop = y
+    }
+    el.focus({ preventScroll: true })
+    el.setSelectionRange(caret, caret)
+    settle()
+    // A browser that scrolls a focused caret into view does it a frame later: hold the place.
+    requestAnimationFrame(settle)
+  }, [text, open])
+
   function close(refocus = true) {
     const caret = open?.caret ?? text.length
+    if (refocus) restoreCaret(caret)
     setOpen(null)
-    if (refocus) {
-      requestAnimationFrame(() => {
-        area.current?.focus()
-        area.current?.setSelectionRange(caret, caret)
-      })
-    }
   }
 
   function pick(o: MentionOption) {
@@ -141,12 +168,9 @@ export function MentionTextarea({
     const word = displayOf(o)
     const next = `${before}${lead}${word} ${text.slice(end)}`
     const caret = start + lead.length + word.length + 1
+    restoreCaret(caret)
     emit(next)
     setOpen(null)
-    requestAnimationFrame(() => {
-      area.current?.focus()
-      area.current?.setSelectionRange(caret, caret)
-    })
   }
 
   const mentioned = parseMentions(value).map((m) => {

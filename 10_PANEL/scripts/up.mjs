@@ -85,6 +85,18 @@ async function ensureBuild() {
   return true
 }
 
+// One panel server per machine (CLAUDE.md). The server itself takes .panel.lock
+// (instrumentation.ts); this only says so at once instead of after a build.
+{
+  const { lockIsStale, readLock } = await import('../worker/lib/locks.mjs')
+  const projects = process.env.SHM_PROJECTS ? path.resolve(process.env.SHM_PROJECTS) : path.resolve(ROOT, '..')
+  const held = await readLock(path.join(projects, '.panel.lock'))
+  if (held && !lockIsStale(held)) {
+    process.stdout.write(`[panel] Another panel server is already running on this machine (pid ${held.pid}, started ${new Date(held.startedMs).toLocaleString()}). Only one runs at a time: use it at http://localhost:3000, or stop it first.\n`)
+    process.exit(1)
+  }
+}
+
 let panel
 if (DEV) {
   panel = run('panel', [NEXT, 'dev', ...extra])

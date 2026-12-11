@@ -1,0 +1,142 @@
+{
+  "jobId": "J-20261208-D3T",
+  "parentJobId": "J-20261208-9O0",
+  "hfJobId": "2b639f2a-b5c6-4a51-b53a-d9869afb4816",
+  "attempt": 3,
+  "stage": "draft",
+  "label": "PLAN 01",
+  "target": "SHM-EP018-SC001-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP018/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "BEGIN PROMPT\r\nPLAN 01 | STRAIGHT TO THE COMMAND FLOOR\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTER REFERENCES\r\n{{ZAHHAK}} @Zahhak (look 8)  {{COMMAND_LIAISON}} @Liaison Agent (look 1) {{ZAHHAK_GUARD}} @Palace Guards (look 1) \r\n\r\nLOCATION REFERENCE\r\n{{LOC_UNDERGROUND_COMMAND_CENTER}} @Zahhak Surveillance Room (look 1)  — use the supplied photograph as the fixed set.\r\n\r\nSTART BLOCK\r\n\r\nCONTINUITY AND BLOCKING\r\nThe large greenish screen is on the far wall. A long stone console divides the room lengthwise; angled workstations stand between carved stone columns on both sides. Three masked guards work at separate stations. Zahhak enters at the near end and takes the clear aisle along the LEFT side of the central console, facing the screen. The liaison follows one pace behind/right. Zahhak wears his mask and crown. Staff in left hand; living black shoulder snakes continually make small independent adjustments.\r\n\r\nLIGHT AND CAMERA\r\nSealed underground interior. Small overhead practicals, low console lamps, dull green spill from the display. No exterior view or daylight. Stay close beside Zahhak; the camera is composed even when he moves quickly.\r\n\r\nSHOT 01-01 | 0–3s | THE PACE\r\nLow 35mm lateral track. Staff tip strikes stone, weight goes onto it, weaker leg catches up. Repeat immediately. Short, impatient strides; he never breaks into a normal run.\r\n\r\nSHOT 01-02 | 3–7s | NOBODY GETS HIS ATTENTION\r\nChest-height close tracking profile on his left. A carved column passes behind his mask. A guard looks up from an angled desk as Zahhak passes; Zahhak does not even turn his eyes.\r\n\r\nSHOT 01-03 | 7–11s | STRAIGHT THROUGH\r\nFrom just behind his right shoulder, advance with him. The central console stays to his right, green screen directly ahead. The liaison has to hurry to regain his place. A serpent slides against the crown-side fold of Zahhak’s collar.\r\n\r\nSHOT 01-04 | 11–15s | FIRST ORDER\r\nNear-profile medium close. Zahhak plants the staff at the head of the aisle and gives a sharp right-hand signal before the liaison has finished raising his radio. The liaison holds the buttonless unit upright in front of his mask. Fingers still; one short dry radio squelch: kshh.\r\n\r\nEND STATE: First search order transmitted. Zahhak remains facing the screen.\r\nSOUND: Fast uneven staff strikes, shorter following footsteps, cloth, low equipment fans, one radio squelch. NO MUSIC, NO DIALOGUE, NO NARRATION.\r\nEND BLOCK\r\nEND PROMPT\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Zahhak (CHR-001 V08); match it wherever Zahhak appears.\n<<<image_2>>> is Liaison Agent (CHR-030 V01); match it wherever Liaison Agent appears.\n<<<image_3>>> is Zahhak Command Interior (LOC-048 V01); match it wherever Zahhak Command Interior appears.\n<<<image_4>>> is Zahhak Surveillance Room (LOC-053 V01); match it wherever Zahhak Surveillance Room appears.\n<<<image_5>>> is Staff - Bronze Cobra (PRP-001 V01); match it wherever Staff - Bronze Cobra appears.\n<<<image_6>>> is Liaison Agent Communicator (PRP-027 V01); match it wherever Liaison Agent Communicator appears.\n<<<image_7>>> is Palace Guards (GRP-005 V01); match it wherever Palace Guards appears.",
+  "basePrompt": "BEGIN PROMPT\r\nPLAN 01 | STRAIGHT TO THE COMMAND FLOOR\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTER REFERENCES\r\n{{ZAHHAK}} @Zahhak (look 8)  {{COMMAND_LIAISON}} @Liaison Agent (look 1) {{ZAHHAK_GUARD}} @Palace Guards (look 1) \r\n\r\nLOCATION REFERENCE\r\n{{LOC_UNDERGROUND_COMMAND_CENTER}} @Zahhak Surveillance Room (look 1)  — use the supplied photograph as the fixed set.\r\n\r\nSTART BLOCK\r\n\r\nCONTINUITY AND BLOCKING\r\nThe large greenish screen is on the far wall. A long stone console divides the room lengthwise; angled workstations stand between carved stone columns on both sides. Three masked guards work at separate stations. Zahhak enters at the near end and takes the clear aisle along the LEFT side of the central console, facing the screen. The liaison follows one pace behind/right. Zahhak wears his mask and crown. Staff in left hand; living black shoulder snakes continually make small independent adjustments.\r\n\r\nLIGHT AND CAMERA\r\nSealed underground interior. Small overhead practicals, low console lamps, dull green spill from the display. No exterior view or daylight. Stay close beside Zahhak; the camera is composed even when he moves quickly.\r\n\r\nSHOT 01-01 | 0–3s | THE PACE\r\nLow 35mm lateral track. Staff tip strikes stone, weight goes onto it, weaker leg catches up. Repeat immediately. Short, impatient strides; he never breaks into a normal run.\r\n\r\nSHOT 01-02 | 3–7s | NOBODY GETS HIS ATTENTION\r\nChest-height close tracking profile on his left. A carved column passes behind his mask. A guard looks up from an angled desk as Zahhak passes; Zahhak does not even turn his eyes.\r\n\r\nSHOT 01-03 | 7–11s | STRAIGHT THROUGH\r\nFrom just behind his right shoulder, advance with him. The central console stays to his right, green screen directly ahead. The liaison has to hurry to regain his place. A serpent slides against the crown-side fold of Zahhak’s collar.\r\n\r\nSHOT 01-04 | 11–15s | FIRST ORDER\r\nNear-profile medium close. Zahhak plants the staff at the head of the aisle and gives a sharp right-hand signal before the liaison has finished raising his radio. The liaison holds the buttonless unit upright in front of his mask. Fingers still; one short dry radio squelch: kshh.\r\n\r\nEND STATE: First search order transmitted. Zahhak remains facing the screen.\r\nSOUND: Fast uneven staff strikes, shorter following footsteps, cloth, low equipment fans, one radio squelch. NO MUSIC, NO DIALOGUE, NO NARRATION.\r\nEND BLOCK\r\nEND PROMPT",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-001/V08",
+    "@CHR-030/V01",
+    "@LOC-048/V01",
+    "@LOC-053/V01",
+    "@PRP-001/V01",
+    "@PRP-027/V01",
+    "@GRP-005/V01"
+  ],
+  "sentRefs": [
+    "@CHR-001/V08",
+    "@CHR-030/V01",
+    "@LOC-048/V01",
+    "@LOC-053/V01",
+    "@PRP-001/V01",
+    "@PRP-027/V01",
+    "@GRP-005/V01"
+  ],
+  "hfDraft": true,
+  "createdAt": "2026-12-08T19:32:55.479Z",
+  "costCredits": 45,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261208_193114_2b639f2a-b5c6-4a51-b53a-d9869afb4816.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-08T19:31:14.824642Z",
+      "display_name": "Seedance 2.5",
+      "id": "2b639f2a-b5c6-4a51-b53a-d9869afb4816",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": true,
+        "draft_job_id": null,
+        "duration": 15,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 480,
+        "medias": [
+          {
+            "data": {
+              "id": "138658a8-b09b-4c9f-9068-e178d0bff339",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/138658a8-b09b-4c9f-9068-e178d0bff339.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "0f935eef-f606-4c8d-a14f-d2baaa20ca0b",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/0f935eef-f606-4c8d-a14f-d2baaa20ca0b.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "d2f8c393-b462-4be4-abb9-dbb0e15ed784",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/d2f8c393-b462-4be4-abb9-dbb0e15ed784.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "2847b141-d82d-419b-acc2-f0e7bd0def45",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/2847b141-d82d-419b-acc2-f0e7bd0def45.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "c384a77e-af7f-4bbc-ac6b-1abdb3708299",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/c384a77e-af7f-4bbc-ac6b-1abdb3708299.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "44d6e3c0-7e90-458f-acfc-1fec5ef5ca56",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/44d6e3c0-7e90-458f-acfc-1fec5ef5ca56.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "302d8d8f-a882-4f1b-937b-7ebfcdd467da",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/302d8d8f-a882-4f1b-937b-7ebfcdd467da.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "BEGIN PROMPT\r\nPLAN 01 | STRAIGHT TO THE COMMAND FLOOR\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTER REFERENCES\r\n{{ZAHHAK}} @Zahhak (look 8)  {{COMMAND_LIAISON}} @Liaison Agent (look 1) {{ZAHHAK_GUARD}} @Palace Guards (look 1) \r\n\r\nLOCATION REFERENCE\r\n{{LOC_UNDERGROUND_COMMAND_CENTER}} @Zahhak Surveillance Room (look 1)  — use the supplied photograph as the fixed set.\r\n\r\nSTART BLOCK\r\n\r\nCONTINUITY AND BLOCKING\r\nThe large greenish screen is on the far wall. A long stone console divides the room lengthwise; angled workstations stand between carved stone columns on both sides. Three masked guards work at separate stations. Zahhak enters at the near end and takes the clear aisle along the LEFT side of the central console, facing the screen. The liaison follows one pace behind/right. Zahhak wears his mask and crown. Staff in left hand; living black shoulder snakes continually make small independent adjustments.\r\n\r\nLIGHT AND CAMERA\r\nSealed underground interior. Small overhead practicals, low console lamps, dull green spill from the display. No exterior view or daylight. Stay close beside Zahhak; the camera is composed even when he moves quickly.\r\n\r\nSHOT 01-01 | 0–3s | THE PACE\r\nLow 35mm lateral track. Staff tip strikes stone, weight goes onto it, weaker leg catches up. Repeat immediately. Short, impatient strides; he never breaks into a normal run.\r\n\r\nSHOT 01-02 | 3–7s | NOBODY GETS HIS ATTENTION\r\nChest-height close tracking profile on his left. A carved column passes behind his mask. A guard looks up from an angled desk as Zahhak passes; Zahhak does not even turn his eyes.\r\n\r\nSHOT 01-03 | 7–11s | STRAIGHT THROUGH\r\nFrom just behind his right shoulder, advance with him. The central console stays to his right, green screen directly ahead. The liaison has to hurry to regain his place. A serpent slides against the crown-side fold of Zahhak’s collar.\r\n\r\nSHOT 01-04 | 11–15s | FIRST ORDER\r\nNear-profile medium close. Zahhak plants the staff at the head of the aisle and gives a sharp right-hand signal before the liaison has finished raising his radio. The liaison holds the buttonless unit upright in front of his mask. Fingers still; one short dry radio squelch: kshh.\r\n\r\nEND STATE: First search order transmitted. Zahhak remains facing the screen.\r\nSOUND: Fast uneven staff strikes, shorter following footsteps, cloth, low equipment fans, one radio squelch. NO MUSIC, NO DIALOGUE, NO NARRATION.\r\nEND BLOCK\r\nEND PROMPT\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Zahhak (CHR-001 V08); match it wherever Zahhak appears.\n<<<image_2>>> is Liaison Agent (CHR-030 V01); match it wherever Liaison Agent appears.\n<<<image_3>>> is Zahhak Command Interior (LOC-048 V01); match it wherever Zahhak Command Interior appears.\n<<<image_4>>> is Zahhak Surveillance Room (LOC-053 V01); match it wherever Zahhak Surveillance Room appears.\n<<<image_5>>> is Staff - Bronze Cobra (PRP-001 V01); match it wherever Staff - Bronze Cobra appears.\n<<<image_6>>> is Liaison Agent Communicator (PRP-027 V01); match it wherever Liaison Agent Communicator appears.\n<<<image_7>>> is Palace Guards (GRP-005 V01); match it wherever Palace Guards appears.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "480p",
+        "seed": 1534769165,
+        "speedramp": "auto",
+        "width": 854
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261208_193114_2b639f2a-b5c6-4a51-b53a-d9869afb4816.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261208_193114_2b639f2a-b5c6-4a51-b53a-d9869afb4816_thumbnail.webp"
+    }
+  ]
+}

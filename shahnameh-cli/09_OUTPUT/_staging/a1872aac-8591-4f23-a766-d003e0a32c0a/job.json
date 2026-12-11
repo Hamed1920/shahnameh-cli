@@ -1,0 +1,122 @@
+{
+  "jobId": "J-20261208-W7A",
+  "parentJobId": "J-20261206-7SO",
+  "hfJobId": "a1872aac-8591-4f23-a766-d003e0a32c0a",
+  "attempt": 2,
+  "stage": "draft",
+  "label": "PLAN 03",
+  "target": "SHM-EP018-SC003-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP018/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "BEGIN PROMPT\r\nPLAN 03 | HIS HAND STAYS ON THE GLASS\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTER REFERENCES\r\n{{ZAHHAK}} @Zahhak (look 8)  {{COMMAND_LIAISON}} @Liaison Agent (look 1) \r\nLOCATION REFERENCE\r\n{{ZAHHAK_SECRET_UNDERGROUND_SURVEILLANCE_ROOM}} @Zahhak Surveillance Room (look 1) \r\nSCREEN CONTENT REFERENCE\r\n{{FEED_FAMILY_3_CHILDREN}} — use the approved footage of the two masked children and their mother in House 3. Display footage only.\r\n\r\nSTART BLOCK\r\n\r\nSTART STATE AND BLOCKING\r\nWindowless stone hall with scattered low CRT televisions. Zahhak, masked and crowned, stands directly before the prominent RIGHT-FOREGROUND television, facing its curved glass and looking down. The liaison waits several paces behind with the radio lowered. Exactly two people in the room. The other sets continue showing independent city and home feeds. Dim overhead spill; the family CRT gives Zahhak’s lowered mask a weak, uneven light. His shoulder serpents remain alive and move as he bends.\r\n\r\nCAMERA RHYTHM\r\nStay close. Short handheld arcs around his shoulders, physical changes of viewpoint and abrupt cuts. The television inserts are the only steady shots. Preserve the axis: on the glass we see the children; on the reverse we see Zahhak looking DOWN. Never put the children behind him in the actual room.\r\n\r\nSHOT 03-01 | 0–2s | ALMOST AN ORDER\r\nClose side view. His left hand props the staff against the LEFT side of the cabinet. His right hand starts to rise in the familiar command gesture. It hangs there. Behind him the liaison waits; he does not transmit.\r\n\r\nSHOT 03-02 | 2–3.5s | WHAT STOPPED HIM\r\nDirect insert of the curved CRT glass with its worn bezel in frame. The older child keeps searching for the father beyond the doorway. The younger child buries part of the mask against the mother’s shoulder.\r\n\r\nSHOT 03-03 | 3.5–5.5s | DOWN TO THEIR HEIGHT\r\n28mm tight handheld from Zahhak’s right. Arc and dip with him as he bends at the waist toward the low set. The raised fingers open. Focus catches the cabinet edge, then finds his hand.\r\n\r\nSHOT 03-04 | 5.5–7.5s | CONTACT\r\nOblique extreme close-up. His fingertips come to rest on the GLASS over the older child’s sleeve. Within the transmitted footage the mother draws the child closer. The sleeve moves away. His fingers remain against the image of an empty patch of wall. The screen does not respond to touch.\r\n\r\nSHOT 03-05 | 7.5–9s | THE BREATH\r\n65mm close through the mask opening. His eye follows the child; his fingers have not followed. A breath catches. He withdraws his hand without completing the signal.\r\n\r\nSHOT 03-06 | 9–11s | CROWN OFF\r\nMove behind him as he lifts the crown off and puts it on top of the CRT casing. It stays there. His hand goes to the fastening of his mask. The operator barely keeps up.\r\n\r\nSHOT 03-07 | 11–13s | THE FRAME BREAKS\r\nStrict rear view. He tears off the mask and throws it to the stone floor in front of the cabinet. The operator recoils and swings past the intended set: an unmistakable film-light stand and the edge of a boom microphone briefly enter the frame. No crew member appears.\r\n\r\nSHOT 03-08 | 13–15s | AFTER THE IMPACT\r\nThe camera drops late to the fallen mask. Beyond it, only the actor’s bent back and the cabinet. His bare face is NEVER visible, including in the curved screen or wet floor. The children's feed keeps playing.\r\n\r\nEND STATE: Mask on the floor in front of the family CRT; crown on top of its casing; staff against its left side. Final order still unsent.\r\nSOUND: CRT hum, fingertip on glass, caught breath, crown touching the casing, mask hitting stone, accidental microphone-handling rustle. NO MUSIC, NO DIALOGUE, NO NARRATION.\r\nEND BLOCK\r\nEND PROMPT\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Zahhak (CHR-001 V08); match it wherever Zahhak appears.\n<<<image_2>>> is Liaison Agent (CHR-030 V01); match it wherever Liaison Agent appears.\n<<<image_3>>> is Zahhak Surveillance Room (LOC-053 V01); match it wherever Zahhak Surveillance Room appears.\n<<<image_4>>> is Staff - Bronze Cobra (PRP-001 V01); match it wherever Staff - Bronze Cobra appears.\n<<<image_5>>> is Liaison Agent Communicator (PRP-027 V01); match it wherever Liaison Agent Communicator appears.",
+  "basePrompt": "BEGIN PROMPT\r\nPLAN 03 | HIS HAND STAYS ON THE GLASS\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTER REFERENCES\r\n{{ZAHHAK}} @Zahhak (look 8)  {{COMMAND_LIAISON}} @Liaison Agent (look 1) \r\nLOCATION REFERENCE\r\n{{ZAHHAK_SECRET_UNDERGROUND_SURVEILLANCE_ROOM}} @Zahhak Surveillance Room (look 1) \r\nSCREEN CONTENT REFERENCE\r\n{{FEED_FAMILY_3_CHILDREN}} — use the approved footage of the two masked children and their mother in House 3. Display footage only.\r\n\r\nSTART BLOCK\r\n\r\nSTART STATE AND BLOCKING\r\nWindowless stone hall with scattered low CRT televisions. Zahhak, masked and crowned, stands directly before the prominent RIGHT-FOREGROUND television, facing its curved glass and looking down. The liaison waits several paces behind with the radio lowered. Exactly two people in the room. The other sets continue showing independent city and home feeds. Dim overhead spill; the family CRT gives Zahhak’s lowered mask a weak, uneven light. His shoulder serpents remain alive and move as he bends.\r\n\r\nCAMERA RHYTHM\r\nStay close. Short handheld arcs around his shoulders, physical changes of viewpoint and abrupt cuts. The television inserts are the only steady shots. Preserve the axis: on the glass we see the children; on the reverse we see Zahhak looking DOWN. Never put the children behind him in the actual room.\r\n\r\nSHOT 03-01 | 0–2s | ALMOST AN ORDER\r\nClose side view. His left hand props the staff against the LEFT side of the cabinet. His right hand starts to rise in the familiar command gesture. It hangs there. Behind him the liaison waits; he does not transmit.\r\n\r\nSHOT 03-02 | 2–3.5s | WHAT STOPPED HIM\r\nDirect insert of the curved CRT glass with its worn bezel in frame. The older child keeps searching for the father beyond the doorway. The younger child buries part of the mask against the mother’s shoulder.\r\n\r\nSHOT 03-03 | 3.5–5.5s | DOWN TO THEIR HEIGHT\r\n28mm tight handheld from Zahhak’s right. Arc and dip with him as he bends at the waist toward the low set. The raised fingers open. Focus catches the cabinet edge, then finds his hand.\r\n\r\nSHOT 03-04 | 5.5–7.5s | CONTACT\r\nOblique extreme close-up. His fingertips come to rest on the GLASS over the older child’s sleeve. Within the transmitted footage the mother draws the child closer. The sleeve moves away. His fingers remain against the image of an empty patch of wall. The screen does not respond to touch.\r\n\r\nSHOT 03-05 | 7.5–9s | THE BREATH\r\n65mm close through the mask opening. His eye follows the child; his fingers have not followed. A breath catches. He withdraws his hand without completing the signal.\r\n\r\nSHOT 03-06 | 9–11s | CROWN OFF\r\nMove behind him as he lifts the crown off and puts it on top of the CRT casing. It stays there. His hand goes to the fastening of his mask. The operator barely keeps up.\r\n\r\nSHOT 03-07 | 11–13s | THE FRAME BREAKS\r\nStrict rear view. He tears off the mask and throws it to the stone floor in front of the cabinet. The operator recoils and swings past the intended set: an unmistakable film-light stand and the edge of a boom microphone briefly enter the frame. No crew member appears.\r\n\r\nSHOT 03-08 | 13–15s | AFTER THE IMPACT\r\nThe camera drops late to the fallen mask. Beyond it, only the actor’s bent back and the cabinet. His bare face is NEVER visible, including in the curved screen or wet floor. The children's feed keeps playing.\r\n\r\nEND STATE: Mask on the floor in front of the family CRT; crown on top of its casing; staff against its left side. Final order still unsent.\r\nSOUND: CRT hum, fingertip on glass, caught breath, crown touching the casing, mask hitting stone, accidental microphone-handling rustle. NO MUSIC, NO DIALOGUE, NO NARRATION.\r\nEND BLOCK\r\nEND PROMPT",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-001/V08",
+    "@CHR-030/V01",
+    "@LOC-053/V01",
+    "@PRP-001/V01",
+    "@PRP-027/V01"
+  ],
+  "sentRefs": [
+    "@CHR-001/V08",
+    "@CHR-030/V01",
+    "@LOC-053/V01",
+    "@PRP-001/V01",
+    "@PRP-027/V01"
+  ],
+  "hfDraft": true,
+  "createdAt": "2026-12-08T19:55:49.998Z",
+  "costCredits": 45,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261208_195414_a1872aac-8591-4f23-a766-d003e0a32c0a.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-08T19:54:14.428677Z",
+      "display_name": "Seedance 2.5",
+      "id": "a1872aac-8591-4f23-a766-d003e0a32c0a",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": true,
+        "draft_job_id": null,
+        "duration": 15,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 480,
+        "medias": [
+          {
+            "data": {
+              "id": "0670beec-6fee-4a16-9e65-338c8b2c24f2",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/0670beec-6fee-4a16-9e65-338c8b2c24f2.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "c7602e72-c509-4c84-9eee-0fb361d7438a",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/c7602e72-c509-4c84-9eee-0fb361d7438a.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "04090834-f88c-4e73-bfb7-cb1f36cba70c",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/04090834-f88c-4e73-bfb7-cb1f36cba70c.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "33bedcfd-da66-48c6-9c3c-5b37c2ccd6b2",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/33bedcfd-da66-48c6-9c3c-5b37c2ccd6b2.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "3ddd3033-3665-442b-9e98-e1e569f169b8",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/3ddd3033-3665-442b-9e98-e1e569f169b8.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "BEGIN PROMPT\r\nPLAN 03 | HIS HAND STAYS ON THE GLASS\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTER REFERENCES\r\n{{ZAHHAK}} @Zahhak (look 8)  {{COMMAND_LIAISON}} @Liaison Agent (look 1) \r\nLOCATION REFERENCE\r\n{{ZAHHAK_SECRET_UNDERGROUND_SURVEILLANCE_ROOM}} @Zahhak Surveillance Room (look 1) \r\nSCREEN CONTENT REFERENCE\r\n{{FEED_FAMILY_3_CHILDREN}} — use the approved footage of the two masked children and their mother in House 3. Display footage only.\r\n\r\nSTART BLOCK\r\n\r\nSTART STATE AND BLOCKING\r\nWindowless stone hall with scattered low CRT televisions. Zahhak, masked and crowned, stands directly before the prominent RIGHT-FOREGROUND television, facing its curved glass and looking down. The liaison waits several paces behind with the radio lowered. Exactly two people in the room. The other sets continue showing independent city and home feeds. Dim overhead spill; the family CRT gives Zahhak’s lowered mask a weak, uneven light. His shoulder serpents remain alive and move as he bends.\r\n\r\nCAMERA RHYTHM\r\nStay close. Short handheld arcs around his shoulders, physical changes of viewpoint and abrupt cuts. The television inserts are the only steady shots. Preserve the axis: on the glass we see the children; on the reverse we see Zahhak looking DOWN. Never put the children behind him in the actual room.\r\n\r\nSHOT 03-01 | 0–2s | ALMOST AN ORDER\r\nClose side view. His left hand props the staff against the LEFT side of the cabinet. His right hand starts to rise in the familiar command gesture. It hangs there. Behind him the liaison waits; he does not transmit.\r\n\r\nSHOT 03-02 | 2–3.5s | WHAT STOPPED HIM\r\nDirect insert of the curved CRT glass with its worn bezel in frame. The older child keeps searching for the father beyond the doorway. The younger child buries part of the mask against the mother’s shoulder.\r\n\r\nSHOT 03-03 | 3.5–5.5s | DOWN TO THEIR HEIGHT\r\n28mm tight handheld from Zahhak’s right. Arc and dip with him as he bends at the waist toward the low set. The raised fingers open. Focus catches the cabinet edge, then finds his hand.\r\n\r\nSHOT 03-04 | 5.5–7.5s | CONTACT\r\nOblique extreme close-up. His fingertips come to rest on the GLASS over the older child’s sleeve. Within the transmitted footage the mother draws the child closer. The sleeve moves away. His fingers remain against the image of an empty patch of wall. The screen does not respond to touch.\r\n\r\nSHOT 03-05 | 7.5–9s | THE BREATH\r\n65mm close through the mask opening. His eye follows the child; his fingers have not followed. A breath catches. He withdraws his hand without completing the signal.\r\n\r\nSHOT 03-06 | 9–11s | CROWN OFF\r\nMove behind him as he lifts the crown off and puts it on top of the CRT casing. It stays there. His hand goes to the fastening of his mask. The operator barely keeps up.\r\n\r\nSHOT 03-07 | 11–13s | THE FRAME BREAKS\r\nStrict rear view. He tears off the mask and throws it to the stone floor in front of the cabinet. The operator recoils and swings past the intended set: an unmistakable film-light stand and the edge of a boom microphone briefly enter the frame. No crew member appears.\r\n\r\nSHOT 03-08 | 13–15s | AFTER THE IMPACT\r\nThe camera drops late to the fallen mask. Beyond it, only the actor’s bent back and the cabinet. His bare face is NEVER visible, including in the curved screen or wet floor. The children's feed keeps playing.\r\n\r\nEND STATE: Mask on the floor in front of the family CRT; crown on top of its casing; staff against its left side. Final order still unsent.\r\nSOUND: CRT hum, fingertip on glass, caught breath, crown touching the casing, mask hitting stone, accidental microphone-handling rustle. NO MUSIC, NO DIALOGUE, NO NARRATION.\r\nEND BLOCK\r\nEND PROMPT\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Zahhak (CHR-001 V08); match it wherever Zahhak appears.\n<<<image_2>>> is Liaison Agent (CHR-030 V01); match it wherever Liaison Agent appears.\n<<<image_3>>> is Zahhak Surveillance Room (LOC-053 V01); match it wherever Zahhak Surveillance Room appears.\n<<<image_4>>> is Staff - Bronze Cobra (PRP-001 V01); match it wherever Staff - Bronze Cobra appears.\n<<<image_5>>> is Liaison Agent Communicator (PRP-027 V01); match it wherever Liaison Agent Communicator appears.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "480p",
+        "seed": 772586580,
+        "speedramp": "auto",
+        "width": 854
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261208_195414_a1872aac-8591-4f23-a766-d003e0a32c0a.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261208_195414_a1872aac-8591-4f23-a766-d003e0a32c0a_thumbnail.webp"
+    }
+  ]
+}

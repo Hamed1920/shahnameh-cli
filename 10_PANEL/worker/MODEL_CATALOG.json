@@ -1,6 +1,6 @@
 {
  "_comment": "Written by the worker from `higgsfield model list` / `model get` (worker/lib/models.mjs). Do not edit by hand; refresh from the Prompts page or restart a worker once it is a day old.",
- "fetchedAt": "2026-12-06T00:36:57.536Z",
+ "fetchedAt": "2026-12-08T16:58:48.716Z",
  "models": {
   "3d_jutsu_angles": {
    "job_type": "3d_jutsu_angles",
@@ -2447,6 +2447,280 @@
     "draft": "720p",
     "final": "1080p",
     "options": [
+     "720p",
+     "1080p"
+    ]
+   }
+  },
+  "happy_wan": {
+   "job_type": "happy_wan",
+   "display_name": "Happy Wan",
+   "type": "video",
+   "usable": true,
+   "params": [
+    {
+     "name": "aspect_ratio",
+     "type": "string",
+     "default": "auto",
+     "required": false,
+     "enum": [
+      "auto",
+      "21:9",
+      "16:9",
+      "4:3",
+      "1:1",
+      "3:4",
+      "9:16"
+     ]
+    },
+    {
+     "name": "audio_references",
+     "type": "array",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "duration",
+     "type": "integer",
+     "default": 5,
+     "required": false,
+     "min": 2,
+     "max": 45
+    },
+    {
+     "name": "end_image",
+     "type": "object|null",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "generate_audio",
+     "type": "boolean",
+     "default": true,
+     "required": false
+    },
+    {
+     "name": "image_references",
+     "type": "array",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "mode",
+     "type": "string",
+     "default": "generate",
+     "required": false,
+     "enum": [
+      "generate",
+      "video_edit",
+      "video_extend"
+     ]
+    },
+    {
+     "name": "prompt",
+     "type": "string",
+     "default": null,
+     "required": true
+    },
+    {
+     "name": "resolution",
+     "type": "string",
+     "default": "720p",
+     "required": false,
+     "enum": [
+      "480p",
+      "720p",
+      "1080p"
+     ]
+    },
+    {
+     "name": "start_image",
+     "type": "object|null",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "video_references",
+     "type": "array",
+     "default": null,
+     "required": false
+    }
+   ],
+   "rules": [
+    "(params.start_image == null && params.end_image == null) || (size(params.image_references) + size(params.video_references) + size(params.audio_references) == 0)",
+    "params.mode != \"video_edit\" || (size(params.video_references) == 1 && params.start_image == null && params.end_image == null)",
+    "params.mode != \"video_extend\" || (size(params.video_references) >= 1 && params.start_image == null && params.end_image == null)",
+    "params.mode != \"video_extend\" || (size(params.image_references) == 0 && size(params.audio_references) == 0)"
+   ],
+   "ruleDetails": [
+    {
+     "cel": "(params.start_image == null && params.end_image == null) || (size(params.image_references) + size(params.video_references) + size(params.audio_references) == 0)",
+     "message": "start_image/end_image cannot be combined with reference media"
+    },
+    {
+     "cel": "params.mode != \"video_edit\" || (size(params.video_references) == 1 && params.start_image == null && params.end_image == null)",
+     "message": "video editing requires exactly one video and no frames"
+    },
+    {
+     "cel": "params.mode != \"video_extend\" || (size(params.video_references) >= 1 && params.start_image == null && params.end_image == null)",
+     "message": "video extension requires a source video and no frames"
+    },
+    {
+     "cel": "params.mode != \"video_extend\" || (size(params.image_references) == 0 && size(params.audio_references) == 0)",
+     "message": "video extension does not accept image or audio references"
+    }
+   ],
+   "refs": {
+    "param": "image_references",
+    "max": 12,
+    "min": 0
+   },
+   "sound": {
+    "param": "generate_audio",
+    "kind": "bool"
+   },
+   "stages": {
+    "draft": "480p",
+    "final": "1080p",
+    "options": [
+     "480p",
+     "720p",
+     "1080p"
+    ]
+   }
+  },
+  "happy_wan_prime": {
+   "job_type": "happy_wan_prime",
+   "display_name": "Happy Wan Prime",
+   "type": "video",
+   "usable": true,
+   "params": [
+    {
+     "name": "aspect_ratio",
+     "type": "string",
+     "default": "auto",
+     "required": false,
+     "enum": [
+      "auto",
+      "21:9",
+      "16:9",
+      "4:3",
+      "1:1",
+      "3:4",
+      "9:16"
+     ]
+    },
+    {
+     "name": "audio_references",
+     "type": "array",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "duration",
+     "type": "integer",
+     "default": 5,
+     "required": false,
+     "min": 2,
+     "max": 45
+    },
+    {
+     "name": "end_image",
+     "type": "object|null",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "generate_audio",
+     "type": "boolean",
+     "default": true,
+     "required": false
+    },
+    {
+     "name": "image_references",
+     "type": "array",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "mode",
+     "type": "string",
+     "default": "generate",
+     "required": false,
+     "enum": [
+      "generate",
+      "video_edit",
+      "video_extend"
+     ]
+    },
+    {
+     "name": "prompt",
+     "type": "string",
+     "default": null,
+     "required": true
+    },
+    {
+     "name": "resolution",
+     "type": "string",
+     "default": "720p",
+     "required": false,
+     "enum": [
+      "480p",
+      "720p",
+      "1080p"
+     ]
+    },
+    {
+     "name": "start_image",
+     "type": "object|null",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "video_references",
+     "type": "array",
+     "default": null,
+     "required": false
+    }
+   ],
+   "rules": [
+    "(params.start_image == null && params.end_image == null) || (size(params.image_references) + size(params.video_references) + size(params.audio_references) == 0)",
+    "params.mode != \"video_edit\" || (size(params.video_references) == 1 && params.start_image == null && params.end_image == null)",
+    "params.mode != \"video_extend\" || (size(params.video_references) >= 1 && params.start_image == null && params.end_image == null)",
+    "params.mode != \"video_extend\" || (size(params.image_references) == 0 && size(params.audio_references) == 0)"
+   ],
+   "ruleDetails": [
+    {
+     "cel": "(params.start_image == null && params.end_image == null) || (size(params.image_references) + size(params.video_references) + size(params.audio_references) == 0)",
+     "message": "start_image/end_image cannot be combined with reference media"
+    },
+    {
+     "cel": "params.mode != \"video_edit\" || (size(params.video_references) == 1 && params.start_image == null && params.end_image == null)",
+     "message": "video editing requires exactly one video and no frames"
+    },
+    {
+     "cel": "params.mode != \"video_extend\" || (size(params.video_references) >= 1 && params.start_image == null && params.end_image == null)",
+     "message": "video extension requires a source video and no frames"
+    },
+    {
+     "cel": "params.mode != \"video_extend\" || (size(params.image_references) == 0 && size(params.audio_references) == 0)",
+     "message": "video extension does not accept image or audio references"
+    }
+   ],
+   "refs": {
+    "param": "image_references",
+    "max": 12,
+    "min": 0
+   },
+   "sound": {
+    "param": "generate_audio",
+    "kind": "bool"
+   },
+   "stages": {
+    "draft": "480p",
+    "final": "1080p",
+    "options": [
+     "480p",
      "720p",
      "1080p"
     ]

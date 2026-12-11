@@ -74,6 +74,9 @@ const emit = (event) => appendJsonl(P.jobRequestResults, { ...event, ts: new Dat
 
 let cfg = null
 export function configure(c) { cfg = c }
+/** Whether this worker is generating a job right now (worker.mjs inFlight); set by the worker. */
+let isRunning = () => false
+export function configureRunning(fn) { isRunning = fn }
 
 // ---------------------------------------------------------------- folding
 
@@ -579,6 +582,29 @@ const HANDLERS = {
    */
   async 'job.dismiss'(req) {
     await log(`REMOVED failed job ${req.jobId} from the Queue page`)
+  },
+
+  /**
+   * Take a queued job out before it generates: a requeue sent twice, a prompt
+   * that changed its mind. Only while it waits: once it is running or in the
+   * ledger it has been sent and is paid for. Recorded as a failure saying it was
+   * cancelled, so the Queue page shows it (and can dismiss it). The drain loop
+   * checks processedJobs again under GENERATE_LOCK, so a job starting this
+   * moment is either cancelled or running, never both.
+   */
+  async 'job.cancel'(req, { state, dry }) {
+    const queue = await readJsonl(P.queue)
+    const job = queue.find((q) => q.jobId === req.jobId)
+    if (!job) fail(`job ${req.jobId} is not in the queue file`)
+    if ((state.processedJobs ?? []).includes(req.jobId)) fail(`job ${req.jobId} has already run or been settled; nothing to cancel`)
+    if (isRunning(req.jobId)) fail(`job ${req.jobId} is generating now; it cannot be cancelled`)
+    const { rows } = await readCsv(P.ledger)
+    if (rows.some((r) => r.job_id === req.jobId)) fail(`job ${req.jobId} was already sent to Higgsfield (ledger)`)
+    if (dry) { await log(`DRY-RUN would cancel ${req.jobId}`); return }
+    state.processedJobs.push(req.jobId)
+    const why = `cancelled before it ran${req.reason ? `: ${req.reason}` : ''}`
+    state.failedJobs = { ...(state.failedJobs ?? {}), [req.jobId]: { reason: why, at: new Date().toISOString() } }
+    await log(`CANCELLED ${req.jobId} ${job.target ?? ''} before it ran${req.reason ? ` (${req.reason})` : ''}`)
   },
 }
 

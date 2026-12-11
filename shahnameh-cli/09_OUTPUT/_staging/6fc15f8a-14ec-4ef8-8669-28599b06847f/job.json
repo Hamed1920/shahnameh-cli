@@ -1,0 +1,142 @@
+{
+  "jobId": "J-20261209-YZJ",
+  "parentJobId": "J-20261206-I7Q",
+  "hfJobId": "6fc15f8a-14ec-4ef8-8669-28599b06847f",
+  "attempt": 2,
+  "stage": "draft",
+  "label": "PLAN 08",
+  "target": "SHM-EP018-SC008-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP018/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "BEGIN PROMPT\r\nPLAN 08 | FAMILY THREE: THE IMAGE THAT REACHES ZAHHAK\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTER REFERENCES\r\n{{FAMILY_3_MOTHER}} @Family Three Mother (look 1) {{FAMILY_3_FATHER}} @Family Three Father (look 1) {{FAMILY_3_YOUNGER_CHILD}} @Family Three Elder Child (look 1) \r\n{{FAMILY_3_OLDER_CHILD}} @Family Three Elder Child (look 1) {{ZAHHAK_GUARD}} @Palace Guards (look 1) \r\nLOCATION REFERENCE\r\n{{LOC_HOUSE_3}} @Family Three House (look 1) \r\n\r\nSTART BLOCK\r\n\r\nBLOCKING AND LIGHT\r\nBroad doorway. Mother stays inside: younger child on her LEFT arm, older child on her RIGHT. Father starts nearest the door and ends outside. Guards force the division. Do not swap the children or pass the younger child to another adult. Cool, plainly visible daylight from the doorway; handmade masks fixed.\r\n\r\nCAMERA RHYTHM\r\nBegin in the middle of the family, tight handheld, with hard cuts and brief foreground collisions. The last three seconds must also work as a clean live-feed insert: steady enough to read both children's eyes and gestures. No monitor border in this source footage.\r\n\r\nSHOT 08-01 | 0–2s — From the mother’s right: guards flood the broad opening. The older child starts toward the father. Mother catches the child’s sleeve with her free right hand.\r\nSHOT 08-02 | 2–4s — Handheld at the father’s shoulder. He tries to stay in the opening. He is shoved outside; the camera loses him behind a guard, then whips toward the family he is trying to reach.\r\nSHOT 08-03 | 4–6s — Low inside. The older child pulls toward the doorway. The younger child flinches against the mother’s left collar. She turns her own back partly toward the guards to shelter the smaller body.\r\nSHOT 08-04 | 6–8s — Exterior reverse. Father catches himself against the wall and goes straight back toward the door. A guard blocks him. He presses close, listening for the children.\r\nSHOT 08-05 | 8–10s — Inside, tight on the mother’s right hand. She draws the older child back against her side, fighting to keep them together. The child is still watching the door.\r\nSHOT 08-06 | 10–12s — Pan sharply from a guard’s shoulder to the older child’s eyes. Focus catches the jamb first, then the eyes. A heavy movement outside makes both children start.\r\nSHOT 08-07 | 12–15s — Clean medium close from inside, front three-quarter: younger child tucked into the mother’s left shoulder, older child on her right looking out for the father. Mother’s free hand tightens around the older child's sleeve. Hold all three in their true positions. No one looks into the lens.\r\n\r\nEND STATE: Mother and both children inside; father separated outside.\r\nSOUND: Boots, scraping wall, cloth tension, children's frightened breathing, muffled movement beyond the door. NO MUSIC, NO DIALOGUE, NO NARRATION.\r\nEND BLOCK\r\nEND PROMPT\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Family Three Younger Child (CHR-028 V01); match it wherever Family Three Younger Child appears.\n<<<image_2>>> is Family Three Father (CHR-025 V01); match it wherever Family Three Father appears.\n<<<image_3>>> is Family Three Mother (CHR-026 V01); match it wherever Family Three Mother appears.\n<<<image_4>>> is Family Three Elder Child (CHR-027 V01); match it wherever Family Three Elder Child appears.\n<<<image_5>>> is Palace Guards (GRP-005 V01); match it wherever Palace Guards appears.\n<<<image_6>>> is Family Three House (LOC-047 V01); match it wherever Family Three House appears.\n<<<image_7>>> is City Head Communicator (PRP-028 V01); match it wherever City Head Communicator appears.",
+  "basePrompt": "BEGIN PROMPT\r\nPLAN 08 | FAMILY THREE: THE IMAGE THAT REACHES ZAHHAK\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTER REFERENCES\r\n{{FAMILY_3_MOTHER}} @Family Three Mother (look 1) {{FAMILY_3_FATHER}} @Family Three Father (look 1) {{FAMILY_3_YOUNGER_CHILD}} @Family Three Elder Child (look 1) \r\n{{FAMILY_3_OLDER_CHILD}} @Family Three Elder Child (look 1) {{ZAHHAK_GUARD}} @Palace Guards (look 1) \r\nLOCATION REFERENCE\r\n{{LOC_HOUSE_3}} @Family Three House (look 1) \r\n\r\nSTART BLOCK\r\n\r\nBLOCKING AND LIGHT\r\nBroad doorway. Mother stays inside: younger child on her LEFT arm, older child on her RIGHT. Father starts nearest the door and ends outside. Guards force the division. Do not swap the children or pass the younger child to another adult. Cool, plainly visible daylight from the doorway; handmade masks fixed.\r\n\r\nCAMERA RHYTHM\r\nBegin in the middle of the family, tight handheld, with hard cuts and brief foreground collisions. The last three seconds must also work as a clean live-feed insert: steady enough to read both children's eyes and gestures. No monitor border in this source footage.\r\n\r\nSHOT 08-01 | 0–2s — From the mother’s right: guards flood the broad opening. The older child starts toward the father. Mother catches the child’s sleeve with her free right hand.\r\nSHOT 08-02 | 2–4s — Handheld at the father’s shoulder. He tries to stay in the opening. He is shoved outside; the camera loses him behind a guard, then whips toward the family he is trying to reach.\r\nSHOT 08-03 | 4–6s — Low inside. The older child pulls toward the doorway. The younger child flinches against the mother’s left collar. She turns her own back partly toward the guards to shelter the smaller body.\r\nSHOT 08-04 | 6–8s — Exterior reverse. Father catches himself against the wall and goes straight back toward the door. A guard blocks him. He presses close, listening for the children.\r\nSHOT 08-05 | 8–10s — Inside, tight on the mother’s right hand. She draws the older child back against her side, fighting to keep them together. The child is still watching the door.\r\nSHOT 08-06 | 10–12s — Pan sharply from a guard’s shoulder to the older child’s eyes. Focus catches the jamb first, then the eyes. A heavy movement outside makes both children start.\r\nSHOT 08-07 | 12–15s — Clean medium close from inside, front three-quarter: younger child tucked into the mother’s left shoulder, older child on her right looking out for the father. Mother’s free hand tightens around the older child's sleeve. Hold all three in their true positions. No one looks into the lens.\r\n\r\nEND STATE: Mother and both children inside; father separated outside.\r\nSOUND: Boots, scraping wall, cloth tension, children's frightened breathing, muffled movement beyond the door. NO MUSIC, NO DIALOGUE, NO NARRATION.\r\nEND BLOCK\r\nEND PROMPT",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-028/V01",
+    "@CHR-025/V01",
+    "@CHR-026/V01",
+    "@CHR-027/V01",
+    "@GRP-005/V01",
+    "@LOC-047/V01",
+    "@PRP-028/V01"
+  ],
+  "sentRefs": [
+    "@CHR-028/V01",
+    "@CHR-025/V01",
+    "@CHR-026/V01",
+    "@CHR-027/V01",
+    "@GRP-005/V01",
+    "@LOC-047/V01",
+    "@PRP-028/V01"
+  ],
+  "hfDraft": true,
+  "createdAt": "2026-12-09T08:33:44.298Z",
+  "costCredits": 45,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261209_083153_6fc15f8a-14ec-4ef8-8669-28599b06847f.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-09T08:31:53.45101Z",
+      "display_name": "Seedance 2.5",
+      "id": "6fc15f8a-14ec-4ef8-8669-28599b06847f",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": true,
+        "draft_job_id": null,
+        "duration": 15,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 480,
+        "medias": [
+          {
+            "data": {
+              "id": "92a51a41-9df3-43db-b3ee-4ae706e4f570",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/92a51a41-9df3-43db-b3ee-4ae706e4f570.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "c09ac416-5c56-4d76-8f8b-4233fd167182",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/c09ac416-5c56-4d76-8f8b-4233fd167182.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "abfcd24a-4cb3-4100-9c55-9ed8bcdd81a7",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/abfcd24a-4cb3-4100-9c55-9ed8bcdd81a7.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "49e337b4-9b6d-45c1-93c6-4dad7efd7f01",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/49e337b4-9b6d-45c1-93c6-4dad7efd7f01.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "acc46b30-eb26-43a8-a248-74b66d2906dc",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/acc46b30-eb26-43a8-a248-74b66d2906dc.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "2b650891-3388-4072-8391-1181381b0a90",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/2b650891-3388-4072-8391-1181381b0a90.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "5aafe626-1108-46a0-8e9d-6107d4c73c70",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/5aafe626-1108-46a0-8e9d-6107d4c73c70.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "BEGIN PROMPT\r\nPLAN 08 | FAMILY THREE: THE IMAGE THAT REACHES ZAHHAK\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTER REFERENCES\r\n{{FAMILY_3_MOTHER}} @Family Three Mother (look 1) {{FAMILY_3_FATHER}} @Family Three Father (look 1) {{FAMILY_3_YOUNGER_CHILD}} @Family Three Elder Child (look 1) \r\n{{FAMILY_3_OLDER_CHILD}} @Family Three Elder Child (look 1) {{ZAHHAK_GUARD}} @Palace Guards (look 1) \r\nLOCATION REFERENCE\r\n{{LOC_HOUSE_3}} @Family Three House (look 1) \r\n\r\nSTART BLOCK\r\n\r\nBLOCKING AND LIGHT\r\nBroad doorway. Mother stays inside: younger child on her LEFT arm, older child on her RIGHT. Father starts nearest the door and ends outside. Guards force the division. Do not swap the children or pass the younger child to another adult. Cool, plainly visible daylight from the doorway; handmade masks fixed.\r\n\r\nCAMERA RHYTHM\r\nBegin in the middle of the family, tight handheld, with hard cuts and brief foreground collisions. The last three seconds must also work as a clean live-feed insert: steady enough to read both children's eyes and gestures. No monitor border in this source footage.\r\n\r\nSHOT 08-01 | 0–2s — From the mother’s right: guards flood the broad opening. The older child starts toward the father. Mother catches the child’s sleeve with her free right hand.\r\nSHOT 08-02 | 2–4s — Handheld at the father’s shoulder. He tries to stay in the opening. He is shoved outside; the camera loses him behind a guard, then whips toward the family he is trying to reach.\r\nSHOT 08-03 | 4–6s — Low inside. The older child pulls toward the doorway. The younger child flinches against the mother’s left collar. She turns her own back partly toward the guards to shelter the smaller body.\r\nSHOT 08-04 | 6–8s — Exterior reverse. Father catches himself against the wall and goes straight back toward the door. A guard blocks him. He presses close, listening for the children.\r\nSHOT 08-05 | 8–10s — Inside, tight on the mother’s right hand. She draws the older child back against her side, fighting to keep them together. The child is still watching the door.\r\nSHOT 08-06 | 10–12s — Pan sharply from a guard’s shoulder to the older child’s eyes. Focus catches the jamb first, then the eyes. A heavy movement outside makes both children start.\r\nSHOT 08-07 | 12–15s — Clean medium close from inside, front three-quarter: younger child tucked into the mother’s left shoulder, older child on her right looking out for the father. Mother’s free hand tightens around the older child's sleeve. Hold all three in their true positions. No one looks into the lens.\r\n\r\nEND STATE: Mother and both children inside; father separated outside.\r\nSOUND: Boots, scraping wall, cloth tension, children's frightened breathing, muffled movement beyond the door. NO MUSIC, NO DIALOGUE, NO NARRATION.\r\nEND BLOCK\r\nEND PROMPT\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Family Three Younger Child (CHR-028 V01); match it wherever Family Three Younger Child appears.\n<<<image_2>>> is Family Three Father (CHR-025 V01); match it wherever Family Three Father appears.\n<<<image_3>>> is Family Three Mother (CHR-026 V01); match it wherever Family Three Mother appears.\n<<<image_4>>> is Family Three Elder Child (CHR-027 V01); match it wherever Family Three Elder Child appears.\n<<<image_5>>> is Palace Guards (GRP-005 V01); match it wherever Palace Guards appears.\n<<<image_6>>> is Family Three House (LOC-047 V01); match it wherever Family Three House appears.\n<<<image_7>>> is City Head Communicator (PRP-028 V01); match it wherever City Head Communicator appears.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "480p",
+        "seed": 1131177685,
+        "speedramp": "auto",
+        "width": 854
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261209_083153_6fc15f8a-14ec-4ef8-8669-28599b06847f.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261209_083153_6fc15f8a-14ec-4ef8-8669-28599b06847f_thumbnail.webp"
+    }
+  ]
+}

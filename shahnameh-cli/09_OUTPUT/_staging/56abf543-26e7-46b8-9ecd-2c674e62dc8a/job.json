@@ -1,0 +1,112 @@
+{
+  "jobId": "J-20261209-PVQ",
+  "parentJobId": "J-20261206-RR2",
+  "hfJobId": "56abf543-26e7-46b8-9ecd-2c674e62dc8a",
+  "attempt": 2,
+  "stage": "draft",
+  "label": "PLAN 13",
+  "target": "SHM-EP018-SC013-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP018/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "BEGIN PROMPT\r\nPLAN 13 | BEYOND THE CITY\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTER REFERENCES\r\n{{FARANAK}} @Faranak (look 1) {{ABTIN}} @Abtin (look 1) {{NEWBORN_FEREYDUN}} @Fereydoun Newborn (look 1) \r\nLOCATION REFERENCE\r\n{{LOC_OPEN_COUNTRY_PATH}} @Abtin Faranak Shelter (look 1)  — an exposed, ordinary track across open ground well beyond the city.\r\n\r\nSTART BLOCK\r\n\r\nCONTINUITY AND BLOCKING\r\nExterior, full daylight. The escape from the building has already happened. From the opening frame Faranak and Abtin are walking AWAY from the camera on the same path. Faranak is on frame left, Abtin on frame right. The wrapped newborn stays against the FRONT of Faranak’s chest; from behind, only a fold of the bundle is visible at her elbow. She is newly postpartum and walking under her own power, with some weight still leaning into Abtin. He matches her pace. The city is far behind the camera. Ahead of them: open ground and the continuing path. Only these three people.\r\n\r\nLIGHT AND CAMERA\r\nPlain daytime sky, open exposure, visible distance, restrained color. One continuous 35mm rear follow at human shoulder height, about four metres behind them. Walk with them. Keep their backs and the path ahead in frame throughout. Gentle footstep movement remains in the handheld image; no crane, overtaking, front angle or cutaway.\r\n\r\nSHOT 13-01 | 0–15s | KEEP WALKING\r\n0–5s: They are already some distance down the path. For the first time there is room around their bodies. The camera settles into their pace instead of chasing to catch them.\r\n5–10s: Faranak adjusts the bundle once against her chest without stopping. Abtin shortens one stride to stay level with her. His head angles slightly toward a sound behind him, just enough for us to see that he is listening; he never turns his face to the lens. No pursuer is seen.\r\n10–15s: He faces forward again. Both continue at the same tired, determined pace. Let the camera remain with them from behind. End while they are still walking, with the path continuing well beyond them. Hard cut to black. No celebration, no gesture of victory, no suggestion that the search has ended.\r\n\r\nSOUND: Two uneven sets of footsteps on dry ground, open air, faint movement of the baby’s cloth. Leave space for the closing Persian verse to be added in editing. Generate NO MUSIC, NO DIALOGUE, NO NARRATION.\r\nEND BLOCK\r\nEND PROMPT\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Abtin (CHR-013 V01); match it wherever Abtin appears.\n<<<image_2>>> is Faranak (CHR-029 V01); match it wherever Faranak appears.\n<<<image_3>>> is Fereydoun Newborn (CHR-031 V01); match it wherever Fereydoun Newborn appears.\n<<<image_4>>> is Abtin Faranak Shelter (LOC-049 V01); match it wherever Abtin Faranak Shelter appears.",
+  "basePrompt": "BEGIN PROMPT\r\nPLAN 13 | BEYOND THE CITY\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTER REFERENCES\r\n{{FARANAK}} @Faranak (look 1) {{ABTIN}} @Abtin (look 1) {{NEWBORN_FEREYDUN}} @Fereydoun Newborn (look 1) \r\nLOCATION REFERENCE\r\n{{LOC_OPEN_COUNTRY_PATH}} @Abtin Faranak Shelter (look 1)  — an exposed, ordinary track across open ground well beyond the city.\r\n\r\nSTART BLOCK\r\n\r\nCONTINUITY AND BLOCKING\r\nExterior, full daylight. The escape from the building has already happened. From the opening frame Faranak and Abtin are walking AWAY from the camera on the same path. Faranak is on frame left, Abtin on frame right. The wrapped newborn stays against the FRONT of Faranak’s chest; from behind, only a fold of the bundle is visible at her elbow. She is newly postpartum and walking under her own power, with some weight still leaning into Abtin. He matches her pace. The city is far behind the camera. Ahead of them: open ground and the continuing path. Only these three people.\r\n\r\nLIGHT AND CAMERA\r\nPlain daytime sky, open exposure, visible distance, restrained color. One continuous 35mm rear follow at human shoulder height, about four metres behind them. Walk with them. Keep their backs and the path ahead in frame throughout. Gentle footstep movement remains in the handheld image; no crane, overtaking, front angle or cutaway.\r\n\r\nSHOT 13-01 | 0–15s | KEEP WALKING\r\n0–5s: They are already some distance down the path. For the first time there is room around their bodies. The camera settles into their pace instead of chasing to catch them.\r\n5–10s: Faranak adjusts the bundle once against her chest without stopping. Abtin shortens one stride to stay level with her. His head angles slightly toward a sound behind him, just enough for us to see that he is listening; he never turns his face to the lens. No pursuer is seen.\r\n10–15s: He faces forward again. Both continue at the same tired, determined pace. Let the camera remain with them from behind. End while they are still walking, with the path continuing well beyond them. Hard cut to black. No celebration, no gesture of victory, no suggestion that the search has ended.\r\n\r\nSOUND: Two uneven sets of footsteps on dry ground, open air, faint movement of the baby’s cloth. Leave space for the closing Persian verse to be added in editing. Generate NO MUSIC, NO DIALOGUE, NO NARRATION.\r\nEND BLOCK\r\nEND PROMPT",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-013/V01",
+    "@CHR-029/V01",
+    "@CHR-031/V01",
+    "@LOC-049/V01"
+  ],
+  "sentRefs": [
+    "@CHR-013/V01",
+    "@CHR-029/V01",
+    "@CHR-031/V01",
+    "@LOC-049/V01"
+  ],
+  "hfDraft": true,
+  "createdAt": "2026-12-09T13:50:06.496Z",
+  "costCredits": 45,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261209_134829_56abf543-26e7-46b8-9ecd-2c674e62dc8a.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-09T13:48:29.675368Z",
+      "display_name": "Seedance 2.5",
+      "id": "56abf543-26e7-46b8-9ecd-2c674e62dc8a",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": true,
+        "draft_job_id": null,
+        "duration": 15,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 480,
+        "medias": [
+          {
+            "data": {
+              "id": "3c35d88d-560b-41cb-8cb7-1a90d236cd35",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/3c35d88d-560b-41cb-8cb7-1a90d236cd35.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "9a0184cb-c6f7-461b-b367-2bf14d498cd2",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/9a0184cb-c6f7-461b-b367-2bf14d498cd2.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "e952066e-1c71-4abe-ae01-f9d57558965d",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/e952066e-1c71-4abe-ae01-f9d57558965d.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "26ce1a2b-364e-4753-8b02-17bca863d1f7",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/26ce1a2b-364e-4753-8b02-17bca863d1f7.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "BEGIN PROMPT\r\nPLAN 13 | BEYOND THE CITY\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTER REFERENCES\r\n{{FARANAK}} @Faranak (look 1) {{ABTIN}} @Abtin (look 1) {{NEWBORN_FEREYDUN}} @Fereydoun Newborn (look 1) \r\nLOCATION REFERENCE\r\n{{LOC_OPEN_COUNTRY_PATH}} @Abtin Faranak Shelter (look 1)  — an exposed, ordinary track across open ground well beyond the city.\r\n\r\nSTART BLOCK\r\n\r\nCONTINUITY AND BLOCKING\r\nExterior, full daylight. The escape from the building has already happened. From the opening frame Faranak and Abtin are walking AWAY from the camera on the same path. Faranak is on frame left, Abtin on frame right. The wrapped newborn stays against the FRONT of Faranak’s chest; from behind, only a fold of the bundle is visible at her elbow. She is newly postpartum and walking under her own power, with some weight still leaning into Abtin. He matches her pace. The city is far behind the camera. Ahead of them: open ground and the continuing path. Only these three people.\r\n\r\nLIGHT AND CAMERA\r\nPlain daytime sky, open exposure, visible distance, restrained color. One continuous 35mm rear follow at human shoulder height, about four metres behind them. Walk with them. Keep their backs and the path ahead in frame throughout. Gentle footstep movement remains in the handheld image; no crane, overtaking, front angle or cutaway.\r\n\r\nSHOT 13-01 | 0–15s | KEEP WALKING\r\n0–5s: They are already some distance down the path. For the first time there is room around their bodies. The camera settles into their pace instead of chasing to catch them.\r\n5–10s: Faranak adjusts the bundle once against her chest without stopping. Abtin shortens one stride to stay level with her. His head angles slightly toward a sound behind him, just enough for us to see that he is listening; he never turns his face to the lens. No pursuer is seen.\r\n10–15s: He faces forward again. Both continue at the same tired, determined pace. Let the camera remain with them from behind. End while they are still walking, with the path continuing well beyond them. Hard cut to black. No celebration, no gesture of victory, no suggestion that the search has ended.\r\n\r\nSOUND: Two uneven sets of footsteps on dry ground, open air, faint movement of the baby’s cloth. Leave space for the closing Persian verse to be added in editing. Generate NO MUSIC, NO DIALOGUE, NO NARRATION.\r\nEND BLOCK\r\nEND PROMPT\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Abtin (CHR-013 V01); match it wherever Abtin appears.\n<<<image_2>>> is Faranak (CHR-029 V01); match it wherever Faranak appears.\n<<<image_3>>> is Fereydoun Newborn (CHR-031 V01); match it wherever Fereydoun Newborn appears.\n<<<image_4>>> is Abtin Faranak Shelter (LOC-049 V01); match it wherever Abtin Faranak Shelter appears.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "480p",
+        "seed": 1474105887,
+        "speedramp": "auto",
+        "width": 854
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261209_134829_56abf543-26e7-46b8-9ecd-2c674e62dc8a.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261209_134829_56abf543-26e7-46b8-9ecd-2c674e62dc8a_thumbnail.webp"
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "jobId": "J-20261209-MXW",
+  "parentJobId": "J-20261206-UDT",
+  "hfJobId": "b2467fcb-2d18-4c50-bd1e-d581c795df89",
+  "attempt": 2,
+  "stage": "draft",
+  "label": "PLAN 07",
+  "target": "SHM-EP018-SC007-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP018/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "BEGIN PROMPT\r\nPLAN 07 | FAMILY TWO: HE KEEPS TURNING BACK\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTER REFERENCES\r\n{{FAMILY_2_PREGNANT_WOMAN}} @Family Two Pregnant Woman (look 1)  {{FAMILY_2_HUSBAND}} @Family Two Father (look 1) \r\n{{FAMILY_2_ELDERLY_WOMAN}} @Family Two Elderly Woman (look 1)  {{ZAHHAK_GUARD}} @Palace Guards (look 1) \r\nLOCATION REFERENCE\r\n{{LOC_HOUSE_2}} @Family Two House (look 1) \r\n\r\nSTART BLOCK\r\n\r\nBLOCKING AND LIGHT\r\nOnly Family 2 and Zahhak guards. Pregnant woman seated deep inside, husband at her side, elderly woman nearer the offset doorway. The husband is the pregnant woman’s partner. Two guards end inside; other guards force the husband and elderly woman outside. Hard daytime spill turns around the angled jamb. Everyone masked.\r\n\r\nCAMERA RHYTHM\r\nClose handheld. Each cut picks up a different person's effort: rising, turning back, holding on. Use a short whip pan across the couple's eyeline, then let a passing uniform throw focus off for one beat.\r\n\r\nSHOT 07-01 | 0–2s — Low beside the seated woman. Guards rush in. She presses one hand to her belly and uses the other to push herself up. The husband sees she cannot get her weight forward.\r\nSHOT 07-02 | 2–4s — Tight on him moving back toward her against the flow at the door. His hand almost reaches hers before a uniform crosses the lens.\r\nSHOT 07-03 | 4–6s — From the jamb, two guards force him outside. His feet go toward the street while his head and shoulders keep turning toward his wife. He refuses to walk out of his own accord.\r\nSHOT 07-04 | 6–8s — Detail from the room side: the elderly woman's hand hangs on to the jamb. Her sleeve pulls taut; the hand slips free as she is taken outside.\r\nSHOT 07-05 | 8–10s — Whip back to the wife. She tries once more to rise. A guard steps into her view of the doorway; her strength gives and she sinks back, still looking around him.\r\nSHOT 07-06 | 10–12.5s — Exterior close. Husband twists toward the open door again, furious and out of breath. The elderly woman braces a palm on the wall beside him.\r\nSHOT 07-07 | 12.5–15s — From his eyeline through the offset opening: his wife is still seated, two guards inside. One raises a buttonless radio upright before his mask; kshh. Her eyes stay on her husband.\r\n\r\nSOUND: Shoes scraping the sill, fingers on timber, uneven breathing, radio squelch. NO MUSIC, NO DIALOGUE, NO NARRATION.\r\nEND BLOCK\r\nEND PROMPT\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Family Two Pregnant Woman (CHR-023 V01); match it wherever Family Two Pregnant Woman appears.\n<<<image_2>>> is Family Two Elderly Woman (CHR-024 V01); match it wherever Family Two Elderly Woman appears.\n<<<image_3>>> is Family Two Father (CHR-022 V01); match it wherever Family Two Father appears.\n<<<image_4>>> is Palace Guards (GRP-005 V01); match it wherever Palace Guards appears.\n<<<image_5>>> is Family Two House (LOC-046 V01); match it wherever Family Two House appears.\n<<<image_6>>> is City Head Communicator (PRP-028 V01); match it wherever City Head Communicator appears.",
+  "basePrompt": "BEGIN PROMPT\r\nPLAN 07 | FAMILY TWO: HE KEEPS TURNING BACK\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTER REFERENCES\r\n{{FAMILY_2_PREGNANT_WOMAN}} @Family Two Pregnant Woman (look 1)  {{FAMILY_2_HUSBAND}} @Family Two Father (look 1) \r\n{{FAMILY_2_ELDERLY_WOMAN}} @Family Two Elderly Woman (look 1)  {{ZAHHAK_GUARD}} @Palace Guards (look 1) \r\nLOCATION REFERENCE\r\n{{LOC_HOUSE_2}} @Family Two House (look 1) \r\n\r\nSTART BLOCK\r\n\r\nBLOCKING AND LIGHT\r\nOnly Family 2 and Zahhak guards. Pregnant woman seated deep inside, husband at her side, elderly woman nearer the offset doorway. The husband is the pregnant woman’s partner. Two guards end inside; other guards force the husband and elderly woman outside. Hard daytime spill turns around the angled jamb. Everyone masked.\r\n\r\nCAMERA RHYTHM\r\nClose handheld. Each cut picks up a different person's effort: rising, turning back, holding on. Use a short whip pan across the couple's eyeline, then let a passing uniform throw focus off for one beat.\r\n\r\nSHOT 07-01 | 0–2s — Low beside the seated woman. Guards rush in. She presses one hand to her belly and uses the other to push herself up. The husband sees she cannot get her weight forward.\r\nSHOT 07-02 | 2–4s — Tight on him moving back toward her against the flow at the door. His hand almost reaches hers before a uniform crosses the lens.\r\nSHOT 07-03 | 4–6s — From the jamb, two guards force him outside. His feet go toward the street while his head and shoulders keep turning toward his wife. He refuses to walk out of his own accord.\r\nSHOT 07-04 | 6–8s — Detail from the room side: the elderly woman's hand hangs on to the jamb. Her sleeve pulls taut; the hand slips free as she is taken outside.\r\nSHOT 07-05 | 8–10s — Whip back to the wife. She tries once more to rise. A guard steps into her view of the doorway; her strength gives and she sinks back, still looking around him.\r\nSHOT 07-06 | 10–12.5s — Exterior close. Husband twists toward the open door again, furious and out of breath. The elderly woman braces a palm on the wall beside him.\r\nSHOT 07-07 | 12.5–15s — From his eyeline through the offset opening: his wife is still seated, two guards inside. One raises a buttonless radio upright before his mask; kshh. Her eyes stay on her husband.\r\n\r\nSOUND: Shoes scraping the sill, fingers on timber, uneven breathing, radio squelch. NO MUSIC, NO DIALOGUE, NO NARRATION.\r\nEND BLOCK\r\nEND PROMPT",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-023/V01",
+    "@CHR-024/V01",
+    "@CHR-022/V01",
+    "@GRP-005/V01",
+    "@LOC-046/V01",
+    "@PRP-028/V01"
+  ],
+  "sentRefs": [
+    "@CHR-023/V01",
+    "@CHR-024/V01",
+    "@CHR-022/V01",
+    "@GRP-005/V01",
+    "@LOC-046/V01",
+    "@PRP-028/V01"
+  ],
+  "hfDraft": true,
+  "createdAt": "2026-12-09T08:32:22.655Z",
+  "costCredits": 45,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261209_083036_b2467fcb-2d18-4c50-bd1e-d581c795df89.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-09T08:30:36.786019Z",
+      "display_name": "Seedance 2.5",
+      "id": "b2467fcb-2d18-4c50-bd1e-d581c795df89",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": true,
+        "draft_job_id": null,
+        "duration": 15,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 480,
+        "medias": [
+          {
+            "data": {
+              "id": "4138f209-e9f0-419b-aa9a-7b18e9c20e25",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/4138f209-e9f0-419b-aa9a-7b18e9c20e25.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "79fd60df-c591-4d3c-8cdf-a50089d44336",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/79fd60df-c591-4d3c-8cdf-a50089d44336.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "bc8cf272-228c-402f-b4e8-59f45fa69f0d",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/bc8cf272-228c-402f-b4e8-59f45fa69f0d.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "c9285aad-4472-40be-a370-eccda8d695e1",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/c9285aad-4472-40be-a370-eccda8d695e1.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "bd557625-b9d6-4b5e-b393-b24b4f45d161",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/bd557625-b9d6-4b5e-b393-b24b4f45d161.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "a5f0be91-b646-45d4-9333-a66644484174",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/a5f0be91-b646-45d4-9333-a66644484174.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "BEGIN PROMPT\r\nPLAN 07 | FAMILY TWO: HE KEEPS TURNING BACK\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTER REFERENCES\r\n{{FAMILY_2_PREGNANT_WOMAN}} @Family Two Pregnant Woman (look 1)  {{FAMILY_2_HUSBAND}} @Family Two Father (look 1) \r\n{{FAMILY_2_ELDERLY_WOMAN}} @Family Two Elderly Woman (look 1)  {{ZAHHAK_GUARD}} @Palace Guards (look 1) \r\nLOCATION REFERENCE\r\n{{LOC_HOUSE_2}} @Family Two House (look 1) \r\n\r\nSTART BLOCK\r\n\r\nBLOCKING AND LIGHT\r\nOnly Family 2 and Zahhak guards. Pregnant woman seated deep inside, husband at her side, elderly woman nearer the offset doorway. The husband is the pregnant woman’s partner. Two guards end inside; other guards force the husband and elderly woman outside. Hard daytime spill turns around the angled jamb. Everyone masked.\r\n\r\nCAMERA RHYTHM\r\nClose handheld. Each cut picks up a different person's effort: rising, turning back, holding on. Use a short whip pan across the couple's eyeline, then let a passing uniform throw focus off for one beat.\r\n\r\nSHOT 07-01 | 0–2s — Low beside the seated woman. Guards rush in. She presses one hand to her belly and uses the other to push herself up. The husband sees she cannot get her weight forward.\r\nSHOT 07-02 | 2–4s — Tight on him moving back toward her against the flow at the door. His hand almost reaches hers before a uniform crosses the lens.\r\nSHOT 07-03 | 4–6s — From the jamb, two guards force him outside. His feet go toward the street while his head and shoulders keep turning toward his wife. He refuses to walk out of his own accord.\r\nSHOT 07-04 | 6–8s — Detail from the room side: the elderly woman's hand hangs on to the jamb. Her sleeve pulls taut; the hand slips free as she is taken outside.\r\nSHOT 07-05 | 8–10s — Whip back to the wife. She tries once more to rise. A guard steps into her view of the doorway; her strength gives and she sinks back, still looking around him.\r\nSHOT 07-06 | 10–12.5s — Exterior close. Husband twists toward the open door again, furious and out of breath. The elderly woman braces a palm on the wall beside him.\r\nSHOT 07-07 | 12.5–15s — From his eyeline through the offset opening: his wife is still seated, two guards inside. One raises a buttonless radio upright before his mask; kshh. Her eyes stay on her husband.\r\n\r\nSOUND: Shoes scraping the sill, fingers on timber, uneven breathing, radio squelch. NO MUSIC, NO DIALOGUE, NO NARRATION.\r\nEND BLOCK\r\nEND PROMPT\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Family Two Pregnant Woman (CHR-023 V01); match it wherever Family Two Pregnant Woman appears.\n<<<image_2>>> is Family Two Elderly Woman (CHR-024 V01); match it wherever Family Two Elderly Woman appears.\n<<<image_3>>> is Family Two Father (CHR-022 V01); match it wherever Family Two Father appears.\n<<<image_4>>> is Palace Guards (GRP-005 V01); match it wherever Palace Guards appears.\n<<<image_5>>> is Family Two House (LOC-046 V01); match it wherever Family Two House appears.\n<<<image_6>>> is City Head Communicator (PRP-028 V01); match it wherever City Head Communicator appears.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "480p",
+        "seed": 1915480362,
+        "speedramp": "auto",
+        "width": 854
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261209_083036_b2467fcb-2d18-4c50-bd1e-d581c795df89.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261209_083036_b2467fcb-2d18-4c50-bd1e-d581c795df89_thumbnail.webp"
+    }
+  ]
+}

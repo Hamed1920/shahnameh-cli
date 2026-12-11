@@ -1,0 +1,102 @@
+{
+  "jobId": "J-20261209-LE6",
+  "parentJobId": "J-20261206-9M7",
+  "hfJobId": "c888c8dd-efca-434b-8c3e-873e822be7fd",
+  "attempt": 2,
+  "stage": "draft",
+  "label": "PLAN 10",
+  "target": "SHM-EP018-SC010-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP018/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "BEGIN PROMPT\r\nPLAN 10 | THERE IS NO MORE TIME\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTER REFERENCES\r\n{{FARANAK}} @Faranak (look 1) {{ABTIN}} @Abtin (look 1) \r\nLOCATION REFERENCE\r\n{{LOC_SERVICE_SHELTER}} @Abtin Faranak Shelter (look 1) \r\n\r\nSTART BLOCK\r\n\r\nBLOCKING AND LIGHT\r\nDirty service room, daytime outside. Front entrance behind the couple, thin mattress on the floor two short steps inside, narrow window slit beside it, second exit to Faranak’s right when she lies down. Weak daylight from the slit grazes the mattress. Only Faranak and Abtin, both masked. She enters leaning heavily on him.\r\n\r\nCAMERA RHYTHM\r\nSeven close handheld setups. Fast changes of height and viewpoint, motivated by Abtin dividing his attention between her body and the street. Keep enough focus to read the latch, the window and her final position.\r\n\r\nSHOT 10-01 | 0–2s — Retreat just inside the front door as they stumble over the sill together. Faranak’s arm stays over his shoulder.\r\nSHOT 10-02 | 2–4s — Tight from the hinge side. Still bearing her weight, Abtin pulls the door shut and drops the latch with his free hand. His head turns at a sound outside.\r\nSHOT 10-03 | 4–6.5s — Low beside the thin mattress. He lowers her hips first, then supports her shoulders down. Show her BACK and both shoulder blades coming into contact with the mattress. She stays lying on her back.\r\nSHOT 10-04 | 6.5–8s — At floor level: her hand seizes the edge of the cloth; her breath changes abruptly. Abtin recognizes that there is no time to move her again.\r\nSHOT 10-05 | 8–10s — Close behind Abtin as he leans the short distance to the window slit. One eye checks the bright street. Boots sound outside frame. He jerks his head back toward her.\r\nSHOT 10-06 | 10–12s — Whip down with him returning to her side. A sleeve briefly throws focus off; recover on her fingers finding his wrist.\r\nSHOT 10-07 | 12–15s — Tight beside her shoulder. Back still on the mattress, Faranak makes the final effort. Abtin stays with her but his eyes flick once toward the latched door. Delivery remains below frame. End before the newborn is visible.\r\n\r\nSOUND: Latch, mattress against floor, rough cloth, close breaths, approaching boots carried across the cut. NO MUSIC, NO DIALOGUE, NO NARRATION.\r\nEND BLOCK\r\nEND PROMPT\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Abtin (CHR-013 V01); match it wherever Abtin appears.\n<<<image_2>>> is Faranak (CHR-029 V01); match it wherever Faranak appears.\n<<<image_3>>> is Abtin Faranak Shelter (LOC-049 V01); match it wherever Abtin Faranak Shelter appears.",
+  "basePrompt": "BEGIN PROMPT\r\nPLAN 10 | THERE IS NO MORE TIME\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTER REFERENCES\r\n{{FARANAK}} @Faranak (look 1) {{ABTIN}} @Abtin (look 1) \r\nLOCATION REFERENCE\r\n{{LOC_SERVICE_SHELTER}} @Abtin Faranak Shelter (look 1) \r\n\r\nSTART BLOCK\r\n\r\nBLOCKING AND LIGHT\r\nDirty service room, daytime outside. Front entrance behind the couple, thin mattress on the floor two short steps inside, narrow window slit beside it, second exit to Faranak’s right when she lies down. Weak daylight from the slit grazes the mattress. Only Faranak and Abtin, both masked. She enters leaning heavily on him.\r\n\r\nCAMERA RHYTHM\r\nSeven close handheld setups. Fast changes of height and viewpoint, motivated by Abtin dividing his attention between her body and the street. Keep enough focus to read the latch, the window and her final position.\r\n\r\nSHOT 10-01 | 0–2s — Retreat just inside the front door as they stumble over the sill together. Faranak’s arm stays over his shoulder.\r\nSHOT 10-02 | 2–4s — Tight from the hinge side. Still bearing her weight, Abtin pulls the door shut and drops the latch with his free hand. His head turns at a sound outside.\r\nSHOT 10-03 | 4–6.5s — Low beside the thin mattress. He lowers her hips first, then supports her shoulders down. Show her BACK and both shoulder blades coming into contact with the mattress. She stays lying on her back.\r\nSHOT 10-04 | 6.5–8s — At floor level: her hand seizes the edge of the cloth; her breath changes abruptly. Abtin recognizes that there is no time to move her again.\r\nSHOT 10-05 | 8–10s — Close behind Abtin as he leans the short distance to the window slit. One eye checks the bright street. Boots sound outside frame. He jerks his head back toward her.\r\nSHOT 10-06 | 10–12s — Whip down with him returning to her side. A sleeve briefly throws focus off; recover on her fingers finding his wrist.\r\nSHOT 10-07 | 12–15s — Tight beside her shoulder. Back still on the mattress, Faranak makes the final effort. Abtin stays with her but his eyes flick once toward the latched door. Delivery remains below frame. End before the newborn is visible.\r\n\r\nSOUND: Latch, mattress against floor, rough cloth, close breaths, approaching boots carried across the cut. NO MUSIC, NO DIALOGUE, NO NARRATION.\r\nEND BLOCK\r\nEND PROMPT",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-013/V01",
+    "@CHR-029/V01",
+    "@LOC-049/V01"
+  ],
+  "sentRefs": [
+    "@CHR-013/V01",
+    "@CHR-029/V01",
+    "@LOC-049/V01"
+  ],
+  "hfDraft": true,
+  "createdAt": "2026-12-09T13:45:38.641Z",
+  "costCredits": 45,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261209_134357_c888c8dd-efca-434b-8c3e-873e822be7fd.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-09T13:43:57.531481Z",
+      "display_name": "Seedance 2.5",
+      "id": "c888c8dd-efca-434b-8c3e-873e822be7fd",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": true,
+        "draft_job_id": null,
+        "duration": 15,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 480,
+        "medias": [
+          {
+            "data": {
+              "id": "4b48e81b-9290-44c2-8dda-fbf1fc242ac6",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/4b48e81b-9290-44c2-8dda-fbf1fc242ac6.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "625b3e84-2aeb-46f4-9259-a57bf644e75b",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/625b3e84-2aeb-46f4-9259-a57bf644e75b.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "078ec396-e744-4b5e-b2da-7f4d83b0d6b7",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/078ec396-e744-4b5e-b2da-7f4d83b0d6b7.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "BEGIN PROMPT\r\nPLAN 10 | THERE IS NO MORE TIME\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTER REFERENCES\r\n{{FARANAK}} @Faranak (look 1) {{ABTIN}} @Abtin (look 1) \r\nLOCATION REFERENCE\r\n{{LOC_SERVICE_SHELTER}} @Abtin Faranak Shelter (look 1) \r\n\r\nSTART BLOCK\r\n\r\nBLOCKING AND LIGHT\r\nDirty service room, daytime outside. Front entrance behind the couple, thin mattress on the floor two short steps inside, narrow window slit beside it, second exit to Faranak’s right when she lies down. Weak daylight from the slit grazes the mattress. Only Faranak and Abtin, both masked. She enters leaning heavily on him.\r\n\r\nCAMERA RHYTHM\r\nSeven close handheld setups. Fast changes of height and viewpoint, motivated by Abtin dividing his attention between her body and the street. Keep enough focus to read the latch, the window and her final position.\r\n\r\nSHOT 10-01 | 0–2s — Retreat just inside the front door as they stumble over the sill together. Faranak’s arm stays over his shoulder.\r\nSHOT 10-02 | 2–4s — Tight from the hinge side. Still bearing her weight, Abtin pulls the door shut and drops the latch with his free hand. His head turns at a sound outside.\r\nSHOT 10-03 | 4–6.5s — Low beside the thin mattress. He lowers her hips first, then supports her shoulders down. Show her BACK and both shoulder blades coming into contact with the mattress. She stays lying on her back.\r\nSHOT 10-04 | 6.5–8s — At floor level: her hand seizes the edge of the cloth; her breath changes abruptly. Abtin recognizes that there is no time to move her again.\r\nSHOT 10-05 | 8–10s — Close behind Abtin as he leans the short distance to the window slit. One eye checks the bright street. Boots sound outside frame. He jerks his head back toward her.\r\nSHOT 10-06 | 10–12s — Whip down with him returning to her side. A sleeve briefly throws focus off; recover on her fingers finding his wrist.\r\nSHOT 10-07 | 12–15s — Tight beside her shoulder. Back still on the mattress, Faranak makes the final effort. Abtin stays with her but his eyes flick once toward the latched door. Delivery remains below frame. End before the newborn is visible.\r\n\r\nSOUND: Latch, mattress against floor, rough cloth, close breaths, approaching boots carried across the cut. NO MUSIC, NO DIALOGUE, NO NARRATION.\r\nEND BLOCK\r\nEND PROMPT\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Abtin (CHR-013 V01); match it wherever Abtin appears.\n<<<image_2>>> is Faranak (CHR-029 V01); match it wherever Faranak appears.\n<<<image_3>>> is Abtin Faranak Shelter (LOC-049 V01); match it wherever Abtin Faranak Shelter appears.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "480p",
+        "seed": 1027744119,
+        "speedramp": "auto",
+        "width": 854
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261209_134357_c888c8dd-efca-434b-8c3e-873e822be7fd.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261209_134357_c888c8dd-efca-434b-8c3e-873e822be7fd_thumbnail.webp"
+    }
+  ]
+}

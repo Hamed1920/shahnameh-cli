@@ -54,3 +54,31 @@ export function caretBox(el: HTMLTextAreaElement, index: number): CaretBox {
   out.bottom = out.top + line
   return out
 }
+
+/**
+ * Where a character's line sits inside the textarea's own content, in pixels from
+ * the top of the text (not the screen, not clamped to what is visible): what a
+ * scrollTop has to reach to show it.
+ */
+export function caretLine(el: HTMLTextAreaElement, index: number): { top: number; height: number } {
+  const style = getComputedStyle(el)
+  const mirror = document.createElement('div')
+  const s = mirror.style
+  for (const prop of COPIED) s[prop as never] = style[prop as never]
+  s.position = 'absolute'
+  s.visibility = 'hidden'
+  s.top = '0'
+  s.left = '-9999px'
+  s.whiteSpace = 'pre-wrap'
+  s.overflowWrap = 'break-word'
+  s.height = 'auto'
+  mirror.textContent = el.value.slice(0, index)
+  const marker = document.createElement('span')
+  marker.textContent = el.value.slice(index, index + 1) || '.'
+  mirror.appendChild(marker)
+  document.body.appendChild(mirror)
+  const height = marker.offsetHeight || parseFloat(style.lineHeight) || 18
+  const top = marker.offsetTop
+  document.body.removeChild(mirror)
+  return { top, height }
+}
