@@ -1,0 +1,102 @@
+{
+  "jobId": "J-20261212-6SH",
+  "parentJobId": "J-20261211-369",
+  "hfJobId": "bc392a71-2a7f-4ea5-ba63-e73df8a2e163",
+  "attempt": 2,
+  "stage": "draft",
+  "label": "PLAN 03A",
+  "target": "SHM-EP018-SC015-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP018/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "BEGIN PROMPT\r\nPLAN 03A | THE CAMERA STAYS WITH THE MASK\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION | ONE UNBROKEN TAKE\r\n\r\nCHARACTER: {{CHAR_ZAHHAK}} @Zahhak (look 8) — the same performer, now out of character\r\nLOCATION: {{LOC_UNDERGROUND_CRT_HALL}} @Zahhak Surveillance Room (look 1) \r\nPROPS: {{PROP_MASK}} {{PROP_CROWN}}\r\nSET EQUIPMENT: one film lamp on a stand, one boom microphone\r\n\r\nSTART BLOCK\r\n\r\nThe camera is already recording from a crooked position just above the stone floor beside a low CRT cabinet. The empty mask lies face up in sharp foreground on frame right. The crown is still on the cabinet above it. The open aisle leads away from the lens toward a distant stone arch. The actor stands beside the cabinet, bareheaded, with his back to the camera. He has a full head of real hair. His bare face is never visible. The liaison stays off camera.\r\n\r\n00–03s | THE CROWN FALLS INTO FRAME\r\nFrom just above the crop, the actor takes the crown off the cabinet and drops it. It strikes the floor on frame left, rocks once and settles beside the mask. Both objects are now equally close to the lens and in sharp focus. Before the crown settles, his boots are already moving away.\r\n\r\n03–07s | HE RUNS OUT OF FOCUS\r\nThe actor runs straight away from the camera down the aisle. The camera stays where it was left: no pan, no tilt, no rack focus. At the far arch he stops abruptly, puts both hands into his hair and folds forward, struggling to catch his breath. His figure is soft, but his silhouette and gestures remain readable. The near mask and crown stay sharp.\r\n\r\n07–12s | THE SET BECOMES VISIBLE\r\nA crew member steps out from beside a film lamp at the far arch. As she passes it, the barn doors and the spread legs of its stand become recognizable. A boom microphone dips into the upper edge of the crooked frame, then stays there. A second crew member joins her beside the actor. Nobody turns toward the camera. One rests a hand on his shoulder and waits. He lowers his hands and leans into her embrace.\r\n\r\n12–15s | STAY ON THE OBJECTS\r\nHold the same composition. In the soft background the crew member keeps an arm around him; his shoulders slowly drop. In sharp foreground nothing moves. End with the crown and mask still on the floor and the actor still at the far arch. No cutaway or close-up of the embrace.\r\n\r\nSOUND: The crown hitting stone is close and distinct. The running footsteps recede. From the far arch, barely audible murmurs of reassurance blend with the room tone; no words are intelligible. Sound perspective stays beside the camera. NO MUSIC. NO CLEAR DIALOGUE.\r\n\r\nEND BLOCK\r\nEND PROMPT\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Zahhak (CHR-001 V08); match it wherever Zahhak appears.\n<<<image_2>>> is Zahhak Surveillance Room (LOC-053 V01); match it wherever Zahhak Surveillance Room appears.\n<<<image_3>>> is Staff - Bronze Cobra (PRP-001 V01); match it wherever Staff - Bronze Cobra appears.",
+  "basePrompt": "BEGIN PROMPT\r\nPLAN 03A | THE CAMERA STAYS WITH THE MASK\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION | ONE UNBROKEN TAKE\r\n\r\nCHARACTER: {{CHAR_ZAHHAK}} @Zahhak (look 8) — the same performer, now out of character\r\nLOCATION: {{LOC_UNDERGROUND_CRT_HALL}} @Zahhak Surveillance Room (look 1) \r\nPROPS: {{PROP_MASK}} {{PROP_CROWN}}\r\nSET EQUIPMENT: one film lamp on a stand, one boom microphone\r\n\r\nSTART BLOCK\r\n\r\nThe camera is already recording from a crooked position just above the stone floor beside a low CRT cabinet. The empty mask lies face up in sharp foreground on frame right. The crown is still on the cabinet above it. The open aisle leads away from the lens toward a distant stone arch. The actor stands beside the cabinet, bareheaded, with his back to the camera. He has a full head of real hair. His bare face is never visible. The liaison stays off camera.\r\n\r\n00–03s | THE CROWN FALLS INTO FRAME\r\nFrom just above the crop, the actor takes the crown off the cabinet and drops it. It strikes the floor on frame left, rocks once and settles beside the mask. Both objects are now equally close to the lens and in sharp focus. Before the crown settles, his boots are already moving away.\r\n\r\n03–07s | HE RUNS OUT OF FOCUS\r\nThe actor runs straight away from the camera down the aisle. The camera stays where it was left: no pan, no tilt, no rack focus. At the far arch he stops abruptly, puts both hands into his hair and folds forward, struggling to catch his breath. His figure is soft, but his silhouette and gestures remain readable. The near mask and crown stay sharp.\r\n\r\n07–12s | THE SET BECOMES VISIBLE\r\nA crew member steps out from beside a film lamp at the far arch. As she passes it, the barn doors and the spread legs of its stand become recognizable. A boom microphone dips into the upper edge of the crooked frame, then stays there. A second crew member joins her beside the actor. Nobody turns toward the camera. One rests a hand on his shoulder and waits. He lowers his hands and leans into her embrace.\r\n\r\n12–15s | STAY ON THE OBJECTS\r\nHold the same composition. In the soft background the crew member keeps an arm around him; his shoulders slowly drop. In sharp foreground nothing moves. End with the crown and mask still on the floor and the actor still at the far arch. No cutaway or close-up of the embrace.\r\n\r\nSOUND: The crown hitting stone is close and distinct. The running footsteps recede. From the far arch, barely audible murmurs of reassurance blend with the room tone; no words are intelligible. Sound perspective stays beside the camera. NO MUSIC. NO CLEAR DIALOGUE.\r\n\r\nEND BLOCK\r\nEND PROMPT",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-001/V08",
+    "@LOC-053/V01",
+    "@PRP-001/V01"
+  ],
+  "sentRefs": [
+    "@CHR-001/V08",
+    "@LOC-053/V01",
+    "@PRP-001/V01"
+  ],
+  "hfDraft": true,
+  "createdAt": "2026-12-12T13:17:03.821Z",
+  "costCredits": 45,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261212_131538_bc392a71-2a7f-4ea5-ba63-e73df8a2e163.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-12T13:15:38.233167Z",
+      "display_name": "Seedance 2.5",
+      "id": "bc392a71-2a7f-4ea5-ba63-e73df8a2e163",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": true,
+        "draft_job_id": null,
+        "duration": 15,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 480,
+        "medias": [
+          {
+            "data": {
+              "id": "0825c205-49cf-4291-8c84-26d5cf5ea474",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/0825c205-49cf-4291-8c84-26d5cf5ea474.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "8d4778d3-59d7-49bd-960d-d1670565b45f",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/8d4778d3-59d7-49bd-960d-d1670565b45f.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "8815c6c3-1ed4-4de0-b40d-51940cdfcc02",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/8815c6c3-1ed4-4de0-b40d-51940cdfcc02.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "BEGIN PROMPT\r\nPLAN 03A | THE CAMERA STAYS WITH THE MASK\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION | ONE UNBROKEN TAKE\r\n\r\nCHARACTER: {{CHAR_ZAHHAK}} @Zahhak (look 8) — the same performer, now out of character\r\nLOCATION: {{LOC_UNDERGROUND_CRT_HALL}} @Zahhak Surveillance Room (look 1) \r\nPROPS: {{PROP_MASK}} {{PROP_CROWN}}\r\nSET EQUIPMENT: one film lamp on a stand, one boom microphone\r\n\r\nSTART BLOCK\r\n\r\nThe camera is already recording from a crooked position just above the stone floor beside a low CRT cabinet. The empty mask lies face up in sharp foreground on frame right. The crown is still on the cabinet above it. The open aisle leads away from the lens toward a distant stone arch. The actor stands beside the cabinet, bareheaded, with his back to the camera. He has a full head of real hair. His bare face is never visible. The liaison stays off camera.\r\n\r\n00–03s | THE CROWN FALLS INTO FRAME\r\nFrom just above the crop, the actor takes the crown off the cabinet and drops it. It strikes the floor on frame left, rocks once and settles beside the mask. Both objects are now equally close to the lens and in sharp focus. Before the crown settles, his boots are already moving away.\r\n\r\n03–07s | HE RUNS OUT OF FOCUS\r\nThe actor runs straight away from the camera down the aisle. The camera stays where it was left: no pan, no tilt, no rack focus. At the far arch he stops abruptly, puts both hands into his hair and folds forward, struggling to catch his breath. His figure is soft, but his silhouette and gestures remain readable. The near mask and crown stay sharp.\r\n\r\n07–12s | THE SET BECOMES VISIBLE\r\nA crew member steps out from beside a film lamp at the far arch. As she passes it, the barn doors and the spread legs of its stand become recognizable. A boom microphone dips into the upper edge of the crooked frame, then stays there. A second crew member joins her beside the actor. Nobody turns toward the camera. One rests a hand on his shoulder and waits. He lowers his hands and leans into her embrace.\r\n\r\n12–15s | STAY ON THE OBJECTS\r\nHold the same composition. In the soft background the crew member keeps an arm around him; his shoulders slowly drop. In sharp foreground nothing moves. End with the crown and mask still on the floor and the actor still at the far arch. No cutaway or close-up of the embrace.\r\n\r\nSOUND: The crown hitting stone is close and distinct. The running footsteps recede. From the far arch, barely audible murmurs of reassurance blend with the room tone; no words are intelligible. Sound perspective stays beside the camera. NO MUSIC. NO CLEAR DIALOGUE.\r\n\r\nEND BLOCK\r\nEND PROMPT\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Zahhak (CHR-001 V08); match it wherever Zahhak appears.\n<<<image_2>>> is Zahhak Surveillance Room (LOC-053 V01); match it wherever Zahhak Surveillance Room appears.\n<<<image_3>>> is Staff - Bronze Cobra (PRP-001 V01); match it wherever Staff - Bronze Cobra appears.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "480p",
+        "seed": 1998721323,
+        "speedramp": "auto",
+        "width": 854
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261212_131538_bc392a71-2a7f-4ea5-ba63-e73df8a2e163.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261212_131538_bc392a71-2a7f-4ea5-ba63-e73df8a2e163_thumbnail.webp"
+    }
+  ]
+}

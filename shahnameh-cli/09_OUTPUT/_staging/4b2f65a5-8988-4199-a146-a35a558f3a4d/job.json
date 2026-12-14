@@ -1,0 +1,102 @@
+{
+  "jobId": "J-20261212-EH6",
+  "parentJobId": "J-20261212-6SH",
+  "hfJobId": "4b2f65a5-8988-4199-a146-a35a558f3a4d",
+  "attempt": 3,
+  "stage": "draft",
+  "label": "PLAN 03A",
+  "target": "SHM-EP018-SC015-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP018/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "BEGIN PROMPT\r\nPLAN 03A | THE ACTOR WALKS AWAY STILL DRESSED AS ZAHHAK\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION | ONE UNBROKEN TAKE\r\n\r\nCHARACTER AND COSTUME REFERENCE: {{CHAR_ZAHHAK}} @Zahhak (look 9) \r\nLOCATION: {{LOC_UNDERGROUND_CRT_HALL}} @Zahhak Surveillance Room (look 1) \r\nPROPS: {{PROP_MASK}} {{PROP_CROWN}} \r\n\r\nSTART BLOCK\r\n\r\nFIRST FRAME — The camera is already recording from just above the stone floor. The horizon is slightly crooked. The empty mask lies face up in the near foreground, frame right. Behind it is the low CRT cabinet, with the crown still resting on top. The central aisle leads to a distant stone arch.\r\n\r\nThe filmmaking equipment is plainly visible from the very first frame: a boom microphone hangs motionless across the upper-left edge; a film lamp and its three-legged stand are visible at frame left; part of a clamped white bounce board occupies the right edge. Keep the central aisle clear. All this equipment stays in exactly the same position for the entire take. The boom is already lowered when recording begins. Nobody brings in, lowers, pushes or adjusts any equipment.\r\n\r\nThe actor stands beside the cabinet with his back to camera. He is wearing Zahhak's COMPLETE established costume, including the distinctive shoulder serpents, exactly as in the character reference. Only the mask and crown are off his body. His natural hair is visible. Never show his bare face. Keep the same costume on him all the way to the far arch and through the embrace.\r\n\r\n00–03s | THE CROWN LANDS BESIDE THE MASK\r\nThe actor takes the crown from the cabinet and lets it fall. It rocks once and settles on frame left, beside the mask, at the same distance from the lens. His boots turn away before the crown has stopped moving.\r\n\r\n03–07s | HE RUNS TO THE BACK OF THE SET\r\nStill in Zahhak's costume, he runs away from camera down the aisle. The camera stays on the floor. Focus stays on the crown and mask; the retreating actor falls soft. At the far arch he stops abruptly, presses both hands into his hair and bends forward. His distress is readable from his posture alone.\r\n\r\n07–12s | SOMEONE REACHES HIM\r\nTwo crew members approach him in the distant background, leaving the equipment untouched. One stops a pace away. The other stands beside him and rests a hand on his upper arm. After a beat, the actor turns his shoulder toward them and leans into an embrace. His costumed back remains toward camera.\r\n\r\n12–15s | HOLD THE FRAME\r\nHis shoulders slowly drop as the crew member holds him. Stay on the sharp crown and empty mask in the foreground. The embrace remains soft in the distance. The boom, lamp stand and white board remain visible exactly where they were in the opening frame. No cut, pan, zoom or focus pull.\r\n\r\nSOUND: The crown strikes stone close to the microphone. Footsteps recede down the aisle. From the far arch, faint murmurs of reassurance are barely audible beneath the room tone; no words can be understood. NO MUSIC. NO INTELLIGIBLE DIALOGUE.\r\n\r\nEND BLOCK\r\nEND PROMPT\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Zahhak Surveillance Room (LOC-053 V01); match it wherever Zahhak Surveillance Room appears.\n<<<image_2>>> is Staff - Bronze Cobra (PRP-001 V01); match it wherever Staff - Bronze Cobra appears.\n<<<image_3>>> is Zahhak (CHR-001 V09); match it wherever Zahhak appears.",
+  "basePrompt": "BEGIN PROMPT\r\nPLAN 03A | THE ACTOR WALKS AWAY STILL DRESSED AS ZAHHAK\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION | ONE UNBROKEN TAKE\r\n\r\nCHARACTER AND COSTUME REFERENCE: {{CHAR_ZAHHAK}} @Zahhak (look 9) \r\nLOCATION: {{LOC_UNDERGROUND_CRT_HALL}} @Zahhak Surveillance Room (look 1) \r\nPROPS: {{PROP_MASK}} {{PROP_CROWN}} \r\n\r\nSTART BLOCK\r\n\r\nFIRST FRAME — The camera is already recording from just above the stone floor. The horizon is slightly crooked. The empty mask lies face up in the near foreground, frame right. Behind it is the low CRT cabinet, with the crown still resting on top. The central aisle leads to a distant stone arch.\r\n\r\nThe filmmaking equipment is plainly visible from the very first frame: a boom microphone hangs motionless across the upper-left edge; a film lamp and its three-legged stand are visible at frame left; part of a clamped white bounce board occupies the right edge. Keep the central aisle clear. All this equipment stays in exactly the same position for the entire take. The boom is already lowered when recording begins. Nobody brings in, lowers, pushes or adjusts any equipment.\r\n\r\nThe actor stands beside the cabinet with his back to camera. He is wearing Zahhak's COMPLETE established costume, including the distinctive shoulder serpents, exactly as in the character reference. Only the mask and crown are off his body. His natural hair is visible. Never show his bare face. Keep the same costume on him all the way to the far arch and through the embrace.\r\n\r\n00–03s | THE CROWN LANDS BESIDE THE MASK\r\nThe actor takes the crown from the cabinet and lets it fall. It rocks once and settles on frame left, beside the mask, at the same distance from the lens. His boots turn away before the crown has stopped moving.\r\n\r\n03–07s | HE RUNS TO THE BACK OF THE SET\r\nStill in Zahhak's costume, he runs away from camera down the aisle. The camera stays on the floor. Focus stays on the crown and mask; the retreating actor falls soft. At the far arch he stops abruptly, presses both hands into his hair and bends forward. His distress is readable from his posture alone.\r\n\r\n07–12s | SOMEONE REACHES HIM\r\nTwo crew members approach him in the distant background, leaving the equipment untouched. One stops a pace away. The other stands beside him and rests a hand on his upper arm. After a beat, the actor turns his shoulder toward them and leans into an embrace. His costumed back remains toward camera.\r\n\r\n12–15s | HOLD THE FRAME\r\nHis shoulders slowly drop as the crew member holds him. Stay on the sharp crown and empty mask in the foreground. The embrace remains soft in the distance. The boom, lamp stand and white board remain visible exactly where they were in the opening frame. No cut, pan, zoom or focus pull.\r\n\r\nSOUND: The crown strikes stone close to the microphone. Footsteps recede down the aisle. From the far arch, faint murmurs of reassurance are barely audible beneath the room tone; no words can be understood. NO MUSIC. NO INTELLIGIBLE DIALOGUE.\r\n\r\nEND BLOCK\r\nEND PROMPT",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@LOC-053/V01",
+    "@PRP-001/V01",
+    "@CHR-001/V09"
+  ],
+  "sentRefs": [
+    "@LOC-053/V01",
+    "@PRP-001/V01",
+    "@CHR-001/V09"
+  ],
+  "hfDraft": true,
+  "createdAt": "2026-12-12T14:13:37.036Z",
+  "costCredits": 45,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261212_141151_4b2f65a5-8988-4199-a146-a35a558f3a4d.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-12T14:11:51.209851Z",
+      "display_name": "Seedance 2.5",
+      "id": "4b2f65a5-8988-4199-a146-a35a558f3a4d",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": true,
+        "draft_job_id": null,
+        "duration": 15,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 480,
+        "medias": [
+          {
+            "data": {
+              "id": "0ac2ba37-5b86-4e0b-92f0-fcaee5dc98a5",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/0ac2ba37-5b86-4e0b-92f0-fcaee5dc98a5.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "203c79e7-1082-4041-ab9f-e0ec6e88b60d",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/203c79e7-1082-4041-ab9f-e0ec6e88b60d.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "378eb406-dfe7-4623-8587-f942738aa770",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/378eb406-dfe7-4623-8587-f942738aa770_resize.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "BEGIN PROMPT\r\nPLAN 03A | THE ACTOR WALKS AWAY STILL DRESSED AS ZAHHAK\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION | ONE UNBROKEN TAKE\r\n\r\nCHARACTER AND COSTUME REFERENCE: {{CHAR_ZAHHAK}} @Zahhak (look 9) \r\nLOCATION: {{LOC_UNDERGROUND_CRT_HALL}} @Zahhak Surveillance Room (look 1) \r\nPROPS: {{PROP_MASK}} {{PROP_CROWN}} \r\n\r\nSTART BLOCK\r\n\r\nFIRST FRAME — The camera is already recording from just above the stone floor. The horizon is slightly crooked. The empty mask lies face up in the near foreground, frame right. Behind it is the low CRT cabinet, with the crown still resting on top. The central aisle leads to a distant stone arch.\r\n\r\nThe filmmaking equipment is plainly visible from the very first frame: a boom microphone hangs motionless across the upper-left edge; a film lamp and its three-legged stand are visible at frame left; part of a clamped white bounce board occupies the right edge. Keep the central aisle clear. All this equipment stays in exactly the same position for the entire take. The boom is already lowered when recording begins. Nobody brings in, lowers, pushes or adjusts any equipment.\r\n\r\nThe actor stands beside the cabinet with his back to camera. He is wearing Zahhak's COMPLETE established costume, including the distinctive shoulder serpents, exactly as in the character reference. Only the mask and crown are off his body. His natural hair is visible. Never show his bare face. Keep the same costume on him all the way to the far arch and through the embrace.\r\n\r\n00–03s | THE CROWN LANDS BESIDE THE MASK\r\nThe actor takes the crown from the cabinet and lets it fall. It rocks once and settles on frame left, beside the mask, at the same distance from the lens. His boots turn away before the crown has stopped moving.\r\n\r\n03–07s | HE RUNS TO THE BACK OF THE SET\r\nStill in Zahhak's costume, he runs away from camera down the aisle. The camera stays on the floor. Focus stays on the crown and mask; the retreating actor falls soft. At the far arch he stops abruptly, presses both hands into his hair and bends forward. His distress is readable from his posture alone.\r\n\r\n07–12s | SOMEONE REACHES HIM\r\nTwo crew members approach him in the distant background, leaving the equipment untouched. One stops a pace away. The other stands beside him and rests a hand on his upper arm. After a beat, the actor turns his shoulder toward them and leans into an embrace. His costumed back remains toward camera.\r\n\r\n12–15s | HOLD THE FRAME\r\nHis shoulders slowly drop as the crew member holds him. Stay on the sharp crown and empty mask in the foreground. The embrace remains soft in the distance. The boom, lamp stand and white board remain visible exactly where they were in the opening frame. No cut, pan, zoom or focus pull.\r\n\r\nSOUND: The crown strikes stone close to the microphone. Footsteps recede down the aisle. From the far arch, faint murmurs of reassurance are barely audible beneath the room tone; no words can be understood. NO MUSIC. NO INTELLIGIBLE DIALOGUE.\r\n\r\nEND BLOCK\r\nEND PROMPT\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Zahhak Surveillance Room (LOC-053 V01); match it wherever Zahhak Surveillance Room appears.\n<<<image_2>>> is Staff - Bronze Cobra (PRP-001 V01); match it wherever Staff - Bronze Cobra appears.\n<<<image_3>>> is Zahhak (CHR-001 V09); match it wherever Zahhak appears.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "480p",
+        "seed": 822687422,
+        "speedramp": "auto",
+        "width": 854
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261212_141151_4b2f65a5-8988-4199-a146-a35a558f3a4d.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261212_141151_4b2f65a5-8988-4199-a146-a35a558f3a4d_thumbnail.webp"
+    }
+  ]
+}

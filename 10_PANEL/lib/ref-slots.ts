@@ -103,7 +103,10 @@ const labelFor = (a: DetectedAsset, catalog: CatalogEntity[]) => {
  */
 export function mergeDetected(
   slots: RefSlot[], loose: string[], detected: DetectedAsset[], catalog: CatalogEntity[], source: SlotSource = 'keyword',
+  /** detectionKey()s Hamed removed from this row: a re-read never brings them back. */
+  dismissed: readonly string[] = [],
 ): { slots: RefSlot[]; loose: string[] } {
+  const gone = new Set(dismissed)
   const inUse = new Set([...slots.map((s) => s.token).filter(Boolean) as string[], ...loose])
   const holds = (a: DetectedAsset, s: RefSlot) =>
     (a.entity && (s.entity === a.entity || sameEntity(s.token, a.entity)))
@@ -118,6 +121,8 @@ export function mergeDetected(
   })
   for (const a of detected) {
     if (out.some((s) => holds(a, s))) continue
+    const k = detectionKey(a)
+    if (k && gone.has(k)) continue
     // An entity already attached (in the tray, or a slot of another kind) needs no second slot.
     if (a.entity && [...inUse].some((t) => sameEntity(t, a.entity))) continue
     out.push({
@@ -133,6 +138,41 @@ export function mergeDetected(
     })
   }
   return { slots: out, loose }
+}
+
+/** What a detection is about (an entity, a proposed thing, or the words that matched), to remember a removal by. */
+export function detectionKey(a: Pick<RefSlot, 'entity' | 'proposal' | 'matched'>): string | null {
+  if (a.entity) return `e:${a.entity}`
+  if (a.proposal) return `p:${a.proposal.name.toLowerCase()}`
+  if (a.matched) return `m:${a.matched.toLowerCase()}`
+  return null
+}
+
+/**
+ * What Hamed took out of a row between two arrangements: a slot deleted, or a
+ * picture removed from the row altogether. Returned as detectionKey()s, so the
+ * next re-read of the prompt (every keystroke, every @ picked) leaves them out.
+ * Something only moved (slot to tray, tray to slot) is not taken out.
+ */
+export function dismissedBetween(
+  prev: { slots: RefSlot[]; loose: string[] },
+  next: { slots: RefSlot[]; loose: string[] },
+): string[] {
+  const still = new Set<string>()
+  for (const t of refsOf(next.slots, next.loose)) if (!t.startsWith('upload:')) still.add(`e:${idOf(t)}`)
+  for (const s of next.slots) { const k = detectionKey(s); if (k) still.add(k) }
+  const out = new Set<string>()
+  const add = (k: string | null) => { if (k && !still.has(k)) out.add(k) }
+  for (const s of prev.slots) {
+    if (next.slots.some((x) => x.key === s.key)) continue
+    add(detectionKey(s))
+    if (s.token && !s.token.startsWith('upload:')) add(`e:${idOf(s.token)}`)
+  }
+  const nextRefs = new Set(refsOf(next.slots, next.loose))
+  for (const t of refsOf(prev.slots, prev.loose)) {
+    if (!nextRefs.has(t) && !t.startsWith('upload:')) add(`e:${idOf(t)}`)
+  }
+  return [...out]
 }
 
 /**

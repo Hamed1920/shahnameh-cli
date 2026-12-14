@@ -1,0 +1,122 @@
+{
+  "jobId": "J-20261212-X4A",
+  "parentJobId": "J-20261211-0L3",
+  "hfJobId": "e4f4ac4f-2f3f-44b2-97aa-f2c123a6c8ab",
+  "attempt": 4,
+  "stage": "draft",
+  "label": "PLAN 04",
+  "target": "SHM-EP018-SC004-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP018/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "BEGIN PROMPT\r\nPLAN 04 | HE PUTS THE MASK BACK ON\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTER REFERENCES: {{CHAR_ZAHHAK}} @Zahhak (look 8) {{CHAR_LIAISON}} @Liaison Agent (look 1) \r\nLOCATION: {{LOC_UNDERGROUND_CRT_HALL}} @Zahhak Surveillance Room (look 1) \r\nPROPS: {{PROP_MASK}} {{PROP_CROWN}} {{PROP_STAFF}} {{PROP_BUTTONLESS_RADIO}} @Liaison Agent Communicator (look 1) \r\n\r\n``\r\n\r\nSTART BLOCK\r\n\r\nExactly two people are physically present: Zahhak and one liaison. The liaison alone operates the handheld radio. The forces receiving the message are outside and remain off screen. In the dark, arched stone hall, separate CRT televisions stand on low cabinets. Frightened children appear only as footage inside one CRT.\r\n\r\nZahhak begins bareheaded, facing that television. He is NOT BALD. He has a full head of natural hair matching his character reference. From the first frame, individual strands are visible across the back of his head, above both ears and at the nape. His rigid mask lies on the floor. His crown rests on top of the cabinet; his staff leans against its left side. The liaison stands two paces behind him to his left, radio lowered.\r\n\r\nSHOT 04-01 | 00–03s | THE REACH\r\nClose handheld, low behind Zahhak's left shoulder as he bends. The first frame catches the back of his uncovered head against the pale CRT glass: the outline and texture of his hair are unmistakable. Tilt down with his right hand until it closes around the fallen mask. Do not reveal his bare face.\r\n\r\nSHOT 04-02 | 03–07s | MASK FIRST, THEN CROWN\r\nFollow the mask upward from behind his shoulder. He fits it over the FRONT OF HIS FACE; the hair on the top and back of his head stays exposed. Without cutting away, follow his right hand to the cabinet. He lifts the separate crown and settles it onto his hair. The crown gently compresses the strands beneath its rim. Hair remains clearly visible above his ears and down to his nape.\r\n\r\nSHOT 04-03 | 07–10s | THE ORDER\r\nClose rear three-quarter view. Zahhak takes the staff in his left hand. The handheld movement settles into a slight push as he takes one full breath. He turns his masked face just far enough left to meet the liaison's eyes and gives one deliberate nod. The liaison watches the nod finish before moving.\r\n\r\nSHOT 04-04 | 10–15s | THE RELAY\r\nCut to the liaison in close three-quarter profile, facing Zahhak. Zahhak's crowned head and visible hair remain soft at the near right edge. The liaison acknowledges him with a small nod, takes a breath, THEN raises the buttonless radio in front of his own mouth. Stay with him as he visibly speaks a complete short transmission to the forces outside. Let the transmission finish before his wrist relaxes. End here; no cutaway to the recipients.\r\n\r\nSOUND: CRT hum, mask strap, soft crown contact, staff tip on stone, one steady breath. The relay is visible but its words are indistinct. One short dry radio squelch AFTER the transmission. No button press. NO MUSIC. NO INTELLIGIBLE DIALOGUE.\r\n\r\nEND BLOCK\r\nEND PROMPT\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Zahhak (CHR-001 V08); match it wherever Zahhak appears.\n<<<image_2>>> is Liaison Agent (CHR-030 V01); match it wherever Liaison Agent appears.\n<<<image_3>>> is Zahhak Surveillance Room (LOC-053 V01); match it wherever Zahhak Surveillance Room appears.\n<<<image_4>>> is Staff - Bronze Cobra (PRP-001 V01); match it wherever Staff - Bronze Cobra appears.\n<<<image_5>>> is Liaison Agent Communicator (PRP-027 V01); match it wherever Liaison Agent Communicator appears.",
+  "basePrompt": "BEGIN PROMPT\r\nPLAN 04 | HE PUTS THE MASK BACK ON\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTER REFERENCES: {{CHAR_ZAHHAK}} @Zahhak (look 8) {{CHAR_LIAISON}} @Liaison Agent (look 1) \r\nLOCATION: {{LOC_UNDERGROUND_CRT_HALL}} @Zahhak Surveillance Room (look 1) \r\nPROPS: {{PROP_MASK}} {{PROP_CROWN}} {{PROP_STAFF}} {{PROP_BUTTONLESS_RADIO}} @Liaison Agent Communicator (look 1) \r\n\r\n``\r\n\r\nSTART BLOCK\r\n\r\nExactly two people are physically present: Zahhak and one liaison. The liaison alone operates the handheld radio. The forces receiving the message are outside and remain off screen. In the dark, arched stone hall, separate CRT televisions stand on low cabinets. Frightened children appear only as footage inside one CRT.\r\n\r\nZahhak begins bareheaded, facing that television. He is NOT BALD. He has a full head of natural hair matching his character reference. From the first frame, individual strands are visible across the back of his head, above both ears and at the nape. His rigid mask lies on the floor. His crown rests on top of the cabinet; his staff leans against its left side. The liaison stands two paces behind him to his left, radio lowered.\r\n\r\nSHOT 04-01 | 00–03s | THE REACH\r\nClose handheld, low behind Zahhak's left shoulder as he bends. The first frame catches the back of his uncovered head against the pale CRT glass: the outline and texture of his hair are unmistakable. Tilt down with his right hand until it closes around the fallen mask. Do not reveal his bare face.\r\n\r\nSHOT 04-02 | 03–07s | MASK FIRST, THEN CROWN\r\nFollow the mask upward from behind his shoulder. He fits it over the FRONT OF HIS FACE; the hair on the top and back of his head stays exposed. Without cutting away, follow his right hand to the cabinet. He lifts the separate crown and settles it onto his hair. The crown gently compresses the strands beneath its rim. Hair remains clearly visible above his ears and down to his nape.\r\n\r\nSHOT 04-03 | 07–10s | THE ORDER\r\nClose rear three-quarter view. Zahhak takes the staff in his left hand. The handheld movement settles into a slight push as he takes one full breath. He turns his masked face just far enough left to meet the liaison's eyes and gives one deliberate nod. The liaison watches the nod finish before moving.\r\n\r\nSHOT 04-04 | 10–15s | THE RELAY\r\nCut to the liaison in close three-quarter profile, facing Zahhak. Zahhak's crowned head and visible hair remain soft at the near right edge. The liaison acknowledges him with a small nod, takes a breath, THEN raises the buttonless radio in front of his own mouth. Stay with him as he visibly speaks a complete short transmission to the forces outside. Let the transmission finish before his wrist relaxes. End here; no cutaway to the recipients.\r\n\r\nSOUND: CRT hum, mask strap, soft crown contact, staff tip on stone, one steady breath. The relay is visible but its words are indistinct. One short dry radio squelch AFTER the transmission. No button press. NO MUSIC. NO INTELLIGIBLE DIALOGUE.\r\n\r\nEND BLOCK\r\nEND PROMPT",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-001/V08",
+    "@CHR-030/V01",
+    "@LOC-053/V01",
+    "@PRP-001/V01",
+    "@PRP-027/V01"
+  ],
+  "sentRefs": [
+    "@CHR-001/V08",
+    "@CHR-030/V01",
+    "@LOC-053/V01",
+    "@PRP-001/V01",
+    "@PRP-027/V01"
+  ],
+  "hfDraft": true,
+  "createdAt": "2026-12-12T13:04:21.527Z",
+  "costCredits": 45,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261212_130255_e4f4ac4f-2f3f-44b2-97aa-f2c123a6c8ab.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-12T13:02:55.770476Z",
+      "display_name": "Seedance 2.5",
+      "id": "e4f4ac4f-2f3f-44b2-97aa-f2c123a6c8ab",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": true,
+        "draft_job_id": null,
+        "duration": 15,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 480,
+        "medias": [
+          {
+            "data": {
+              "id": "ffe4c3c3-822f-49c3-af65-09dedf77b2b4",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/ffe4c3c3-822f-49c3-af65-09dedf77b2b4.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "1e936394-0826-4ed5-9bff-ee3b5b66d06b",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/1e936394-0826-4ed5-9bff-ee3b5b66d06b.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "99feca2c-2362-4349-9ea6-b382713ac89a",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/99feca2c-2362-4349-9ea6-b382713ac89a.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "cd4ffe7f-74b3-4198-a205-7a336d7e04b8",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/cd4ffe7f-74b3-4198-a205-7a336d7e04b8.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "4ad90be9-dcb7-44a4-926c-a24d7636e0c5",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/4ad90be9-dcb7-44a4-926c-a24d7636e0c5.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "BEGIN PROMPT\r\nPLAN 04 | HE PUTS THE MASK BACK ON\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTER REFERENCES: {{CHAR_ZAHHAK}} @Zahhak (look 8) {{CHAR_LIAISON}} @Liaison Agent (look 1) \r\nLOCATION: {{LOC_UNDERGROUND_CRT_HALL}} @Zahhak Surveillance Room (look 1) \r\nPROPS: {{PROP_MASK}} {{PROP_CROWN}} {{PROP_STAFF}} {{PROP_BUTTONLESS_RADIO}} @Liaison Agent Communicator (look 1) \r\n\r\n``\r\n\r\nSTART BLOCK\r\n\r\nExactly two people are physically present: Zahhak and one liaison. The liaison alone operates the handheld radio. The forces receiving the message are outside and remain off screen. In the dark, arched stone hall, separate CRT televisions stand on low cabinets. Frightened children appear only as footage inside one CRT.\r\n\r\nZahhak begins bareheaded, facing that television. He is NOT BALD. He has a full head of natural hair matching his character reference. From the first frame, individual strands are visible across the back of his head, above both ears and at the nape. His rigid mask lies on the floor. His crown rests on top of the cabinet; his staff leans against its left side. The liaison stands two paces behind him to his left, radio lowered.\r\n\r\nSHOT 04-01 | 00–03s | THE REACH\r\nClose handheld, low behind Zahhak's left shoulder as he bends. The first frame catches the back of his uncovered head against the pale CRT glass: the outline and texture of his hair are unmistakable. Tilt down with his right hand until it closes around the fallen mask. Do not reveal his bare face.\r\n\r\nSHOT 04-02 | 03–07s | MASK FIRST, THEN CROWN\r\nFollow the mask upward from behind his shoulder. He fits it over the FRONT OF HIS FACE; the hair on the top and back of his head stays exposed. Without cutting away, follow his right hand to the cabinet. He lifts the separate crown and settles it onto his hair. The crown gently compresses the strands beneath its rim. Hair remains clearly visible above his ears and down to his nape.\r\n\r\nSHOT 04-03 | 07–10s | THE ORDER\r\nClose rear three-quarter view. Zahhak takes the staff in his left hand. The handheld movement settles into a slight push as he takes one full breath. He turns his masked face just far enough left to meet the liaison's eyes and gives one deliberate nod. The liaison watches the nod finish before moving.\r\n\r\nSHOT 04-04 | 10–15s | THE RELAY\r\nCut to the liaison in close three-quarter profile, facing Zahhak. Zahhak's crowned head and visible hair remain soft at the near right edge. The liaison acknowledges him with a small nod, takes a breath, THEN raises the buttonless radio in front of his own mouth. Stay with him as he visibly speaks a complete short transmission to the forces outside. Let the transmission finish before his wrist relaxes. End here; no cutaway to the recipients.\r\n\r\nSOUND: CRT hum, mask strap, soft crown contact, staff tip on stone, one steady breath. The relay is visible but its words are indistinct. One short dry radio squelch AFTER the transmission. No button press. NO MUSIC. NO INTELLIGIBLE DIALOGUE.\r\n\r\nEND BLOCK\r\nEND PROMPT\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Zahhak (CHR-001 V08); match it wherever Zahhak appears.\n<<<image_2>>> is Liaison Agent (CHR-030 V01); match it wherever Liaison Agent appears.\n<<<image_3>>> is Zahhak Surveillance Room (LOC-053 V01); match it wherever Zahhak Surveillance Room appears.\n<<<image_4>>> is Staff - Bronze Cobra (PRP-001 V01); match it wherever Staff - Bronze Cobra appears.\n<<<image_5>>> is Liaison Agent Communicator (PRP-027 V01); match it wherever Liaison Agent Communicator appears.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "480p",
+        "seed": 2013245211,
+        "speedramp": "auto",
+        "width": 854
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261212_130255_e4f4ac4f-2f3f-44b2-97aa-f2c123a6c8ab.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261212_130255_e4f4ac4f-2f3f-44b2-97aa-f2c123a6c8ab_thumbnail.webp"
+    }
+  ]
+}

@@ -2,7 +2,7 @@ import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import { detectAssets, detectByKeywords, registerDetector } from './asset-detect.ts'
 import {
-  manualSlot, mergeDetected, orderedSlots, placeDocRefs, placeToken, refsOf, removeToken, slotTitle, type RefSlot,
+  dismissedBetween, manualSlot, mergeDetected, orderedSlots, placeDocRefs, placeToken, refsOf, removeToken, slotTitle, type RefSlot,
 } from './ref-slots.ts'
 import type { CatalogEntity } from './types.ts'
 
@@ -95,4 +95,19 @@ test('a registered detector can name new things; a failing one falls back to key
   const merged = mergeDetected([] as RefSlot[], [], fake, CATALOG, 'ai')
   assert.deepEqual(merged.slots.map((s) => [s.label, s.proposal?.name, s.source]), [['Kaveh', 'Kaveh', 'ai']])
   assert.equal((await detectAssets(PROMPT, ctx, 'broken')).length, 4)
+})
+
+test('a slot Hamed removed is not added back when the prompt is read again', () => {
+  const first = mergeDetected([], [], detectByKeywords(PROMPT, ctx), CATALOG)
+  const jam = first.slots.find((x) => x.entity === 'CHR-002')!
+  const staff = first.slots.find((x) => x.matched === 'staff')!
+  let after = { slots: first.slots.filter((x) => x.key !== jam.key && x.key !== staff.key), loose: first.loose }
+  const gone = dismissedBetween(first, after)
+  assert.deepEqual(gone.sort(), ['e:CHR-002', 'm:staff'])
+  after = mergeDetected(after.slots, after.loose, detectByKeywords(PROMPT + ' More.', ctx), CATALOG, 'keyword', gone)
+  assert.ok(!after.slots.some((x) => x.entity === 'CHR-002' || x.matched === 'staff'))
+  assert.ok(after.slots.some((x) => x.entity === 'CHR-009'), 'the rest stays')
+  // Moving a picture to the tray is not removing it.
+  const moved = placeToken(first.slots, first.loose, '@CHR-002/V03', { tray: 0 })
+  assert.deepEqual(dismissedBetween(first, moved), [])
 })

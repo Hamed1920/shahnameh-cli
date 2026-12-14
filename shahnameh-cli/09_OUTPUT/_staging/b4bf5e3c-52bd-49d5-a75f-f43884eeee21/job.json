@@ -1,0 +1,102 @@
+{
+  "jobId": "J-20261211-369",
+  "parentJobId": null,
+  "hfJobId": "b4bf5e3c-52bd-49d5-a75f-f43884eeee21",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 03A",
+  "target": "SHM-EP018-SC015-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP018/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 03A | NOBODY CALLS CUT\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION | ONE UNBROKEN TAKE\n\nCHARACTER: {{CHAR_ZAHHAK_ACTOR}} <<<image_1>>>  — the same performer who plays Zahhak\nLOCATION: {{LOC_UNDERGROUND_CRT_HALL}} <<<image_2>>> \nPROPS: {{PROP_MASK}} {{PROP_CROWN}}  <<<image_1>>> | one stand foot and a sound cable\n\nSTART BLOCK\nThe camera has been lowered awkwardly and left recording a few centimetres above the stone floor. The horizon is tilted. The focus is stranded on the dropped mask in the near foreground. Beyond it: the actor's boots, the cabinet with the crown on top, and one working CRT. The actor's real hair is still on his head. Keep his bare face outside the crop. This is the film set during an interruption. Crew enter only here; they are not palace staff.\n\n00–04 | Nobody corrects the frame. The mask rocks once and settles. The actor lets out a breath that is much less controlled than Zahhak's. A crew member's shoes enter from the side and stop a respectful distance away.\n04–09 | The crew member crouches at the edge of frame. We see a knee and an open hand, not a staged close-up. Quietly, in Persian: «اشکال نداره. می‌دونیم این صحنه‌ست.» Leave a real silence after it. A second person waits farther back and does not crowd him.\n09–12 | The actor almost reaches for the mask, then withdraws his hand. The crew member waits rather than handing it to him. Softly: «بیا بازی رو ادامه بده.»\n12–15 | He shifts his foot back toward the mask. His breathing evens out enough for one small nod, visible only as a movement of his hair and shoulder at the upper edge. The crew member moves away. The mask is still on the floor. End before he picks it up.\n\nCAMERA AND SOUND: Fixed accidental low frame for all 15 seconds. No reframing to find the speakers, no reverse angle, no REC graphic. The Persian lines come from beside the camera at ordinary speaking volume. Keep shoe leather, cloth and awkward room silence. No music.\nEND BLOCK\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_3>>> is Staff - Bronze Cobra (PRP-001 V01); match it wherever Staff - Bronze Cobra appears.",
+  "basePrompt": "PLAN 03A | NOBODY CALLS CUT\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION | ONE UNBROKEN TAKE\n\nCHARACTER: {{CHAR_ZAHHAK_ACTOR}} @CHR-001/V08  — the same performer who plays Zahhak\nLOCATION: {{LOC_UNDERGROUND_CRT_HALL}} @LOC-053/V01 \nPROPS: {{PROP_MASK}} {{PROP_CROWN}}  @CHR-001/V08 | one stand foot and a sound cable\n\nSTART BLOCK\nThe camera has been lowered awkwardly and left recording a few centimetres above the stone floor. The horizon is tilted. The focus is stranded on the dropped mask in the near foreground. Beyond it: the actor's boots, the cabinet with the crown on top, and one working CRT. The actor's real hair is still on his head. Keep his bare face outside the crop. This is the film set during an interruption. Crew enter only here; they are not palace staff.\n\n00–04 | Nobody corrects the frame. The mask rocks once and settles. The actor lets out a breath that is much less controlled than Zahhak's. A crew member's shoes enter from the side and stop a respectful distance away.\n04–09 | The crew member crouches at the edge of frame. We see a knee and an open hand, not a staged close-up. Quietly, in Persian: «اشکال نداره. می‌دونیم این صحنه‌ست.» Leave a real silence after it. A second person waits farther back and does not crowd him.\n09–12 | The actor almost reaches for the mask, then withdraws his hand. The crew member waits rather than handing it to him. Softly: «بیا بازی رو ادامه بده.»\n12–15 | He shifts his foot back toward the mask. His breathing evens out enough for one small nod, visible only as a movement of his hair and shoulder at the upper edge. The crew member moves away. The mask is still on the floor. End before he picks it up.\n\nCAMERA AND SOUND: Fixed accidental low frame for all 15 seconds. No reframing to find the speakers, no reverse angle, no REC graphic. The Persian lines come from beside the camera at ordinary speaking volume. Keep shoe leather, cloth and awkward room silence. No music.\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-001/V08",
+    "@LOC-053/V01",
+    "@PRP-001/V01"
+  ],
+  "sentRefs": [
+    "@CHR-001/V08",
+    "@LOC-053/V01",
+    "@PRP-001/V01"
+  ],
+  "hfDraft": true,
+  "createdAt": "2026-12-11T20:15:41.152Z",
+  "costCredits": 45,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261211_201410_b4bf5e3c-52bd-49d5-a75f-f43884eeee21.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-11T20:14:10.548408Z",
+      "display_name": "Seedance 2.5",
+      "id": "b4bf5e3c-52bd-49d5-a75f-f43884eeee21",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": true,
+        "draft_job_id": null,
+        "duration": 15,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 480,
+        "medias": [
+          {
+            "data": {
+              "id": "add0d4d0-1468-42e4-b425-2b7bf3bbe054",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/add0d4d0-1468-42e4-b425-2b7bf3bbe054.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "9baa72a5-5e77-4cb0-ab12-d548305f8300",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/9baa72a5-5e77-4cb0-ab12-d548305f8300.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "0a32cf5a-db0d-4bca-a9ba-0522b95a0d05",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/0a32cf5a-db0d-4bca-a9ba-0522b95a0d05.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "PLAN 03A | NOBODY CALLS CUT\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION | ONE UNBROKEN TAKE\n\nCHARACTER: {{CHAR_ZAHHAK_ACTOR}} <<<image_1>>>  — the same performer who plays Zahhak\nLOCATION: {{LOC_UNDERGROUND_CRT_HALL}} <<<image_2>>> \nPROPS: {{PROP_MASK}} {{PROP_CROWN}}  <<<image_1>>> | one stand foot and a sound cable\n\nSTART BLOCK\nThe camera has been lowered awkwardly and left recording a few centimetres above the stone floor. The horizon is tilted. The focus is stranded on the dropped mask in the near foreground. Beyond it: the actor's boots, the cabinet with the crown on top, and one working CRT. The actor's real hair is still on his head. Keep his bare face outside the crop. This is the film set during an interruption. Crew enter only here; they are not palace staff.\n\n00–04 | Nobody corrects the frame. The mask rocks once and settles. The actor lets out a breath that is much less controlled than Zahhak's. A crew member's shoes enter from the side and stop a respectful distance away.\n04–09 | The crew member crouches at the edge of frame. We see a knee and an open hand, not a staged close-up. Quietly, in Persian: «اشکال نداره. می‌دونیم این صحنه‌ست.» Leave a real silence after it. A second person waits farther back and does not crowd him.\n09–12 | The actor almost reaches for the mask, then withdraws his hand. The crew member waits rather than handing it to him. Softly: «بیا بازی رو ادامه بده.»\n12–15 | He shifts his foot back toward the mask. His breathing evens out enough for one small nod, visible only as a movement of his hair and shoulder at the upper edge. The crew member moves away. The mask is still on the floor. End before he picks it up.\n\nCAMERA AND SOUND: Fixed accidental low frame for all 15 seconds. No reframing to find the speakers, no reverse angle, no REC graphic. The Persian lines come from beside the camera at ordinary speaking volume. Keep shoe leather, cloth and awkward room silence. No music.\nEND BLOCK\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_3>>> is Staff - Bronze Cobra (PRP-001 V01); match it wherever Staff - Bronze Cobra appears.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "480p",
+        "seed": 1203761985,
+        "speedramp": "auto",
+        "width": 854
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261211_201410_b4bf5e3c-52bd-49d5-a75f-f43884eeee21.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261211_201410_b4bf5e3c-52bd-49d5-a75f-f43884eeee21_thumbnail.webp"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "jobId": "J-20261211-QQL",
+  "parentJobId": null,
+  "hfJobId": "02c7c422-c05a-4b79-bb00-802d9394d43f",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 08A",
+  "target": "SHM-EP018-SC018-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP018/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 08A | FAMILY 3 — THE PICTURE HE WILL TOUCH\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION | MASTER FOR CRT PLAYBACK\n\nCHARACTERS: {{FAMILY_3_CHILDREN}} <<<image_1>>>  {{FAMILY_3_MOTHER}}  <<<image_2>>> {{ZAHHAK_GUARD}} <<<image_3>>> \nLOCATION: {{FAMILY_3_HOME}} <<<image_4>>>  | DAY\nPROPS: {{PROP_CLOSED_CASE}} {{PROP_SYRINGE}} {{PROP_BUTTONLESS_RADIO}}\n\nSTART BLOCK\nThe children are inside, shoulder to shoulder. The younger child grips the sibling's sleeve. Their mother remains outside in daylight, held beyond the doorway. Interior guards stay inside. Begin at child height, with the camera just off the children's line of sight toward their mother.\n\n00–03 | Close on the younger child's fingers in the sibling's sleeve. A case latch sounds. Both children look toward the sound; the fingers tighten before either head turns.\n03–06 | Cut across the room. The case stands open. A guard lifts a syringe into view, moves to the children's side and waits with it lowered. A second guard listens for the order on a buttonless radio. Neither speaks. Keep the space between the prop and the children visible.\n06–09 | From near the doorway, the mother sees the guards stop. She takes that pause for a chance to get back inside. An exterior guard blocks her return. Cut on a child's eyes finding her, not on the guard.\n09–15 | CLEAN PLAYBACK TAKE, uninterrupted. Push slowly toward the children from just off their mother's eyeline. Both faces stay in the image. The younger child lets go of the sibling's sleeve and draws that arm back against the chest. Keep this small withdrawal clearly visible: it is the exact movement Zahhak later sees under his fingertips on the CRT. Hold two more beats. No overlays, television bezel or scan lines in this source image.\n\nSOUND: Latch, a small breath through the nose, the mother's hand shifting on the door outside. Hold the silence of the radio to the cut. No order arrives; no injection occurs. No music.\nEND BLOCK\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_5>>> is City Head Communicator (PRP-028 V01); match it wherever City Head Communicator appears.",
+  "basePrompt": "PLAN 08A | FAMILY 3 — THE PICTURE HE WILL TOUCH\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION | MASTER FOR CRT PLAYBACK\n\nCHARACTERS: {{FAMILY_3_CHILDREN}} @CHR-028/V01  {{FAMILY_3_MOTHER}}  @CHR-026/V01 {{ZAHHAK_GUARD}} @GRP-005/V01 \nLOCATION: {{FAMILY_3_HOME}} @LOC-047/V01  | DAY\nPROPS: {{PROP_CLOSED_CASE}} {{PROP_SYRINGE}} {{PROP_BUTTONLESS_RADIO}}\n\nSTART BLOCK\nThe children are inside, shoulder to shoulder. The younger child grips the sibling's sleeve. Their mother remains outside in daylight, held beyond the doorway. Interior guards stay inside. Begin at child height, with the camera just off the children's line of sight toward their mother.\n\n00–03 | Close on the younger child's fingers in the sibling's sleeve. A case latch sounds. Both children look toward the sound; the fingers tighten before either head turns.\n03–06 | Cut across the room. The case stands open. A guard lifts a syringe into view, moves to the children's side and waits with it lowered. A second guard listens for the order on a buttonless radio. Neither speaks. Keep the space between the prop and the children visible.\n06–09 | From near the doorway, the mother sees the guards stop. She takes that pause for a chance to get back inside. An exterior guard blocks her return. Cut on a child's eyes finding her, not on the guard.\n09–15 | CLEAN PLAYBACK TAKE, uninterrupted. Push slowly toward the children from just off their mother's eyeline. Both faces stay in the image. The younger child lets go of the sibling's sleeve and draws that arm back against the chest. Keep this small withdrawal clearly visible: it is the exact movement Zahhak later sees under his fingertips on the CRT. Hold two more beats. No overlays, television bezel or scan lines in this source image.\n\nSOUND: Latch, a small breath through the nose, the mother's hand shifting on the door outside. Hold the silence of the radio to the cut. No order arrives; no injection occurs. No music.\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-028/V01",
+    "@CHR-026/V01",
+    "@GRP-005/V01",
+    "@LOC-047/V01",
+    "@PRP-028/V01"
+  ],
+  "sentRefs": [
+    "@CHR-028/V01",
+    "@CHR-026/V01",
+    "@GRP-005/V01",
+    "@LOC-047/V01",
+    "@PRP-028/V01"
+  ],
+  "hfDraft": true,
+  "createdAt": "2026-12-11T20:25:28.232Z",
+  "costCredits": 45,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261211_202332_02c7c422-c05a-4b79-bb00-802d9394d43f.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-11T20:23:32.744671Z",
+      "display_name": "Seedance 2.5",
+      "id": "02c7c422-c05a-4b79-bb00-802d9394d43f",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": true,
+        "draft_job_id": null,
+        "duration": 15,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 480,
+        "medias": [
+          {
+            "data": {
+              "id": "be1d68e3-a478-4fe5-9f70-4c1fd37d89a8",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/be1d68e3-a478-4fe5-9f70-4c1fd37d89a8.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "55cb004e-5f62-4b6f-a979-07d1b98083c2",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/55cb004e-5f62-4b6f-a979-07d1b98083c2.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "a52baea1-064f-42f2-8c2a-8d617c37aac3",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/a52baea1-064f-42f2-8c2a-8d617c37aac3.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "5af6513a-1af4-42be-b3e3-b6e1472b6650",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/5af6513a-1af4-42be-b3e3-b6e1472b6650.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "c197517b-bdd4-4dda-b8fe-b372cf49ce2d",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/c197517b-bdd4-4dda-b8fe-b372cf49ce2d.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "PLAN 08A | FAMILY 3 — THE PICTURE HE WILL TOUCH\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION | MASTER FOR CRT PLAYBACK\n\nCHARACTERS: {{FAMILY_3_CHILDREN}} <<<image_1>>>  {{FAMILY_3_MOTHER}}  <<<image_2>>> {{ZAHHAK_GUARD}} <<<image_3>>> \nLOCATION: {{FAMILY_3_HOME}} <<<image_4>>>  | DAY\nPROPS: {{PROP_CLOSED_CASE}} {{PROP_SYRINGE}} {{PROP_BUTTONLESS_RADIO}}\n\nSTART BLOCK\nThe children are inside, shoulder to shoulder. The younger child grips the sibling's sleeve. Their mother remains outside in daylight, held beyond the doorway. Interior guards stay inside. Begin at child height, with the camera just off the children's line of sight toward their mother.\n\n00–03 | Close on the younger child's fingers in the sibling's sleeve. A case latch sounds. Both children look toward the sound; the fingers tighten before either head turns.\n03–06 | Cut across the room. The case stands open. A guard lifts a syringe into view, moves to the children's side and waits with it lowered. A second guard listens for the order on a buttonless radio. Neither speaks. Keep the space between the prop and the children visible.\n06–09 | From near the doorway, the mother sees the guards stop. She takes that pause for a chance to get back inside. An exterior guard blocks her return. Cut on a child's eyes finding her, not on the guard.\n09–15 | CLEAN PLAYBACK TAKE, uninterrupted. Push slowly toward the children from just off their mother's eyeline. Both faces stay in the image. The younger child lets go of the sibling's sleeve and draws that arm back against the chest. Keep this small withdrawal clearly visible: it is the exact movement Zahhak later sees under his fingertips on the CRT. Hold two more beats. No overlays, television bezel or scan lines in this source image.\n\nSOUND: Latch, a small breath through the nose, the mother's hand shifting on the door outside. Hold the silence of the radio to the cut. No order arrives; no injection occurs. No music.\nEND BLOCK\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_5>>> is City Head Communicator (PRP-028 V01); match it wherever City Head Communicator appears.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "480p",
+        "seed": 2124414407,
+        "speedramp": "auto",
+        "width": 854
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261211_202332_02c7c422-c05a-4b79-bb00-802d9394d43f.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261211_202332_02c7c422-c05a-4b79-bb00-802d9394d43f_thumbnail.webp"
+    }
+  ]
+}

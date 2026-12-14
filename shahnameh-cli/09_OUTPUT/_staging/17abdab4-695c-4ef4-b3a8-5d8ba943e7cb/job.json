@@ -1,0 +1,132 @@
+{
+  "jobId": "J-20261213-JMK",
+  "parentJobId": null,
+  "hfJobId": "17abdab4-695c-4ef4-b3a8-5d8ba943e7cb",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 07B",
+  "target": "SHM-EP018-SC023-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP018/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 07B | FAMILY 2 — SHE DOES NOT MEET HIS HAND\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTERS: {{FAMILY_2_PREGNANT_WOMAN}} {{FAMILY_2_HUSBAND}} {{FAMILY_2_OLDER_WOMAN}} {{ZAHHAK_GUARD}}\nLOCATION: {{FAMILY_2_HOME}} | DAY\nPROPS: {{PROP_BUTTONLESS_RADIO}} {{PROP_SYRINGE}}\n\nSTART BLOCK\nThe pregnant woman sits low against the wall, one hand over her belly. Three distinct guards: one beside her holds her arm, a second by the low table carries only the syringe, a third at the front door carries only the radio. Her husband and the older woman are outside, unseen until the guards leave. No child in this house. Everyone wears an opaque rigid mask; no visible eyes or mouth. A side window lights the woman's sleeve and the plaster at her back.\n\n00–03s | From the woman's seated height, frame the radio guard low and oblique at the doorway. In the foreground her free hand grips the edge of the table. The radio falls silent. The guard turns his masked head toward his colleague. Her grip tightens before either guard moves.\n\n03–06s | Cut to a close side view along the wall. She pulls away, trying to keep herself upright. A passing shoulder conceals the injection. Stay with her hand: it slides off the table. Her shoulder slips sideways down the plaster and she comes to rest on her side on the floor. The guards let go. The camera follows her down a beat late.\n\n06–09s | From beside her on the floor, see the door open and the three guards file out. Daylight spreads across the plaster. Her husband comes through first and falters when he sees her. The older woman catches up behind him.\n\n09–15s | Tight handheld beside the husband as he kneels. He slips a hand behind his wife's shoulder and pauses, expecting her to lean into him. Her weight remains entirely in his hand. Hold that unanswered gesture. The older woman kneels on the other side, gathers the pregnant woman's loose hand to her chest and begins to wail. The camera settles at their height. The woman remains unconscious, faintly breathing. Her mask stays on.\n\nSOUND: Weak radio hiss, fabric brushing plaster, the open door, boots receding. The husband's breath catches; the older woman's wordless lament fills the room. No music or intelligible dialogue.\nEND BLOCK\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Family Two Pregnant Woman (CHR-023 V01); match it wherever Family Two Pregnant Woman appears.\n<<<image_2>>> is Family Two Father (CHR-022 V01); match it wherever Family Two Father appears.\n<<<image_3>>> is Family Two Elderly Woman (CHR-024 V01); match it wherever Family Two Elderly Woman appears.\n<<<image_4>>> is Palace Guards (GRP-005 V01); match it wherever Palace Guards appears.\n<<<image_5>>> is Family Two House (LOC-046 V01); match it wherever Family Two House appears.\n<<<image_6>>> is City Head Communicator (PRP-028 V01); match it wherever City Head Communicator appears.",
+  "basePrompt": "PLAN 07B | FAMILY 2 — SHE DOES NOT MEET HIS HAND\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTERS: {{FAMILY_2_PREGNANT_WOMAN}} {{FAMILY_2_HUSBAND}} {{FAMILY_2_OLDER_WOMAN}} {{ZAHHAK_GUARD}}\nLOCATION: {{FAMILY_2_HOME}} | DAY\nPROPS: {{PROP_BUTTONLESS_RADIO}} {{PROP_SYRINGE}}\n\nSTART BLOCK\nThe pregnant woman sits low against the wall, one hand over her belly. Three distinct guards: one beside her holds her arm, a second by the low table carries only the syringe, a third at the front door carries only the radio. Her husband and the older woman are outside, unseen until the guards leave. No child in this house. Everyone wears an opaque rigid mask; no visible eyes or mouth. A side window lights the woman's sleeve and the plaster at her back.\n\n00–03s | From the woman's seated height, frame the radio guard low and oblique at the doorway. In the foreground her free hand grips the edge of the table. The radio falls silent. The guard turns his masked head toward his colleague. Her grip tightens before either guard moves.\n\n03–06s | Cut to a close side view along the wall. She pulls away, trying to keep herself upright. A passing shoulder conceals the injection. Stay with her hand: it slides off the table. Her shoulder slips sideways down the plaster and she comes to rest on her side on the floor. The guards let go. The camera follows her down a beat late.\n\n06–09s | From beside her on the floor, see the door open and the three guards file out. Daylight spreads across the plaster. Her husband comes through first and falters when he sees her. The older woman catches up behind him.\n\n09–15s | Tight handheld beside the husband as he kneels. He slips a hand behind his wife's shoulder and pauses, expecting her to lean into him. Her weight remains entirely in his hand. Hold that unanswered gesture. The older woman kneels on the other side, gathers the pregnant woman's loose hand to her chest and begins to wail. The camera settles at their height. The woman remains unconscious, faintly breathing. Her mask stays on.\n\nSOUND: Weak radio hiss, fabric brushing plaster, the open door, boots receding. The husband's breath catches; the older woman's wordless lament fills the room. No music or intelligible dialogue.\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-023/V01",
+    "@CHR-022/V01",
+    "@CHR-024/V01",
+    "@GRP-005/V01",
+    "@LOC-046/V01",
+    "@PRP-028/V01"
+  ],
+  "sentRefs": [
+    "@CHR-023/V01",
+    "@CHR-022/V01",
+    "@CHR-024/V01",
+    "@GRP-005/V01",
+    "@LOC-046/V01",
+    "@PRP-028/V01"
+  ],
+  "hfDraft": true,
+  "createdAt": "2026-12-13T13:12:03.084Z",
+  "costCredits": 45,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261213_130922_17abdab4-695c-4ef4-b3a8-5d8ba943e7cb.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-13T13:09:22.635102Z",
+      "display_name": "Seedance 2.5",
+      "id": "17abdab4-695c-4ef4-b3a8-5d8ba943e7cb",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": true,
+        "draft_job_id": null,
+        "duration": 15,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 480,
+        "medias": [
+          {
+            "data": {
+              "id": "a9c46bf7-e023-477c-952f-59c33195d5b6",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/a9c46bf7-e023-477c-952f-59c33195d5b6.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "22db4087-c3eb-40d1-98ec-c6ba0777be04",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/22db4087-c3eb-40d1-98ec-c6ba0777be04.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "cb518517-f17c-4a49-ae59-357224c894f8",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/cb518517-f17c-4a49-ae59-357224c894f8.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "09e4153f-ec82-461e-a97f-957b5869606e",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/09e4153f-ec82-461e-a97f-957b5869606e.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "3895fe2c-f059-42b5-b374-14d36db2fcbc",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/3895fe2c-f059-42b5-b374-14d36db2fcbc.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "b64fb75b-4975-4294-8585-6a23a5c253ad",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/b64fb75b-4975-4294-8585-6a23a5c253ad.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "PLAN 07B | FAMILY 2 — SHE DOES NOT MEET HIS HAND\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTERS: {{FAMILY_2_PREGNANT_WOMAN}} {{FAMILY_2_HUSBAND}} {{FAMILY_2_OLDER_WOMAN}} {{ZAHHAK_GUARD}}\nLOCATION: {{FAMILY_2_HOME}} | DAY\nPROPS: {{PROP_BUTTONLESS_RADIO}} {{PROP_SYRINGE}}\n\nSTART BLOCK\nThe pregnant woman sits low against the wall, one hand over her belly. Three distinct guards: one beside her holds her arm, a second by the low table carries only the syringe, a third at the front door carries only the radio. Her husband and the older woman are outside, unseen until the guards leave. No child in this house. Everyone wears an opaque rigid mask; no visible eyes or mouth. A side window lights the woman's sleeve and the plaster at her back.\n\n00–03s | From the woman's seated height, frame the radio guard low and oblique at the doorway. In the foreground her free hand grips the edge of the table. The radio falls silent. The guard turns his masked head toward his colleague. Her grip tightens before either guard moves.\n\n03–06s | Cut to a close side view along the wall. She pulls away, trying to keep herself upright. A passing shoulder conceals the injection. Stay with her hand: it slides off the table. Her shoulder slips sideways down the plaster and she comes to rest on her side on the floor. The guards let go. The camera follows her down a beat late.\n\n06–09s | From beside her on the floor, see the door open and the three guards file out. Daylight spreads across the plaster. Her husband comes through first and falters when he sees her. The older woman catches up behind him.\n\n09–15s | Tight handheld beside the husband as he kneels. He slips a hand behind his wife's shoulder and pauses, expecting her to lean into him. Her weight remains entirely in his hand. Hold that unanswered gesture. The older woman kneels on the other side, gathers the pregnant woman's loose hand to her chest and begins to wail. The camera settles at their height. The woman remains unconscious, faintly breathing. Her mask stays on.\n\nSOUND: Weak radio hiss, fabric brushing plaster, the open door, boots receding. The husband's breath catches; the older woman's wordless lament fills the room. No music or intelligible dialogue.\nEND BLOCK\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Family Two Pregnant Woman (CHR-023 V01); match it wherever Family Two Pregnant Woman appears.\n<<<image_2>>> is Family Two Father (CHR-022 V01); match it wherever Family Two Father appears.\n<<<image_3>>> is Family Two Elderly Woman (CHR-024 V01); match it wherever Family Two Elderly Woman appears.\n<<<image_4>>> is Palace Guards (GRP-005 V01); match it wherever Palace Guards appears.\n<<<image_5>>> is Family Two House (LOC-046 V01); match it wherever Family Two House appears.\n<<<image_6>>> is City Head Communicator (PRP-028 V01); match it wherever City Head Communicator appears.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "480p",
+        "seed": 78471295,
+        "speedramp": "auto",
+        "width": 854
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261213_130922_17abdab4-695c-4ef4-b3a8-5d8ba943e7cb.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261213_130922_17abdab4-695c-4ef4-b3a8-5d8ba943e7cb_thumbnail.webp"
+    }
+  ]
+}

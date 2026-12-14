@@ -1,0 +1,142 @@
+{
+  "jobId": "J-20261213-XFX",
+  "parentJobId": null,
+  "hfJobId": "76861f22-e1cc-41c0-a631-61353a5bee1e",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 08B",
+  "target": "SHM-EP018-SC024-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP018/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 08B | FAMILY 3 — THE MOTHER REACHES FOR BOTH\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTERS: {{FAMILY_3_MOTHER}} <<<image_2>>> {{FAMILY_3_CHILDREN}} <<<image_1>>>  [both established masked siblings] {{FAMILY_3_FATHER}} <<<image_4>>> {{ZAHHAK_GUARD}} <<<image_5>>> \nLOCATION: {{FAMILY_3_HOME}} <<<image_6>>> | DAY\nPROPS: {{PROP_BUTTONLESS_RADIO}} <<<image_7>>>  {{PROP_SYRINGE}}\n\nSTART BLOCK\nBoth children are inside, shoulder to shoulder, the younger child clutching the older sibling's sleeve. Their mother is outside the street door. The radio guard stands by that door at frame right; a separate guard carrying the syringe stands at frame left. Keep the two guards and their props distinct. Both children wear their own fitted handmade masks from first frame to last, even on the floor. All masks are opaque. No visible eyes, skin behind the masks or animated facial features.\n\n00–03s | Close handheld at the children's shoulder height. A dry hiss comes from the doorway. The older sibling steps across the younger one as if to shield them. The younger child hangs on to the sleeve and is pulled half a step along. Move sideways with them; the radio guard remains visible beyond their shoulders.\n\n03–06s | Hard cut low to their hands. They resist being drawn apart. A guard crosses close enough to obscure the lens. Leave the injections in the omitted instant. Cut from the taut sleeve to the same sleeve slack on the floor: the children now lie close together, unconscious. The younger child's fingers have fallen open. Their breathing is shallow but visible in the cloth.\n\n06–09s | From just inside the room, pan with the radio guard as he opens the door and leaves with the other guard. The mother comes in against their outward movement. She almost passes the first child before she realizes the second is down as well. Her forward motion stops.\n\n09–15s | A single slightly elevated three-quarter view, close enough to see both children and both of the mother's hands. She drops between them, reaches for one, turns at a faint breath from the other, and lays one hand on each child. Only then does the cry come. Hold the composition through that cry. No cut to the departing guards. Neither child wakes or loses their mask.\n\nSOUND: Radio static ending, cloth under tension, door latch, footsteps leaving. The mother's knees meet the floor; a short silence, then her unbroken wordless cry. No repeated command. No music.\nEND BLOCK\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_3>>> is Family Three Elder Child (CHR-027 V01); match it wherever Family Three Elder Child appears.",
+  "basePrompt": "PLAN 08B | FAMILY 3 — THE MOTHER REACHES FOR BOTH\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTERS: {{FAMILY_3_MOTHER}} @CHR-026/V01 {{FAMILY_3_CHILDREN}} @CHR-028/V01  [both established masked siblings] {{FAMILY_3_FATHER}} @CHR-025/V01 {{ZAHHAK_GUARD}} @GRP-005/V01 \nLOCATION: {{FAMILY_3_HOME}} @LOC-047/V01 | DAY\nPROPS: {{PROP_BUTTONLESS_RADIO}} @PRP-028/V01  {{PROP_SYRINGE}}\n\nSTART BLOCK\nBoth children are inside, shoulder to shoulder, the younger child clutching the older sibling's sleeve. Their mother is outside the street door. The radio guard stands by that door at frame right; a separate guard carrying the syringe stands at frame left. Keep the two guards and their props distinct. Both children wear their own fitted handmade masks from first frame to last, even on the floor. All masks are opaque. No visible eyes, skin behind the masks or animated facial features.\n\n00–03s | Close handheld at the children's shoulder height. A dry hiss comes from the doorway. The older sibling steps across the younger one as if to shield them. The younger child hangs on to the sleeve and is pulled half a step along. Move sideways with them; the radio guard remains visible beyond their shoulders.\n\n03–06s | Hard cut low to their hands. They resist being drawn apart. A guard crosses close enough to obscure the lens. Leave the injections in the omitted instant. Cut from the taut sleeve to the same sleeve slack on the floor: the children now lie close together, unconscious. The younger child's fingers have fallen open. Their breathing is shallow but visible in the cloth.\n\n06–09s | From just inside the room, pan with the radio guard as he opens the door and leaves with the other guard. The mother comes in against their outward movement. She almost passes the first child before she realizes the second is down as well. Her forward motion stops.\n\n09–15s | A single slightly elevated three-quarter view, close enough to see both children and both of the mother's hands. She drops between them, reaches for one, turns at a faint breath from the other, and lays one hand on each child. Only then does the cry come. Hold the composition through that cry. No cut to the departing guards. Neither child wakes or loses their mask.\n\nSOUND: Radio static ending, cloth under tension, door latch, footsteps leaving. The mother's knees meet the floor; a short silence, then her unbroken wordless cry. No repeated command. No music.\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-028/V01",
+    "@CHR-026/V01",
+    "@CHR-027/V01",
+    "@CHR-025/V01",
+    "@GRP-005/V01",
+    "@LOC-047/V01",
+    "@PRP-028/V01"
+  ],
+  "sentRefs": [
+    "@CHR-028/V01",
+    "@CHR-026/V01",
+    "@CHR-027/V01",
+    "@CHR-025/V01",
+    "@GRP-005/V01",
+    "@LOC-047/V01",
+    "@PRP-028/V01"
+  ],
+  "hfDraft": true,
+  "createdAt": "2026-12-13T13:11:15.435Z",
+  "costCredits": 45,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261213_130939_76861f22-e1cc-41c0-a631-61353a5bee1e.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-13T13:09:39.849029Z",
+      "display_name": "Seedance 2.5",
+      "id": "76861f22-e1cc-41c0-a631-61353a5bee1e",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": true,
+        "draft_job_id": null,
+        "duration": 15,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 480,
+        "medias": [
+          {
+            "data": {
+              "id": "c502b8d5-6c74-4170-8648-a175dded445b",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/c502b8d5-6c74-4170-8648-a175dded445b.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "39062128-48f7-4fd6-ae1f-906def7f1e96",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/39062128-48f7-4fd6-ae1f-906def7f1e96.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "a6905f65-f3cc-4144-955b-101745ca5b13",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/a6905f65-f3cc-4144-955b-101745ca5b13.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "2fe21a59-6009-403e-a425-8a38cfc80181",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/2fe21a59-6009-403e-a425-8a38cfc80181.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "d2392d4a-da4a-4cb7-9893-57c378af48f4",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/d2392d4a-da4a-4cb7-9893-57c378af48f4.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "d35c243f-69fd-42be-9031-75fed4a49de0",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/d35c243f-69fd-42be-9031-75fed4a49de0.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "0482da12-d993-4a03-b28d-ec67f91d60e7",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/0482da12-d993-4a03-b28d-ec67f91d60e7.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "PLAN 08B | FAMILY 3 — THE MOTHER REACHES FOR BOTH\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTERS: {{FAMILY_3_MOTHER}} <<<image_2>>> {{FAMILY_3_CHILDREN}} <<<image_1>>>  [both established masked siblings] {{FAMILY_3_FATHER}} <<<image_4>>> {{ZAHHAK_GUARD}} <<<image_5>>> \nLOCATION: {{FAMILY_3_HOME}} <<<image_6>>> | DAY\nPROPS: {{PROP_BUTTONLESS_RADIO}} <<<image_7>>>  {{PROP_SYRINGE}}\n\nSTART BLOCK\nBoth children are inside, shoulder to shoulder, the younger child clutching the older sibling's sleeve. Their mother is outside the street door. The radio guard stands by that door at frame right; a separate guard carrying the syringe stands at frame left. Keep the two guards and their props distinct. Both children wear their own fitted handmade masks from first frame to last, even on the floor. All masks are opaque. No visible eyes, skin behind the masks or animated facial features.\n\n00–03s | Close handheld at the children's shoulder height. A dry hiss comes from the doorway. The older sibling steps across the younger one as if to shield them. The younger child hangs on to the sleeve and is pulled half a step along. Move sideways with them; the radio guard remains visible beyond their shoulders.\n\n03–06s | Hard cut low to their hands. They resist being drawn apart. A guard crosses close enough to obscure the lens. Leave the injections in the omitted instant. Cut from the taut sleeve to the same sleeve slack on the floor: the children now lie close together, unconscious. The younger child's fingers have fallen open. Their breathing is shallow but visible in the cloth.\n\n06–09s | From just inside the room, pan with the radio guard as he opens the door and leaves with the other guard. The mother comes in against their outward movement. She almost passes the first child before she realizes the second is down as well. Her forward motion stops.\n\n09–15s | A single slightly elevated three-quarter view, close enough to see both children and both of the mother's hands. She drops between them, reaches for one, turns at a faint breath from the other, and lays one hand on each child. Only then does the cry come. Hold the composition through that cry. No cut to the departing guards. Neither child wakes or loses their mask.\n\nSOUND: Radio static ending, cloth under tension, door latch, footsteps leaving. The mother's knees meet the floor; a short silence, then her unbroken wordless cry. No repeated command. No music.\nEND BLOCK\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_3>>> is Family Three Elder Child (CHR-027 V01); match it wherever Family Three Elder Child appears.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "480p",
+        "seed": 1386732277,
+        "speedramp": "auto",
+        "width": 854
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261213_130939_76861f22-e1cc-41c0-a631-61353a5bee1e.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261213_130939_76861f22-e1cc-41c0-a631-61353a5bee1e_thumbnail.webp"
+    }
+  ]
+}

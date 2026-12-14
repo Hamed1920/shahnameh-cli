@@ -1,0 +1,132 @@
+{
+  "jobId": "J-20261211-0L3",
+  "parentJobId": "J-20261209-3FZ",
+  "hfJobId": "1a59f6b4-4a4f-423d-a7cb-127f33a37e7e",
+  "attempt": 3,
+  "stage": "draft",
+  "label": "PLAN 04",
+  "target": "SHM-EP018-SC004-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP018/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "BEGIN PROMPT\r\nPLAN 04 | HE CHOOSES TO BECOME ZAHHAK AGAIN\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTERS: {{CHAR_ZAHHAK}} @Zahhak (look 8)  {{CHAR_LIAISON}} @Liaison Agent (look 1) \r\nLOCATION: {{LOC_UNDERGROUND_CRT_HALL}} @Zahhak Surveillance Room (look 1) \r\nPROPS: {{PROP_MASK}} {{PROP_CROWN}} {{PROP_STAFF}} {{PROP_BUTTONLESS_RADIO}} @Liaison Agent Communicator (look 1) \r\n\r\nSTART BLOCK\r\nDark underground hall, scattered working CRTs beneath stone arches. At the right-hand cabinet the mask lies on the floor, the crown rests on top, the staff leans against the left side. The actor stands facing the television. His natural hair and hairline are clearly present. The liaison waits behind him to the left. Crew have cleared the frame. Keep screen light weak and local.\r\n\r\n00–04 | Begin low on the mask. His own hand enters, pauses, then picks it up. The camera is lifted from the floor and follows his hand upward, a fraction unsteady. Move behind his shoulder before the mask reaches his face.\r\n04–08 | From the rear three-quarter angle, see the back of his HAIR clearly as he fits the mask over his face. Follow his hand outward to the cabinet, then back up with the crown. He seats the crown OVER his hair. Mask, crown and hair remain separate and physically consistent.\r\n08–12 | He retrieves the staff with his left hand and takes one full breath. The operator finds a steady position behind him. In a very slow push toward his shoulder, watch the weight settle onto the staff and the raised shoulders come down. This breath is the instant the actor returns to the role.\r\n12–15 | Still facing the children on the CRT, Zahhak gives one spare, decisive signal. Behind him the liaison sees it, raises the buttonless radio to mouth height and begins the relay. Stay on Zahhak. He does not turn to check that he has been obeyed.\r\n\r\nSOUND: Mask strap, crown touching hair, staff tip, one complete breath; a short dry radio tail only after the relay. No invented order, music or crew voices.\r\nEND BLOCK\r\nEND PROMPT\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Zahhak (CHR-001 V08); match it wherever Zahhak appears.\n<<<image_2>>> is Liaison Agent (CHR-030 V01); match it wherever Liaison Agent appears.\n<<<image_3>>> is Zahhak Surveillance Room (LOC-053 V01); match it wherever Zahhak Surveillance Room appears.\n<<<image_4>>> is Staff - Bronze Cobra (PRP-001 V01); match it wherever Staff - Bronze Cobra appears.\n<<<image_5>>> is Liaison Agent Communicator (PRP-027 V01); match it wherever Liaison Agent Communicator appears.\n<<<image_6>>> is Family Three Younger Child (CHR-028 V01); match it wherever Family Three Younger Child appears.",
+  "basePrompt": "BEGIN PROMPT\r\nPLAN 04 | HE CHOOSES TO BECOME ZAHHAK AGAIN\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTERS: {{CHAR_ZAHHAK}} @Zahhak (look 8)  {{CHAR_LIAISON}} @Liaison Agent (look 1) \r\nLOCATION: {{LOC_UNDERGROUND_CRT_HALL}} @Zahhak Surveillance Room (look 1) \r\nPROPS: {{PROP_MASK}} {{PROP_CROWN}} {{PROP_STAFF}} {{PROP_BUTTONLESS_RADIO}} @Liaison Agent Communicator (look 1) \r\n\r\nSTART BLOCK\r\nDark underground hall, scattered working CRTs beneath stone arches. At the right-hand cabinet the mask lies on the floor, the crown rests on top, the staff leans against the left side. The actor stands facing the television. His natural hair and hairline are clearly present. The liaison waits behind him to the left. Crew have cleared the frame. Keep screen light weak and local.\r\n\r\n00–04 | Begin low on the mask. His own hand enters, pauses, then picks it up. The camera is lifted from the floor and follows his hand upward, a fraction unsteady. Move behind his shoulder before the mask reaches his face.\r\n04–08 | From the rear three-quarter angle, see the back of his HAIR clearly as he fits the mask over his face. Follow his hand outward to the cabinet, then back up with the crown. He seats the crown OVER his hair. Mask, crown and hair remain separate and physically consistent.\r\n08–12 | He retrieves the staff with his left hand and takes one full breath. The operator finds a steady position behind him. In a very slow push toward his shoulder, watch the weight settle onto the staff and the raised shoulders come down. This breath is the instant the actor returns to the role.\r\n12–15 | Still facing the children on the CRT, Zahhak gives one spare, decisive signal. Behind him the liaison sees it, raises the buttonless radio to mouth height and begins the relay. Stay on Zahhak. He does not turn to check that he has been obeyed.\r\n\r\nSOUND: Mask strap, crown touching hair, staff tip, one complete breath; a short dry radio tail only after the relay. No invented order, music or crew voices.\r\nEND BLOCK\r\nEND PROMPT",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-001/V08",
+    "@CHR-030/V01",
+    "@LOC-053/V01",
+    "@PRP-001/V01",
+    "@PRP-027/V01",
+    "@CHR-028/V01"
+  ],
+  "sentRefs": [
+    "@CHR-001/V08",
+    "@CHR-030/V01",
+    "@LOC-053/V01",
+    "@PRP-001/V01",
+    "@PRP-027/V01",
+    "@CHR-028/V01"
+  ],
+  "hfDraft": true,
+  "createdAt": "2026-12-11T20:11:17.367Z",
+  "costCredits": 45,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261211_200936_1a59f6b4-4a4f-423d-a7cb-127f33a37e7e.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-11T20:09:36.780109Z",
+      "display_name": "Seedance 2.5",
+      "id": "1a59f6b4-4a4f-423d-a7cb-127f33a37e7e",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": true,
+        "draft_job_id": null,
+        "duration": 15,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 480,
+        "medias": [
+          {
+            "data": {
+              "id": "56deff3a-4cf2-4c83-b451-de563f0b1b8c",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/56deff3a-4cf2-4c83-b451-de563f0b1b8c.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "7f23d3c9-ca59-44b9-9c3e-b4b2cd0333fa",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/7f23d3c9-ca59-44b9-9c3e-b4b2cd0333fa.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "ca02fa7e-a421-446d-ae61-abe567586d01",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/ca02fa7e-a421-446d-ae61-abe567586d01.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "19ad8bfc-6a09-49ac-bb5b-b450f59cbb46",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/19ad8bfc-6a09-49ac-bb5b-b450f59cbb46.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "a519ef6e-8824-4323-84a8-bf4f075f18cb",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/a519ef6e-8824-4323-84a8-bf4f075f18cb.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "4d41deff-0a12-4042-a4dd-d52fd8f162ac",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/4d41deff-0a12-4042-a4dd-d52fd8f162ac.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "BEGIN PROMPT\r\nPLAN 04 | HE CHOOSES TO BECOME ZAHHAK AGAIN\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTERS: {{CHAR_ZAHHAK}} @Zahhak (look 8)  {{CHAR_LIAISON}} @Liaison Agent (look 1) \r\nLOCATION: {{LOC_UNDERGROUND_CRT_HALL}} @Zahhak Surveillance Room (look 1) \r\nPROPS: {{PROP_MASK}} {{PROP_CROWN}} {{PROP_STAFF}} {{PROP_BUTTONLESS_RADIO}} @Liaison Agent Communicator (look 1) \r\n\r\nSTART BLOCK\r\nDark underground hall, scattered working CRTs beneath stone arches. At the right-hand cabinet the mask lies on the floor, the crown rests on top, the staff leans against the left side. The actor stands facing the television. His natural hair and hairline are clearly present. The liaison waits behind him to the left. Crew have cleared the frame. Keep screen light weak and local.\r\n\r\n00–04 | Begin low on the mask. His own hand enters, pauses, then picks it up. The camera is lifted from the floor and follows his hand upward, a fraction unsteady. Move behind his shoulder before the mask reaches his face.\r\n04–08 | From the rear three-quarter angle, see the back of his HAIR clearly as he fits the mask over his face. Follow his hand outward to the cabinet, then back up with the crown. He seats the crown OVER his hair. Mask, crown and hair remain separate and physically consistent.\r\n08–12 | He retrieves the staff with his left hand and takes one full breath. The operator finds a steady position behind him. In a very slow push toward his shoulder, watch the weight settle onto the staff and the raised shoulders come down. This breath is the instant the actor returns to the role.\r\n12–15 | Still facing the children on the CRT, Zahhak gives one spare, decisive signal. Behind him the liaison sees it, raises the buttonless radio to mouth height and begins the relay. Stay on Zahhak. He does not turn to check that he has been obeyed.\r\n\r\nSOUND: Mask strap, crown touching hair, staff tip, one complete breath; a short dry radio tail only after the relay. No invented order, music or crew voices.\r\nEND BLOCK\r\nEND PROMPT\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Zahhak (CHR-001 V08); match it wherever Zahhak appears.\n<<<image_2>>> is Liaison Agent (CHR-030 V01); match it wherever Liaison Agent appears.\n<<<image_3>>> is Zahhak Surveillance Room (LOC-053 V01); match it wherever Zahhak Surveillance Room appears.\n<<<image_4>>> is Staff - Bronze Cobra (PRP-001 V01); match it wherever Staff - Bronze Cobra appears.\n<<<image_5>>> is Liaison Agent Communicator (PRP-027 V01); match it wherever Liaison Agent Communicator appears.\n<<<image_6>>> is Family Three Younger Child (CHR-028 V01); match it wherever Family Three Younger Child appears.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "480p",
+        "seed": 1892971183,
+        "speedramp": "auto",
+        "width": 854
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261211_200936_1a59f6b4-4a4f-423d-a7cb-127f33a37e7e.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261211_200936_1a59f6b4-4a4f-423d-a7cb-127f33a37e7e_thumbnail.webp"
+    }
+  ]
+}

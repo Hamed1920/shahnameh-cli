@@ -58,6 +58,8 @@ export interface DraftRow {
   slots: RefSlot[]
   /** References in no slot (the tray). */
   loose: string[]
+  /** What Hamed removed from the references (lib/ref-slots.ts detectionKey): re-reading the prompt never adds it back. */
+  dismissed?: string[]
   /** Files added to this row on the page, `upload:<id>` in refs. The worker files them when the batch is submitted. */
   uploads: RowUpload[]
   prompt: string

@@ -141,6 +141,10 @@ export async function jobsOf(submit) {
   }
   return jobs.map((j) => ({
     ...j,
+    // "@upload:u3" typed in the prompt names that picture once it is filed; until then it stays as typed.
+    ...(typeof j.prompt === 'string' && {
+      prompt: j.prompt.replace(/@upload:(u\d{1,3})(?![\w/-])/g, (m, id) => (tokens[id] ? (tokens[id].startsWith('@') ? tokens[id] : `@${tokens[id]}`) : m)),
+    }),
     refs: (j.refs ?? []).map((t) => {
       if (!String(t).startsWith('upload:')) return t
       const id = String(t).slice(7)

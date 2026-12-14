@@ -18,9 +18,13 @@ import { MenuNote } from '@/components/item-menu'
 import { Badge, SectionHeading } from '@/components/ui/text'
 import { DurationField } from '@/components/duration-field'
 import { checkRow, initialTarget, isVideoModel, rowModel, shotRx, type DraftRow, type RowConfig, type RowUpload } from '@/lib/batch-rules'
-import { UploadCard, type UploadDraft } from '@/components/reference-editor'
+import { UploadCard, lookWords, sameRefFor, type UploadDraft } from '@/components/reference-editor'
+import { MentionTextarea, type MentionOption } from '@/components/mention-textarea'
+import { KIND_LABEL, type Kind } from '@/lib/indexing'
+import { refKey } from '@/lib/mentions'
+import { lookPath } from '@/lib/ref-suggest'
 import { detectByKeywords } from '@/lib/asset-detect'
-import { mergeDetected, placeDocRefs, placeToken, refsOf, removeToken, type RefSlot } from '@/lib/ref-slots'
+import { dismissedBetween, mergeDetected, placeDocRefs, placeToken, refsOf, removeToken, type RefSlot } from '@/lib/ref-slots'
 import { RowReferences, type PageUpload, type SlotsChange } from './ref-slots'
 import { ReferenceStudio, type StudioTarget } from '@/components/reference-studio'
 import { groupOf, type Place } from '@/lib/ref-slots'
@@ -193,8 +197,8 @@ export function PromptIntake({ catalog, cfg, knownShots, recentRefs, episodes }:
 
   /** Read the prompt again and fold what it names into the row's slots (lib/asset-detect.ts). */
   const detect = useCallback(
-    (prompt: string, slots: RefSlot[], loose: string[]) =>
-      mergeDetected(slots, loose, detectByKeywords(prompt, { catalog, recent: recentRefs }), catalog),
+    (prompt: string, slots: RefSlot[], loose: string[], dismissed: readonly string[] = []) =>
+      mergeDetected(slots, loose, detectByKeywords(prompt, { catalog, recent: recentRefs }), catalog, 'keyword', dismissed),
     [catalog, recentRefs],
   )
   /** A new row's references: what the document named, each in its slot, then what the prompt names. */
@@ -298,9 +302,14 @@ export function PromptIntake({ catalog, cfg, knownShots, recentRefs, episodes }:
     setRows((all) => all.map((r) => {
       if (r.key !== key) return r
       const next = { ...r, ...patch }
+      // What Hamed took out stays out: the next re-read of the prompt must not add it back.
+      if (patch.slots !== undefined || patch.loose !== undefined) {
+        const gone = dismissedBetween(r, next)
+        if (gone.length) next.dismissed = [...new Set([...(r.dismissed ?? []), ...gone])]
+      }
       // A new prompt text is read again; what Hamed placed stays where he put it.
       if (patch.prompt !== undefined && patch.slots === undefined) {
-        const a = detect(next.prompt, next.slots, next.loose)
+        const a = detect(next.prompt, next.slots, next.loose, next.dismissed)
         next.slots = a.slots
         next.loose = a.loose
       }
@@ -903,6 +912,31 @@ function RowCard({
     return out
   }, [row.refs, recentRefs])
 
+  // What "@" offers in the prompt: this row's references, in the order the model gets them.
+  const { thumbUrl, assetUrl } = useAssetUrls()
+  const mentionOptions = useMemo<MentionOption[]>(() => row.refs.map((t, n) => {
+    if (t.startsWith('upload:')) {
+      const id = t.slice(7)
+      const u = uploads.find((x) => x.id === id)
+      const at = row.uploads.findIndex((x) => x.id === id)
+      return { token: `@${t}`, position: n + 1, title: `Upload ${at + 1}`, subtitle: u?.name || 'new upload', thumb: u?.preview ?? null, full: u?.preview ?? null, keywords: `upload new ${u?.name ?? ''}` }
+    }
+    const key = refKey(t, catalog)
+    const ent = key ? catalog.find((e) => e.shortId === key.split('/')[0]) : undefined
+    const path = lookPath(t, catalog)
+    return {
+      token: key ? `@${key}` : t,
+      position: n + 1,
+      title: ent?.name ?? t.replace(/^@/, ''),
+      subtitle: ent ? `${KIND_LABEL[ent.kind as Kind] ?? ent.kind} · ${lookWords(key!.split('/')[1])}` : 'reference',
+      thumb: path ? thumbUrl(path, 96) : null,
+      full: path ? thumbUrl(path, 720) : null,
+      original: path ? assetUrl(path) : null,
+      keywords: ent ? `${ent.id} ${ent.kind}` : '',
+    }
+  }), [row.refs, row.uploads, uploads, catalog, thumbUrl, assetUrl])
+  const sameRef = useMemo(() => sameRefFor(catalog), [catalog])
+
   return (
     <Card id={rowAnchor(row.key)} className={cn('scroll-mt-6 p-5', problems.length && 'border-bad/40')} onContextMenu={onContextMenu}>
       <div className="flex flex-wrap items-center gap-3">
@@ -982,8 +1016,17 @@ function RowCard({
         </div>
 
         <div className="space-y-3">
-          <Field label="Prompt (sent as written)">
-            <Textarea dir="auto" value={row.prompt} onChange={(e) => onChange({ prompt: e.target.value })} rows={8} className="min-h-40 max-h-96 text-[13px]" />
+          <Field label="Prompt (sent as written; type @ to point at a reference)">
+            <MentionTextarea
+              dir="auto"
+              rows={8}
+              value={row.prompt}
+              onChange={(prompt) => onChange({ prompt })}
+              options={mentionOptions}
+              sameRef={sameRef}
+              missingLabel="is not in this prompt's references"
+              className="min-h-40 max-h-96 text-start text-[13px]"
+            />
           </Field>
           {problems.length > 0 && (
             <ul className="space-y-1 text-xs text-bad">

@@ -1,0 +1,122 @@
+{
+  "jobId": "J-20261213-L9D",
+  "parentJobId": "J-20261213-XFX",
+  "hfJobId": "7ff81859-a13a-4c13-8321-f19eb255e596",
+  "attempt": 2,
+  "stage": "draft",
+  "label": "PLAN 08B",
+  "target": "SHM-EP018-SC024-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP018/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "BEGIN PROMPT\r\nPLAN 08B | FAMILY 3 — THE SLEEVE GOES SLACK\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION | 8 SHOTS, 7 HARD CUTS\r\n\r\nCHARACTERS: {{FAMILY_3_MOTHER}} @Family Three Mother (look 1)  {{FAMILY_3_CHILDREN}} @Family Three Younger Child (look 1)  — use BOTH established sibling references — {{ZAHHAK_GUARD}} @Palace Guards (look 1) \r\nLOCATION: {{FAMILY_3_HOME}} @Family Three House (look 1) | DAY\r\nPROPS: {{PROP_BUTTONLESS_RADIO}} @City Head Communicator (look 1)  {{PROP_SYRINGE}}\r\n\r\nSTART BLOCK\r\n\r\nStay INSIDE this home for every shot. The partly closed street door is at the back of the room. A narrow strip of hard daylight crosses the floor. The older child stands on the left, closer to the door. The younger child is on the right, gripping the older child's right sleeve with the left hand. The mother is outside until the guards leave.\r\n\r\nTwo distinct guards. The RADIO GUARD stays beside the door with one buttonless radio held naturally near his covered mouth. The SYRINGE GUARD stands nearer the children and carries only the syringe. They never exchange props. Every person, especially BOTH children on the floor, wears their own rigid, opaque reference mask throughout. No human eyes or bare faces are visible. Show fear through grip, recoil, breath and balance.\r\n\r\nSHOT 08B-01 | 00–01.5s | THE TUG\r\n65mm handheld insert from beside the younger child's hip. The frame starts on two small fingers wound into the older sibling's sleeve. A short radio squelch. The younger child pulls hard enough to draw the older child's elbow backward. Cut on the tug.\r\n\r\nSHOT 08B-02 | 01.5–03s | THE WAY TO THE DOOR\r\n24mm low angle from just behind the older child's shoulder. The older child turns across the younger one and takes a quick step toward the strip of daylight. The camera darts forward with them. The radio guard fills the doorway; the child stops half a step before the camera does.\r\n\r\nSHOT 08B-03 | 03–04.5s | THE TWO GUARDS\r\nLow diagonal from the opposite side of the children. The lowered syringe and its owner's sleeve occupy the near left corner. Pull focus past them to the OTHER guard at the door, radio beside his mask. He lowers the handset. The syringe guard turns toward the movement of the children. Neither speaks.\r\n\r\nSHOT 08B-04 | 04.5–06s | THEY HOLD ON\r\nTight side view at the children's shoulder height. The older child twists away; the younger one follows rather than let go. Pan sharply down their arms to the stretched cuff. A guard's coat passes close and covers the lens. The injections occur in the omitted beat; no contact is shown.\r\n\r\nSHOT 08B-05 | 06–07.5s | THE SAME CUFF\r\nHard cut to floor level. Match the exact sleeve and the same small hand: the cloth is now slack on the stone. The younger child's fingers loosen. Both children lie unconscious, still masked, older on the left and younger on the right. A boot turns away in the background.\r\n\r\nSHOT 08B-06 | 07.5–09s | THE DOOR OPENS\r\nFrom inside, low beside the hinge. The radio guard pulls the door open. Daylight sweeps across the floor. Both guards hurry OUT past the mother. Stay inside as she slips IN behind the second guard, one hand catching the jamb to stop herself.\r\n\r\nSHOT 08B-07 | 09–11s | SHE FINDS THE SECOND CHILD\r\n35mm handheld, close beside the mother's shoulder as she drops toward the older child on the left. The younger one is hidden from this angle by her own arm. A faint breath comes from the right. She turns her whole masked head. A short, late pan follows her turn and discovers the second small figure on the floor.\r\n\r\nSHOT 08B-08 | 11–15s | ONE HAND ON EACH\r\nCut to a slightly elevated diagonal from inside the room. Both children and both of the mother's hands are visible together. She is halfway through reaching for the older child when her other hand goes to the younger one. She settles on her knees between them, one palm resting on each child's shoulder. For one beat she makes no sound. Then a single broken wail comes out. Hold the composition through it. Both children remain faintly breathing. No cut back to the guards.\r\n\r\nSOUND: One dry radio tail, stretched fabric, feet scraping, the door striking its stop, boots receding into the daylight. Let the departing footsteps fade enough to hear the younger child's breath before the mother's cry. NO MUSIC. NO DIALOGUE.\r\n\r\nEND BLOCK\r\nEND PROMPT\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Family Three Younger Child (CHR-028 V01); match it wherever Family Three Younger Child appears.\n<<<image_2>>> is Family Three Mother (CHR-026 V01); match it wherever Family Three Mother appears.\n<<<image_3>>> is Palace Guards (GRP-005 V01); match it wherever Palace Guards appears.\n<<<image_4>>> is Family Three House (LOC-047 V01); match it wherever Family Three House appears.\n<<<image_5>>> is City Head Communicator (PRP-028 V01); match it wherever City Head Communicator appears.",
+  "basePrompt": "BEGIN PROMPT\r\nPLAN 08B | FAMILY 3 — THE SLEEVE GOES SLACK\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION | 8 SHOTS, 7 HARD CUTS\r\n\r\nCHARACTERS: {{FAMILY_3_MOTHER}} @Family Three Mother (look 1)  {{FAMILY_3_CHILDREN}} @Family Three Younger Child (look 1)  — use BOTH established sibling references — {{ZAHHAK_GUARD}} @Palace Guards (look 1) \r\nLOCATION: {{FAMILY_3_HOME}} @Family Three House (look 1) | DAY\r\nPROPS: {{PROP_BUTTONLESS_RADIO}} @City Head Communicator (look 1)  {{PROP_SYRINGE}}\r\n\r\nSTART BLOCK\r\n\r\nStay INSIDE this home for every shot. The partly closed street door is at the back of the room. A narrow strip of hard daylight crosses the floor. The older child stands on the left, closer to the door. The younger child is on the right, gripping the older child's right sleeve with the left hand. The mother is outside until the guards leave.\r\n\r\nTwo distinct guards. The RADIO GUARD stays beside the door with one buttonless radio held naturally near his covered mouth. The SYRINGE GUARD stands nearer the children and carries only the syringe. They never exchange props. Every person, especially BOTH children on the floor, wears their own rigid, opaque reference mask throughout. No human eyes or bare faces are visible. Show fear through grip, recoil, breath and balance.\r\n\r\nSHOT 08B-01 | 00–01.5s | THE TUG\r\n65mm handheld insert from beside the younger child's hip. The frame starts on two small fingers wound into the older sibling's sleeve. A short radio squelch. The younger child pulls hard enough to draw the older child's elbow backward. Cut on the tug.\r\n\r\nSHOT 08B-02 | 01.5–03s | THE WAY TO THE DOOR\r\n24mm low angle from just behind the older child's shoulder. The older child turns across the younger one and takes a quick step toward the strip of daylight. The camera darts forward with them. The radio guard fills the doorway; the child stops half a step before the camera does.\r\n\r\nSHOT 08B-03 | 03–04.5s | THE TWO GUARDS\r\nLow diagonal from the opposite side of the children. The lowered syringe and its owner's sleeve occupy the near left corner. Pull focus past them to the OTHER guard at the door, radio beside his mask. He lowers the handset. The syringe guard turns toward the movement of the children. Neither speaks.\r\n\r\nSHOT 08B-04 | 04.5–06s | THEY HOLD ON\r\nTight side view at the children's shoulder height. The older child twists away; the younger one follows rather than let go. Pan sharply down their arms to the stretched cuff. A guard's coat passes close and covers the lens. The injections occur in the omitted beat; no contact is shown.\r\n\r\nSHOT 08B-05 | 06–07.5s | THE SAME CUFF\r\nHard cut to floor level. Match the exact sleeve and the same small hand: the cloth is now slack on the stone. The younger child's fingers loosen. Both children lie unconscious, still masked, older on the left and younger on the right. A boot turns away in the background.\r\n\r\nSHOT 08B-06 | 07.5–09s | THE DOOR OPENS\r\nFrom inside, low beside the hinge. The radio guard pulls the door open. Daylight sweeps across the floor. Both guards hurry OUT past the mother. Stay inside as she slips IN behind the second guard, one hand catching the jamb to stop herself.\r\n\r\nSHOT 08B-07 | 09–11s | SHE FINDS THE SECOND CHILD\r\n35mm handheld, close beside the mother's shoulder as she drops toward the older child on the left. The younger one is hidden from this angle by her own arm. A faint breath comes from the right. She turns her whole masked head. A short, late pan follows her turn and discovers the second small figure on the floor.\r\n\r\nSHOT 08B-08 | 11–15s | ONE HAND ON EACH\r\nCut to a slightly elevated diagonal from inside the room. Both children and both of the mother's hands are visible together. She is halfway through reaching for the older child when her other hand goes to the younger one. She settles on her knees between them, one palm resting on each child's shoulder. For one beat she makes no sound. Then a single broken wail comes out. Hold the composition through it. Both children remain faintly breathing. No cut back to the guards.\r\n\r\nSOUND: One dry radio tail, stretched fabric, feet scraping, the door striking its stop, boots receding into the daylight. Let the departing footsteps fade enough to hear the younger child's breath before the mother's cry. NO MUSIC. NO DIALOGUE.\r\n\r\nEND BLOCK\r\nEND PROMPT",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-028/V01",
+    "@CHR-026/V01",
+    "@GRP-005/V01",
+    "@LOC-047/V01",
+    "@PRP-028/V01"
+  ],
+  "sentRefs": [
+    "@CHR-028/V01",
+    "@CHR-026/V01",
+    "@GRP-005/V01",
+    "@LOC-047/V01",
+    "@PRP-028/V01"
+  ],
+  "hfDraft": true,
+  "createdAt": "2026-12-13T13:18:00.924Z",
+  "costCredits": 45,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261213_131620_7ff81859-a13a-4c13-8321-f19eb255e596.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-13T13:16:20.36543Z",
+      "display_name": "Seedance 2.5",
+      "id": "7ff81859-a13a-4c13-8321-f19eb255e596",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": true,
+        "draft_job_id": null,
+        "duration": 15,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 480,
+        "medias": [
+          {
+            "data": {
+              "id": "63efcded-6cb6-4519-b569-51e6fcb511f2",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/63efcded-6cb6-4519-b569-51e6fcb511f2.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "40bdaa0e-142f-45ea-940f-33ce67738de6",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/40bdaa0e-142f-45ea-940f-33ce67738de6.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "2132bab5-9ac6-4aab-9e1a-7179614bf752",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/2132bab5-9ac6-4aab-9e1a-7179614bf752.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "154421c1-9371-4799-9a4c-f86ed00e7633",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/154421c1-9371-4799-9a4c-f86ed00e7633.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "c66a569d-c15d-4394-832a-ab534e437625",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/c66a569d-c15d-4394-832a-ab534e437625.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "BEGIN PROMPT\r\nPLAN 08B | FAMILY 3 — THE SLEEVE GOES SLACK\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION | 8 SHOTS, 7 HARD CUTS\r\n\r\nCHARACTERS: {{FAMILY_3_MOTHER}} @Family Three Mother (look 1)  {{FAMILY_3_CHILDREN}} @Family Three Younger Child (look 1)  — use BOTH established sibling references — {{ZAHHAK_GUARD}} @Palace Guards (look 1) \r\nLOCATION: {{FAMILY_3_HOME}} @Family Three House (look 1) | DAY\r\nPROPS: {{PROP_BUTTONLESS_RADIO}} @City Head Communicator (look 1)  {{PROP_SYRINGE}}\r\n\r\nSTART BLOCK\r\n\r\nStay INSIDE this home for every shot. The partly closed street door is at the back of the room. A narrow strip of hard daylight crosses the floor. The older child stands on the left, closer to the door. The younger child is on the right, gripping the older child's right sleeve with the left hand. The mother is outside until the guards leave.\r\n\r\nTwo distinct guards. The RADIO GUARD stays beside the door with one buttonless radio held naturally near his covered mouth. The SYRINGE GUARD stands nearer the children and carries only the syringe. They never exchange props. Every person, especially BOTH children on the floor, wears their own rigid, opaque reference mask throughout. No human eyes or bare faces are visible. Show fear through grip, recoil, breath and balance.\r\n\r\nSHOT 08B-01 | 00–01.5s | THE TUG\r\n65mm handheld insert from beside the younger child's hip. The frame starts on two small fingers wound into the older sibling's sleeve. A short radio squelch. The younger child pulls hard enough to draw the older child's elbow backward. Cut on the tug.\r\n\r\nSHOT 08B-02 | 01.5–03s | THE WAY TO THE DOOR\r\n24mm low angle from just behind the older child's shoulder. The older child turns across the younger one and takes a quick step toward the strip of daylight. The camera darts forward with them. The radio guard fills the doorway; the child stops half a step before the camera does.\r\n\r\nSHOT 08B-03 | 03–04.5s | THE TWO GUARDS\r\nLow diagonal from the opposite side of the children. The lowered syringe and its owner's sleeve occupy the near left corner. Pull focus past them to the OTHER guard at the door, radio beside his mask. He lowers the handset. The syringe guard turns toward the movement of the children. Neither speaks.\r\n\r\nSHOT 08B-04 | 04.5–06s | THEY HOLD ON\r\nTight side view at the children's shoulder height. The older child twists away; the younger one follows rather than let go. Pan sharply down their arms to the stretched cuff. A guard's coat passes close and covers the lens. The injections occur in the omitted beat; no contact is shown.\r\n\r\nSHOT 08B-05 | 06–07.5s | THE SAME CUFF\r\nHard cut to floor level. Match the exact sleeve and the same small hand: the cloth is now slack on the stone. The younger child's fingers loosen. Both children lie unconscious, still masked, older on the left and younger on the right. A boot turns away in the background.\r\n\r\nSHOT 08B-06 | 07.5–09s | THE DOOR OPENS\r\nFrom inside, low beside the hinge. The radio guard pulls the door open. Daylight sweeps across the floor. Both guards hurry OUT past the mother. Stay inside as she slips IN behind the second guard, one hand catching the jamb to stop herself.\r\n\r\nSHOT 08B-07 | 09–11s | SHE FINDS THE SECOND CHILD\r\n35mm handheld, close beside the mother's shoulder as she drops toward the older child on the left. The younger one is hidden from this angle by her own arm. A faint breath comes from the right. She turns her whole masked head. A short, late pan follows her turn and discovers the second small figure on the floor.\r\n\r\nSHOT 08B-08 | 11–15s | ONE HAND ON EACH\r\nCut to a slightly elevated diagonal from inside the room. Both children and both of the mother's hands are visible together. She is halfway through reaching for the older child when her other hand goes to the younger one. She settles on her knees between them, one palm resting on each child's shoulder. For one beat she makes no sound. Then a single broken wail comes out. Hold the composition through it. Both children remain faintly breathing. No cut back to the guards.\r\n\r\nSOUND: One dry radio tail, stretched fabric, feet scraping, the door striking its stop, boots receding into the daylight. Let the departing footsteps fade enough to hear the younger child's breath before the mother's cry. NO MUSIC. NO DIALOGUE.\r\n\r\nEND BLOCK\r\nEND PROMPT\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Family Three Younger Child (CHR-028 V01); match it wherever Family Three Younger Child appears.\n<<<image_2>>> is Family Three Mother (CHR-026 V01); match it wherever Family Three Mother appears.\n<<<image_3>>> is Palace Guards (GRP-005 V01); match it wherever Palace Guards appears.\n<<<image_4>>> is Family Three House (LOC-047 V01); match it wherever Family Three House appears.\n<<<image_5>>> is City Head Communicator (PRP-028 V01); match it wherever City Head Communicator appears.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "480p",
+        "seed": 1263240544,
+        "speedramp": "auto",
+        "width": 854
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261213_131620_7ff81859-a13a-4c13-8321-f19eb255e596.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261213_131620_7ff81859-a13a-4c13-8321-f19eb255e596_thumbnail.webp"
+    }
+  ]
+}

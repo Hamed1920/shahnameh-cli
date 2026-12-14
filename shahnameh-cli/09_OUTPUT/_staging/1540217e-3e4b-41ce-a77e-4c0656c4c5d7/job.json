@@ -1,0 +1,132 @@
+{
+  "jobId": "J-20261211-74I",
+  "parentJobId": null,
+  "hfJobId": "1540217e-3e4b-41ce-a77e-4c0656c4c5d7",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 07A",
+  "target": "SHM-EP018-SC017-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP018/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 07A | FAMILY 2 — THE HUSBAND HEARS THE CASE\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION | PARALLEL INSERT\n\nCHARACTERS: {{FAMILY_2_HUSBAND}} <<<image_2>>>  {{FAMILY_2_PREGNANT_WOMAN}} <<<image_1>>> {{FAMILY_2_OLDER_WOMAN}} <<<image_3>>> {{ZAHHAK_GUARD}} @\nLOCATION: {{FAMILY_2_HOME}} | DAY\nPROPS: {{PROP_CLOSED_CASE}} {{PROP_BUTTONLESS_RADIO}} <<<image_6>>> \n\nSTART BLOCK\nStay with the husband outside the open door. His wife and the older woman remain inside. An exterior guard keeps him on the street side. Interior daylight falls away quickly behind the threshold. No child is introduced into this home.\n\n00–04 | Close on the husband, one shoulder against the sunlit plaster. A small metal case clicks open somewhere inside. He stops struggling for one beat, listening. The camera stops with him.\n04–08 | From beside his cheek, move sideways just far enough to find his wife beyond the door. She is looking toward something below our field of view. The older woman holds her upright. He cannot see what they see.\n08–11 | An interior guard lifts a buttonless radio in front of the mouth and waits. No button press and no incoming message. Beyond the guard, the wife turns toward her husband.\n11–15 | Return to his side of the threshold. He tries to get one word to her; he has no breath for it. She keeps her eyes on him until the exterior guard draws him another step back and the doorframe takes her out of view. End on the physical loss of that sightline.\n\nSOUND: A single case latch from inside, street air outside, his breath coming back painfully slowly. No command, music or new dialogue.\nEND BLOCK\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_4>>> is Palace Guards (GRP-005 V01); match it wherever Palace Guards appears.\n<<<image_5>>> is Family Two House (LOC-046 V01); match it wherever Family Two House appears.",
+  "basePrompt": "PLAN 07A | FAMILY 2 — THE HUSBAND HEARS THE CASE\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION | PARALLEL INSERT\n\nCHARACTERS: {{FAMILY_2_HUSBAND}} @CHR-022/V01  {{FAMILY_2_PREGNANT_WOMAN}} @CHR-023/V01 {{FAMILY_2_OLDER_WOMAN}} @CHR-024/V01 {{ZAHHAK_GUARD}} @\nLOCATION: {{FAMILY_2_HOME}} | DAY\nPROPS: {{PROP_CLOSED_CASE}} {{PROP_BUTTONLESS_RADIO}} @PRP-028/V01 \n\nSTART BLOCK\nStay with the husband outside the open door. His wife and the older woman remain inside. An exterior guard keeps him on the street side. Interior daylight falls away quickly behind the threshold. No child is introduced into this home.\n\n00–04 | Close on the husband, one shoulder against the sunlit plaster. A small metal case clicks open somewhere inside. He stops struggling for one beat, listening. The camera stops with him.\n04–08 | From beside his cheek, move sideways just far enough to find his wife beyond the door. She is looking toward something below our field of view. The older woman holds her upright. He cannot see what they see.\n08–11 | An interior guard lifts a buttonless radio in front of the mouth and waits. No button press and no incoming message. Beyond the guard, the wife turns toward her husband.\n11–15 | Return to his side of the threshold. He tries to get one word to her; he has no breath for it. She keeps her eyes on him until the exterior guard draws him another step back and the doorframe takes her out of view. End on the physical loss of that sightline.\n\nSOUND: A single case latch from inside, street air outside, his breath coming back painfully slowly. No command, music or new dialogue.\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-023/V01",
+    "@CHR-022/V01",
+    "@CHR-024/V01",
+    "@GRP-005/V01",
+    "@LOC-046/V01",
+    "@PRP-028/V01"
+  ],
+  "sentRefs": [
+    "@CHR-023/V01",
+    "@CHR-022/V01",
+    "@CHR-024/V01",
+    "@GRP-005/V01",
+    "@LOC-046/V01",
+    "@PRP-028/V01"
+  ],
+  "hfDraft": true,
+  "createdAt": "2026-12-11T20:21:37.876Z",
+  "costCredits": 45,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261211_201952_1540217e-3e4b-41ce-a77e-4c0656c4c5d7.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-11T20:19:52.262366Z",
+      "display_name": "Seedance 2.5",
+      "id": "1540217e-3e4b-41ce-a77e-4c0656c4c5d7",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": true,
+        "draft_job_id": null,
+        "duration": 15,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 480,
+        "medias": [
+          {
+            "data": {
+              "id": "10932e8e-179a-4958-8e25-b6271b9d3e71",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/10932e8e-179a-4958-8e25-b6271b9d3e71.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "b65345f0-d11f-401e-99cc-e2ac3fd824c5",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/b65345f0-d11f-401e-99cc-e2ac3fd824c5.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "090569d3-d9d3-462d-ae85-61de0c0de090",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/090569d3-d9d3-462d-ae85-61de0c0de090.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "255f9c80-d6de-4671-b093-cefe2888bb56",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/255f9c80-d6de-4671-b093-cefe2888bb56.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "9322c7e9-0b0a-4fef-87bd-6a2f79f77b17",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/9322c7e9-0b0a-4fef-87bd-6a2f79f77b17.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "e588249c-274b-4c48-8563-ace4135fbcea",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/e588249c-274b-4c48-8563-ace4135fbcea.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "PLAN 07A | FAMILY 2 — THE HUSBAND HEARS THE CASE\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION | PARALLEL INSERT\n\nCHARACTERS: {{FAMILY_2_HUSBAND}} <<<image_2>>>  {{FAMILY_2_PREGNANT_WOMAN}} <<<image_1>>> {{FAMILY_2_OLDER_WOMAN}} <<<image_3>>> {{ZAHHAK_GUARD}} @\nLOCATION: {{FAMILY_2_HOME}} | DAY\nPROPS: {{PROP_CLOSED_CASE}} {{PROP_BUTTONLESS_RADIO}} <<<image_6>>> \n\nSTART BLOCK\nStay with the husband outside the open door. His wife and the older woman remain inside. An exterior guard keeps him on the street side. Interior daylight falls away quickly behind the threshold. No child is introduced into this home.\n\n00–04 | Close on the husband, one shoulder against the sunlit plaster. A small metal case clicks open somewhere inside. He stops struggling for one beat, listening. The camera stops with him.\n04–08 | From beside his cheek, move sideways just far enough to find his wife beyond the door. She is looking toward something below our field of view. The older woman holds her upright. He cannot see what they see.\n08–11 | An interior guard lifts a buttonless radio in front of the mouth and waits. No button press and no incoming message. Beyond the guard, the wife turns toward her husband.\n11–15 | Return to his side of the threshold. He tries to get one word to her; he has no breath for it. She keeps her eyes on him until the exterior guard draws him another step back and the doorframe takes her out of view. End on the physical loss of that sightline.\n\nSOUND: A single case latch from inside, street air outside, his breath coming back painfully slowly. No command, music or new dialogue.\nEND BLOCK\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_4>>> is Palace Guards (GRP-005 V01); match it wherever Palace Guards appears.\n<<<image_5>>> is Family Two House (LOC-046 V01); match it wherever Family Two House appears.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "480p",
+        "seed": 41878244,
+        "speedramp": "auto",
+        "width": 854
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261211_201952_1540217e-3e4b-41ce-a77e-4c0656c4c5d7.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261211_201952_1540217e-3e4b-41ce-a77e-4c0656c4c5d7_thumbnail.webp"
+    }
+  ]
+}

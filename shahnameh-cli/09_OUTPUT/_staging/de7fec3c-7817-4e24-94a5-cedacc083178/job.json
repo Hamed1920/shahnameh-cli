@@ -1,0 +1,142 @@
+{
+  "jobId": "J-20261211-CFQ",
+  "parentJobId": null,
+  "hfJobId": "de7fec3c-7817-4e24-94a5-cedacc083178",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 06A",
+  "target": "SHM-EP018-SC016-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP018/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 06A | FAMILY 1 — WAITING FOR THE RADIO\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION | ALSO SUPPLIES CRT PLAYBACK\n\nCHARACTERS: {{FAMILY_1_CHILD_AGE_5}} <<<image_4>>> {{FAMILY_1_FATHER}} <<<image_2>>> {{FAMILY_1_MOTHER}} <<<image_3>>> {{ZAHHAK_GUARD}} <<<image_5>>> \nLOCATION: {{FAMILY_1_HOME}} @ | DAY\nPROPS: {{PROP_CLOSED_CASE}} {{PROP_SYRINGE}} {{PROP_BUTTONLESS_RADIO}} <<<image_7>>> \n\nSTART BLOCK\nChild and interior guards remain inside; the parents and exterior guards remain outside the open door. Sunlight reaches only partway across the floor. The five-year-old keeps trying to see the parents. The guards are waiting for a command that does not arrive in this block.\n\n00–03 | Low beside a cabinet. A guard opens a small case. Its lid briefly catches doorway light. A syringe comes out of the case. Show the object once, at a distance from the child; no preparation detail.\n03–06 | From the child's side, the guard steps into position nearby and stops. Another guard already holds the child inside. The first guard listens to the buttonless radio; the syringe stays lowered. In the bright doorway the father is trying to catch his breath.\n06–09 | Close on the child following the sound of the father's shoe. For an instant the child can see him. A guard shifts half a step and the sightline closes. The child leans sideways to find him again.\n09–15 | CLEAN PLAYBACK TAKE. One uninterrupted slow physical push toward the child's eyes from just inside the room. The child looks past the lens toward the doorway, never into camera. A blurred guard's sleeve stays at the left edge. Let the child wait through two full breaths. No camera graphics, CRT border or screen texture; this exact footage will be placed inside a television in the edit.\n\nSOUND: Case latch, distant street, the father's breath outside, close fabric. The radio stays silent. No injection, contact, dialogue or music.\nEND BLOCK\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Zahhak (CHR-001 V08); match it wherever Zahhak appears.\n<<<image_6>>> is Family One House (LOC-045 V01); match it wherever Family One House appears.",
+  "basePrompt": "PLAN 06A | FAMILY 1 — WAITING FOR THE RADIO\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION | ALSO SUPPLIES CRT PLAYBACK\n\nCHARACTERS: {{FAMILY_1_CHILD_AGE_5}} @CHR-021/V01 {{FAMILY_1_FATHER}} @CHR-019/V01 {{FAMILY_1_MOTHER}} @CHR-020/V01 {{ZAHHAK_GUARD}} @GRP-005/V01 \nLOCATION: {{FAMILY_1_HOME}} @ | DAY\nPROPS: {{PROP_CLOSED_CASE}} {{PROP_SYRINGE}} {{PROP_BUTTONLESS_RADIO}} @PRP-028/V01 \n\nSTART BLOCK\nChild and interior guards remain inside; the parents and exterior guards remain outside the open door. Sunlight reaches only partway across the floor. The five-year-old keeps trying to see the parents. The guards are waiting for a command that does not arrive in this block.\n\n00–03 | Low beside a cabinet. A guard opens a small case. Its lid briefly catches doorway light. A syringe comes out of the case. Show the object once, at a distance from the child; no preparation detail.\n03–06 | From the child's side, the guard steps into position nearby and stops. Another guard already holds the child inside. The first guard listens to the buttonless radio; the syringe stays lowered. In the bright doorway the father is trying to catch his breath.\n06–09 | Close on the child following the sound of the father's shoe. For an instant the child can see him. A guard shifts half a step and the sightline closes. The child leans sideways to find him again.\n09–15 | CLEAN PLAYBACK TAKE. One uninterrupted slow physical push toward the child's eyes from just inside the room. The child looks past the lens toward the doorway, never into camera. A blurred guard's sleeve stays at the left edge. Let the child wait through two full breaths. No camera graphics, CRT border or screen texture; this exact footage will be placed inside a television in the edit.\n\nSOUND: Case latch, distant street, the father's breath outside, close fabric. The radio stays silent. No injection, contact, dialogue or music.\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-001/V08",
+    "@CHR-019/V01",
+    "@CHR-020/V01",
+    "@CHR-021/V01",
+    "@GRP-005/V01",
+    "@LOC-045/V01",
+    "@PRP-028/V01"
+  ],
+  "sentRefs": [
+    "@CHR-001/V08",
+    "@CHR-019/V01",
+    "@CHR-020/V01",
+    "@CHR-021/V01",
+    "@GRP-005/V01",
+    "@LOC-045/V01",
+    "@PRP-028/V01"
+  ],
+  "hfDraft": true,
+  "createdAt": "2026-12-11T20:17:34.910Z",
+  "costCredits": 45,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261211_201454_de7fec3c-7817-4e24-94a5-cedacc083178.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-11T20:14:54.101413Z",
+      "display_name": "Seedance 2.5",
+      "id": "de7fec3c-7817-4e24-94a5-cedacc083178",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": true,
+        "draft_job_id": null,
+        "duration": 15,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 480,
+        "medias": [
+          {
+            "data": {
+              "id": "ee838b51-e28a-417a-a077-fd43195c3940",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/ee838b51-e28a-417a-a077-fd43195c3940.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "cce13f0d-a063-433e-9c89-8af8286ce11f",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/cce13f0d-a063-433e-9c89-8af8286ce11f.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "b61775ce-7cd7-4e7c-8b0c-53f786d13602",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/b61775ce-7cd7-4e7c-8b0c-53f786d13602.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "b43b55b3-0aa2-434d-aa1a-84e7f5637b2f",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/b43b55b3-0aa2-434d-aa1a-84e7f5637b2f.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "80927ae3-1a3a-4c70-859b-97835d597cdd",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/80927ae3-1a3a-4c70-859b-97835d597cdd.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "3b8a1ea0-4f82-49d2-85fa-928a66b859b8",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/3b8a1ea0-4f82-49d2-85fa-928a66b859b8.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "39181c9a-05ab-428b-a148-573784cc6447",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/39181c9a-05ab-428b-a148-573784cc6447.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "PLAN 06A | FAMILY 1 — WAITING FOR THE RADIO\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION | ALSO SUPPLIES CRT PLAYBACK\n\nCHARACTERS: {{FAMILY_1_CHILD_AGE_5}} <<<image_4>>> {{FAMILY_1_FATHER}} <<<image_2>>> {{FAMILY_1_MOTHER}} <<<image_3>>> {{ZAHHAK_GUARD}} <<<image_5>>> \nLOCATION: {{FAMILY_1_HOME}} @ | DAY\nPROPS: {{PROP_CLOSED_CASE}} {{PROP_SYRINGE}} {{PROP_BUTTONLESS_RADIO}} <<<image_7>>> \n\nSTART BLOCK\nChild and interior guards remain inside; the parents and exterior guards remain outside the open door. Sunlight reaches only partway across the floor. The five-year-old keeps trying to see the parents. The guards are waiting for a command that does not arrive in this block.\n\n00–03 | Low beside a cabinet. A guard opens a small case. Its lid briefly catches doorway light. A syringe comes out of the case. Show the object once, at a distance from the child; no preparation detail.\n03–06 | From the child's side, the guard steps into position nearby and stops. Another guard already holds the child inside. The first guard listens to the buttonless radio; the syringe stays lowered. In the bright doorway the father is trying to catch his breath.\n06–09 | Close on the child following the sound of the father's shoe. For an instant the child can see him. A guard shifts half a step and the sightline closes. The child leans sideways to find him again.\n09–15 | CLEAN PLAYBACK TAKE. One uninterrupted slow physical push toward the child's eyes from just inside the room. The child looks past the lens toward the doorway, never into camera. A blurred guard's sleeve stays at the left edge. Let the child wait through two full breaths. No camera graphics, CRT border or screen texture; this exact footage will be placed inside a television in the edit.\n\nSOUND: Case latch, distant street, the father's breath outside, close fabric. The radio stays silent. No injection, contact, dialogue or music.\nEND BLOCK\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Zahhak (CHR-001 V08); match it wherever Zahhak appears.\n<<<image_6>>> is Family One House (LOC-045 V01); match it wherever Family One House appears.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "480p",
+        "seed": 508008802,
+        "speedramp": "auto",
+        "width": 854
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261211_201454_de7fec3c-7817-4e24-94a5-cedacc083178.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261211_201454_de7fec3c-7817-4e24-94a5-cedacc083178_thumbnail.webp"
+    }
+  ]
+}
