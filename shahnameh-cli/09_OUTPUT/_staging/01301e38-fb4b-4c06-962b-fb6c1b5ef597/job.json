@@ -1,0 +1,132 @@
+{
+  "jobId": "J-20261211-39I",
+  "parentJobId": "J-20261209-N8B",
+  "hfJobId": "01301e38-fb4b-4c06-962b-fb6c1b5ef597",
+  "attempt": 3,
+  "stage": "draft",
+  "label": "PLAN 06",
+  "target": "SHM-EP018-SC006-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP018/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "BEGIN PROMPT\r\nPLAN 06 | FAMILY 1 — THE OPEN DOOR BETWEEN THEM\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTERS: {{FAMILY_1_FATHER}} @Family One Father (look 1)  {{FAMILY_1_MOTHER}}  @Family One Mother (look 1) {{FAMILY_1_CHILD_AGE_5}} @Family One Child (look 1)  {{ZAHHAK_GUARD}} @Palace Guards (look 1) \r\nLOCATION: {{FAMILY_1_HOME}} @Family One House (look 1)  | DAY @\r\nUse the same guard design for the interior and exterior guards. This family only.\r\n\r\nSTART BLOCK\r\nThe open front door is the fixed dividing line. The five-year-old stays INSIDE. The parents are forced OUTSIDE into daylight. Keep the door open: they can still see one another. Preserve reference masks; play the scene through eyes, breath, hands and interrupted movement.\r\n\r\n00–03 | Handheld at the child's height, inside. Boots cross the threshold. The child grabs the mother's sleeve with both hands. The mother turns back for the child even as the crowd carries her toward the bright doorway. Cut while the fabric is still stretched between them.\r\n03–05 | New position outside, looking in. The mother's sleeve slips from the child's hands. An interior guard stays with the child. The father tries to come through the doorway against the outward movement.\r\n05–07 | Tight outside on the father. A guard's shoulder crosses the lens; a blunt impact is heard and the father folds against the exterior wall, winded. He is still looking into the house. No wound insert.\r\n07–10 | Whip back inside from the child's side. The child tries to go UNDER the obstructing sleeve and calls out without intelligible words. The interior guard keeps the child from crossing. Focus misses on the sleeve and finds the child's eyes.\r\n10–12 | Exterior profile. The mother gets one foot back onto the threshold. An exterior guard forces her back beside the father. She keeps her hand extended through the opening until the last possible moment.\r\n12–15 | From just behind the child, hold both planes: guard and child in the dark interior, both parents in bright daylight beyond the sill. The father tries to straighten and take one more step. The child leans toward him at exactly the same moment. Neither reaches the other.\r\n\r\nSOUND: Hard daylight street ambience, a shoe catching the sill, one muffled impact outside, breath and cloth under tension. No music or intelligible dialogue.\r\nEND BLOCK\r\nEND PROMPT\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Family One Father (CHR-019 V01); match it wherever Family One Father appears.\n<<<image_2>>> is Family One Mother (CHR-020 V01); match it wherever Family One Mother appears.\n<<<image_3>>> is Family One Child (CHR-021 V01); match it wherever Family One Child appears.\n<<<image_4>>> is Palace Guards (GRP-005 V01); match it wherever Palace Guards appears.\n<<<image_5>>> is Family One House (LOC-045 V01); match it wherever Family One House appears.\n<<<image_6>>> is City Head Communicator (PRP-028 V01); match it wherever City Head Communicator appears.",
+  "basePrompt": "BEGIN PROMPT\r\nPLAN 06 | FAMILY 1 — THE OPEN DOOR BETWEEN THEM\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTERS: {{FAMILY_1_FATHER}} @Family One Father (look 1)  {{FAMILY_1_MOTHER}}  @Family One Mother (look 1) {{FAMILY_1_CHILD_AGE_5}} @Family One Child (look 1)  {{ZAHHAK_GUARD}} @Palace Guards (look 1) \r\nLOCATION: {{FAMILY_1_HOME}} @Family One House (look 1)  | DAY @\r\nUse the same guard design for the interior and exterior guards. This family only.\r\n\r\nSTART BLOCK\r\nThe open front door is the fixed dividing line. The five-year-old stays INSIDE. The parents are forced OUTSIDE into daylight. Keep the door open: they can still see one another. Preserve reference masks; play the scene through eyes, breath, hands and interrupted movement.\r\n\r\n00–03 | Handheld at the child's height, inside. Boots cross the threshold. The child grabs the mother's sleeve with both hands. The mother turns back for the child even as the crowd carries her toward the bright doorway. Cut while the fabric is still stretched between them.\r\n03–05 | New position outside, looking in. The mother's sleeve slips from the child's hands. An interior guard stays with the child. The father tries to come through the doorway against the outward movement.\r\n05–07 | Tight outside on the father. A guard's shoulder crosses the lens; a blunt impact is heard and the father folds against the exterior wall, winded. He is still looking into the house. No wound insert.\r\n07–10 | Whip back inside from the child's side. The child tries to go UNDER the obstructing sleeve and calls out without intelligible words. The interior guard keeps the child from crossing. Focus misses on the sleeve and finds the child's eyes.\r\n10–12 | Exterior profile. The mother gets one foot back onto the threshold. An exterior guard forces her back beside the father. She keeps her hand extended through the opening until the last possible moment.\r\n12–15 | From just behind the child, hold both planes: guard and child in the dark interior, both parents in bright daylight beyond the sill. The father tries to straighten and take one more step. The child leans toward him at exactly the same moment. Neither reaches the other.\r\n\r\nSOUND: Hard daylight street ambience, a shoe catching the sill, one muffled impact outside, breath and cloth under tension. No music or intelligible dialogue.\r\nEND BLOCK\r\nEND PROMPT",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-019/V01",
+    "@CHR-020/V01",
+    "@CHR-021/V01",
+    "@GRP-005/V01",
+    "@LOC-045/V01",
+    "@PRP-028/V01"
+  ],
+  "sentRefs": [
+    "@CHR-019/V01",
+    "@CHR-020/V01",
+    "@CHR-021/V01",
+    "@GRP-005/V01",
+    "@LOC-045/V01",
+    "@PRP-028/V01"
+  ],
+  "hfDraft": true,
+  "createdAt": "2026-12-11T20:13:08.519Z",
+  "costCredits": 45,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261211_201053_01301e38-fb4b-4c06-962b-fb6c1b5ef597.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-11T20:10:53.035519Z",
+      "display_name": "Seedance 2.5",
+      "id": "01301e38-fb4b-4c06-962b-fb6c1b5ef597",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": true,
+        "draft_job_id": null,
+        "duration": 15,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 480,
+        "medias": [
+          {
+            "data": {
+              "id": "7b51d03f-6a17-45d4-b49f-bc0f0e13e55c",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/7b51d03f-6a17-45d4-b49f-bc0f0e13e55c.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "7bfb4af0-7b23-4a79-9a9a-0b101b0b9a5a",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/7bfb4af0-7b23-4a79-9a9a-0b101b0b9a5a.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "17afd5e7-bf37-4222-9428-edf5101237b8",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/17afd5e7-bf37-4222-9428-edf5101237b8.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "d3ea46b8-54bd-4fab-8487-b80d575a9ed8",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/d3ea46b8-54bd-4fab-8487-b80d575a9ed8.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "4542865b-59ce-4b81-848b-2bf76bd327ff",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/4542865b-59ce-4b81-848b-2bf76bd327ff.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "576c1b99-ed4a-4709-a5d4-46ee57c12816",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/576c1b99-ed4a-4709-a5d4-46ee57c12816.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "BEGIN PROMPT\r\nPLAN 06 | FAMILY 1 — THE OPEN DOOR BETWEEN THEM\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTERS: {{FAMILY_1_FATHER}} @Family One Father (look 1)  {{FAMILY_1_MOTHER}}  @Family One Mother (look 1) {{FAMILY_1_CHILD_AGE_5}} @Family One Child (look 1)  {{ZAHHAK_GUARD}} @Palace Guards (look 1) \r\nLOCATION: {{FAMILY_1_HOME}} @Family One House (look 1)  | DAY @\r\nUse the same guard design for the interior and exterior guards. This family only.\r\n\r\nSTART BLOCK\r\nThe open front door is the fixed dividing line. The five-year-old stays INSIDE. The parents are forced OUTSIDE into daylight. Keep the door open: they can still see one another. Preserve reference masks; play the scene through eyes, breath, hands and interrupted movement.\r\n\r\n00–03 | Handheld at the child's height, inside. Boots cross the threshold. The child grabs the mother's sleeve with both hands. The mother turns back for the child even as the crowd carries her toward the bright doorway. Cut while the fabric is still stretched between them.\r\n03–05 | New position outside, looking in. The mother's sleeve slips from the child's hands. An interior guard stays with the child. The father tries to come through the doorway against the outward movement.\r\n05–07 | Tight outside on the father. A guard's shoulder crosses the lens; a blunt impact is heard and the father folds against the exterior wall, winded. He is still looking into the house. No wound insert.\r\n07–10 | Whip back inside from the child's side. The child tries to go UNDER the obstructing sleeve and calls out without intelligible words. The interior guard keeps the child from crossing. Focus misses on the sleeve and finds the child's eyes.\r\n10–12 | Exterior profile. The mother gets one foot back onto the threshold. An exterior guard forces her back beside the father. She keeps her hand extended through the opening until the last possible moment.\r\n12–15 | From just behind the child, hold both planes: guard and child in the dark interior, both parents in bright daylight beyond the sill. The father tries to straighten and take one more step. The child leans toward him at exactly the same moment. Neither reaches the other.\r\n\r\nSOUND: Hard daylight street ambience, a shoe catching the sill, one muffled impact outside, breath and cloth under tension. No music or intelligible dialogue.\r\nEND BLOCK\r\nEND PROMPT\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Family One Father (CHR-019 V01); match it wherever Family One Father appears.\n<<<image_2>>> is Family One Mother (CHR-020 V01); match it wherever Family One Mother appears.\n<<<image_3>>> is Family One Child (CHR-021 V01); match it wherever Family One Child appears.\n<<<image_4>>> is Palace Guards (GRP-005 V01); match it wherever Palace Guards appears.\n<<<image_5>>> is Family One House (LOC-045 V01); match it wherever Family One House appears.\n<<<image_6>>> is City Head Communicator (PRP-028 V01); match it wherever City Head Communicator appears.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "480p",
+        "seed": 384864918,
+        "speedramp": "auto",
+        "width": 854
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261211_201053_01301e38-fb4b-4c06-962b-fb6c1b5ef597.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261211_201053_01301e38-fb4b-4c06-962b-fb6c1b5ef597_thumbnail.webp"
+    }
+  ]
+}

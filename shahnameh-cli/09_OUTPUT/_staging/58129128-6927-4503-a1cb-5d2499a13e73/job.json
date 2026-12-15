@@ -1,0 +1,112 @@
+{
+  "jobId": "J-20261211-YZ1",
+  "parentJobId": null,
+  "hfJobId": "58129128-6927-4503-a1cb-5d2499a13e73",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 02A",
+  "target": "SHM-EP018-SC014-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP018/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 02A | HE KEEPS LOOKING FOR ANOTHER PICTURE\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION | EDITORIAL INSERT\n\nCHARACTER: {{CHAR_ZAHHAK}} \nLOCATION: {{LOC_UNDERGROUND_CRT_HALL}}\nSCREEN PLAYBACK: {{FEED_FAMILY_1_CHILD}} {{FEED_FAMILY_3_CHILDREN}}\nPROPS: {{PROP_BUTTONLESS_RADIO}} {{PROP_STAFF}}\n\nSTART BLOCK\nThe reference is a vast, dark stone hall with repeated arches, a damp floor and separate old CRT televisions on low cabinets. Each screen occupies a different physical spot. Only Zahhak appears in the room in this block. The liaison remains off camera. The families exist only as moving images inside the curved glass. Dim grey-green CRT light reaches the underside of Zahhak's rigid mask; the arches above him stay nearly black. Crown and mask remain on for the entire block. His shoulder serpents move subtly and independently.\n\n00–02 | Close beside Zahhak, moving at his uneven walking pace. He passes a CRT showing an ordinary daylight street. His next step is already underway when a child's movement on the next set makes him stop. The camera takes half a step too far.\n02–04 | Hard cut over his shoulder. On the left-hand CRT, a five-year-old looks past the camera toward an open doorway. A guard's sleeve interrupts the child's view. Zahhak leans sideways to see around the sleeve, although it is only an image.\n04–06 | Cut close to his eyes. He looks away first. A quick handheld pan follows his turn to a different physical television on his right. Its screen shows children from a different home pressed together.\n06–08 | Low three-quarter profile. He takes two quick steps between the sets. His staff stops; his upper body keeps going. The camera swings around his shoulder and briefly finds the reflection of his mask in the glass.\n08–10 | Tight insert of his radio rising toward his mouth. He draws breath. No words come. Cut on his eyes darting back toward the first television.\n10–12 | A short, crooked whip-pan lands late on the first set. The same child is still waiting. No image morph, no new face, no television moving across the floor.\n12–15 | Stay very close and handheld as Zahhak turns back to the right-hand CRT. For the first time he comes to a complete stop. The children on that screen keep looking toward someone outside their frame. His hand hangs halfway between the radio and the glass. End before he touches the set or removes anything.\n\nSOUND: Shoes on damp stone, one staff scrape, distinct hums as he passes each CRT, breath caught behind the mask. No transmission, words or music.\nEND BLOCK\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Zahhak (CHR-001 V08); match it wherever Zahhak appears.\n<<<image_2>>> is Family One Child (CHR-021 V01); match it wherever Family One Child appears.\n<<<image_3>>> is Family Three Younger Child (CHR-028 V01); match it wherever Family Three Younger Child appears.\n<<<image_4>>> is Zahhak Surveillance Room (LOC-053 V01); match it wherever Zahhak Surveillance Room appears.",
+  "basePrompt": "PLAN 02A | HE KEEPS LOOKING FOR ANOTHER PICTURE\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION | EDITORIAL INSERT\n\nCHARACTER: {{CHAR_ZAHHAK}} \nLOCATION: {{LOC_UNDERGROUND_CRT_HALL}}\nSCREEN PLAYBACK: {{FEED_FAMILY_1_CHILD}} {{FEED_FAMILY_3_CHILDREN}}\nPROPS: {{PROP_BUTTONLESS_RADIO}} {{PROP_STAFF}}\n\nSTART BLOCK\nThe reference is a vast, dark stone hall with repeated arches, a damp floor and separate old CRT televisions on low cabinets. Each screen occupies a different physical spot. Only Zahhak appears in the room in this block. The liaison remains off camera. The families exist only as moving images inside the curved glass. Dim grey-green CRT light reaches the underside of Zahhak's rigid mask; the arches above him stay nearly black. Crown and mask remain on for the entire block. His shoulder serpents move subtly and independently.\n\n00–02 | Close beside Zahhak, moving at his uneven walking pace. He passes a CRT showing an ordinary daylight street. His next step is already underway when a child's movement on the next set makes him stop. The camera takes half a step too far.\n02–04 | Hard cut over his shoulder. On the left-hand CRT, a five-year-old looks past the camera toward an open doorway. A guard's sleeve interrupts the child's view. Zahhak leans sideways to see around the sleeve, although it is only an image.\n04–06 | Cut close to his eyes. He looks away first. A quick handheld pan follows his turn to a different physical television on his right. Its screen shows children from a different home pressed together.\n06–08 | Low three-quarter profile. He takes two quick steps between the sets. His staff stops; his upper body keeps going. The camera swings around his shoulder and briefly finds the reflection of his mask in the glass.\n08–10 | Tight insert of his radio rising toward his mouth. He draws breath. No words come. Cut on his eyes darting back toward the first television.\n10–12 | A short, crooked whip-pan lands late on the first set. The same child is still waiting. No image morph, no new face, no television moving across the floor.\n12–15 | Stay very close and handheld as Zahhak turns back to the right-hand CRT. For the first time he comes to a complete stop. The children on that screen keep looking toward someone outside their frame. His hand hangs halfway between the radio and the glass. End before he touches the set or removes anything.\n\nSOUND: Shoes on damp stone, one staff scrape, distinct hums as he passes each CRT, breath caught behind the mask. No transmission, words or music.\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-001/V08",
+    "@CHR-021/V01",
+    "@CHR-028/V01",
+    "@LOC-053/V01"
+  ],
+  "sentRefs": [
+    "@CHR-001/V08",
+    "@CHR-021/V01",
+    "@CHR-028/V01",
+    "@LOC-053/V01"
+  ],
+  "hfDraft": true,
+  "createdAt": "2026-12-11T20:04:18.321Z",
+  "costCredits": 45,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261211_200232_58129128-6927-4503-a1cb-5d2499a13e73.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-11T20:02:32.051118Z",
+      "display_name": "Seedance 2.5",
+      "id": "58129128-6927-4503-a1cb-5d2499a13e73",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": true,
+        "draft_job_id": null,
+        "duration": 15,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 480,
+        "medias": [
+          {
+            "data": {
+              "id": "f937c712-af99-4194-9741-86ab64f1aa37",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/f937c712-af99-4194-9741-86ab64f1aa37.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "d3af56f3-849b-4649-8ab5-fdc11e4f8b6b",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/d3af56f3-849b-4649-8ab5-fdc11e4f8b6b.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "53d9b624-6fd7-4d04-b74a-77122e66cf52",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/53d9b624-6fd7-4d04-b74a-77122e66cf52.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "0c655cf2-1067-4881-b768-15da604380e4",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/0c655cf2-1067-4881-b768-15da604380e4.png"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "PLAN 02A | HE KEEPS LOOKING FOR ANOTHER PICTURE\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION | EDITORIAL INSERT\n\nCHARACTER: {{CHAR_ZAHHAK}} \nLOCATION: {{LOC_UNDERGROUND_CRT_HALL}}\nSCREEN PLAYBACK: {{FEED_FAMILY_1_CHILD}} {{FEED_FAMILY_3_CHILDREN}}\nPROPS: {{PROP_BUTTONLESS_RADIO}} {{PROP_STAFF}}\n\nSTART BLOCK\nThe reference is a vast, dark stone hall with repeated arches, a damp floor and separate old CRT televisions on low cabinets. Each screen occupies a different physical spot. Only Zahhak appears in the room in this block. The liaison remains off camera. The families exist only as moving images inside the curved glass. Dim grey-green CRT light reaches the underside of Zahhak's rigid mask; the arches above him stay nearly black. Crown and mask remain on for the entire block. His shoulder serpents move subtly and independently.\n\n00–02 | Close beside Zahhak, moving at his uneven walking pace. He passes a CRT showing an ordinary daylight street. His next step is already underway when a child's movement on the next set makes him stop. The camera takes half a step too far.\n02–04 | Hard cut over his shoulder. On the left-hand CRT, a five-year-old looks past the camera toward an open doorway. A guard's sleeve interrupts the child's view. Zahhak leans sideways to see around the sleeve, although it is only an image.\n04–06 | Cut close to his eyes. He looks away first. A quick handheld pan follows his turn to a different physical television on his right. Its screen shows children from a different home pressed together.\n06–08 | Low three-quarter profile. He takes two quick steps between the sets. His staff stops; his upper body keeps going. The camera swings around his shoulder and briefly finds the reflection of his mask in the glass.\n08–10 | Tight insert of his radio rising toward his mouth. He draws breath. No words come. Cut on his eyes darting back toward the first television.\n10–12 | A short, crooked whip-pan lands late on the first set. The same child is still waiting. No image morph, no new face, no television moving across the floor.\n12–15 | Stay very close and handheld as Zahhak turns back to the right-hand CRT. For the first time he comes to a complete stop. The children on that screen keep looking toward someone outside their frame. His hand hangs halfway between the radio and the glass. End before he touches the set or removes anything.\n\nSOUND: Shoes on damp stone, one staff scrape, distinct hums as he passes each CRT, breath caught behind the mask. No transmission, words or music.\nEND BLOCK\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Zahhak (CHR-001 V08); match it wherever Zahhak appears.\n<<<image_2>>> is Family One Child (CHR-021 V01); match it wherever Family One Child appears.\n<<<image_3>>> is Family Three Younger Child (CHR-028 V01); match it wherever Family Three Younger Child appears.\n<<<image_4>>> is Zahhak Surveillance Room (LOC-053 V01); match it wherever Zahhak Surveillance Room appears.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "480p",
+        "seed": 1079403577,
+        "speedramp": "auto",
+        "width": 854
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261211_200232_58129128-6927-4503-a1cb-5d2499a13e73.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261211_200232_58129128-6927-4503-a1cb-5d2499a13e73_thumbnail.webp"
+    }
+  ]
+}

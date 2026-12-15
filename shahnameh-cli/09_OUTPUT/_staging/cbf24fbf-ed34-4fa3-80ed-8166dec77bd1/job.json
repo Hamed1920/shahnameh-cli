@@ -1,0 +1,122 @@
+{
+  "jobId": "J-20261211-RFQ",
+  "parentJobId": "J-20261209-YZJ",
+  "hfJobId": "cbf24fbf-ed34-4fa3-80ed-8166dec77bd1",
+  "attempt": 3,
+  "stage": "draft",
+  "label": "PLAN 08",
+  "target": "SHM-EP018-SC008-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP018/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "BEGIN PROMPT\r\nPLAN 08 | FAMILY 3 — THE CHILDREN STAY TOGETHER\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTERS: {{FAMILY_3_MOTHER}} @Family Three Mother (look 1) {{FAMILY_3_CHILDREN}} @Family Three Younger Child (look 1)  {{ZAHHAK_GUARD}} @Palace Guards (look 1) \r\nLOCATION: {{FAMILY_3_HOME}} @Family Three House (look 1) | DAY\r\nUse the established children from this household. No father or other family imported.\r\n\r\nSTART BLOCK\r\nThe camera begins inside, beside the children. The mother starts with them and is forced outside. One guard remains indoors with the children while the exterior guards keep the mother beyond the doorway. The daylight is bright enough for the children to see her whenever the view opens.\r\n\r\n00–03 | Close handheld behind the mother's shoulder. She gathers the children to her. As the guards fill the doorway she turns, shielding them with her back. A child's fist closes around the back of her clothing.\r\n03–05 | Cut low beside that fist. The fabric pulls through the fingers as the mother is forced toward the door. The child takes two involuntary steps after her before an interior guard blocks the path.\r\n05–08 | From outside, the mother twists back toward the opening. Her palm hits the door panel; it swings against the wall. The handheld camera recoils with the sound. She keeps trying to reach inside.\r\n08–11 | Whip-pan from the open door to the children, from their height. One starts after her. The other catches the sibling's sleeve and moves WITH them. They do not stand waiting in a neat row.\r\n11–15 | Close interior side view. An interior guard keeps both children inside. Their mother is visible outside beyond the guard, still reaching. The children press shoulder to shoulder and look toward her. End with the younger child's hand still tangled in the sibling's sleeve; retain that detail for the television feed.\r\n\r\nSOUND: Door striking plaster, feet skidding, a short cry cut off by breath, the mother's palm on wood. No music or intelligible dialogue.\r\nEND BLOCK\r\nEND PROMPT\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Family Three Younger Child (CHR-028 V01); match it wherever Family Three Younger Child appears.\n<<<image_2>>> is Family Three Mother (CHR-026 V01); match it wherever Family Three Mother appears.\n<<<image_3>>> is Palace Guards (GRP-005 V01); match it wherever Palace Guards appears.\n<<<image_4>>> is Family Three House (LOC-047 V01); match it wherever Family Three House appears.\n<<<image_5>>> is City Head Communicator (PRP-028 V01); match it wherever City Head Communicator appears.",
+  "basePrompt": "BEGIN PROMPT\r\nPLAN 08 | FAMILY 3 — THE CHILDREN STAY TOGETHER\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTERS: {{FAMILY_3_MOTHER}} @Family Three Mother (look 1) {{FAMILY_3_CHILDREN}} @Family Three Younger Child (look 1)  {{ZAHHAK_GUARD}} @Palace Guards (look 1) \r\nLOCATION: {{FAMILY_3_HOME}} @Family Three House (look 1) | DAY\r\nUse the established children from this household. No father or other family imported.\r\n\r\nSTART BLOCK\r\nThe camera begins inside, beside the children. The mother starts with them and is forced outside. One guard remains indoors with the children while the exterior guards keep the mother beyond the doorway. The daylight is bright enough for the children to see her whenever the view opens.\r\n\r\n00–03 | Close handheld behind the mother's shoulder. She gathers the children to her. As the guards fill the doorway she turns, shielding them with her back. A child's fist closes around the back of her clothing.\r\n03–05 | Cut low beside that fist. The fabric pulls through the fingers as the mother is forced toward the door. The child takes two involuntary steps after her before an interior guard blocks the path.\r\n05–08 | From outside, the mother twists back toward the opening. Her palm hits the door panel; it swings against the wall. The handheld camera recoils with the sound. She keeps trying to reach inside.\r\n08–11 | Whip-pan from the open door to the children, from their height. One starts after her. The other catches the sibling's sleeve and moves WITH them. They do not stand waiting in a neat row.\r\n11–15 | Close interior side view. An interior guard keeps both children inside. Their mother is visible outside beyond the guard, still reaching. The children press shoulder to shoulder and look toward her. End with the younger child's hand still tangled in the sibling's sleeve; retain that detail for the television feed.\r\n\r\nSOUND: Door striking plaster, feet skidding, a short cry cut off by breath, the mother's palm on wood. No music or intelligible dialogue.\r\nEND BLOCK\r\nEND PROMPT",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-028/V01",
+    "@CHR-026/V01",
+    "@GRP-005/V01",
+    "@LOC-047/V01",
+    "@PRP-028/V01"
+  ],
+  "sentRefs": [
+    "@CHR-028/V01",
+    "@CHR-026/V01",
+    "@GRP-005/V01",
+    "@LOC-047/V01",
+    "@PRP-028/V01"
+  ],
+  "hfDraft": true,
+  "createdAt": "2026-12-11T20:23:57.563Z",
+  "costCredits": 45,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261211_202132_cbf24fbf-ed34-4fa3-80ed-8166dec77bd1.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-11T20:21:32.122926Z",
+      "display_name": "Seedance 2.5",
+      "id": "cbf24fbf-ed34-4fa3-80ed-8166dec77bd1",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": true,
+        "draft_job_id": null,
+        "duration": 15,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 480,
+        "medias": [
+          {
+            "data": {
+              "id": "5bff6a68-e72a-48be-b3d3-cb0531c47db7",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/5bff6a68-e72a-48be-b3d3-cb0531c47db7.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "e5752108-d2d8-4705-8089-4d9ef9f3d3ba",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/e5752108-d2d8-4705-8089-4d9ef9f3d3ba.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "e723f079-0846-4d61-b1c6-3d5220144f13",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/e723f079-0846-4d61-b1c6-3d5220144f13.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "070d6485-8509-4e5c-9d1f-09abc2e34ac5",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/070d6485-8509-4e5c-9d1f-09abc2e34ac5.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "20e056bf-6c61-4d15-bfed-880733602a22",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/20e056bf-6c61-4d15-bfed-880733602a22.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "BEGIN PROMPT\r\nPLAN 08 | FAMILY 3 — THE CHILDREN STAY TOGETHER\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTERS: {{FAMILY_3_MOTHER}} @Family Three Mother (look 1) {{FAMILY_3_CHILDREN}} @Family Three Younger Child (look 1)  {{ZAHHAK_GUARD}} @Palace Guards (look 1) \r\nLOCATION: {{FAMILY_3_HOME}} @Family Three House (look 1) | DAY\r\nUse the established children from this household. No father or other family imported.\r\n\r\nSTART BLOCK\r\nThe camera begins inside, beside the children. The mother starts with them and is forced outside. One guard remains indoors with the children while the exterior guards keep the mother beyond the doorway. The daylight is bright enough for the children to see her whenever the view opens.\r\n\r\n00–03 | Close handheld behind the mother's shoulder. She gathers the children to her. As the guards fill the doorway she turns, shielding them with her back. A child's fist closes around the back of her clothing.\r\n03–05 | Cut low beside that fist. The fabric pulls through the fingers as the mother is forced toward the door. The child takes two involuntary steps after her before an interior guard blocks the path.\r\n05–08 | From outside, the mother twists back toward the opening. Her palm hits the door panel; it swings against the wall. The handheld camera recoils with the sound. She keeps trying to reach inside.\r\n08–11 | Whip-pan from the open door to the children, from their height. One starts after her. The other catches the sibling's sleeve and moves WITH them. They do not stand waiting in a neat row.\r\n11–15 | Close interior side view. An interior guard keeps both children inside. Their mother is visible outside beyond the guard, still reaching. The children press shoulder to shoulder and look toward her. End with the younger child's hand still tangled in the sibling's sleeve; retain that detail for the television feed.\r\n\r\nSOUND: Door striking plaster, feet skidding, a short cry cut off by breath, the mother's palm on wood. No music or intelligible dialogue.\r\nEND BLOCK\r\nEND PROMPT\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Family Three Younger Child (CHR-028 V01); match it wherever Family Three Younger Child appears.\n<<<image_2>>> is Family Three Mother (CHR-026 V01); match it wherever Family Three Mother appears.\n<<<image_3>>> is Palace Guards (GRP-005 V01); match it wherever Palace Guards appears.\n<<<image_4>>> is Family Three House (LOC-047 V01); match it wherever Family Three House appears.\n<<<image_5>>> is City Head Communicator (PRP-028 V01); match it wherever City Head Communicator appears.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "480p",
+        "seed": 1795400469,
+        "speedramp": "auto",
+        "width": 854
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261211_202132_cbf24fbf-ed34-4fa3-80ed-8166dec77bd1.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261211_202132_cbf24fbf-ed34-4fa3-80ed-8166dec77bd1_thumbnail.webp"
+    }
+  ]
+}

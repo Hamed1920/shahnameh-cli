@@ -285,7 +285,31 @@
     "J-20261209-LE6",
     "J-20261209-GR2",
     "J-20261209-7RX",
-    "J-20261209-PVQ"
+    "J-20261209-PVQ",
+    "J-20261211-YZ1",
+    "J-20261211-TPO",
+    "J-20261211-0L3",
+    "J-20261211-39I",
+    "J-20261211-369",
+    "J-20261211-V6L",
+    "J-20261211-CFQ",
+    "J-20261211-74I",
+    "J-20261211-RFQ",
+    "J-20261211-QQL",
+    "J-20261212-X4A",
+    "J-20261212-ESN",
+    "J-20261212-6SH",
+    "J-20261212-EH6",
+    "J-20261212-ZUC",
+    "J-20261212-EHD",
+    "J-20261212-FF5",
+    "J-20261212-1TW",
+    "J-20261213-85U",
+    "J-20261213-XFX",
+    "J-20261213-JMK",
+    "J-20261213-L9D",
+    "J-20261213-UHB",
+    "J-20261213-17U"
   ],
   "processedDecisions": [
     "rev_mtljtubxafk9",
@@ -622,10 +646,23 @@
     "rev_mxg6i1jdp8i5",
     "rev_mxg6j8qgpgfb",
     "rev_mxg6k5x6f8ig",
-    "rev_mxg6njzsyh6v"
+    "rev_mxg6njzsyh6v",
+    "rev_mxjez50ifcfm",
+    "rev_mxjf5kaur2m2",
+    "rev_mxjf7asho9wz",
+    "rev_mxjfduxbi4ab",
+    "rev_mxjfl2x4k2mv",
+    "rev_mxkfcvti9qtt",
+    "rev_mxkfecot8rl3",
+    "rev_mxkftafnr9d5",
+    "rev_mxkhtlnzhbpq",
+    "rev_mxkjc0ie9ei7",
+    "rev_mxlva2maoh0n",
+    "rev_mxm8wavvl3jp",
+    "rev_mxm9gqpc0pii"
   ],
-  "spentCredits": 25455,
-  "updatedAt": "2026-12-09T13:50:06.506Z",
+  "spentCredits": 26490,
+  "updatedAt": "2026-12-13T19:56:01.289Z",
   "failedDecisions": {},
   "processedOps": [
     "op_mu18d6axozqm",
@@ -701,7 +738,8 @@
     "op_rootintake1796547869nb",
     "op_rootintakemxey0f84mkgq",
     "op_rootintakemxf24lwc5g6h",
-    "op_rootintakemxf3bbunfski"
+    "op_rootintakemxf3bbunfski",
+    "op_rootintakemxkhoylzvyzu"
   ],
   "learnWatermark": "rev_mu19vrjsbra1",
   "processedRequests": [
@@ -797,7 +835,26 @@
     "jr_mxbmfikwhi9d",
     "jr_mxbmhuapadqn",
     "jr_mxf17zbj7a8m",
-    "jr_mxf3goc0374o"
+    "jr_mxf3goc0374o",
+    "jr_mxjetpzazj8g",
+    "jr_mxjewof702zt",
+    "jr_mxjf2yhor7ec",
+    "jr_mxjfbplbcuku",
+    "jr_mxjfbrz8zsg2",
+    "jr_mxjfcfvdnq9j",
+    "jr_mxjfic0dfsop",
+    "jr_mxjfipwjz38o",
+    "jr_mxjfnbzua9kh",
+    "jr_mxjfnnmbksp7",
+    "jr_mxkio5mwnbor",
+    "jr_mxkisad7tdwa",
+    "jr_mxkk2s6tb5c1",
+    "jr_mxkk63po7scg",
+    "jr_mxkmvb4w2xcn",
+    "jr_mxkmvcjv95zh",
+    "jr_mxluz1kqrjs4",
+    "jr_mxlv0nve0amz",
+    "jr_mxlvcfuiu523"
   ],
   "held": {},
   "failedJobs": {
@@ -928,6 +985,10 @@
     "J-20261208-7JN": {
       "reason": "cancelled before it ran: superseded by the 18:22 requeue J-20261208-9O0 (Hamed)",
       "at": "2026-12-08T18:28:05.583Z"
+    },
+    "J-20261211-V6L": {
+      "reason": "Error: Higgsfield API error (HTTP 520). failed to PUT media bytes to upload_url: 520",
+      "at": "2026-12-11T20:15:51.180Z"
     }
   },
   "landedChecks": {}

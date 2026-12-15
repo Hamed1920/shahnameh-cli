@@ -1,0 +1,122 @@
+{
+  "jobId": "J-20261213-UHB",
+  "parentJobId": "J-20261213-L9D",
+  "hfJobId": "527bc1d4-8c28-4cd8-a53c-86d314ef9b5c",
+  "attempt": 3,
+  "stage": "draft",
+  "label": "PLAN 08B",
+  "target": "SHM-EP018-SC024-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP018/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "BEGIN PROMPT\r\nPLAN 08B | FAMILY 3 — THE TWINS\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION | 8 SHOTS, 7 HARD CUTS\r\n\r\nCHARACTER REFERENCES\r\n{{FAMILY_3_TWIN_CHILD}} @Family Three Younger Child (look 1)  — use this ONE child reference for BOTH identical twins.\r\n{{FAMILY_3_MOTHER}} @Family Three Mother (look 1) \r\n{{ZAHHAK_GUARD}} @Palace Guards (look 1)  — use for two separate guards.\r\n\r\nLOCATION: {{FAMILY_3_HOME}} @Family Three House (look 1)  | INTERIOR | DAY\r\nPROPS: {{PROP_BUTTONLESS_RADIO}} @City Head Communicator (look 1)  {{PROP_SYRINGE}}\r\n\r\nSTART BLOCK\r\n\r\nExactly TWO children. They are identical twins: same age, height, build, costume and rigid handmade mask, all taken from the single supplied child reference. Neither is older or larger. They remain two separate bodies with independent movements. Everyone, including both fallen children, keeps their opaque mask on. No visible eyes or bare faces.\r\n\r\nThe street door is at the back left. Twin A stands closer to it. Twin B stands one short step deeper inside, on the right, clutching A's sleeve. These labels identify positions only. The radio guard stands at the door with the radio; a different guard inside carries the syringe. The mother begins outside. Hard daylight enters through the partly open door. Keep the camera inside the house throughout.\r\n\r\nSHOT 08B-01 | 00–01.5s | THE SLEEVE\r\nTight handheld at the twins' elbow height. A dry radio squelch. B's fingers close around A's sleeve. A turns toward the doorway, pulling the cloth taut. Catch both matching masked profiles at different depths for one beat.\r\n\r\nSHOT 08B-02 | 01.5–03s | TWO DIRECTIONS\r\nLow 28mm from beside the doorjamb. A takes one hurried step toward the light. B gets pulled half a step after A but twists back toward the room. The radio guard blocks the exit. The twins are already off balance in different directions.\r\n\r\nSHOT 08B-03 | 03–04.5s | THEY LET GO\r\nClose side angle. The syringe guard crosses the foreground, briefly covering the lens. The injections remain off screen. Stay on B's fingers losing their grip. The sleeve slips free. Cut as the guards release the twins.\r\n\r\nSHOT 08B-04 | 04.5–06s | THE FIRST FALL\r\nHandheld beside A. A's knees give mid-step; the camera drops a fraction late. A lands on one side, diagonally across the strip of daylight, one knee bent, head close to the doorjamb. A's weight settles where it falls.\r\n\r\nSHOT 08B-05 | 06–07.5s | THE SECOND FALL\r\nHard cut to floor height, looking deeper into the room. B is still turning toward A when B loses balance and falls backward onto one hip and shoulder. B comes to rest farther right in shadow, head toward the side wall, one forearm across the clothing. A remains visible out of focus near the doorway. The twins lie at different depths and angles, with an uneven gap between them. They are not parallel, touching, mirrored or neatly laid out. Preserve both landing positions to the end.\r\n\r\nSHOT 08B-06 | 07.5–09s | THE THRESHOLD\r\nLow from inside the house. The radio guard opens the door fully. Both guards step around A and leave. The mother comes in past them, sees A at her feet and catches the jamb to stop herself. B is behind her right shoulder, outside her immediate view.\r\n\r\nSHOT 08B-07 | 09–11s | THERE IS ANOTHER CHILD\r\nClose over the mother's shoulder as she drops beside A. Her hand finds the familiar sleeve. She turns her masked head to locate the other twin. A short handheld pan follows her turn across the gap and lands on B, motionless against the darker floor.\r\n\r\nSHOT 08B-08 | 11–15s | SHE CANNOT REACH BOTH AT ONCE\r\nOne uninterrupted high three-quarter view from inside the room. Both identical masked children are clearly visible: A on one side in the doorway light, B sprawled farther inside in shadow. The mother keeps one hand on A and stretches the other toward B. She falls short. She has to shift one knee across the gap to reach the second child. Neither responds. Her first wordless wail comes only when her hand finally touches B. Hold their irregular positions through the cut.\r\n\r\nSOUND: One radio tail, cloth pulling free, two separate muffled falls, boots receding into daylight, then the mother's broken cry. NO MUSIC. NO DIALOGUE.\r\n\r\nEND BLOCK\r\nEND PROMPT\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Family Three Younger Child (CHR-028 V01); match it wherever Family Three Younger Child appears.\n<<<image_2>>> is Family Three Mother (CHR-026 V01); match it wherever Family Three Mother appears.\n<<<image_3>>> is Palace Guards (GRP-005 V01); match it wherever Palace Guards appears.\n<<<image_4>>> is Family Three House (LOC-047 V01); match it wherever Family Three House appears.\n<<<image_5>>> is City Head Communicator (PRP-028 V01); match it wherever City Head Communicator appears.",
+  "basePrompt": "BEGIN PROMPT\r\nPLAN 08B | FAMILY 3 — THE TWINS\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION | 8 SHOTS, 7 HARD CUTS\r\n\r\nCHARACTER REFERENCES\r\n{{FAMILY_3_TWIN_CHILD}} @Family Three Younger Child (look 1)  — use this ONE child reference for BOTH identical twins.\r\n{{FAMILY_3_MOTHER}} @Family Three Mother (look 1) \r\n{{ZAHHAK_GUARD}} @Palace Guards (look 1)  — use for two separate guards.\r\n\r\nLOCATION: {{FAMILY_3_HOME}} @Family Three House (look 1)  | INTERIOR | DAY\r\nPROPS: {{PROP_BUTTONLESS_RADIO}} @City Head Communicator (look 1)  {{PROP_SYRINGE}}\r\n\r\nSTART BLOCK\r\n\r\nExactly TWO children. They are identical twins: same age, height, build, costume and rigid handmade mask, all taken from the single supplied child reference. Neither is older or larger. They remain two separate bodies with independent movements. Everyone, including both fallen children, keeps their opaque mask on. No visible eyes or bare faces.\r\n\r\nThe street door is at the back left. Twin A stands closer to it. Twin B stands one short step deeper inside, on the right, clutching A's sleeve. These labels identify positions only. The radio guard stands at the door with the radio; a different guard inside carries the syringe. The mother begins outside. Hard daylight enters through the partly open door. Keep the camera inside the house throughout.\r\n\r\nSHOT 08B-01 | 00–01.5s | THE SLEEVE\r\nTight handheld at the twins' elbow height. A dry radio squelch. B's fingers close around A's sleeve. A turns toward the doorway, pulling the cloth taut. Catch both matching masked profiles at different depths for one beat.\r\n\r\nSHOT 08B-02 | 01.5–03s | TWO DIRECTIONS\r\nLow 28mm from beside the doorjamb. A takes one hurried step toward the light. B gets pulled half a step after A but twists back toward the room. The radio guard blocks the exit. The twins are already off balance in different directions.\r\n\r\nSHOT 08B-03 | 03–04.5s | THEY LET GO\r\nClose side angle. The syringe guard crosses the foreground, briefly covering the lens. The injections remain off screen. Stay on B's fingers losing their grip. The sleeve slips free. Cut as the guards release the twins.\r\n\r\nSHOT 08B-04 | 04.5–06s | THE FIRST FALL\r\nHandheld beside A. A's knees give mid-step; the camera drops a fraction late. A lands on one side, diagonally across the strip of daylight, one knee bent, head close to the doorjamb. A's weight settles where it falls.\r\n\r\nSHOT 08B-05 | 06–07.5s | THE SECOND FALL\r\nHard cut to floor height, looking deeper into the room. B is still turning toward A when B loses balance and falls backward onto one hip and shoulder. B comes to rest farther right in shadow, head toward the side wall, one forearm across the clothing. A remains visible out of focus near the doorway. The twins lie at different depths and angles, with an uneven gap between them. They are not parallel, touching, mirrored or neatly laid out. Preserve both landing positions to the end.\r\n\r\nSHOT 08B-06 | 07.5–09s | THE THRESHOLD\r\nLow from inside the house. The radio guard opens the door fully. Both guards step around A and leave. The mother comes in past them, sees A at her feet and catches the jamb to stop herself. B is behind her right shoulder, outside her immediate view.\r\n\r\nSHOT 08B-07 | 09–11s | THERE IS ANOTHER CHILD\r\nClose over the mother's shoulder as she drops beside A. Her hand finds the familiar sleeve. She turns her masked head to locate the other twin. A short handheld pan follows her turn across the gap and lands on B, motionless against the darker floor.\r\n\r\nSHOT 08B-08 | 11–15s | SHE CANNOT REACH BOTH AT ONCE\r\nOne uninterrupted high three-quarter view from inside the room. Both identical masked children are clearly visible: A on one side in the doorway light, B sprawled farther inside in shadow. The mother keeps one hand on A and stretches the other toward B. She falls short. She has to shift one knee across the gap to reach the second child. Neither responds. Her first wordless wail comes only when her hand finally touches B. Hold their irregular positions through the cut.\r\n\r\nSOUND: One radio tail, cloth pulling free, two separate muffled falls, boots receding into daylight, then the mother's broken cry. NO MUSIC. NO DIALOGUE.\r\n\r\nEND BLOCK\r\nEND PROMPT",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-028/V01",
+    "@CHR-026/V01",
+    "@GRP-005/V01",
+    "@LOC-047/V01",
+    "@PRP-028/V01"
+  ],
+  "sentRefs": [
+    "@CHR-028/V01",
+    "@CHR-026/V01",
+    "@GRP-005/V01",
+    "@LOC-047/V01",
+    "@PRP-028/V01"
+  ],
+  "hfDraft": true,
+  "createdAt": "2026-12-13T19:41:36.075Z",
+  "costCredits": 45,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261213_193739_527bc1d4-8c28-4cd8-a53c-86d314ef9b5c.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-13T19:37:39.907518Z",
+      "display_name": "Seedance 2.5",
+      "id": "527bc1d4-8c28-4cd8-a53c-86d314ef9b5c",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": true,
+        "draft_job_id": null,
+        "duration": 15,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 480,
+        "medias": [
+          {
+            "data": {
+              "id": "8f6f32ad-f1b4-452c-afac-f2a1c9a48d6f",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/8f6f32ad-f1b4-452c-afac-f2a1c9a48d6f.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "a6e21c94-ac94-4e79-96a5-3b15bff4ba8f",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/a6e21c94-ac94-4e79-96a5-3b15bff4ba8f.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "7aae31dd-6bee-469c-8409-499ddeebca1e",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/7aae31dd-6bee-469c-8409-499ddeebca1e.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "f30e4e0e-e47e-47e8-b422-a0176f1ce1f5",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/f30e4e0e-e47e-47e8-b422-a0176f1ce1f5.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "830266b2-dc98-4565-927a-9e943620b121",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/830266b2-dc98-4565-927a-9e943620b121.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "BEGIN PROMPT\r\nPLAN 08B | FAMILY 3 — THE TWINS\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION | 8 SHOTS, 7 HARD CUTS\r\n\r\nCHARACTER REFERENCES\r\n{{FAMILY_3_TWIN_CHILD}} @Family Three Younger Child (look 1)  — use this ONE child reference for BOTH identical twins.\r\n{{FAMILY_3_MOTHER}} @Family Three Mother (look 1) \r\n{{ZAHHAK_GUARD}} @Palace Guards (look 1)  — use for two separate guards.\r\n\r\nLOCATION: {{FAMILY_3_HOME}} @Family Three House (look 1)  | INTERIOR | DAY\r\nPROPS: {{PROP_BUTTONLESS_RADIO}} @City Head Communicator (look 1)  {{PROP_SYRINGE}}\r\n\r\nSTART BLOCK\r\n\r\nExactly TWO children. They are identical twins: same age, height, build, costume and rigid handmade mask, all taken from the single supplied child reference. Neither is older or larger. They remain two separate bodies with independent movements. Everyone, including both fallen children, keeps their opaque mask on. No visible eyes or bare faces.\r\n\r\nThe street door is at the back left. Twin A stands closer to it. Twin B stands one short step deeper inside, on the right, clutching A's sleeve. These labels identify positions only. The radio guard stands at the door with the radio; a different guard inside carries the syringe. The mother begins outside. Hard daylight enters through the partly open door. Keep the camera inside the house throughout.\r\n\r\nSHOT 08B-01 | 00–01.5s | THE SLEEVE\r\nTight handheld at the twins' elbow height. A dry radio squelch. B's fingers close around A's sleeve. A turns toward the doorway, pulling the cloth taut. Catch both matching masked profiles at different depths for one beat.\r\n\r\nSHOT 08B-02 | 01.5–03s | TWO DIRECTIONS\r\nLow 28mm from beside the doorjamb. A takes one hurried step toward the light. B gets pulled half a step after A but twists back toward the room. The radio guard blocks the exit. The twins are already off balance in different directions.\r\n\r\nSHOT 08B-03 | 03–04.5s | THEY LET GO\r\nClose side angle. The syringe guard crosses the foreground, briefly covering the lens. The injections remain off screen. Stay on B's fingers losing their grip. The sleeve slips free. Cut as the guards release the twins.\r\n\r\nSHOT 08B-04 | 04.5–06s | THE FIRST FALL\r\nHandheld beside A. A's knees give mid-step; the camera drops a fraction late. A lands on one side, diagonally across the strip of daylight, one knee bent, head close to the doorjamb. A's weight settles where it falls.\r\n\r\nSHOT 08B-05 | 06–07.5s | THE SECOND FALL\r\nHard cut to floor height, looking deeper into the room. B is still turning toward A when B loses balance and falls backward onto one hip and shoulder. B comes to rest farther right in shadow, head toward the side wall, one forearm across the clothing. A remains visible out of focus near the doorway. The twins lie at different depths and angles, with an uneven gap between them. They are not parallel, touching, mirrored or neatly laid out. Preserve both landing positions to the end.\r\n\r\nSHOT 08B-06 | 07.5–09s | THE THRESHOLD\r\nLow from inside the house. The radio guard opens the door fully. Both guards step around A and leave. The mother comes in past them, sees A at her feet and catches the jamb to stop herself. B is behind her right shoulder, outside her immediate view.\r\n\r\nSHOT 08B-07 | 09–11s | THERE IS ANOTHER CHILD\r\nClose over the mother's shoulder as she drops beside A. Her hand finds the familiar sleeve. She turns her masked head to locate the other twin. A short handheld pan follows her turn across the gap and lands on B, motionless against the darker floor.\r\n\r\nSHOT 08B-08 | 11–15s | SHE CANNOT REACH BOTH AT ONCE\r\nOne uninterrupted high three-quarter view from inside the room. Both identical masked children are clearly visible: A on one side in the doorway light, B sprawled farther inside in shadow. The mother keeps one hand on A and stretches the other toward B. She falls short. She has to shift one knee across the gap to reach the second child. Neither responds. Her first wordless wail comes only when her hand finally touches B. Hold their irregular positions through the cut.\r\n\r\nSOUND: One radio tail, cloth pulling free, two separate muffled falls, boots receding into daylight, then the mother's broken cry. NO MUSIC. NO DIALOGUE.\r\n\r\nEND BLOCK\r\nEND PROMPT\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Family Three Younger Child (CHR-028 V01); match it wherever Family Three Younger Child appears.\n<<<image_2>>> is Family Three Mother (CHR-026 V01); match it wherever Family Three Mother appears.\n<<<image_3>>> is Palace Guards (GRP-005 V01); match it wherever Palace Guards appears.\n<<<image_4>>> is Family Three House (LOC-047 V01); match it wherever Family Three House appears.\n<<<image_5>>> is City Head Communicator (PRP-028 V01); match it wherever City Head Communicator appears.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "480p",
+        "seed": 71300695,
+        "speedramp": "auto",
+        "width": 854
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261213_193739_527bc1d4-8c28-4cd8-a53c-86d314ef9b5c.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261213_193739_527bc1d4-8c28-4cd8-a53c-86d314ef9b5c_thumbnail.webp"
+    }
+  ]
+}

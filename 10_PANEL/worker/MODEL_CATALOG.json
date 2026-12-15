@@ -1,6 +1,6 @@
 {
  "_comment": "Written by the worker from `higgsfield model list` / `model get` (worker/lib/models.mjs). Do not edit by hand; refresh from the Prompts page or restart a worker once it is a day old.",
- "fetchedAt": "2026-12-11T07:20:21.327Z",
+ "fetchedAt": "2026-12-11T19:58:22.824Z",
  "models": {
   "3d_jutsu_angles": {
    "job_type": "3d_jutsu_angles",
@@ -3596,11 +3596,19 @@
       "720p",
       "1080p"
      ]
+    },
+    {
+     "name": "video",
+     "type": "object|null",
+     "default": null,
+     "required": false
     }
    ],
    "rules": [
     "size(params.image_references) == 0 || (size(params.image_references) == 2 && size(params.character_images) == 0 && params.location_image == null)",
-    "size(params.image_references) == 2 || size(params.character_images) >= 1",
+    "!(params.video == null) || size(params.image_references) == 2 || size(params.character_images) >= 1",
+    "params.video == null || (size(params.character_images) == 0 && params.location_image == null && size(params.image_references) == 0 && size(params.audio_references) == 1)",
+    "params.video == null || params.video.type_ == \"video_input\"",
     "size(params.audio_references) >= 1"
    ],
    "ruleDetails": [
@@ -3609,8 +3617,16 @@
      "message": "image_references takes exactly two images, the character then the location, and neither character_images nor location_image"
     },
     {
-     "cel": "size(params.image_references) == 2 || size(params.character_images) >= 1",
-     "message": "one or two character_images are required"
+     "cel": "!(params.video == null) || size(params.image_references) == 2 || size(params.character_images) >= 1",
+     "message": "one or two character_images, or a video, are required"
+    },
+    {
+     "cel": "params.video == null || (size(params.character_images) == 0 && params.location_image == null && size(params.image_references) == 0 && size(params.audio_references) == 1)",
+     "message": "a video takes exactly one audio_references item and no character_images, location_image or image_references"
+    },
+    {
+     "cel": "params.video == null || params.video.type_ == \"video_input\"",
+     "message": "video must be an uploaded video: a media_upload id"
     },
     {
      "cel": "size(params.audio_references) >= 1",

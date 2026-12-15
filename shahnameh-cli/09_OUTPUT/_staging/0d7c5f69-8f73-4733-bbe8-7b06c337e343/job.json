@@ -1,0 +1,122 @@
+{
+  "jobId": "J-20261212-ZUC",
+  "parentJobId": null,
+  "hfJobId": "0d7c5f69-8f73-4733-bbe8-7b06c337e343",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 04A",
+  "target": "SHM-EP018-SC019-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP018/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 04A | GIVE THE ORDER\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION | SIX SHOTS, FIVE HARD CUTS\n\nCHARACTER REFERENCES: {{CHAR_LIAISON}} {{ZAHHAK_GUARD}}\nLOCATIONS: {{LOC_UNDERGROUND_CRT_HALL}} {{FAMILY_1_HOME}} {{FAMILY_2_HOME}} {{FAMILY_3_HOME}}\nPROP: {{PROP_BUTTONLESS_RADIO}}\n\nSTART BLOCK\n\nOne command, transmitted once. Show only one person in each shot: either Zahhak’s liaison in the underground hall or the receiving guard inside one of the three homes. Zahhak remains beside the liaison but outside the frame. In the homes, the families remain below or beyond the camera, never visible. Preserve the established rigid masks and costumes. The liaison is the same person in all three of his shots.\n\nEvery radio is held naturally upright in one hand, just in front of the masked mouth. The speaking side faces the person holding it. The camera sees the device obliquely, never presented to the lens. No button press. Keep the eyes visible above the radio.\n\nSHOT 04A-01 | 00–02.5s | LIAISON — HE TAKES THE CUE\nUnderground hall. 50mm, close three-quarter profile from his left, slightly below chin height. Dim grey-green CRT light catches one eye. He is looking just off frame left at Zahhak. His eye registers the order; only then does he lift the radio from his chest to his mouth. Stay with that small delay.\n\nSHOT 04A-02 | 02.5–04.5s | FAMILY 1 GUARD — ALREADY WAITING\nInside the first home. 28mm low angle from seated-child eye height, close to the guard’s front-right side. A narrow strip of bright doorway light cuts across his sleeve. His radio is already at his mouth. He looks down just past the lens. A faint sound from the receiver makes his eyes stop moving. The handheld camera stays beneath him.\n\nSHOT 04A-03 | 04.5–07.5s | LIAISON — THE WORDS\nUnderground hall. Cut to a tight right-side profile, 85mm at mouth height. The curved light of a CRT traces the edge of the mask; the radio sits a few centimetres from it. After one short breath he says quietly and distinctly in Persian: «انجامش بده.» One utterance, level voice, no shout. Cut to the receiver on the final syllable.\n\nSHOT 04A-04 | 07.5–10s | FAMILY 2 GUARD — THE ORDER ARRIVES\nInside the second home. 35mm low angle from the seated woman’s eyeline, nearly frontal but just to the guard’s left. Side-window daylight reveals his eyes; his radio is seen edge-on beside the lower mask. The tail of the SAME utterance carries across the cut, now thin through the receiver, followed by one short dry “kshh.” He listens to the end, then looks down toward the woman outside the frame. He does not reply.\n\nSHOT 04A-05 | 10–12s | LIAISON — AFTER SPEAKING\nUnderground hall. 35mm low rear three-quarter close-up from behind his right shoulder. His mask profile and radio hand overlap a distant, blurred CRT. He keeps the device at his mouth for one extra beat, listening for an answer. None comes. His fingers loosen slightly; the radio stays up.\n\nSHOT 04A-06 | 12–15s | FAMILY 3 GUARD — THE SILENT SIGNAL\nInside the third home. 28mm handheld from low beside the guard’s left elbow, looking up along his radio hand to his eyes. Hard daylight behind his shoulder; the front of the mask remains in shadow. His gaze moves from the children below frame to a colleague off frame right. He gives that colleague one small, deliberate nod. Hold on the guard for the remaining beat. Cut before anyone acts.\n\nSOUND: Low CRT hum in the hall; faint daytime street ambience inside the homes. One continuous Persian command across the cut, one radio tail, no repeated playback, no reply. NO MUSIC. NO OTHER DIALOGUE.\n\nEND BLOCK\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Liaison Agent (CHR-030 V01); match it wherever Liaison Agent appears.\n<<<image_2>>> is Palace Guards (GRP-005 V01); match it wherever Palace Guards appears.\n<<<image_3>>> is Zahhak Surveillance Room (LOC-053 V01); match it wherever Zahhak Surveillance Room appears.\n<<<image_4>>> is Liaison Agent Communicator (PRP-027 V01); match it wherever Liaison Agent Communicator appears.\n<<<image_5>>> is City Head Communicator (PRP-028 V01); match it wherever City Head Communicator appears.",
+  "basePrompt": "PLAN 04A | GIVE THE ORDER\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION | SIX SHOTS, FIVE HARD CUTS\n\nCHARACTER REFERENCES: {{CHAR_LIAISON}} {{ZAHHAK_GUARD}}\nLOCATIONS: {{LOC_UNDERGROUND_CRT_HALL}} {{FAMILY_1_HOME}} {{FAMILY_2_HOME}} {{FAMILY_3_HOME}}\nPROP: {{PROP_BUTTONLESS_RADIO}}\n\nSTART BLOCK\n\nOne command, transmitted once. Show only one person in each shot: either Zahhak’s liaison in the underground hall or the receiving guard inside one of the three homes. Zahhak remains beside the liaison but outside the frame. In the homes, the families remain below or beyond the camera, never visible. Preserve the established rigid masks and costumes. The liaison is the same person in all three of his shots.\n\nEvery radio is held naturally upright in one hand, just in front of the masked mouth. The speaking side faces the person holding it. The camera sees the device obliquely, never presented to the lens. No button press. Keep the eyes visible above the radio.\n\nSHOT 04A-01 | 00–02.5s | LIAISON — HE TAKES THE CUE\nUnderground hall. 50mm, close three-quarter profile from his left, slightly below chin height. Dim grey-green CRT light catches one eye. He is looking just off frame left at Zahhak. His eye registers the order; only then does he lift the radio from his chest to his mouth. Stay with that small delay.\n\nSHOT 04A-02 | 02.5–04.5s | FAMILY 1 GUARD — ALREADY WAITING\nInside the first home. 28mm low angle from seated-child eye height, close to the guard’s front-right side. A narrow strip of bright doorway light cuts across his sleeve. His radio is already at his mouth. He looks down just past the lens. A faint sound from the receiver makes his eyes stop moving. The handheld camera stays beneath him.\n\nSHOT 04A-03 | 04.5–07.5s | LIAISON — THE WORDS\nUnderground hall. Cut to a tight right-side profile, 85mm at mouth height. The curved light of a CRT traces the edge of the mask; the radio sits a few centimetres from it. After one short breath he says quietly and distinctly in Persian: «انجامش بده.» One utterance, level voice, no shout. Cut to the receiver on the final syllable.\n\nSHOT 04A-04 | 07.5–10s | FAMILY 2 GUARD — THE ORDER ARRIVES\nInside the second home. 35mm low angle from the seated woman’s eyeline, nearly frontal but just to the guard’s left. Side-window daylight reveals his eyes; his radio is seen edge-on beside the lower mask. The tail of the SAME utterance carries across the cut, now thin through the receiver, followed by one short dry “kshh.” He listens to the end, then looks down toward the woman outside the frame. He does not reply.\n\nSHOT 04A-05 | 10–12s | LIAISON — AFTER SPEAKING\nUnderground hall. 35mm low rear three-quarter close-up from behind his right shoulder. His mask profile and radio hand overlap a distant, blurred CRT. He keeps the device at his mouth for one extra beat, listening for an answer. None comes. His fingers loosen slightly; the radio stays up.\n\nSHOT 04A-06 | 12–15s | FAMILY 3 GUARD — THE SILENT SIGNAL\nInside the third home. 28mm handheld from low beside the guard’s left elbow, looking up along his radio hand to his eyes. Hard daylight behind his shoulder; the front of the mask remains in shadow. His gaze moves from the children below frame to a colleague off frame right. He gives that colleague one small, deliberate nod. Hold on the guard for the remaining beat. Cut before anyone acts.\n\nSOUND: Low CRT hum in the hall; faint daytime street ambience inside the homes. One continuous Persian command across the cut, one radio tail, no repeated playback, no reply. NO MUSIC. NO OTHER DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-030/V01",
+    "@GRP-005/V01",
+    "@LOC-053/V01",
+    "@PRP-027/V01",
+    "@PRP-028/V01"
+  ],
+  "sentRefs": [
+    "@CHR-030/V01",
+    "@GRP-005/V01",
+    "@LOC-053/V01",
+    "@PRP-027/V01",
+    "@PRP-028/V01"
+  ],
+  "hfDraft": true,
+  "createdAt": "2026-12-12T14:42:09.624Z",
+  "costCredits": 45,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261212_143854_0d7c5f69-8f73-4733-bbe8-7b06c337e343.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-12T14:38:54.046081Z",
+      "display_name": "Seedance 2.5",
+      "id": "0d7c5f69-8f73-4733-bbe8-7b06c337e343",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": true,
+        "draft_job_id": null,
+        "duration": 15,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 480,
+        "medias": [
+          {
+            "data": {
+              "id": "b99a8bad-f86d-472f-a3a9-3d6d4bcfc6c0",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/b99a8bad-f86d-472f-a3a9-3d6d4bcfc6c0.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "c74062fc-492c-4f54-98c3-4ff51552fa65",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/c74062fc-492c-4f54-98c3-4ff51552fa65.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "61517526-839f-48a1-893e-4eaa0537f1be",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/61517526-839f-48a1-893e-4eaa0537f1be.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "81cb3db3-9111-4bb8-9d9f-a139fa54f199",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/81cb3db3-9111-4bb8-9d9f-a139fa54f199.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "f5d7d81c-fc94-4095-98e8-68f75a5a7c7c",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/f5d7d81c-fc94-4095-98e8-68f75a5a7c7c.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "PLAN 04A | GIVE THE ORDER\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION | SIX SHOTS, FIVE HARD CUTS\n\nCHARACTER REFERENCES: {{CHAR_LIAISON}} {{ZAHHAK_GUARD}}\nLOCATIONS: {{LOC_UNDERGROUND_CRT_HALL}} {{FAMILY_1_HOME}} {{FAMILY_2_HOME}} {{FAMILY_3_HOME}}\nPROP: {{PROP_BUTTONLESS_RADIO}}\n\nSTART BLOCK\n\nOne command, transmitted once. Show only one person in each shot: either Zahhak’s liaison in the underground hall or the receiving guard inside one of the three homes. Zahhak remains beside the liaison but outside the frame. In the homes, the families remain below or beyond the camera, never visible. Preserve the established rigid masks and costumes. The liaison is the same person in all three of his shots.\n\nEvery radio is held naturally upright in one hand, just in front of the masked mouth. The speaking side faces the person holding it. The camera sees the device obliquely, never presented to the lens. No button press. Keep the eyes visible above the radio.\n\nSHOT 04A-01 | 00–02.5s | LIAISON — HE TAKES THE CUE\nUnderground hall. 50mm, close three-quarter profile from his left, slightly below chin height. Dim grey-green CRT light catches one eye. He is looking just off frame left at Zahhak. His eye registers the order; only then does he lift the radio from his chest to his mouth. Stay with that small delay.\n\nSHOT 04A-02 | 02.5–04.5s | FAMILY 1 GUARD — ALREADY WAITING\nInside the first home. 28mm low angle from seated-child eye height, close to the guard’s front-right side. A narrow strip of bright doorway light cuts across his sleeve. His radio is already at his mouth. He looks down just past the lens. A faint sound from the receiver makes his eyes stop moving. The handheld camera stays beneath him.\n\nSHOT 04A-03 | 04.5–07.5s | LIAISON — THE WORDS\nUnderground hall. Cut to a tight right-side profile, 85mm at mouth height. The curved light of a CRT traces the edge of the mask; the radio sits a few centimetres from it. After one short breath he says quietly and distinctly in Persian: «انجامش بده.» One utterance, level voice, no shout. Cut to the receiver on the final syllable.\n\nSHOT 04A-04 | 07.5–10s | FAMILY 2 GUARD — THE ORDER ARRIVES\nInside the second home. 35mm low angle from the seated woman’s eyeline, nearly frontal but just to the guard’s left. Side-window daylight reveals his eyes; his radio is seen edge-on beside the lower mask. The tail of the SAME utterance carries across the cut, now thin through the receiver, followed by one short dry “kshh.” He listens to the end, then looks down toward the woman outside the frame. He does not reply.\n\nSHOT 04A-05 | 10–12s | LIAISON — AFTER SPEAKING\nUnderground hall. 35mm low rear three-quarter close-up from behind his right shoulder. His mask profile and radio hand overlap a distant, blurred CRT. He keeps the device at his mouth for one extra beat, listening for an answer. None comes. His fingers loosen slightly; the radio stays up.\n\nSHOT 04A-06 | 12–15s | FAMILY 3 GUARD — THE SILENT SIGNAL\nInside the third home. 28mm handheld from low beside the guard’s left elbow, looking up along his radio hand to his eyes. Hard daylight behind his shoulder; the front of the mask remains in shadow. His gaze moves from the children below frame to a colleague off frame right. He gives that colleague one small, deliberate nod. Hold on the guard for the remaining beat. Cut before anyone acts.\n\nSOUND: Low CRT hum in the hall; faint daytime street ambience inside the homes. One continuous Persian command across the cut, one radio tail, no repeated playback, no reply. NO MUSIC. NO OTHER DIALOGUE.\n\nEND BLOCK\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Liaison Agent (CHR-030 V01); match it wherever Liaison Agent appears.\n<<<image_2>>> is Palace Guards (GRP-005 V01); match it wherever Palace Guards appears.\n<<<image_3>>> is Zahhak Surveillance Room (LOC-053 V01); match it wherever Zahhak Surveillance Room appears.\n<<<image_4>>> is Liaison Agent Communicator (PRP-027 V01); match it wherever Liaison Agent Communicator appears.\n<<<image_5>>> is City Head Communicator (PRP-028 V01); match it wherever City Head Communicator appears.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "480p",
+        "seed": 405623964,
+        "speedramp": "auto",
+        "width": 854
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261212_143854_0d7c5f69-8f73-4733-bbe8-7b06c337e343.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261212_143854_0d7c5f69-8f73-4733-bbe8-7b06c337e343_thumbnail.webp"
+    }
+  ]
+}

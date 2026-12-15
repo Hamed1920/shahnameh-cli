@@ -1,0 +1,152 @@
+{
+  "jobId": "J-20261212-EHD",
+  "parentJobId": "J-20261212-ZUC",
+  "hfJobId": "df48c9c3-1e63-4724-9a54-3e6d2e549f0e",
+  "attempt": 2,
+  "stage": "draft",
+  "label": "PLAN 04A",
+  "target": "SHM-EP018-SC019-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP018/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "BEGIN PROMPT\r\nPLAN 04A | THE ORDER PASSES\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION | SIX SHOTS, FIVE HARD CUTS\r\n\r\nCHARACTERS: {{CHAR_LIAISON}} @Liaison Agent @Liaison Agent Communicator (look 1) (look 1)  {{ZAHHAK_GUARD}} @Palace Guards (look 1) @City Head Communicator (look 1) \r\nLOCATIONS: {{LOC_UNDERGROUND_CRT_HALL}}  @Zahhak Surveillance Room (look 1) {{FAMILY_1_HOME}} @Family One House (look 1) {{FAMILY_2_HOME}} @Family Two House (look 1) {{FAMILY_3_HOME}} @Family Three House (look 1) \r\nPROP: {{PROP_BUTTONLESS_RADIO}} @\r\n\r\nSTART BLOCK\r\n\r\nMASK CONTINUITY — EVERY PERSON, EVERY FRAME:\r\nUse the exact handmade masks in the character references. The entire face, including both eyes, stays concealed beneath the rigid mask. Any recessed detail in the mask remains dark and opaque on camera, including from below and in profile. Daylight and CRT light reveal only the OUTER SURFACE of the mask. No visible human eyes, eyelids, blinking or skin behind the mask. Do not animate the mask when the wearer speaks. Direct the performance through head angle, breath, shoulders and hands.\r\n\r\nOne person per shot. The same liaison appears three times in the dark underground CRT hall. The other three shots each show one receiving guard inside a different home in daylight. Zahhak and the families remain off camera. Hold each buttonless radio naturally upright, a few centimetres in front of the covered mouth, angled toward the wearer. The camera sees the side of the device.\r\n\r\nSHOT 04A-01 | 00–02.5s | LIAISON — THE CUE\r\n50mm close three-quarter view from below the liaison's left shoulder. His masked head is turned toward Zahhak off-screen left. Dim CRT light grazes one edge of the mask. He gives one small nod, pauses, then raises the radio from his chest to speaking height.\r\n\r\nSHOT 04A-02 | 02.5–04.5s | FIRST HOME — WAITING\r\n28mm handheld low angle from the height of a seated child. The guard stands above the lens, radio already raised. A strip of doorway light falls across his sleeve. His weight shifts onto his front foot, then stops. Keep the mask fully opaque as it tilts down.\r\n\r\nSHOT 04A-03 | 04.5–07.5s | LIAISON — THE TRANSMISSION\r\n85mm tight right profile, slightly below the radio. Frame the liaison's hand, the side of the handset and the rigid profile of his mask. He draws one breath and says quietly in Persian: «انجامش بده.» The mask stays motionless. Cut on the final syllable.\r\n\r\nSHOT 04A-04 | 07.5–10s | SECOND HOME — RECEIVED\r\n35mm low angle from the seated woman's position, just left of the guard. The end of the SAME utterance carries over the cut, thin through his receiver, followed by one short dry radio squelch. He waits for the squelch to finish, then lowers his masked head toward the woman outside the frame. He does not speak.\r\n\r\nSHOT 04A-05 | 10–12s | LIAISON — NO ANSWER\r\nLow rear three-quarter close-up. The liaison's knuckles and the side of the radio are sharp against a blurred CRT. He leaves the handset at his covered mouth for one beat, listening. No reply comes. His fingers loosen slightly.\r\n\r\nSHOT 04A-06 | 12–15s | THIRD HOME — THE SIGNAL\r\n28mm handheld from low beside the guard's elbow. His arm and masked profile fill the frame. He turns his whole head toward a colleague off-screen right, gives one deliberate nod, then holds still. Hard daylight outlines his shoulder; the face beneath the mask remains completely concealed. Cut on the held nod.\r\n\r\nSOUND: Low CRT hum in the hall; faint daytime street ambience inside the homes. One Persian command, carried across one cut. One radio squelch. No reply. NO MUSIC. NO OTHER DIALOGUE.\r\n\r\nEND BLOCK\r\nEND PROMPT\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Liaison Agent (CHR-030 V01); match it wherever Liaison Agent appears.\n<<<image_2>>> is Palace Guards (GRP-005 V01); match it wherever Palace Guards appears.\n<<<image_3>>> is Zahhak Surveillance Room (LOC-053 V01); match it wherever Zahhak Surveillance Room appears.\n<<<image_4>>> is Liaison Agent Communicator (PRP-027 V01); match it wherever Liaison Agent Communicator appears.\n<<<image_5>>> is City Head Communicator (PRP-028 V01); match it wherever City Head Communicator appears.\n<<<image_6>>> is Family One House (LOC-045 V01); match it wherever Family One House appears.\n<<<image_7>>> is Family Two House (LOC-046 V01); match it wherever Family Two House appears.\n<<<image_8>>> is Family Three House (LOC-047 V01); match it wherever Family Three House appears.",
+  "basePrompt": "BEGIN PROMPT\r\nPLAN 04A | THE ORDER PASSES\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION | SIX SHOTS, FIVE HARD CUTS\r\n\r\nCHARACTERS: {{CHAR_LIAISON}} @Liaison Agent @Liaison Agent Communicator (look 1) (look 1)  {{ZAHHAK_GUARD}} @Palace Guards (look 1) @City Head Communicator (look 1) \r\nLOCATIONS: {{LOC_UNDERGROUND_CRT_HALL}}  @Zahhak Surveillance Room (look 1) {{FAMILY_1_HOME}} @Family One House (look 1) {{FAMILY_2_HOME}} @Family Two House (look 1) {{FAMILY_3_HOME}} @Family Three House (look 1) \r\nPROP: {{PROP_BUTTONLESS_RADIO}} @\r\n\r\nSTART BLOCK\r\n\r\nMASK CONTINUITY — EVERY PERSON, EVERY FRAME:\r\nUse the exact handmade masks in the character references. The entire face, including both eyes, stays concealed beneath the rigid mask. Any recessed detail in the mask remains dark and opaque on camera, including from below and in profile. Daylight and CRT light reveal only the OUTER SURFACE of the mask. No visible human eyes, eyelids, blinking or skin behind the mask. Do not animate the mask when the wearer speaks. Direct the performance through head angle, breath, shoulders and hands.\r\n\r\nOne person per shot. The same liaison appears three times in the dark underground CRT hall. The other three shots each show one receiving guard inside a different home in daylight. Zahhak and the families remain off camera. Hold each buttonless radio naturally upright, a few centimetres in front of the covered mouth, angled toward the wearer. The camera sees the side of the device.\r\n\r\nSHOT 04A-01 | 00–02.5s | LIAISON — THE CUE\r\n50mm close three-quarter view from below the liaison's left shoulder. His masked head is turned toward Zahhak off-screen left. Dim CRT light grazes one edge of the mask. He gives one small nod, pauses, then raises the radio from his chest to speaking height.\r\n\r\nSHOT 04A-02 | 02.5–04.5s | FIRST HOME — WAITING\r\n28mm handheld low angle from the height of a seated child. The guard stands above the lens, radio already raised. A strip of doorway light falls across his sleeve. His weight shifts onto his front foot, then stops. Keep the mask fully opaque as it tilts down.\r\n\r\nSHOT 04A-03 | 04.5–07.5s | LIAISON — THE TRANSMISSION\r\n85mm tight right profile, slightly below the radio. Frame the liaison's hand, the side of the handset and the rigid profile of his mask. He draws one breath and says quietly in Persian: «انجامش بده.» The mask stays motionless. Cut on the final syllable.\r\n\r\nSHOT 04A-04 | 07.5–10s | SECOND HOME — RECEIVED\r\n35mm low angle from the seated woman's position, just left of the guard. The end of the SAME utterance carries over the cut, thin through his receiver, followed by one short dry radio squelch. He waits for the squelch to finish, then lowers his masked head toward the woman outside the frame. He does not speak.\r\n\r\nSHOT 04A-05 | 10–12s | LIAISON — NO ANSWER\r\nLow rear three-quarter close-up. The liaison's knuckles and the side of the radio are sharp against a blurred CRT. He leaves the handset at his covered mouth for one beat, listening. No reply comes. His fingers loosen slightly.\r\n\r\nSHOT 04A-06 | 12–15s | THIRD HOME — THE SIGNAL\r\n28mm handheld from low beside the guard's elbow. His arm and masked profile fill the frame. He turns his whole head toward a colleague off-screen right, gives one deliberate nod, then holds still. Hard daylight outlines his shoulder; the face beneath the mask remains completely concealed. Cut on the held nod.\r\n\r\nSOUND: Low CRT hum in the hall; faint daytime street ambience inside the homes. One Persian command, carried across one cut. One radio squelch. No reply. NO MUSIC. NO OTHER DIALOGUE.\r\n\r\nEND BLOCK\r\nEND PROMPT",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-030/V01",
+    "@GRP-005/V01",
+    "@LOC-053/V01",
+    "@PRP-027/V01",
+    "@PRP-028/V01",
+    "@LOC-045/V01",
+    "@LOC-046/V01",
+    "@LOC-047/V01"
+  ],
+  "sentRefs": [
+    "@CHR-030/V01",
+    "@GRP-005/V01",
+    "@LOC-053/V01",
+    "@PRP-027/V01",
+    "@PRP-028/V01",
+    "@LOC-045/V01",
+    "@LOC-046/V01",
+    "@LOC-047/V01"
+  ],
+  "hfDraft": true,
+  "createdAt": "2026-12-12T14:56:11.182Z",
+  "costCredits": 45,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261212_145429_df48c9c3-1e63-4724-9a54-3e6d2e549f0e.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-12T14:54:29.752213Z",
+      "display_name": "Seedance 2.5",
+      "id": "df48c9c3-1e63-4724-9a54-3e6d2e549f0e",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": true,
+        "draft_job_id": null,
+        "duration": 15,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 480,
+        "medias": [
+          {
+            "data": {
+              "id": "58cb6d48-0071-4e38-b1ab-2265bb698a13",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/58cb6d48-0071-4e38-b1ab-2265bb698a13.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "d5db7047-a9c8-4914-8d95-330f55293362",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/d5db7047-a9c8-4914-8d95-330f55293362.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "fe868e37-767f-4b95-9010-17562c263bf9",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/fe868e37-767f-4b95-9010-17562c263bf9.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "ccbf1664-cd09-4260-8afa-85bca4294e53",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/ccbf1664-cd09-4260-8afa-85bca4294e53.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "c24b9246-a08e-4471-b484-6531b2c65ca0",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/c24b9246-a08e-4471-b484-6531b2c65ca0.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "bfc4dfa5-c3ff-49d4-81c6-5fc3b793eb80",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/bfc4dfa5-c3ff-49d4-81c6-5fc3b793eb80.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "8fdfa5fe-3f58-425f-a6b0-159bd2d35652",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/8fdfa5fe-3f58-425f-a6b0-159bd2d35652.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "1954bbfc-7c66-4159-b4c9-ca08d66aa900",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/1954bbfc-7c66-4159-b4c9-ca08d66aa900.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "BEGIN PROMPT\r\nPLAN 04A | THE ORDER PASSES\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION | SIX SHOTS, FIVE HARD CUTS\r\n\r\nCHARACTERS: {{CHAR_LIAISON}} @Liaison Agent @Liaison Agent Communicator (look 1) (look 1)  {{ZAHHAK_GUARD}} @Palace Guards (look 1) @City Head Communicator (look 1) \r\nLOCATIONS: {{LOC_UNDERGROUND_CRT_HALL}}  @Zahhak Surveillance Room (look 1) {{FAMILY_1_HOME}} @Family One House (look 1) {{FAMILY_2_HOME}} @Family Two House (look 1) {{FAMILY_3_HOME}} @Family Three House (look 1) \r\nPROP: {{PROP_BUTTONLESS_RADIO}} @\r\n\r\nSTART BLOCK\r\n\r\nMASK CONTINUITY — EVERY PERSON, EVERY FRAME:\r\nUse the exact handmade masks in the character references. The entire face, including both eyes, stays concealed beneath the rigid mask. Any recessed detail in the mask remains dark and opaque on camera, including from below and in profile. Daylight and CRT light reveal only the OUTER SURFACE of the mask. No visible human eyes, eyelids, blinking or skin behind the mask. Do not animate the mask when the wearer speaks. Direct the performance through head angle, breath, shoulders and hands.\r\n\r\nOne person per shot. The same liaison appears three times in the dark underground CRT hall. The other three shots each show one receiving guard inside a different home in daylight. Zahhak and the families remain off camera. Hold each buttonless radio naturally upright, a few centimetres in front of the covered mouth, angled toward the wearer. The camera sees the side of the device.\r\n\r\nSHOT 04A-01 | 00–02.5s | LIAISON — THE CUE\r\n50mm close three-quarter view from below the liaison's left shoulder. His masked head is turned toward Zahhak off-screen left. Dim CRT light grazes one edge of the mask. He gives one small nod, pauses, then raises the radio from his chest to speaking height.\r\n\r\nSHOT 04A-02 | 02.5–04.5s | FIRST HOME — WAITING\r\n28mm handheld low angle from the height of a seated child. The guard stands above the lens, radio already raised. A strip of doorway light falls across his sleeve. His weight shifts onto his front foot, then stops. Keep the mask fully opaque as it tilts down.\r\n\r\nSHOT 04A-03 | 04.5–07.5s | LIAISON — THE TRANSMISSION\r\n85mm tight right profile, slightly below the radio. Frame the liaison's hand, the side of the handset and the rigid profile of his mask. He draws one breath and says quietly in Persian: «انجامش بده.» The mask stays motionless. Cut on the final syllable.\r\n\r\nSHOT 04A-04 | 07.5–10s | SECOND HOME — RECEIVED\r\n35mm low angle from the seated woman's position, just left of the guard. The end of the SAME utterance carries over the cut, thin through his receiver, followed by one short dry radio squelch. He waits for the squelch to finish, then lowers his masked head toward the woman outside the frame. He does not speak.\r\n\r\nSHOT 04A-05 | 10–12s | LIAISON — NO ANSWER\r\nLow rear three-quarter close-up. The liaison's knuckles and the side of the radio are sharp against a blurred CRT. He leaves the handset at his covered mouth for one beat, listening. No reply comes. His fingers loosen slightly.\r\n\r\nSHOT 04A-06 | 12–15s | THIRD HOME — THE SIGNAL\r\n28mm handheld from low beside the guard's elbow. His arm and masked profile fill the frame. He turns his whole head toward a colleague off-screen right, gives one deliberate nod, then holds still. Hard daylight outlines his shoulder; the face beneath the mask remains completely concealed. Cut on the held nod.\r\n\r\nSOUND: Low CRT hum in the hall; faint daytime street ambience inside the homes. One Persian command, carried across one cut. One radio squelch. No reply. NO MUSIC. NO OTHER DIALOGUE.\r\n\r\nEND BLOCK\r\nEND PROMPT\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Liaison Agent (CHR-030 V01); match it wherever Liaison Agent appears.\n<<<image_2>>> is Palace Guards (GRP-005 V01); match it wherever Palace Guards appears.\n<<<image_3>>> is Zahhak Surveillance Room (LOC-053 V01); match it wherever Zahhak Surveillance Room appears.\n<<<image_4>>> is Liaison Agent Communicator (PRP-027 V01); match it wherever Liaison Agent Communicator appears.\n<<<image_5>>> is City Head Communicator (PRP-028 V01); match it wherever City Head Communicator appears.\n<<<image_6>>> is Family One House (LOC-045 V01); match it wherever Family One House appears.\n<<<image_7>>> is Family Two House (LOC-046 V01); match it wherever Family Two House appears.\n<<<image_8>>> is Family Three House (LOC-047 V01); match it wherever Family Three House appears.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "480p",
+        "seed": 1444981756,
+        "speedramp": "auto",
+        "width": 854
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261212_145429_df48c9c3-1e63-4724-9a54-3e6d2e549f0e.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261212_145429_df48c9c3-1e63-4724-9a54-3e6d2e549f0e_thumbnail.webp"
+    }
+  ]
+}
