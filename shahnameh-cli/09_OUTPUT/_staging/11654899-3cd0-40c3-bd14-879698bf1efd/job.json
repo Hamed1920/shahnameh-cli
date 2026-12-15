@@ -1,0 +1,112 @@
+{
+  "jobId": "J-20261214-CIP",
+  "parentJobId": "J-20261211-YZ1",
+  "hfJobId": "11654899-3cd0-40c3-bd14-879698bf1efd",
+  "attempt": 2,
+  "stage": "draft",
+  "label": "PLAN 02A",
+  "target": "SHM-EP018-SC014-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP018/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "BEGIN PROMPT\r\nPLAN 02A | ZAHHAK BETWEEN THE SCREENS\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTER: {{CHAR_ZAHHAK}} @Zahhak (look 8) \r\nLOCATION: {{LOC_UNDERGROUND_CRT_HALL}} @Zahhak Surveillance Room (look 1) \r\nSCREEN PLAYBACK: {{FEED_FAMILY_1_CHILD}} @Family One Child (look 1) {{FEED_FAMILY_3_TWINS}} @Family Three Younger Child (look 1) \r\n\r\nSTART BLOCK\r\n\r\nA dark underground stone hall with deep arches and individual CRT televisions on low cabinets. Zahhak is the only person in frame. He walks empty-handed between the sets. Keep his crown, costume, rigid handmade mask and subtly moving shoulder serpents consistent with the reference. His face and eyes stay concealed. The children appear only on the screens, wearing their own opaque masks. Weak CRT light grazes the lower edge of Zahhak’s mask and reflects on the damp floor.\r\n\r\nSHOT 02A-01 | 00–02s | ONE STEP TOO FAR\r\n35mm handheld beside Zahhak’s left shoulder. He passes a television showing a daylight street. On the next set, to his left, a small figure moves toward a doorway. His head turns while his body takes one more step. The camera overshoots with him.\r\n\r\nSHOT 02A-02 | 02–04s | THE FIRST CHILD\r\nTight over his shoulder, the curved glass and bezel clearly visible. The masked five-year-old leans sideways to see past a guard’s sleeve. Zahhak leans the same way, as if that might let him see past the guard too. Cut on that small movement.\r\n\r\nSHOT 02A-03 | 04–06s | THE TURN\r\nLow three-quarter close-up from the aisle. Zahhak straightens abruptly and turns away from the first set. Whip-pan with his shoulder. For a fraction of a second the frame finds only a dark column; then a second television enters on the right.\r\n\r\nSHOT 02A-04 | 06–09s | TWO OF THEM\r\nFrom just behind Zahhak, see two identical masked twins on the second screen. One still grips the other’s sleeve. Zahhak starts to walk past. After a single step he stops and turns his whole body back toward the glass. Hold long enough to see that change of mind.\r\n\r\nSHOT 02A-05 | 09–12s | BACK TO THE FIRST SET\r\nClose side profile. A flicker from the left catches the edge of his crown. He turns sharply toward the first child. The handheld camera follows a beat late: the child is still at the doorway, still waiting. Hard cut as Zahhak turns back.\r\n\r\nSHOT 02A-06 | 12–15s | HE STAYS\r\nLow beside the right-hand cabinet, angled up in profile. Zahhak closes the remaining distance to the twins’ screen. Let his last uneven footstep settle. The camera moves a few centimetres closer with his breath. End with his masked face close to the glass, just before he touches it. Crown and mask remain on.\r\n\r\nSOUND: Uneven footsteps on stone, cloth shifting at his shoulder, the hum of each television growing louder as he passes. In the last three seconds his footsteps stop and the hum continues. NO MUSIC. NO DIALOGUE.\r\n\r\nEND BLOCK\r\nEND PROMPT\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Zahhak (CHR-001 V08); match it wherever Zahhak appears.\n<<<image_2>>> is Family One Child (CHR-021 V01); match it wherever Family One Child appears.\n<<<image_3>>> is Family Three Younger Child (CHR-028 V01); match it wherever Family Three Younger Child appears.\n<<<image_4>>> is Zahhak Surveillance Room (LOC-053 V01); match it wherever Zahhak Surveillance Room appears.",
+  "basePrompt": "BEGIN PROMPT\r\nPLAN 02A | ZAHHAK BETWEEN THE SCREENS\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTER: {{CHAR_ZAHHAK}} @Zahhak (look 8) \r\nLOCATION: {{LOC_UNDERGROUND_CRT_HALL}} @Zahhak Surveillance Room (look 1) \r\nSCREEN PLAYBACK: {{FEED_FAMILY_1_CHILD}} @Family One Child (look 1) {{FEED_FAMILY_3_TWINS}} @Family Three Younger Child (look 1) \r\n\r\nSTART BLOCK\r\n\r\nA dark underground stone hall with deep arches and individual CRT televisions on low cabinets. Zahhak is the only person in frame. He walks empty-handed between the sets. Keep his crown, costume, rigid handmade mask and subtly moving shoulder serpents consistent with the reference. His face and eyes stay concealed. The children appear only on the screens, wearing their own opaque masks. Weak CRT light grazes the lower edge of Zahhak’s mask and reflects on the damp floor.\r\n\r\nSHOT 02A-01 | 00–02s | ONE STEP TOO FAR\r\n35mm handheld beside Zahhak’s left shoulder. He passes a television showing a daylight street. On the next set, to his left, a small figure moves toward a doorway. His head turns while his body takes one more step. The camera overshoots with him.\r\n\r\nSHOT 02A-02 | 02–04s | THE FIRST CHILD\r\nTight over his shoulder, the curved glass and bezel clearly visible. The masked five-year-old leans sideways to see past a guard’s sleeve. Zahhak leans the same way, as if that might let him see past the guard too. Cut on that small movement.\r\n\r\nSHOT 02A-03 | 04–06s | THE TURN\r\nLow three-quarter close-up from the aisle. Zahhak straightens abruptly and turns away from the first set. Whip-pan with his shoulder. For a fraction of a second the frame finds only a dark column; then a second television enters on the right.\r\n\r\nSHOT 02A-04 | 06–09s | TWO OF THEM\r\nFrom just behind Zahhak, see two identical masked twins on the second screen. One still grips the other’s sleeve. Zahhak starts to walk past. After a single step he stops and turns his whole body back toward the glass. Hold long enough to see that change of mind.\r\n\r\nSHOT 02A-05 | 09–12s | BACK TO THE FIRST SET\r\nClose side profile. A flicker from the left catches the edge of his crown. He turns sharply toward the first child. The handheld camera follows a beat late: the child is still at the doorway, still waiting. Hard cut as Zahhak turns back.\r\n\r\nSHOT 02A-06 | 12–15s | HE STAYS\r\nLow beside the right-hand cabinet, angled up in profile. Zahhak closes the remaining distance to the twins’ screen. Let his last uneven footstep settle. The camera moves a few centimetres closer with his breath. End with his masked face close to the glass, just before he touches it. Crown and mask remain on.\r\n\r\nSOUND: Uneven footsteps on stone, cloth shifting at his shoulder, the hum of each television growing louder as he passes. In the last three seconds his footsteps stop and the hum continues. NO MUSIC. NO DIALOGUE.\r\n\r\nEND BLOCK\r\nEND PROMPT",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-001/V08",
+    "@CHR-021/V01",
+    "@CHR-028/V01",
+    "@LOC-053/V01"
+  ],
+  "sentRefs": [
+    "@CHR-001/V08",
+    "@CHR-021/V01",
+    "@CHR-028/V01",
+    "@LOC-053/V01"
+  ],
+  "hfDraft": true,
+  "createdAt": "2026-12-14T20:13:58.557Z",
+  "costCredits": 45,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261214_201112_11654899-3cd0-40c3-bd14-879698bf1efd.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-14T20:11:12.701945Z",
+      "display_name": "Seedance 2.5",
+      "id": "11654899-3cd0-40c3-bd14-879698bf1efd",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": true,
+        "draft_job_id": null,
+        "duration": 15,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 480,
+        "medias": [
+          {
+            "data": {
+              "id": "a99faa6e-c2cd-4f3f-ba34-7e4ca1fc3c5b",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/a99faa6e-c2cd-4f3f-ba34-7e4ca1fc3c5b.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "2ba2950f-f296-41e1-82d2-7aabc074e5b0",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/2ba2950f-f296-41e1-82d2-7aabc074e5b0.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "8215b992-f500-4885-b9e4-76079ba7274d",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/8215b992-f500-4885-b9e4-76079ba7274d.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "57a389b2-ff38-4f4e-b2ff-08b5e57aa5ab",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/57a389b2-ff38-4f4e-b2ff-08b5e57aa5ab.png"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "BEGIN PROMPT\r\nPLAN 02A | ZAHHAK BETWEEN THE SCREENS\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTER: {{CHAR_ZAHHAK}} @Zahhak (look 8) \r\nLOCATION: {{LOC_UNDERGROUND_CRT_HALL}} @Zahhak Surveillance Room (look 1) \r\nSCREEN PLAYBACK: {{FEED_FAMILY_1_CHILD}} @Family One Child (look 1) {{FEED_FAMILY_3_TWINS}} @Family Three Younger Child (look 1) \r\n\r\nSTART BLOCK\r\n\r\nA dark underground stone hall with deep arches and individual CRT televisions on low cabinets. Zahhak is the only person in frame. He walks empty-handed between the sets. Keep his crown, costume, rigid handmade mask and subtly moving shoulder serpents consistent with the reference. His face and eyes stay concealed. The children appear only on the screens, wearing their own opaque masks. Weak CRT light grazes the lower edge of Zahhak’s mask and reflects on the damp floor.\r\n\r\nSHOT 02A-01 | 00–02s | ONE STEP TOO FAR\r\n35mm handheld beside Zahhak’s left shoulder. He passes a television showing a daylight street. On the next set, to his left, a small figure moves toward a doorway. His head turns while his body takes one more step. The camera overshoots with him.\r\n\r\nSHOT 02A-02 | 02–04s | THE FIRST CHILD\r\nTight over his shoulder, the curved glass and bezel clearly visible. The masked five-year-old leans sideways to see past a guard’s sleeve. Zahhak leans the same way, as if that might let him see past the guard too. Cut on that small movement.\r\n\r\nSHOT 02A-03 | 04–06s | THE TURN\r\nLow three-quarter close-up from the aisle. Zahhak straightens abruptly and turns away from the first set. Whip-pan with his shoulder. For a fraction of a second the frame finds only a dark column; then a second television enters on the right.\r\n\r\nSHOT 02A-04 | 06–09s | TWO OF THEM\r\nFrom just behind Zahhak, see two identical masked twins on the second screen. One still grips the other’s sleeve. Zahhak starts to walk past. After a single step he stops and turns his whole body back toward the glass. Hold long enough to see that change of mind.\r\n\r\nSHOT 02A-05 | 09–12s | BACK TO THE FIRST SET\r\nClose side profile. A flicker from the left catches the edge of his crown. He turns sharply toward the first child. The handheld camera follows a beat late: the child is still at the doorway, still waiting. Hard cut as Zahhak turns back.\r\n\r\nSHOT 02A-06 | 12–15s | HE STAYS\r\nLow beside the right-hand cabinet, angled up in profile. Zahhak closes the remaining distance to the twins’ screen. Let his last uneven footstep settle. The camera moves a few centimetres closer with his breath. End with his masked face close to the glass, just before he touches it. Crown and mask remain on.\r\n\r\nSOUND: Uneven footsteps on stone, cloth shifting at his shoulder, the hum of each television growing louder as he passes. In the last three seconds his footsteps stop and the hum continues. NO MUSIC. NO DIALOGUE.\r\n\r\nEND BLOCK\r\nEND PROMPT\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Zahhak (CHR-001 V08); match it wherever Zahhak appears.\n<<<image_2>>> is Family One Child (CHR-021 V01); match it wherever Family One Child appears.\n<<<image_3>>> is Family Three Younger Child (CHR-028 V01); match it wherever Family Three Younger Child appears.\n<<<image_4>>> is Zahhak Surveillance Room (LOC-053 V01); match it wherever Zahhak Surveillance Room appears.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "480p",
+        "seed": 1758371975,
+        "speedramp": "auto",
+        "width": 854
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261214_201112_11654899-3cd0-40c3-bd14-879698bf1efd.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261214_201112_11654899-3cd0-40c3-bd14-879698bf1efd_thumbnail.webp"
+    }
+  ]
+}

@@ -309,7 +309,8 @@
     "J-20261213-JMK",
     "J-20261213-L9D",
     "J-20261213-UHB",
-    "J-20261213-17U"
+    "J-20261213-17U",
+    "J-20261214-CIP"
   ],
   "processedDecisions": [
     "rev_mtljtubxafk9",
@@ -659,10 +660,11 @@
     "rev_mxkjc0ie9ei7",
     "rev_mxlva2maoh0n",
     "rev_mxm8wavvl3jp",
-    "rev_mxm9gqpc0pii"
+    "rev_mxm9gqpc0pii",
+    "rev_mxnpjgwtftdm"
   ],
-  "spentCredits": 26490,
-  "updatedAt": "2026-12-13T19:56:01.289Z",
+  "spentCredits": 26535,
+  "updatedAt": "2026-12-14T20:13:58.565Z",
   "failedDecisions": {},
   "processedOps": [
     "op_mu18d6axozqm",
