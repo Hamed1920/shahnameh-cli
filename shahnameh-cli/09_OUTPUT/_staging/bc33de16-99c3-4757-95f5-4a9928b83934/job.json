@@ -1,0 +1,142 @@
+{
+  "jobId": "J-20261215-COG",
+  "parentJobId": "J-20261209-WL0",
+  "hfJobId": "bc33de16-99c3-4757-95f5-4a9928b83934",
+  "attempt": 2,
+  "stage": "final",
+  "label": "PLAN 05",
+  "target": "SHM-EP018-SC005-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP018/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "BEGIN PROMPT\r\nPLAN 05 | THE MARKET GIVES WAY\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTER REFERENCES\r\n{{ZAHHAK_GUARD}} @Palace Guards (look 1)  {{CITY_PASSERBY}} @Rescued Survivors (look 1) \r\nLOCATION REFERENCES\r\n{{LOC_GUARD_STAGING}} @Zahhak Prison (look 1) {{LOC_CITY_LANES}} @City Streets (look 1) {{LOC_HOUSE_1}} @Family One House (look 1) \r\n\r\nSTART BLOCK\r\n\r\nBLOCKING AND LIGHT\r\nMasked Zahhak guards deploy from a dim staging room straight into a populated market in unmistakable daytime. Bright overcast daylight, visible detail in street and faces behind handmade masks. The guards travel in one consistent direction toward the narrow first-house door. They move with angry purpose. Nobody saunters or poses.\r\n\r\nCAMERA RHYTHM\r\nEight hard-cut setups. Close handheld with real operator footsteps. Change position on each cut. Carry the same forward momentum through front and rear angles.\r\n\r\nSHOT 05-01 | 0–1.5s | BOOTS — Low close. A boot pulls tight and stamps down; another pair passes it already moving.\r\nSHOT 05-02 | 1.5–3s | READY — Tight side view. A fastening snaps into place. A guard lifts a buttonless radio upright before his mask. No thumb press; short kshh.\r\nSHOT 05-03 | 3–4.5s | DOOR — From just inside, the heavy door flies open into daylight. The first shoulders surge past lens.\r\nSHOT 05-04 | 4.5–6s | FROM THE FRONT — Handheld operator backs quickly into the lane. Guards bear down on camera; the lead guard does not slow.\r\nSHOT 05-05 | 6–8s | FEAR ARRIVES FIRST — Market-level side angle. A passerby pulls another person out of the path; a vendor steps hard against the stall. Their eyes go past camera.\r\nSHOT 05-06 | 8–11s | IN THEIR WAKE — Close rear follow, 24mm, nearly between two moving backs. People split to both sides. One shoulder briefly blinds the lens; recover on the newly emptied route.\r\nSHOT 05-07 | 11–13s | THROUGH THE CROWD — Low oblique from a stall edge. A guard shoulders past; a basket rocks after he has left frame. Keep the speed in the bodies.\r\nSHOT 05-08 | 13–15s | THE FIRST HOUSE — The camera almost runs into the lead guard when he stops at the narrow door. His radio rises to mask height. Hold the closed door beyond him.\r\n\r\nSOUND: Buckle, boots, heavy door, market noise thinning locally as the group passes, brief radio squelch. NO MUSIC, NO DIALOGUE, NO NARRATION.\r\nEND BLOCK\r\nEND PROMPT\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Palace Guards (GRP-005 V01); match it wherever Palace Guards appears.\n<<<image_2>>> is Rescued Survivors (GRP-010 V01); match it wherever Rescued Survivors appears.\n<<<image_3>>> is Family One House (LOC-045 V01); match it wherever Family One House appears.\n<<<image_4>>> is City Streets (LOC-050 V02); match it wherever City Streets appears.\n<<<image_5>>> is City Streets (LOC-050 V01); match it wherever City Streets appears.\n<<<image_6>>> is City Head Communicator (PRP-028 V01); match it wherever City Head Communicator appears.\n<<<image_7>>> is Zahhak Prison (LOC-034 V01); match it wherever Zahhak Prison appears.",
+  "basePrompt": "BEGIN PROMPT\r\nPLAN 05 | THE MARKET GIVES WAY\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTER REFERENCES\r\n{{ZAHHAK_GUARD}} @Palace Guards (look 1)  {{CITY_PASSERBY}} @Rescued Survivors (look 1) \r\nLOCATION REFERENCES\r\n{{LOC_GUARD_STAGING}} @Zahhak Prison (look 1) {{LOC_CITY_LANES}} @City Streets (look 1) {{LOC_HOUSE_1}} @Family One House (look 1) \r\n\r\nSTART BLOCK\r\n\r\nBLOCKING AND LIGHT\r\nMasked Zahhak guards deploy from a dim staging room straight into a populated market in unmistakable daytime. Bright overcast daylight, visible detail in street and faces behind handmade masks. The guards travel in one consistent direction toward the narrow first-house door. They move with angry purpose. Nobody saunters or poses.\r\n\r\nCAMERA RHYTHM\r\nEight hard-cut setups. Close handheld with real operator footsteps. Change position on each cut. Carry the same forward momentum through front and rear angles.\r\n\r\nSHOT 05-01 | 0–1.5s | BOOTS — Low close. A boot pulls tight and stamps down; another pair passes it already moving.\r\nSHOT 05-02 | 1.5–3s | READY — Tight side view. A fastening snaps into place. A guard lifts a buttonless radio upright before his mask. No thumb press; short kshh.\r\nSHOT 05-03 | 3–4.5s | DOOR — From just inside, the heavy door flies open into daylight. The first shoulders surge past lens.\r\nSHOT 05-04 | 4.5–6s | FROM THE FRONT — Handheld operator backs quickly into the lane. Guards bear down on camera; the lead guard does not slow.\r\nSHOT 05-05 | 6–8s | FEAR ARRIVES FIRST — Market-level side angle. A passerby pulls another person out of the path; a vendor steps hard against the stall. Their eyes go past camera.\r\nSHOT 05-06 | 8–11s | IN THEIR WAKE — Close rear follow, 24mm, nearly between two moving backs. People split to both sides. One shoulder briefly blinds the lens; recover on the newly emptied route.\r\nSHOT 05-07 | 11–13s | THROUGH THE CROWD — Low oblique from a stall edge. A guard shoulders past; a basket rocks after he has left frame. Keep the speed in the bodies.\r\nSHOT 05-08 | 13–15s | THE FIRST HOUSE — The camera almost runs into the lead guard when he stops at the narrow door. His radio rises to mask height. Hold the closed door beyond him.\r\n\r\nSOUND: Buckle, boots, heavy door, market noise thinning locally as the group passes, brief radio squelch. NO MUSIC, NO DIALOGUE, NO NARRATION.\r\nEND BLOCK\r\nEND PROMPT",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "1080p"
+  },
+  "refs": [
+    "@GRP-005/V01",
+    "@GRP-010/V01",
+    "@LOC-045/V01",
+    "@LOC-050/V02",
+    "@LOC-050/V01",
+    "@PRP-028/V01",
+    "@LOC-034/V01"
+  ],
+  "sentRefs": [
+    "@GRP-005/V01",
+    "@GRP-010/V01",
+    "@LOC-045/V01",
+    "@LOC-050/V02",
+    "@LOC-050/V01",
+    "@PRP-028/V01",
+    "@LOC-034/V01"
+  ],
+  "convertedFrom": "aa44db0b-ab11-42a3-94da-64272afa2989",
+  "createdAt": "2026-12-15T12:08:56.495Z",
+  "costCredits": 240,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261215_120639_bc33de16-99c3-4757-95f5-4a9928b83934.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-15T12:06:39.931565Z",
+      "display_name": "Seedance 2.5",
+      "id": "bc33de16-99c3-4757-95f5-4a9928b83934",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": false,
+        "draft_job_id": "aa44db0b-ab11-42a3-94da-64272afa2989",
+        "duration": 15,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 1080,
+        "medias": [
+          {
+            "data": {
+              "id": "aa657e18-b056-4c32-ac17-ccb3dc919b08",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/aa657e18-b056-4c32-ac17-ccb3dc919b08.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "0d3d9bc9-815d-4d17-a3d0-e027a100f369",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/0d3d9bc9-815d-4d17-a3d0-e027a100f369.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "d847f849-ae33-4024-bf69-ef97753eb827",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/d847f849-ae33-4024-bf69-ef97753eb827.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "c1f7e904-97d0-4a15-a266-00a9993c5a4e",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/c1f7e904-97d0-4a15-a266-00a9993c5a4e.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "35932d10-76f7-469e-9070-c2abac8d90c9",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/35932d10-76f7-469e-9070-c2abac8d90c9.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "2ed1c779-27eb-4115-8b7e-b6e2c8808f13",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/2ed1c779-27eb-4115-8b7e-b6e2c8808f13.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "2b5662ee-2bc2-4574-9e08-c4d394dd2e6e",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/2b5662ee-2bc2-4574-9e08-c4d394dd2e6e.png"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "BEGIN PROMPT\r\nPLAN 05 | THE MARKET GIVES WAY\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTER REFERENCES\r\n{{ZAHHAK_GUARD}} @Palace Guards (look 1)  {{CITY_PASSERBY}} @Rescued Survivors (look 1) \r\nLOCATION REFERENCES\r\n{{LOC_GUARD_STAGING}} @Zahhak Prison (look 1) {{LOC_CITY_LANES}} @City Streets (look 1) {{LOC_HOUSE_1}} @Family One House (look 1) \r\n\r\nSTART BLOCK\r\n\r\nBLOCKING AND LIGHT\r\nMasked Zahhak guards deploy from a dim staging room straight into a populated market in unmistakable daytime. Bright overcast daylight, visible detail in street and faces behind handmade masks. The guards travel in one consistent direction toward the narrow first-house door. They move with angry purpose. Nobody saunters or poses.\r\n\r\nCAMERA RHYTHM\r\nEight hard-cut setups. Close handheld with real operator footsteps. Change position on each cut. Carry the same forward momentum through front and rear angles.\r\n\r\nSHOT 05-01 | 0–1.5s | BOOTS — Low close. A boot pulls tight and stamps down; another pair passes it already moving.\r\nSHOT 05-02 | 1.5–3s | READY — Tight side view. A fastening snaps into place. A guard lifts a buttonless radio upright before his mask. No thumb press; short kshh.\r\nSHOT 05-03 | 3–4.5s | DOOR — From just inside, the heavy door flies open into daylight. The first shoulders surge past lens.\r\nSHOT 05-04 | 4.5–6s | FROM THE FRONT — Handheld operator backs quickly into the lane. Guards bear down on camera; the lead guard does not slow.\r\nSHOT 05-05 | 6–8s | FEAR ARRIVES FIRST — Market-level side angle. A passerby pulls another person out of the path; a vendor steps hard against the stall. Their eyes go past camera.\r\nSHOT 05-06 | 8–11s | IN THEIR WAKE — Close rear follow, 24mm, nearly between two moving backs. People split to both sides. One shoulder briefly blinds the lens; recover on the newly emptied route.\r\nSHOT 05-07 | 11–13s | THROUGH THE CROWD — Low oblique from a stall edge. A guard shoulders past; a basket rocks after he has left frame. Keep the speed in the bodies.\r\nSHOT 05-08 | 13–15s | THE FIRST HOUSE — The camera almost runs into the lead guard when he stops at the narrow door. His radio rises to mask height. Hold the closed door beyond him.\r\n\r\nSOUND: Buckle, boots, heavy door, market noise thinning locally as the group passes, brief radio squelch. NO MUSIC, NO DIALOGUE, NO NARRATION.\r\nEND BLOCK\r\nEND PROMPT\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Palace Guards (GRP-005 V01); match it wherever Palace Guards appears.\n<<<image_2>>> is Rescued Survivors (GRP-010 V01); match it wherever Rescued Survivors appears.\n<<<image_3>>> is Family One House (LOC-045 V01); match it wherever Family One House appears.\n<<<image_4>>> is City Streets (LOC-050 V02); match it wherever City Streets appears.\n<<<image_5>>> is City Streets (LOC-050 V01); match it wherever City Streets appears.\n<<<image_6>>> is City Head Communicator (PRP-028 V01); match it wherever City Head Communicator appears.\n<<<image_7>>> is Zahhak Prison (LOC-034 V01); match it wherever Zahhak Prison appears.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "1080p",
+        "seed": 404082003,
+        "speedramp": "auto",
+        "width": 1920
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261215_120639_bc33de16-99c3-4757-95f5-4a9928b83934.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261215_120639_bc33de16-99c3-4757-95f5-4a9928b83934_thumbnail.webp"
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "jobId": "J-20261215-QB5",
+  "parentJobId": "J-20261213-85U",
+  "hfJobId": "f32ad3ba-4a3d-434a-a9e9-06655c715a8f",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 06B",
+  "target": "SHM-EP018-SC022-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP018/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 06B | FAMILY 1 — THE CHILD AT THE DOOR\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTERS: {{FAMILY_1_CHILD_AGE_5}} <<<image_3>>>   {{FAMILY_1_MOTHER}} <<<image_2>>> {{FAMILY_1_FATHER}} <<<image_1>>>  {{ZAHHAK_GUARD}} <<<image_4>>> \nLOCATION: {{FAMILY_1_HOME}} <<<image_5>>> | DAY\nPROPS: {{PROP_BUTTONLESS_RADIO}} {{PROP_SYRINGE}}\n\nSTART BLOCK\nInside the house, the five-year-old faces the partly closed street door. Both parents are outside. Two separate guards: the guard on the LEFT has only the syringe; the guard on the RIGHT, beside the door, has only the radio. Keep this arrangement through the cuts. Every person, INCLUDING THE CHILD, wears their established opaque handmade mask. No eyes or bare faces are visible. Sunlight cuts a narrow line across the interior floor.\n\n00–03s | Low handheld two-shot. The syringe is still in the left foreground beside its owner's thigh. Pull focus past it to the OTHER guard, listening to the radio at his masked mouth. A brief radio tail. The child twists toward the sound of the mother outside and takes a sudden step toward the door. The camera turns with the child.\n\n03–06s | Hard cut tight beside the child's shoulder. A guard blocks the way. The child struggles to get past, feet still driving toward the light. The guard's dark sleeve wipes the lens at the instant of the injection; contact stays out of view. When the sleeve clears, the child's hand has let go of the doorframe. The knees fold. The camera dips with the child's weight and finds the small masked profile resting on the floor.\n\n06–09s | Floor-level angle toward the exit. The radio guard pulls the door fully open. Both guards release the child and leave. Their boots move OUT into daylight. The parents push IN past them. Hold the threshold in frame so both directions are unmistakable.\n\n09–15s | Stay on the floor with the child. The mother drops to her knees so close that her shoulder briefly hides the lens. The camera shifts just enough to find her taking the child's limp hand between both of hers. The father kneels opposite. He starts to say something; what comes out is a broken cry. The mother rocks once, still holding the hand. End on all three together. The child is unconscious, breathing faintly, mask in place.\n\nSOUND: Radio tail, shoes scraping, door swinging open, receding boots, then close sobbing and wordless cries. No repeated command. No music.\nEND BLOCK\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_6>>> is City Head Communicator (PRP-028 V01); match it wherever City Head Communicator appears.",
+  "basePrompt": "PLAN 06B | FAMILY 1 — THE CHILD AT THE DOOR\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTERS: {{FAMILY_1_CHILD_AGE_5}} @CHR-021/V01   {{FAMILY_1_MOTHER}} @CHR-020/V01 {{FAMILY_1_FATHER}} @CHR-019/V01  {{ZAHHAK_GUARD}} @GRP-005/V01 \nLOCATION: {{FAMILY_1_HOME}} @LOC-045/V01 | DAY\nPROPS: {{PROP_BUTTONLESS_RADIO}} {{PROP_SYRINGE}}\n\nSTART BLOCK\nInside the house, the five-year-old faces the partly closed street door. Both parents are outside. Two separate guards: the guard on the LEFT has only the syringe; the guard on the RIGHT, beside the door, has only the radio. Keep this arrangement through the cuts. Every person, INCLUDING THE CHILD, wears their established opaque handmade mask. No eyes or bare faces are visible. Sunlight cuts a narrow line across the interior floor.\n\n00–03s | Low handheld two-shot. The syringe is still in the left foreground beside its owner's thigh. Pull focus past it to the OTHER guard, listening to the radio at his masked mouth. A brief radio tail. The child twists toward the sound of the mother outside and takes a sudden step toward the door. The camera turns with the child.\n\n03–06s | Hard cut tight beside the child's shoulder. A guard blocks the way. The child struggles to get past, feet still driving toward the light. The guard's dark sleeve wipes the lens at the instant of the injection; contact stays out of view. When the sleeve clears, the child's hand has let go of the doorframe. The knees fold. The camera dips with the child's weight and finds the small masked profile resting on the floor.\n\n06–09s | Floor-level angle toward the exit. The radio guard pulls the door fully open. Both guards release the child and leave. Their boots move OUT into daylight. The parents push IN past them. Hold the threshold in frame so both directions are unmistakable.\n\n09–15s | Stay on the floor with the child. The mother drops to her knees so close that her shoulder briefly hides the lens. The camera shifts just enough to find her taking the child's limp hand between both of hers. The father kneels opposite. He starts to say something; what comes out is a broken cry. The mother rocks once, still holding the hand. End on all three together. The child is unconscious, breathing faintly, mask in place.\n\nSOUND: Radio tail, shoes scraping, door swinging open, receding boots, then close sobbing and wordless cries. No repeated command. No music.\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "1080p"
+  },
+  "refs": [
+    "@CHR-019/V01",
+    "@CHR-020/V01",
+    "@CHR-021/V01",
+    "@GRP-005/V01",
+    "@LOC-045/V01",
+    "@PRP-028/V01"
+  ],
+  "sentRefs": [
+    "@CHR-019/V01",
+    "@CHR-020/V01",
+    "@CHR-021/V01",
+    "@GRP-005/V01",
+    "@LOC-045/V01",
+    "@PRP-028/V01"
+  ],
+  "convertedFrom": "f93b2c83-52b0-4571-8e4c-0fd6f05510dd",
+  "createdAt": "2026-12-15T12:09:47.299Z",
+  "costCredits": 240,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261215_120730_f32ad3ba-4a3d-434a-a9e9-06655c715a8f.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-15T12:07:30.812232Z",
+      "display_name": "Seedance 2.5",
+      "id": "f32ad3ba-4a3d-434a-a9e9-06655c715a8f",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": false,
+        "draft_job_id": "f93b2c83-52b0-4571-8e4c-0fd6f05510dd",
+        "duration": 15,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 1080,
+        "medias": [
+          {
+            "data": {
+              "id": "4da959dd-35a0-431e-8560-90f6a770fc0d",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/4da959dd-35a0-431e-8560-90f6a770fc0d.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "1a4593f5-2cfb-47fc-b189-cd013755c00d",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/1a4593f5-2cfb-47fc-b189-cd013755c00d.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "87360a6e-efc3-4810-925f-d834932a9137",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/87360a6e-efc3-4810-925f-d834932a9137.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "b36c3355-57c4-4b87-9445-df4a9fd216ca",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/b36c3355-57c4-4b87-9445-df4a9fd216ca.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "72dd1986-2772-4340-ae51-9ed54e51feea",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/72dd1986-2772-4340-ae51-9ed54e51feea.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "3e94517a-e324-43d6-8cb8-5c1890b70faa",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/3e94517a-e324-43d6-8cb8-5c1890b70faa.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "PLAN 06B | FAMILY 1 — THE CHILD AT THE DOOR\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTERS: {{FAMILY_1_CHILD_AGE_5}} <<<image_3>>>   {{FAMILY_1_MOTHER}} <<<image_2>>> {{FAMILY_1_FATHER}} <<<image_1>>>  {{ZAHHAK_GUARD}} <<<image_4>>> \nLOCATION: {{FAMILY_1_HOME}} <<<image_5>>> | DAY\nPROPS: {{PROP_BUTTONLESS_RADIO}} {{PROP_SYRINGE}}\n\nSTART BLOCK\nInside the house, the five-year-old faces the partly closed street door. Both parents are outside. Two separate guards: the guard on the LEFT has only the syringe; the guard on the RIGHT, beside the door, has only the radio. Keep this arrangement through the cuts. Every person, INCLUDING THE CHILD, wears their established opaque handmade mask. No eyes or bare faces are visible. Sunlight cuts a narrow line across the interior floor.\n\n00–03s | Low handheld two-shot. The syringe is still in the left foreground beside its owner's thigh. Pull focus past it to the OTHER guard, listening to the radio at his masked mouth. A brief radio tail. The child twists toward the sound of the mother outside and takes a sudden step toward the door. The camera turns with the child.\n\n03–06s | Hard cut tight beside the child's shoulder. A guard blocks the way. The child struggles to get past, feet still driving toward the light. The guard's dark sleeve wipes the lens at the instant of the injection; contact stays out of view. When the sleeve clears, the child's hand has let go of the doorframe. The knees fold. The camera dips with the child's weight and finds the small masked profile resting on the floor.\n\n06–09s | Floor-level angle toward the exit. The radio guard pulls the door fully open. Both guards release the child and leave. Their boots move OUT into daylight. The parents push IN past them. Hold the threshold in frame so both directions are unmistakable.\n\n09–15s | Stay on the floor with the child. The mother drops to her knees so close that her shoulder briefly hides the lens. The camera shifts just enough to find her taking the child's limp hand between both of hers. The father kneels opposite. He starts to say something; what comes out is a broken cry. The mother rocks once, still holding the hand. End on all three together. The child is unconscious, breathing faintly, mask in place.\n\nSOUND: Radio tail, shoes scraping, door swinging open, receding boots, then close sobbing and wordless cries. No repeated command. No music.\nEND BLOCK\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_6>>> is City Head Communicator (PRP-028 V01); match it wherever City Head Communicator appears.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "1080p",
+        "seed": 104187817,
+        "speedramp": "auto",
+        "width": 1920
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261215_120730_f32ad3ba-4a3d-434a-a9e9-06655c715a8f.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261215_120730_f32ad3ba-4a3d-434a-a9e9-06655c715a8f_thumbnail.webp"
+    }
+  ]
+}

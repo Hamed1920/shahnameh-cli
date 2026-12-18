@@ -1,0 +1,104 @@
+{
+  "jobId": "J-20261215-5NI",
+  "parentJobId": "J-20261206-87A",
+  "hfJobId": "26a56a47-c928-4eb0-b7f6-d2fe96963e15",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 11",
+  "target": "SHM-EP018-SC011-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP018/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 11 | THE WRONG DOOR\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\nCHARACTER REFERENCES\n{{ZAHHAK_GUARD}}\nLOCATION REFERENCES\n{{LOC_OTHER_HOUSE}}\nSTART BLOCK\nCONTINUITY AND BLOCKING\nThe authorized guards move toward a door. This is a different house, not the service shelter. Faranak, Abtin and the newborn are absent. Everyone visible wears the assigned rigid handmade mask.\nLIGHT\nCold sill spill, dim domestic depth inside. Retain enough detail to read its distinct layout.\nCAMERA RHYTHM\nOutside, crop tight so the address is withheld. On the break, cut inside for the first legible view of the room.\nSHOT 11-01 | 0–5s\nBoots come down the lane. Follow from low behind.\nSHOT 11-02 | 5–9s\nA gloved hand reaches the door. Hold the threshold tight, architecture withheld.\nSHOT 11-03 | 9–15s\nThe door gives. Cut inside and show a distinctly domestic room as the guards enter. Stay on recognition of the wrong house.\nSOUND\nBoots, contact with wood, door giving. No dialogue, narration or music.\nEND STATE\nThe viewer knows the shelter is elsewhere.\nEND BLOCK\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Palace Guards (GRP-005 V01); match it wherever Palace Guards appears.\n<<<image_2>>> is Abtin Faranak Shelter (LOC-049 V01); match it wherever Abtin Faranak Shelter appears.\n<<<image_3>>> is City Head Communicator (PRP-028 V01); match it wherever City Head Communicator appears.",
+  "basePrompt": "PLAN 11 | THE WRONG DOOR\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\nCHARACTER REFERENCES\n{{ZAHHAK_GUARD}}\nLOCATION REFERENCES\n{{LOC_OTHER_HOUSE}}\nSTART BLOCK\nCONTINUITY AND BLOCKING\nThe authorized guards move toward a door. This is a different house, not the service shelter. Faranak, Abtin and the newborn are absent. Everyone visible wears the assigned rigid handmade mask.\nLIGHT\nCold sill spill, dim domestic depth inside. Retain enough detail to read its distinct layout.\nCAMERA RHYTHM\nOutside, crop tight so the address is withheld. On the break, cut inside for the first legible view of the room.\nSHOT 11-01 | 0–5s\nBoots come down the lane. Follow from low behind.\nSHOT 11-02 | 5–9s\nA gloved hand reaches the door. Hold the threshold tight, architecture withheld.\nSHOT 11-03 | 9–15s\nThe door gives. Cut inside and show a distinctly domestic room as the guards enter. Stay on recognition of the wrong house.\nSOUND\nBoots, contact with wood, door giving. No dialogue, narration or music.\nEND STATE\nThe viewer knows the shelter is elsewhere.\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "1080p"
+  },
+  "refs": [
+    "@GRP-005/V01",
+    "@LOC-049/V01",
+    "@PRP-028/V01"
+  ],
+  "sentRefs": [
+    "@GRP-005/V01",
+    "@LOC-049/V01",
+    "@PRP-028/V01"
+  ],
+  "convertedFrom": "076cab2d-2428-4e50-b7d2-411679ff720d",
+  "finalVersion": 1,
+  "fromAttempt": 5,
+  "createdAt": "2026-12-15T13:43:29.505Z",
+  "costCredits": 240,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261215_133953_26a56a47-c928-4eb0-b7f6-d2fe96963e15.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-15T13:39:53.281081Z",
+      "display_name": "Seedance 2.5",
+      "id": "26a56a47-c928-4eb0-b7f6-d2fe96963e15",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": false,
+        "draft_job_id": "076cab2d-2428-4e50-b7d2-411679ff720d",
+        "duration": 15,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 1080,
+        "medias": [
+          {
+            "data": {
+              "id": "6e31a473-1af1-4970-86cc-ae0a0c46f34a",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/6e31a473-1af1-4970-86cc-ae0a0c46f34a.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "2c9fc37c-791f-451b-9edd-230160485461",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/2c9fc37c-791f-451b-9edd-230160485461.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "1d0d71b8-ffd6-486b-909a-c59d74ae5f59",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/1d0d71b8-ffd6-486b-909a-c59d74ae5f59.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "PLAN 11 | THE WRONG DOOR\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\nCHARACTER REFERENCES\n{{ZAHHAK_GUARD}}\nLOCATION REFERENCES\n{{LOC_OTHER_HOUSE}}\nSTART BLOCK\nCONTINUITY AND BLOCKING\nThe authorized guards move toward a door. This is a different house, not the service shelter. Faranak, Abtin and the newborn are absent. Everyone visible wears the assigned rigid handmade mask.\nLIGHT\nCold sill spill, dim domestic depth inside. Retain enough detail to read its distinct layout.\nCAMERA RHYTHM\nOutside, crop tight so the address is withheld. On the break, cut inside for the first legible view of the room.\nSHOT 11-01 | 0–5s\nBoots come down the lane. Follow from low behind.\nSHOT 11-02 | 5–9s\nA gloved hand reaches the door. Hold the threshold tight, architecture withheld.\nSHOT 11-03 | 9–15s\nThe door gives. Cut inside and show a distinctly domestic room as the guards enter. Stay on recognition of the wrong house.\nSOUND\nBoots, contact with wood, door giving. No dialogue, narration or music.\nEND STATE\nThe viewer knows the shelter is elsewhere.\nEND BLOCK\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Palace Guards (GRP-005 V01); match it wherever Palace Guards appears.\n<<<image_2>>> is Abtin Faranak Shelter (LOC-049 V01); match it wherever Abtin Faranak Shelter appears.\n<<<image_3>>> is City Head Communicator (PRP-028 V01); match it wherever City Head Communicator appears.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "1080p",
+        "seed": 608743148,
+        "speedramp": "auto",
+        "width": 1920
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261215_133953_26a56a47-c928-4eb0-b7f6-d2fe96963e15.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261215_133953_26a56a47-c928-4eb0-b7f6-d2fe96963e15_thumbnail.webp"
+    }
+  ]
+}

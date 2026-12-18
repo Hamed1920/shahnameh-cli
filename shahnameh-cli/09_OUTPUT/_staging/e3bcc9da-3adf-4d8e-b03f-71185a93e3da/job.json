@@ -1,0 +1,112 @@
+{
+  "jobId": "J-20261215-OB6",
+  "parentJobId": "J-20261212-ESN",
+  "hfJobId": "e3bcc9da-3adf-4d8e-b03f-71185a93e3da",
+  "attempt": 2,
+  "stage": "final",
+  "label": "PLAN 07A",
+  "target": "SHM-EP018-SC017-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP018/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "BEGIN PROMPT\r\nPLAN 07A | FAMILY 2 — WAITING FOR THE SIGNAL\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTER REFERENCES: {{FAMILY_2_PREGNANT_WOMAN}} @Family Two Pregnant Woman (look 1) {{ZAHHAK_GUARD}} @Palace Guards (look 1) \r\nLOCATION: {{FAMILY_2_HOME}} @Family Two House (look 1) | DAY\r\nPROPS: {{PROP_CLOSED_CASE}} {{PROP_SYRINGE}} {{PROP_BUTTONLESS_RADIO}} @City Head Communicator (look 1) \r\n\r\nSTART BLOCK\r\n\r\nExactly four people in the room: one visibly pregnant woman and three of Zahhak’s guards. She is the only family member present. Preserve the established costumes and rigid handmade masks. Daylight enters from a side window and falls across her sleeve and the case lid. Keep the far wall in shadow.\r\n\r\nBLOCKING: The woman sits low against the wall, one hand resting protectively over her belly. All three guards stand close around her. On screen left, one guard holds her upper arm. On screen right, a second stands beside a small closed case on a low table. Just beyond her right shoulder, the third holds the buttonless radio. Keep these positions throughout. The radio belongs to the third guard alone.\r\n\r\nSHOT 07A-01 | 00–03s | THE WOMAN HEARS THE LATCH\r\n35mm handheld, close at the seated woman's eye level. The standing guards are cropped by the frame; we feel their height without leaving her. She tries to draw her held arm back. A small metal click to her right interrupts her. Her arm stops moving and her eyes turn toward the sound.\r\n\r\nSHOT 07A-02 | 03–05s | THE CASE\r\nOne brief insert from her eyeline. The lid swings open. The second guard takes a ready-to-use syringe from its fitted recess. A sliver of window light makes its shape legible against the dark lining. Cut as it clears the box. No preparation montage.\r\n\r\nSHOT 07A-03 | 05–09s | WHAT THEY ARE WAITING FOR\r\nBack at her height, close three-quarter profile, staying on the same side of the action. The second guard stands over her with the syringe held still at his own waist, clear of her body. He looks past her toward the radio guard. She notices his glance and follows it. A small handheld pan follows HER eyes. The third guard holds the radio upright near his own chest, elbow relaxed, device angled toward himself in a natural listening grip. We see it obliquely from the side. He does not turn it toward the lens, press a button or speak.\r\n\r\nSHOT 07A-04 | 09–15s | SIX SECONDS WITHOUT AN ANSWER\r\nOne uninterrupted 50mm handheld close-up on the woman's eyes through her fixed mask. The radio guard's hand is soft at the right edge of frame. She keeps watching it. Her breath catches; after a moment she has to breathe again. The guard holding her arm stays in place. The other guard waits with the syringe lowered. Let the camera drift a few centimetres closer over the full six seconds. Hold through the silence. Cut while they are all still waiting. No signal arrives; the syringe never touches her.\r\n\r\nSOUND: Case latch, sleeve against plaster, the woman's uneven breathing, faint ordinary street sounds beyond the wall. The radio is silent throughout. NO MUSIC. NO DIALOGUE.\r\n\r\nEND BLOCK\r\nEND PROMPT\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Family Two Pregnant Woman (CHR-023 V01); match it wherever Family Two Pregnant Woman appears.\n<<<image_2>>> is Palace Guards (GRP-005 V01); match it wherever Palace Guards appears.\n<<<image_3>>> is Family Two House (LOC-046 V01); match it wherever Family Two House appears.\n<<<image_4>>> is City Head Communicator (PRP-028 V01); match it wherever City Head Communicator appears.",
+  "basePrompt": "BEGIN PROMPT\r\nPLAN 07A | FAMILY 2 — WAITING FOR THE SIGNAL\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTER REFERENCES: {{FAMILY_2_PREGNANT_WOMAN}} @Family Two Pregnant Woman (look 1) {{ZAHHAK_GUARD}} @Palace Guards (look 1) \r\nLOCATION: {{FAMILY_2_HOME}} @Family Two House (look 1) | DAY\r\nPROPS: {{PROP_CLOSED_CASE}} {{PROP_SYRINGE}} {{PROP_BUTTONLESS_RADIO}} @City Head Communicator (look 1) \r\n\r\nSTART BLOCK\r\n\r\nExactly four people in the room: one visibly pregnant woman and three of Zahhak’s guards. She is the only family member present. Preserve the established costumes and rigid handmade masks. Daylight enters from a side window and falls across her sleeve and the case lid. Keep the far wall in shadow.\r\n\r\nBLOCKING: The woman sits low against the wall, one hand resting protectively over her belly. All three guards stand close around her. On screen left, one guard holds her upper arm. On screen right, a second stands beside a small closed case on a low table. Just beyond her right shoulder, the third holds the buttonless radio. Keep these positions throughout. The radio belongs to the third guard alone.\r\n\r\nSHOT 07A-01 | 00–03s | THE WOMAN HEARS THE LATCH\r\n35mm handheld, close at the seated woman's eye level. The standing guards are cropped by the frame; we feel their height without leaving her. She tries to draw her held arm back. A small metal click to her right interrupts her. Her arm stops moving and her eyes turn toward the sound.\r\n\r\nSHOT 07A-02 | 03–05s | THE CASE\r\nOne brief insert from her eyeline. The lid swings open. The second guard takes a ready-to-use syringe from its fitted recess. A sliver of window light makes its shape legible against the dark lining. Cut as it clears the box. No preparation montage.\r\n\r\nSHOT 07A-03 | 05–09s | WHAT THEY ARE WAITING FOR\r\nBack at her height, close three-quarter profile, staying on the same side of the action. The second guard stands over her with the syringe held still at his own waist, clear of her body. He looks past her toward the radio guard. She notices his glance and follows it. A small handheld pan follows HER eyes. The third guard holds the radio upright near his own chest, elbow relaxed, device angled toward himself in a natural listening grip. We see it obliquely from the side. He does not turn it toward the lens, press a button or speak.\r\n\r\nSHOT 07A-04 | 09–15s | SIX SECONDS WITHOUT AN ANSWER\r\nOne uninterrupted 50mm handheld close-up on the woman's eyes through her fixed mask. The radio guard's hand is soft at the right edge of frame. She keeps watching it. Her breath catches; after a moment she has to breathe again. The guard holding her arm stays in place. The other guard waits with the syringe lowered. Let the camera drift a few centimetres closer over the full six seconds. Hold through the silence. Cut while they are all still waiting. No signal arrives; the syringe never touches her.\r\n\r\nSOUND: Case latch, sleeve against plaster, the woman's uneven breathing, faint ordinary street sounds beyond the wall. The radio is silent throughout. NO MUSIC. NO DIALOGUE.\r\n\r\nEND BLOCK\r\nEND PROMPT",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "1080p"
+  },
+  "refs": [
+    "@CHR-023/V01",
+    "@GRP-005/V01",
+    "@LOC-046/V01",
+    "@PRP-028/V01"
+  ],
+  "sentRefs": [
+    "@CHR-023/V01",
+    "@GRP-005/V01",
+    "@LOC-046/V01",
+    "@PRP-028/V01"
+  ],
+  "convertedFrom": "48e01da4-cf72-4d83-a515-e2c220934239",
+  "createdAt": "2026-12-15T12:09:32.147Z",
+  "costCredits": 240,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261215_120816_e3bcc9da-3adf-4d8e-b03f-71185a93e3da.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-15T12:08:16.159406Z",
+      "display_name": "Seedance 2.5",
+      "id": "e3bcc9da-3adf-4d8e-b03f-71185a93e3da",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": false,
+        "draft_job_id": "48e01da4-cf72-4d83-a515-e2c220934239",
+        "duration": 15,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 1080,
+        "medias": [
+          {
+            "data": {
+              "id": "e7525b39-7d8b-4151-a1a6-6ccdbab6a6bd",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/e7525b39-7d8b-4151-a1a6-6ccdbab6a6bd.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "365e3a0d-6c2a-46cb-987d-e8f012ffa97d",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/365e3a0d-6c2a-46cb-987d-e8f012ffa97d.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "3e4056d9-3410-47e0-8cee-39e4ef212d33",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/3e4056d9-3410-47e0-8cee-39e4ef212d33.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "53f95052-5abe-4f78-af85-4c00d63c4345",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/53f95052-5abe-4f78-af85-4c00d63c4345.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "BEGIN PROMPT\r\nPLAN 07A | FAMILY 2 — WAITING FOR THE SIGNAL\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTER REFERENCES: {{FAMILY_2_PREGNANT_WOMAN}} @Family Two Pregnant Woman (look 1) {{ZAHHAK_GUARD}} @Palace Guards (look 1) \r\nLOCATION: {{FAMILY_2_HOME}} @Family Two House (look 1) | DAY\r\nPROPS: {{PROP_CLOSED_CASE}} {{PROP_SYRINGE}} {{PROP_BUTTONLESS_RADIO}} @City Head Communicator (look 1) \r\n\r\nSTART BLOCK\r\n\r\nExactly four people in the room: one visibly pregnant woman and three of Zahhak’s guards. She is the only family member present. Preserve the established costumes and rigid handmade masks. Daylight enters from a side window and falls across her sleeve and the case lid. Keep the far wall in shadow.\r\n\r\nBLOCKING: The woman sits low against the wall, one hand resting protectively over her belly. All three guards stand close around her. On screen left, one guard holds her upper arm. On screen right, a second stands beside a small closed case on a low table. Just beyond her right shoulder, the third holds the buttonless radio. Keep these positions throughout. The radio belongs to the third guard alone.\r\n\r\nSHOT 07A-01 | 00–03s | THE WOMAN HEARS THE LATCH\r\n35mm handheld, close at the seated woman's eye level. The standing guards are cropped by the frame; we feel their height without leaving her. She tries to draw her held arm back. A small metal click to her right interrupts her. Her arm stops moving and her eyes turn toward the sound.\r\n\r\nSHOT 07A-02 | 03–05s | THE CASE\r\nOne brief insert from her eyeline. The lid swings open. The second guard takes a ready-to-use syringe from its fitted recess. A sliver of window light makes its shape legible against the dark lining. Cut as it clears the box. No preparation montage.\r\n\r\nSHOT 07A-03 | 05–09s | WHAT THEY ARE WAITING FOR\r\nBack at her height, close three-quarter profile, staying on the same side of the action. The second guard stands over her with the syringe held still at his own waist, clear of her body. He looks past her toward the radio guard. She notices his glance and follows it. A small handheld pan follows HER eyes. The third guard holds the radio upright near his own chest, elbow relaxed, device angled toward himself in a natural listening grip. We see it obliquely from the side. He does not turn it toward the lens, press a button or speak.\r\n\r\nSHOT 07A-04 | 09–15s | SIX SECONDS WITHOUT AN ANSWER\r\nOne uninterrupted 50mm handheld close-up on the woman's eyes through her fixed mask. The radio guard's hand is soft at the right edge of frame. She keeps watching it. Her breath catches; after a moment she has to breathe again. The guard holding her arm stays in place. The other guard waits with the syringe lowered. Let the camera drift a few centimetres closer over the full six seconds. Hold through the silence. Cut while they are all still waiting. No signal arrives; the syringe never touches her.\r\n\r\nSOUND: Case latch, sleeve against plaster, the woman's uneven breathing, faint ordinary street sounds beyond the wall. The radio is silent throughout. NO MUSIC. NO DIALOGUE.\r\n\r\nEND BLOCK\r\nEND PROMPT\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Family Two Pregnant Woman (CHR-023 V01); match it wherever Family Two Pregnant Woman appears.\n<<<image_2>>> is Palace Guards (GRP-005 V01); match it wherever Palace Guards appears.\n<<<image_3>>> is Family Two House (LOC-046 V01); match it wherever Family Two House appears.\n<<<image_4>>> is City Head Communicator (PRP-028 V01); match it wherever City Head Communicator appears.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "1080p",
+        "seed": 261673558,
+        "speedramp": "auto",
+        "width": 1920
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261215_120816_e3bcc9da-3adf-4d8e-b03f-71185a93e3da.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261215_120816_e3bcc9da-3adf-4d8e-b03f-71185a93e3da_thumbnail.webp"
+    }
+  ]
+}

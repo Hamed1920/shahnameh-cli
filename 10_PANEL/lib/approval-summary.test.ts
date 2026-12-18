@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
-import { batchSummary, regenerateSummary, studioApproveSummary, studioPickSummary } from './approval-summary.ts'
+import { batchSummary, regenerateSummary, finalizeSummary, studioApproveSummary, studioPickSummary } from './approval-summary.ts'
 
 test('summaries read as one line', () => {
   assert.equal(batchSummary({ batchId: 'B-1', name: 'Zahhak', jobs: 12, total: 340 }), 'Approve batch B-1 (Zahhak): 12 jobs, 340 credits')
@@ -10,4 +10,5 @@ test('summaries read as one line', () => {
   assert.equal(studioPickSummary({ hfJobId: 'hf1', take: 'T01', entity: 'SHM-CHR-001-KAVEH' }), 'File studio result hf1/T01 as a look of SHM-CHR-001-KAVEH')
   assert.equal(studioPickSummary({ hfJobId: 'hf1', take: 'T01', name: 'Kaveh' }), 'File studio result hf1/T01 as new Kaveh')
   assert.equal(regenerateSummary({ jobId: 'J1', decisionId: 'd1' }), 'Regenerate job J1 (decision d1)')
+  assert.equal(finalizeSummary({ jobId: 'J1' }), 'Send draft J1 to 1080p')
 })

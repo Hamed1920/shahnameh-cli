@@ -1,0 +1,142 @@
+{
+  "jobId": "J-20261215-0AO",
+  "parentJobId": "J-20261208-8F6",
+  "hfJobId": "7a1a5016-abf0-4864-8c11-2718a955aa1e",
+  "attempt": 4,
+  "stage": "final",
+  "label": "PLAN 01",
+  "target": "SHM-EP018-SC001-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP018/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "BEGIN PROMPT\r\nPLAN 01 | THE NOD\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTER REFERENCES\r\n{{ZAHHAK}} @Zahhak (look 8)  {{COMMAND_LIAISON}} @Liaison Agent (look 1) \r\nLOCATION REFERENCE\r\n{{ZAHHAK_SECRET_UNDERGROUND_SURVEILLANCE_ROOM}} @Zahhak Surveillance Room (look 1) \r\n\r\nSTART BLOCK\r\n\r\nLOCATION, LIGHT AND BLOCKING\r\nMatch the uploaded room: immense dark stone arches, thick columns, damp reflective floor, independent box-shaped CRT televisions on low square cabinets. Open walking space between the sets. Replace the static on the glass with legible, low-contrast moving surveillance pictures: a daylight market on one television, a street on another, the interior of a home on a third. Preserve the physical screens and their positions. Weak overhead spill and pale CRT light; no daylight enters the chamber.\r\n\r\nExactly two people are physically present: Zahhak and his liaison. Both wear their referenced rigid masks. Zahhak wears his crown, carries his staff in his LEFT hand and walks with his established limp. Black shoulder serpents move subtly. The liaison follows one pace behind and to Zahhak’s RIGHT. His buttonless handheld radio starts down at his side.\r\n\r\nSHOT 01-01 | 0–4s | THROUGH THE SETS\r\n35mm close lateral track beside Zahhak. He moves briskly between two low televisions without acknowledging the liaison. Staff lands, weight transfers, weaker foot follows. A moving market image passes low in the foreground; another television is visible farther between the columns. Keep pace with him.\r\n\r\nSHOT 01-02 | 4–7s | HE FINDS WHAT HE WANTS\r\nFrom just behind his left shoulder, see him stop beside a television showing an occupied city street in daylight. He studies it for one beat. The liaison stops behind/right with the radio STILL DOWN, watching Zahhak for permission. Neither man gestures yet.\r\n\r\nSHOT 01-03 | 7–9.5s | ZAHHAK GIVES THE ORDER\r\nCut to a 65mm close-up from near the liaison’s eyeline. Zahhak turns his masked face just far enough to find the liaison’s eyes. Let the look land first. Then ONE small, decisive downward nod: begin. His right hand stays down. Hold until the nod is complete.\r\n\r\nSHOT 01-04 | 9.5–15s | THE LIAISON ACTUALLY TRANSMITS\r\nCut over the soft edge of Zahhak’s shoulder to a chest-up view of the liaison. Stay on him without another cut.\r\nFirst he meets Zahhak’s gaze and gives a small answering nod, the physical equivalent of “understood.” The radio is still low during that acknowledgment.\r\nOnly then does he lower his gaze, draw breath and bring the radio upright to speaking distance in front of his own mask. He delivers a short, deliberate report into it for two full beats. Read the phrasing in the slight movement of his throat and the pause for breath; the rigid mask itself does not move. He keeps the radio at his mouth until he finishes. A short dry radio squelch follows the transmission. No button press.\r\n\r\nEND STATE: First order relayed. Zahhak is beside the street-feed television; the liaison finishes with the radio still raised.\r\nSOUND: Uneven staff and footsteps, faint CRT hum, cloth, intake of breath, one transmission squelch. The speaking performance is visible but no words are audible. NO MUSIC, NO AUDIBLE DIALOGUE, NO NARRATION.\r\nEND BLOCK\r\nEND PROMPT\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Zahhak (CHR-001 V08); match it wherever Zahhak appears.\n<<<image_2>>> is Liaison Agent (CHR-030 V01); match it wherever Liaison Agent appears.\n<<<image_3>>> is Zahhak Command Interior (LOC-048 V01); match it wherever Zahhak Command Interior appears.\n<<<image_4>>> is Zahhak Surveillance Room (LOC-053 V01); match it wherever Zahhak Surveillance Room appears.\n<<<image_5>>> is Staff - Bronze Cobra (PRP-001 V01); match it wherever Staff - Bronze Cobra appears.\n<<<image_6>>> is Liaison Agent Communicator (PRP-027 V01); match it wherever Liaison Agent Communicator appears.\n<<<image_7>>> is Palace Guards (GRP-005 V01); match it wherever Palace Guards appears.",
+  "basePrompt": "BEGIN PROMPT\r\nPLAN 01 | THE NOD\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTER REFERENCES\r\n{{ZAHHAK}} @Zahhak (look 8)  {{COMMAND_LIAISON}} @Liaison Agent (look 1) \r\nLOCATION REFERENCE\r\n{{ZAHHAK_SECRET_UNDERGROUND_SURVEILLANCE_ROOM}} @Zahhak Surveillance Room (look 1) \r\n\r\nSTART BLOCK\r\n\r\nLOCATION, LIGHT AND BLOCKING\r\nMatch the uploaded room: immense dark stone arches, thick columns, damp reflective floor, independent box-shaped CRT televisions on low square cabinets. Open walking space between the sets. Replace the static on the glass with legible, low-contrast moving surveillance pictures: a daylight market on one television, a street on another, the interior of a home on a third. Preserve the physical screens and their positions. Weak overhead spill and pale CRT light; no daylight enters the chamber.\r\n\r\nExactly two people are physically present: Zahhak and his liaison. Both wear their referenced rigid masks. Zahhak wears his crown, carries his staff in his LEFT hand and walks with his established limp. Black shoulder serpents move subtly. The liaison follows one pace behind and to Zahhak’s RIGHT. His buttonless handheld radio starts down at his side.\r\n\r\nSHOT 01-01 | 0–4s | THROUGH THE SETS\r\n35mm close lateral track beside Zahhak. He moves briskly between two low televisions without acknowledging the liaison. Staff lands, weight transfers, weaker foot follows. A moving market image passes low in the foreground; another television is visible farther between the columns. Keep pace with him.\r\n\r\nSHOT 01-02 | 4–7s | HE FINDS WHAT HE WANTS\r\nFrom just behind his left shoulder, see him stop beside a television showing an occupied city street in daylight. He studies it for one beat. The liaison stops behind/right with the radio STILL DOWN, watching Zahhak for permission. Neither man gestures yet.\r\n\r\nSHOT 01-03 | 7–9.5s | ZAHHAK GIVES THE ORDER\r\nCut to a 65mm close-up from near the liaison’s eyeline. Zahhak turns his masked face just far enough to find the liaison’s eyes. Let the look land first. Then ONE small, decisive downward nod: begin. His right hand stays down. Hold until the nod is complete.\r\n\r\nSHOT 01-04 | 9.5–15s | THE LIAISON ACTUALLY TRANSMITS\r\nCut over the soft edge of Zahhak’s shoulder to a chest-up view of the liaison. Stay on him without another cut.\r\nFirst he meets Zahhak’s gaze and gives a small answering nod, the physical equivalent of “understood.” The radio is still low during that acknowledgment.\r\nOnly then does he lower his gaze, draw breath and bring the radio upright to speaking distance in front of his own mask. He delivers a short, deliberate report into it for two full beats. Read the phrasing in the slight movement of his throat and the pause for breath; the rigid mask itself does not move. He keeps the radio at his mouth until he finishes. A short dry radio squelch follows the transmission. No button press.\r\n\r\nEND STATE: First order relayed. Zahhak is beside the street-feed television; the liaison finishes with the radio still raised.\r\nSOUND: Uneven staff and footsteps, faint CRT hum, cloth, intake of breath, one transmission squelch. The speaking performance is visible but no words are audible. NO MUSIC, NO AUDIBLE DIALOGUE, NO NARRATION.\r\nEND BLOCK\r\nEND PROMPT",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "1080p"
+  },
+  "refs": [
+    "@CHR-001/V08",
+    "@CHR-030/V01",
+    "@LOC-048/V01",
+    "@LOC-053/V01",
+    "@PRP-001/V01",
+    "@PRP-027/V01",
+    "@GRP-005/V01"
+  ],
+  "sentRefs": [
+    "@CHR-001/V08",
+    "@CHR-030/V01",
+    "@LOC-048/V01",
+    "@LOC-053/V01",
+    "@PRP-001/V01",
+    "@PRP-027/V01",
+    "@GRP-005/V01"
+  ],
+  "convertedFrom": "e3743de9-2aee-4e53-81d5-bee5567c102f",
+  "createdAt": "2026-12-15T11:03:56.540Z",
+  "costCredits": 240,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261215_110240_7a1a5016-abf0-4864-8c11-2718a955aa1e.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-15T11:02:40.41885Z",
+      "display_name": "Seedance 2.5",
+      "id": "7a1a5016-abf0-4864-8c11-2718a955aa1e",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": false,
+        "draft_job_id": "e3743de9-2aee-4e53-81d5-bee5567c102f",
+        "duration": 15,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 1080,
+        "medias": [
+          {
+            "data": {
+              "id": "58a8e3af-cb36-4f32-a22c-17d10e1c8d19",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/58a8e3af-cb36-4f32-a22c-17d10e1c8d19.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "9e9198d0-b7e4-4d31-a56f-ad293570e096",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/9e9198d0-b7e4-4d31-a56f-ad293570e096.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "0f88fc02-75b5-4eb7-8436-3387dd4df422",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/0f88fc02-75b5-4eb7-8436-3387dd4df422.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "f8c06d54-a399-4f2d-be97-55932b9a3550",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/f8c06d54-a399-4f2d-be97-55932b9a3550.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "12cefc0c-0e0c-495d-86b8-e2138dfce363",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/12cefc0c-0e0c-495d-86b8-e2138dfce363.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "4e867bc8-c807-459b-9ca9-34b0f595ee83",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/4e867bc8-c807-459b-9ca9-34b0f595ee83.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "b7fb2107-f147-4184-b459-96b767383464",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/b7fb2107-f147-4184-b459-96b767383464.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "BEGIN PROMPT\r\nPLAN 01 | THE NOD\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTER REFERENCES\r\n{{ZAHHAK}} @Zahhak (look 8)  {{COMMAND_LIAISON}} @Liaison Agent (look 1) \r\nLOCATION REFERENCE\r\n{{ZAHHAK_SECRET_UNDERGROUND_SURVEILLANCE_ROOM}} @Zahhak Surveillance Room (look 1) \r\n\r\nSTART BLOCK\r\n\r\nLOCATION, LIGHT AND BLOCKING\r\nMatch the uploaded room: immense dark stone arches, thick columns, damp reflective floor, independent box-shaped CRT televisions on low square cabinets. Open walking space between the sets. Replace the static on the glass with legible, low-contrast moving surveillance pictures: a daylight market on one television, a street on another, the interior of a home on a third. Preserve the physical screens and their positions. Weak overhead spill and pale CRT light; no daylight enters the chamber.\r\n\r\nExactly two people are physically present: Zahhak and his liaison. Both wear their referenced rigid masks. Zahhak wears his crown, carries his staff in his LEFT hand and walks with his established limp. Black shoulder serpents move subtly. The liaison follows one pace behind and to Zahhak’s RIGHT. His buttonless handheld radio starts down at his side.\r\n\r\nSHOT 01-01 | 0–4s | THROUGH THE SETS\r\n35mm close lateral track beside Zahhak. He moves briskly between two low televisions without acknowledging the liaison. Staff lands, weight transfers, weaker foot follows. A moving market image passes low in the foreground; another television is visible farther between the columns. Keep pace with him.\r\n\r\nSHOT 01-02 | 4–7s | HE FINDS WHAT HE WANTS\r\nFrom just behind his left shoulder, see him stop beside a television showing an occupied city street in daylight. He studies it for one beat. The liaison stops behind/right with the radio STILL DOWN, watching Zahhak for permission. Neither man gestures yet.\r\n\r\nSHOT 01-03 | 7–9.5s | ZAHHAK GIVES THE ORDER\r\nCut to a 65mm close-up from near the liaison’s eyeline. Zahhak turns his masked face just far enough to find the liaison’s eyes. Let the look land first. Then ONE small, decisive downward nod: begin. His right hand stays down. Hold until the nod is complete.\r\n\r\nSHOT 01-04 | 9.5–15s | THE LIAISON ACTUALLY TRANSMITS\r\nCut over the soft edge of Zahhak’s shoulder to a chest-up view of the liaison. Stay on him without another cut.\r\nFirst he meets Zahhak’s gaze and gives a small answering nod, the physical equivalent of “understood.” The radio is still low during that acknowledgment.\r\nOnly then does he lower his gaze, draw breath and bring the radio upright to speaking distance in front of his own mask. He delivers a short, deliberate report into it for two full beats. Read the phrasing in the slight movement of his throat and the pause for breath; the rigid mask itself does not move. He keeps the radio at his mouth until he finishes. A short dry radio squelch follows the transmission. No button press.\r\n\r\nEND STATE: First order relayed. Zahhak is beside the street-feed television; the liaison finishes with the radio still raised.\r\nSOUND: Uneven staff and footsteps, faint CRT hum, cloth, intake of breath, one transmission squelch. The speaking performance is visible but no words are audible. NO MUSIC, NO AUDIBLE DIALOGUE, NO NARRATION.\r\nEND BLOCK\r\nEND PROMPT\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Zahhak (CHR-001 V08); match it wherever Zahhak appears.\n<<<image_2>>> is Liaison Agent (CHR-030 V01); match it wherever Liaison Agent appears.\n<<<image_3>>> is Zahhak Command Interior (LOC-048 V01); match it wherever Zahhak Command Interior appears.\n<<<image_4>>> is Zahhak Surveillance Room (LOC-053 V01); match it wherever Zahhak Surveillance Room appears.\n<<<image_5>>> is Staff - Bronze Cobra (PRP-001 V01); match it wherever Staff - Bronze Cobra appears.\n<<<image_6>>> is Liaison Agent Communicator (PRP-027 V01); match it wherever Liaison Agent Communicator appears.\n<<<image_7>>> is Palace Guards (GRP-005 V01); match it wherever Palace Guards appears.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "1080p",
+        "seed": 1758038081,
+        "speedramp": "auto",
+        "width": 1920
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261215_110240_7a1a5016-abf0-4864-8c11-2718a955aa1e.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261215_110240_7a1a5016-abf0-4864-8c11-2718a955aa1e_thumbnail.webp"
+    }
+  ]
+}

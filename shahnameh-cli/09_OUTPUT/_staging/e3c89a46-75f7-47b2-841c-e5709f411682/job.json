@@ -1,0 +1,102 @@
+{
+  "jobId": "J-20261215-O9Z",
+  "parentJobId": "J-20261209-0ES",
+  "hfJobId": "e3c89a46-75f7-47b2-841c-e5709f411682",
+  "attempt": 2,
+  "stage": "final",
+  "label": "PLAN 09",
+  "target": "SHM-EP018-SC009-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP018/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "BEGIN PROMPT\r\nPLAN 09 | SHE CANNOT REACH THE WALL\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTER REFERENCES\r\n{{FARANAK}} @Faranak (look 1)  {{ABTIN}} @Abtin (look 1) \r\nLOCATION REFERENCE\r\n{{LOC_CITY_LANES}} @City Streets (look 3) \r\n\r\nSTART BLOCK\r\n\r\nBLOCKING AND LIGHT\r\nA separate lane in broad daylight. Only the masked couple in frame. Heavily pregnant Faranak moves along a wall on her LEFT; Abtin is close on her RIGHT. They travel toward the shelter. He begins supporting part of her weight, then has to take almost all of it. No guards enter this shot.\r\n\r\nCAMERA RHYTHM\r\nClose, anxious handheld, moving at their failing pace. Cut between feet, failing reach, and Abtin's physical reaction. Do not turn their escape into a fast, graceful run.\r\n\r\nSHOT 09-01 | 0–3s — Front three-quarter, backing at waist height. Faranak tries to keep pace, but her steps no longer match Abtin’s. He shortens his stride without taking his eyes off the way ahead.\r\nSHOT 09-02 | 3–5s — Low side detail. Her next foot barely clears the ground. She reaches left for the wall, fingers spread, but her palm stops short of the stone.\r\nSHOT 09-03 | 5–7s — Cut immediately to Abtin’s right side. Her weight falls onto his shoulder. His knees bend under the sudden load; the handheld camera drops with both bodies.\r\nSHOT 09-04 | 7–9s — Tight on Faranak. Her forehead rests against his shoulder for one breath. Her empty left hand falls beside her. She cannot hold herself upright alone.\r\nSHOT 09-05 | 9–12s — Close behind. Abtin gets his stance back under their combined weight, checks the lane with a sharp turn of the head and starts moving again.\r\nSHOT 09-06 | 12–15s — Side follow at hip height. She signals with a tiny squeeze that she can attempt another step. He takes most of the load; she manages two short uneven steps. They keep going.\r\n\r\nSOUND: Shoes dragging, two breath rhythms falling out of sync, cloth taking weight, distant daytime street. NO MUSIC, NO DIALOGUE, NO NARRATION.\r\nEND BLOCK\r\nEND PROMPT\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Abtin (CHR-013 V01); match it wherever Abtin appears.\n<<<image_2>>> is Faranak (CHR-029 V01); match it wherever Faranak appears.\n<<<image_3>>> is City Streets (LOC-050 V03); match it wherever City Streets appears.",
+  "basePrompt": "BEGIN PROMPT\r\nPLAN 09 | SHE CANNOT REACH THE WALL\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTER REFERENCES\r\n{{FARANAK}} @Faranak (look 1)  {{ABTIN}} @Abtin (look 1) \r\nLOCATION REFERENCE\r\n{{LOC_CITY_LANES}} @City Streets (look 3) \r\n\r\nSTART BLOCK\r\n\r\nBLOCKING AND LIGHT\r\nA separate lane in broad daylight. Only the masked couple in frame. Heavily pregnant Faranak moves along a wall on her LEFT; Abtin is close on her RIGHT. They travel toward the shelter. He begins supporting part of her weight, then has to take almost all of it. No guards enter this shot.\r\n\r\nCAMERA RHYTHM\r\nClose, anxious handheld, moving at their failing pace. Cut between feet, failing reach, and Abtin's physical reaction. Do not turn their escape into a fast, graceful run.\r\n\r\nSHOT 09-01 | 0–3s — Front three-quarter, backing at waist height. Faranak tries to keep pace, but her steps no longer match Abtin’s. He shortens his stride without taking his eyes off the way ahead.\r\nSHOT 09-02 | 3–5s — Low side detail. Her next foot barely clears the ground. She reaches left for the wall, fingers spread, but her palm stops short of the stone.\r\nSHOT 09-03 | 5–7s — Cut immediately to Abtin’s right side. Her weight falls onto his shoulder. His knees bend under the sudden load; the handheld camera drops with both bodies.\r\nSHOT 09-04 | 7–9s — Tight on Faranak. Her forehead rests against his shoulder for one breath. Her empty left hand falls beside her. She cannot hold herself upright alone.\r\nSHOT 09-05 | 9–12s — Close behind. Abtin gets his stance back under their combined weight, checks the lane with a sharp turn of the head and starts moving again.\r\nSHOT 09-06 | 12–15s — Side follow at hip height. She signals with a tiny squeeze that she can attempt another step. He takes most of the load; she manages two short uneven steps. They keep going.\r\n\r\nSOUND: Shoes dragging, two breath rhythms falling out of sync, cloth taking weight, distant daytime street. NO MUSIC, NO DIALOGUE, NO NARRATION.\r\nEND BLOCK\r\nEND PROMPT",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "1080p"
+  },
+  "refs": [
+    "@CHR-013/V01",
+    "@CHR-029/V01",
+    "@LOC-050/V03"
+  ],
+  "sentRefs": [
+    "@CHR-013/V01",
+    "@CHR-029/V01",
+    "@LOC-050/V03"
+  ],
+  "convertedFrom": "6dc51035-164a-4c44-9bce-343a77ee230e",
+  "createdAt": "2026-12-15T12:10:29.030Z",
+  "costCredits": 240,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261215_120922_e3c89a46-75f7-47b2-841c-e5709f411682.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-15T12:09:22.951958Z",
+      "display_name": "Seedance 2.5",
+      "id": "e3c89a46-75f7-47b2-841c-e5709f411682",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": false,
+        "draft_job_id": "6dc51035-164a-4c44-9bce-343a77ee230e",
+        "duration": 15,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 1080,
+        "medias": [
+          {
+            "data": {
+              "id": "b049b56d-5409-4a68-868c-ff4003be2a48",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/b049b56d-5409-4a68-868c-ff4003be2a48.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "da72e868-1f62-4e92-83c5-d44507b2bb68",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/da72e868-1f62-4e92-83c5-d44507b2bb68.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "27588a52-60e3-4bba-9b5d-80559d1ba9e8",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/27588a52-60e3-4bba-9b5d-80559d1ba9e8.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "BEGIN PROMPT\r\nPLAN 09 | SHE CANNOT REACH THE WALL\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTER REFERENCES\r\n{{FARANAK}} @Faranak (look 1)  {{ABTIN}} @Abtin (look 1) \r\nLOCATION REFERENCE\r\n{{LOC_CITY_LANES}} @City Streets (look 3) \r\n\r\nSTART BLOCK\r\n\r\nBLOCKING AND LIGHT\r\nA separate lane in broad daylight. Only the masked couple in frame. Heavily pregnant Faranak moves along a wall on her LEFT; Abtin is close on her RIGHT. They travel toward the shelter. He begins supporting part of her weight, then has to take almost all of it. No guards enter this shot.\r\n\r\nCAMERA RHYTHM\r\nClose, anxious handheld, moving at their failing pace. Cut between feet, failing reach, and Abtin's physical reaction. Do not turn their escape into a fast, graceful run.\r\n\r\nSHOT 09-01 | 0–3s — Front three-quarter, backing at waist height. Faranak tries to keep pace, but her steps no longer match Abtin’s. He shortens his stride without taking his eyes off the way ahead.\r\nSHOT 09-02 | 3–5s — Low side detail. Her next foot barely clears the ground. She reaches left for the wall, fingers spread, but her palm stops short of the stone.\r\nSHOT 09-03 | 5–7s — Cut immediately to Abtin’s right side. Her weight falls onto his shoulder. His knees bend under the sudden load; the handheld camera drops with both bodies.\r\nSHOT 09-04 | 7–9s — Tight on Faranak. Her forehead rests against his shoulder for one breath. Her empty left hand falls beside her. She cannot hold herself upright alone.\r\nSHOT 09-05 | 9–12s — Close behind. Abtin gets his stance back under their combined weight, checks the lane with a sharp turn of the head and starts moving again.\r\nSHOT 09-06 | 12–15s — Side follow at hip height. She signals with a tiny squeeze that she can attempt another step. He takes most of the load; she manages two short uneven steps. They keep going.\r\n\r\nSOUND: Shoes dragging, two breath rhythms falling out of sync, cloth taking weight, distant daytime street. NO MUSIC, NO DIALOGUE, NO NARRATION.\r\nEND BLOCK\r\nEND PROMPT\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Abtin (CHR-013 V01); match it wherever Abtin appears.\n<<<image_2>>> is Faranak (CHR-029 V01); match it wherever Faranak appears.\n<<<image_3>>> is City Streets (LOC-050 V03); match it wherever City Streets appears.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "1080p",
+        "seed": 1996890010,
+        "speedramp": "auto",
+        "width": 1920
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261215_120922_e3c89a46-75f7-47b2-841c-e5709f411682.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261215_120922_e3c89a46-75f7-47b2-841c-e5709f411682_thumbnail.webp"
+    }
+  ]
+}

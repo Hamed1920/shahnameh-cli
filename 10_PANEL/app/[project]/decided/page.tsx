@@ -2,6 +2,7 @@ import Link from 'next/link'
 import { DecisionDetails } from '@/components/decision-details'
 import { ItemMenu, type ItemAction } from '@/components/item-menu'
 import { MoveErrors } from '@/components/move-errors'
+import { FinalizeButton } from '@/components/finalize-button'
 import { RegenerateButton } from '@/components/regenerate-button'
 import { ShowInFolder } from '@/components/show-in-folder'
 import { Card, EmptyState } from '@/components/ui/card'
@@ -74,6 +75,13 @@ function FollowUpLine({ entry }: { entry: DecidedEntry }) {
   const d = entry.decision
   const f = entry.followUp
   if (entry.status === 'failed') return null
+  const o = entry.finalOrigin
+  const origin = o ? (
+    <p className="text-xs text-muted">
+      <Badge tone="good">1080p{o.version ? ` v${o.version}` : ''}</Badge>{' '}
+      {o.fromAttempt ? `from attempt ${o.fromAttempt}` : `of draft ${o.draftJobId ?? '?'}`}
+    </p>
+  ) : null
 
   if (!f) {
     let text: string | null = null
@@ -86,16 +94,19 @@ function FollowUpLine({ entry }: { entry: DecidedEntry }) {
     } else if (entry.stage === 'draft' && entry.status === 'waiting') {
       text = 'The 1080p final is queued once the worker applies this.'
     }
-    return text ? <p className="text-xs text-muted">{text}</p> : null
+    return text ? <>{origin}<p className="text-xs text-muted">{text}</p></> : origin
   }
 
   const s = FOLLOW_UP[f.state]
   return (
-    <p className="flex flex-wrap items-center gap-2 text-xs text-muted">
-      <span>{f.stage === 'final' && entry.stage === 'draft' ? '1080p final' : `Attempt ${f.attempt}`}</span>
-      <Badge tone={s.tone}>{s.text}</Badge>
-      <span className="font-mono text-[11px] text-faint">{f.jobId}</span>
-    </p>
+    <>
+      {origin}
+      <p className="flex flex-wrap items-center gap-2 text-xs text-muted">
+        <span>{f.stage === 'final' && entry.stage === 'draft' ? (entry.finalsMade > 1 ? `1080p v${entry.finalsMade} (latest of ${entry.finalsMade})` : '1080p final') : `Attempt ${f.attempt}`}</span>
+        <Badge tone={s.tone}>{s.text}</Badge>
+        <span className="font-mono text-[11px] text-faint">{f.jobId}</span>
+      </p>
+    </>
   )
 }
 
@@ -299,6 +310,9 @@ export default async function DecidedPage({ params, searchParams }: PageProps<'/
                   <FollowUpLine entry={e} />
                   <DecisionDetails decision={e.decision} filings={e.filings} failed={e.failedReason ?? undefined} />
                   <Location entry={e} />
+                  {e.canFinalize && (
+                    <FinalizeButton jobId={e.decision.jobId} decisionId={e.decision.id} credits={e.finalizeCredits} made={e.finalsMade} resolution={regenCfg.videoFinalResolution} />
+                  )}
                   {e.status === 'applied' && (
                     <RegenerateButton
                       jobId={e.decision.jobId}
@@ -340,6 +354,9 @@ export default async function DecidedPage({ params, searchParams }: PageProps<'/
                     <FollowUpLine entry={e} />
                     <DecisionDetails decision={e.decision} filings={e.filings} failed={e.failedReason ?? undefined} />
                     <Location entry={e} />
+                    {e.canFinalize && (
+                      <FinalizeButton jobId={e.decision.jobId} decisionId={e.decision.id} credits={e.finalizeCredits} made={e.finalsMade} resolution={regenCfg.videoFinalResolution} />
+                    )}
                   </div>
                 </Card>
                 </ItemMenu>

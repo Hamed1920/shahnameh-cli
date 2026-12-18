@@ -1,7 +1,8 @@
 'use server'
 
 import { gateMode } from '@/lib/actor'
-import { regenerateSummary } from '@/lib/approval-summary'
+import { finalizeSummary, regenerateSummary } from '@/lib/approval-summary'
+import { doRequestFinalize } from '@/lib/exec/finalize'
 import { doRequestRegenerate } from '@/lib/exec/regen'
 import { formToFields } from '@/lib/form-payload'
 import { proposeApproval } from '@/lib/propose'
@@ -28,4 +29,21 @@ export async function requestRegenerate(formData: FormData): Promise<{ ok: boole
     return proposeApproval(project, 'regen.spend', summary, { fields }, g.actor)
   }
   return doRequestRegenerate(project, formData, g.actor)
+}
+
+/**
+ * Send an earlier draft take to 1080p: one append to JOB_REQUESTS.jsonl. The worker queues the final that
+ * accepting the draft would have (finishing the draft itself where it can), prices it like any job and
+ * holds it under the spend ceiling. Gated like Regenerate, since it spends.
+ */
+export async function requestFinalize(formData: FormData): Promise<{ ok: boolean; error?: string; pending?: boolean; message?: string }> {
+  const project = String(formData.get('project') ?? '')
+  const jobId = String(formData.get('jobId') ?? '').trim()
+  const decisionId = String(formData.get('decisionId') ?? '').trim()
+  const attemptNumber = Number(formData.get('attemptNumber')) || undefined
+  const again = formData.get('again') === '1'
+  const g = await gateMode(project, 'regen.spend')
+  if (!g.ok) return { ok: false, error: g.error }
+  if (g.mode === 'propose') return proposeApproval(project, 'regen.spend', finalizeSummary({ jobId }), { op: 'finalize', jobId, decisionId, attemptNumber, again }, g.actor)
+  return doRequestFinalize(project, jobId, decisionId, g.actor, { attemptNumber, again })
 }

@@ -203,6 +203,8 @@ export async function decide(
     ...(regenStage && { regenStage }),
     // Untick "finish this draft" on an accepted draft: the final is generated again from scratch.
     ...(verdict === 'accepted' && formData.get('convert') === 'off' && { convert: false }),
+    // "No 1080p of this draft": convert:false alone means generate it again from scratch, which still spends.
+    ...(verdict === 'accepted' && formData.get('final') === 'off' && { noFinal: true }),
   }
 
   // Files first, decision second: the worker must never see a decision whose

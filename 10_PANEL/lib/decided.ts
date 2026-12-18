@@ -4,9 +4,10 @@ import { idRx } from '../worker/lib/ids.mjs'
 import { rebaseFiledPath, takeNumber } from './filed-take'
 import type { Project } from './projects'
 import {
-  getAssets, getDecisions, getFilings, getGeneratingJobIds, getPriceTable, getQueue, getRegenerations, getShotMoves,
+  getAssets, getDecisions, getWorkerConfig, getFilings, getGeneratingJobIds, getPriceTable, getQueue, getRegenerations, getShotMoves,
   getWorkerState, priceKey, readText as readStoreText, referenceResolver,
 } from './store'
+import { finalizeProblem } from './finalize'
 import type { Filing, QueueItem, RegenerateSource, RegenerationView, ReviewDecision, StagingSidecar } from './types'
 
 /**
@@ -58,6 +59,17 @@ export interface DecidedEntry {
   /** What one more take of this job costs, from the ledger, if known. */
   regenerateCredits: number | null
   isVideo: boolean
+  /**
+   * An earlier draft that can still be sent to 1080p: it generated, its record is kept, and it has no
+   * final of its own, queued or done. See lib/finalize.ts.
+   */
+  canFinalize: boolean
+  /** What its 1080p final should cost, from the price table, if known. */
+  finalizeCredits: number | null
+  /** How many 1080p versions of this draft exist already (Accept's and Send to 1080p's). */
+  finalsMade: number
+  /** When this take IS a 1080p: which version, and from which attempt of the plan (when it was sent from Review). */
+  finalOrigin: { version: number | null; fromAttempt: number | null; draftJobId: string | null } | null
   /** The accepted job as queued, for the Regenerate dialog. Null when the queue record is gone. */
   source: RegenerateSource | null
 }
@@ -112,6 +124,7 @@ export async function getDecidedEntries(pr: Project): Promise<DecidedEntry[]> {
   /** A shot id, and a file, as they are now: footage can have changed episode since. */
   const nowShot = (id: string) => shotMoves.shot[id] ?? id
   const nowFile = (rel: string) => shotMoves.file[rel] ?? rel
+  const finalResolution = String((await getWorkerConfig()).videoFinalResolution ?? '1080p')
   const failed = (state?.failedDecisions ?? {}) as Record<string, string>
   const processedDecisions = new Set((state?.processedDecisions ?? []) as string[])
   const processedJobs = new Set((state?.processedJobs ?? []) as string[])
@@ -219,6 +232,7 @@ export async function getDecidedEntries(pr: Project): Promise<DecidedEntry[]> {
         .filter((q) => q.parentJobId === d.jobId)
         .sort((a, b) => String(a.enqueuedAt ?? '').localeCompare(String(b.enqueuedAt ?? '')))
         .at(-1)
+      const finalsMade = (queue as (QueueItem & { stage?: FollowUp['stage'] })[]).filter((q) => q.parentJobId === d.jobId && q.stage === 'final').length
       let followUp: FollowUp | null = null
       if (child) {
         const cs = sidecarByJob.get(child.jobId)
@@ -290,6 +304,12 @@ export async function getDecidedEntries(pr: Project): Promise<DecidedEntry[]> {
         regenerations: regenerations.get(d.jobId) ?? [],
         regenerateCredits,
         isVideo: /^(seedance|kling|veo|wan|hailuo|grok_video)/.test(d.model ?? ''),
+        canFinalize: d.verdict !== 'discarded' && status === 'applied' && finalizeProblem({
+          stage, hasSidecar: Boolean(s || q),
+        }) === null,
+        finalsMade,
+        finalOrigin: q && q.stage === 'final' ? { version: q.finalVersion ?? null, fromAttempt: q.fromAttempt ?? null, draftJobId: q.parentJobId ?? null } : null,
+        finalizeCredits: q ? prices.get(priceKey(q.model, { ...q.params, resolution: finalResolution })) ?? null : null,
         source,
       }
     }),

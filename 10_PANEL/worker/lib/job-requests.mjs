@@ -12,6 +12,9 @@ import { FilingError, checkUploads, fileUpload, reserveEntity } from './promote.
 import { NEXT_SCENE_RX, assignScenes } from './scenes.mjs'
 import { stripCode } from './ids.mjs'
 import { planJob } from './plan.mjs'
+import { buildFinalJob } from './final-job.mjs'
+import { modelEntry } from './model-schema.mjs'
+import { loadCatalog } from './models.mjs'
 import { cliReady, estimateCost, hfJson } from './hf.mjs'
 import { OLD_PANEL, ownerOf, requestOwners } from './machine.mjs'
 import { PULL_FIRST, remoteChangedIndex } from './git-guard.mjs'
@@ -458,6 +461,43 @@ const HANDLERS = {
   },
 
   /**
+   * Send an earlier draft take to 1080p, whenever, whatever became of it on Review. It queues exactly the
+   * final that accepting the draft would have (buildFinalJob, shared with worker.mjs): the draft finished
+   * itself where Higgsfield allows, else a new generation with the draft's exact prompt and images. Priced
+   * and held by the spend ceiling like every job; once per draft.
+   */
+  async finalize(req, { state, dry }) {
+    const queue = await readJsonl(P.queue)
+    const src = queue.find((q) => q.jobId === req.jobId)
+    if (!src) fail(`job ${req.jobId} is not in the queue file`)
+    if (!(await generatedAnywhere(req.jobId, state))) fail(`job ${req.jobId} has not generated yet`)
+    // The staging sidecar is kept whatever became of the take (a denied or approved draft's file moves, job.json stays).
+    // Without it, the queue record stands in: a new 1080p from the same prompt and references, never a finish of the draft.
+    const sidecar = (await findSidecar(req.jobId)) ?? sidecarFromQueue(src)
+    const why = finalizeProblem({ src, sidecar })
+    if (why) fail(why.charAt(0).toUpperCase() + why.slice(1))
+    // Every send is priced and spends: a second one while an earlier 1080p of this draft is still waiting or
+    // generating must have been confirmed as "another" (`again`), never come from a double click.
+    const have = await finalsOf(queue, req.jobId, (id) => generatedAnywhere(id, state))
+    if (have.pending && req.again !== true) fail(`${req.attemptNumber ? `attempt ${req.attemptNumber}` : 'this attempt'} already has a 1080p waiting or generating (${have.made} made); confirm "another 1080p" to make one more`)
+    if (dry) { await log(`DRY-RUN would send draft ${req.jobId} to 1080p`); return }
+
+    const jobId = newJobId()
+    const finalRes = stageResolution(sidecar.model, 'final', cfg)
+    const entry = modelEntry(loadCatalog(), sidecar.model)
+    const { record, convert, reuse } = buildFinalJob({
+      jobId, decision: {}, sidecar, refs: sidecar.refs ?? [], entry, cfg, params: { ...(sidecar.params ?? {}) }, finalRes,
+      target: await currentShotId(sidecar.target), enqueuedBy: 'panel:finalize',
+      version: have.made + 1, fromAttempt: Number.isFinite(req.attemptNumber) ? req.attemptNumber : null,
+      // The first may finish the exact draft; once any final of it has, or exists, the rest are new generations.
+      noConvert: have.made > 0,
+    })
+    await appendJsonl(P.queue, record)
+    await emit({ batchId: null, reqId: req.id, event: 'queued', jobIds: { [req.jobId]: jobId }, assigned: [], total: null })
+    await log(`FINALIZE ${req.jobId} -> ${jobId} (1080p v${have.made + 1}${req.attemptNumber ? `, from attempt ${req.attemptNumber}` : ''}) at ${finalRes ?? 'its own resolution'}${convert ? ' by finishing the draft itself (no new generation)' : reuse ? " as a new generation with the draft's exact prompt" : ''}`)
+  },
+
+  /**
    * Run a generation that failed (no take came back) again, exactly as queued,
    * on this machine. The same attempt, since the failed one produced nothing to
    * judge; chained to it through parentJobId so its history reads through. Priced
@@ -612,6 +652,52 @@ const HANDLERS = {
   },
 }
 
+/**
+ * The staging sidecar (job.json) of a generated job: what the take was sent, kept in
+ * _staging/<hf job id>/ after the take itself is decided and moved. Null when there is none.
+ */
+export async function findSidecar(jobId) {
+  let dirs = []
+  try { dirs = await fs.readdir(P.staging) } catch { return null }
+  for (const d of dirs) {
+    try {
+      const j = JSON.parse((await fs.readFile(path.join(P.staging, d, 'job.json'), 'utf8')).replace(/^\uFEFF/, ''))
+      if (j?.jobId === jobId) return j
+    } catch { /* not a job folder, or mid-write */ }
+  }
+  return null
+}
+
+/** What the queue record alone says of a take whose staging sidecar is gone. No `sentRefs` or `hfDraft`, so it is never finished, only generated again. */
+export function sidecarFromQueue(src) {
+  return {
+    jobId: src.jobId, parentJobId: src.parentJobId ?? null, attempt: src.attempt ?? 1, stage: src.stage ?? null,
+    target: src.target, variant: src.variant, model: src.model, prompt: src.basePrompt ?? src.prompt,
+    basePrompt: src.basePrompt ?? src.prompt, params: src.params ?? {}, refs: src.refs ?? [],
+    revisionNotes: src.revisionNotes ?? [], label: src.label ?? null,
+  }
+}
+
+/** Why an earlier draft cannot be sent to 1080p, or null when it can. A draft may be sent any number of times. */
+export function finalizeProblem({ src, sidecar }) {
+  if (!src) return 'that job is not in the queue file'
+  if (src.stage !== 'draft' || sidecar?.stage !== 'draft') return 'only a draft take can be sent to 1080p'
+  return null
+}
+
+/**
+ * The 1080p finals a draft already has, oldest first (`made` of them), and whether one is still waiting or
+ * generating (`pending`). `isDone(jobId)` says a job has generated. The next one is version made+1.
+ */
+export async function finalsOf(queue, jobId, isDone) {
+  const finals = queue
+    .filter((q) => q.parentJobId === jobId && q.stage === 'final')
+    .sort((a, b) => String(a.enqueuedAt ?? '').localeCompare(String(b.enqueuedAt ?? '')))
+  let pending = false
+  for (const f of finals) if (!(await isDone(f.jobId))) pending = true
+  return { finals, made: finals.length, pending, finishedItself: finals.some((f) => f.draftJobId) }
+}
+
 // Last retryable error per request, so a locked file is logged once, not every few seconds.
 const retrying = new Map()
 
@@ -648,7 +734,7 @@ export async function runJobRequests(state, { dry = false } = {}) {
       await handler(req, { state, dry })
       // In dry mode an approve or regenerate is only described; leave it for a real run.
       // A dry run only describes what spends or files; leave those for a real run.
-      const spendsOrFiles = ['batch.approve', 'regenerate', 'job.retry', 'job.adopt', 'job.import', 'studio.approve', 'studio.pick', 'studio.close'].includes(req.type)
+      const spendsOrFiles = ['batch.approve', 'regenerate', 'finalize', 'job.retry', 'job.adopt', 'job.import', 'studio.approve', 'studio.pick', 'studio.close'].includes(req.type)
       if (dry && spendsOrFiles) continue
       state.processedRequests.push(req.id)
       retrying.delete(req.id)

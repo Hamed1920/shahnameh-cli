@@ -1,5 +1,6 @@
 import type { Actor } from '@/lib/actor-core'
 import { doApproveBatch, type ApproveBatchPayload } from '@/lib/exec/batch'
+import { doRequestFinalize } from '@/lib/exec/finalize'
 import { doRequestRegenerate } from '@/lib/exec/regen'
 import { doStudioApprove, doStudioPick, type StudioApprovePayload } from '@/lib/exec/studio'
 import { fieldsToForm, type FormFields } from '@/lib/form-payload'
@@ -24,6 +25,8 @@ const EXECUTORS: Record<string, Executor> = {
     return Promise.resolve({ ok: false, error: 'Unknown studio request.' })
   },
   'regen.spend': (project, p, actor) => {
+    const f = p as { op?: string; jobId?: string; decisionId?: string; attemptNumber?: number; again?: boolean } | null
+    if (f?.op === 'finalize') return doRequestFinalize(project, String(f.jobId ?? ''), String(f.decisionId ?? ''), actor, { attemptNumber: f.attemptNumber, again: f.again })
     const fields = (p as { fields?: FormFields } | null)?.fields
     if (!fields) return Promise.resolve({ ok: false, error: 'The request has no form.' })
     return doRequestRegenerate(project, fieldsToForm(fields), actor)

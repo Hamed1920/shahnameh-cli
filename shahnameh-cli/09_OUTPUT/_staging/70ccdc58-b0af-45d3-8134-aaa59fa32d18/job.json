@@ -1,0 +1,102 @@
+{
+  "jobId": "J-20261215-VYR",
+  "parentJobId": "J-20261209-GR2",
+  "hfJobId": "70ccdc58-b0af-45d3-8134-aaa59fa32d18",
+  "attempt": 2,
+  "stage": "final",
+  "label": "PLAN 11",
+  "target": "SHM-EP018-SC011-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP018/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "BEGIN PROMPT\r\nPLAN 11 | THE WRONG DOOR\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTER REFERENCE\r\n{{ZAHHAK_GUARD}} @Palace Guards (look 1) \r\nLOCATION REFERENCE\r\n{{LOC_OTHER_HOUSE}} @Abtin Faranak Shelter (look 1) — a domestic room with a broad rectangular window and a woven wall hanging. It is not the service shelter.\r\n\r\nSTART BLOCK\r\n\r\nBLOCKING AND LIGHT\r\nMasked guards move through a bright daytime lane toward one closed door. Do not show Faranak, Abtin, the newborn, their mattress or their window slit. Withhold the identifying interior architecture until the final camera movement. Guards move fast; the lead guard never waits theatrically at the door.\r\n\r\nCAMERA RHYTHM\r\nTight, unsettled handheld. Six quick cuts on the approach. At the entrance stay close, then make the reveal within a single moving shot.\r\n\r\nSHOT 11-01 | 0–1.5s — Low rear follow: boots cross hard daylight and accelerate toward shade.\r\nSHOT 11-02 | 1.5–3s — Tight front angle, backing fast. The lead mask fills the frame; the doorway is still behind the camera.\r\nSHOT 11-03 | 3–4.5s — Side detail: a second guard holds a buttonless radio upright before his mask. A short kshh, no speech. He keeps moving.\r\nSHOT 11-04 | 4.5–6s — Close behind the lead shoulder. The operator nearly collides with him as he reaches the sill.\r\nSHOT 11-05 | 6–7.5s — Tight on a gloved hand against the door; everything beyond it remains hidden.\r\nSHOT 11-06 | 7.5–9s — At threshold height the door gives. The impact swings the camera off level; it catches the first guard passing through.\r\nSHOT 11-07 | 9–15s — Enter almost pressed to his back. For two beats his shoulder blocks the room. He moves left. The operator turns sharply toward the space he has uncovered, then retreats two short steps. A broad window, hanging textile and ordinary domestic floor enter the SAME widening view. Nobody is there. Hold just long enough to recognize: this is a different house. Do not cut to a second wide shot.\r\n\r\nSOUND: Running boots, radio squelch, breath inside masks, door impact, sudden hollow domestic room tone. NO MUSIC, NO DIALOGUE, NO NARRATION.\r\nEND BLOCK\r\nEND PROMPT\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Palace Guards (GRP-005 V01); match it wherever Palace Guards appears.\n<<<image_2>>> is Abtin Faranak Shelter (LOC-049 V01); match it wherever Abtin Faranak Shelter appears.\n<<<image_3>>> is City Head Communicator (PRP-028 V01); match it wherever City Head Communicator appears.",
+  "basePrompt": "BEGIN PROMPT\r\nPLAN 11 | THE WRONG DOOR\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTER REFERENCE\r\n{{ZAHHAK_GUARD}} @Palace Guards (look 1) \r\nLOCATION REFERENCE\r\n{{LOC_OTHER_HOUSE}} @Abtin Faranak Shelter (look 1) — a domestic room with a broad rectangular window and a woven wall hanging. It is not the service shelter.\r\n\r\nSTART BLOCK\r\n\r\nBLOCKING AND LIGHT\r\nMasked guards move through a bright daytime lane toward one closed door. Do not show Faranak, Abtin, the newborn, their mattress or their window slit. Withhold the identifying interior architecture until the final camera movement. Guards move fast; the lead guard never waits theatrically at the door.\r\n\r\nCAMERA RHYTHM\r\nTight, unsettled handheld. Six quick cuts on the approach. At the entrance stay close, then make the reveal within a single moving shot.\r\n\r\nSHOT 11-01 | 0–1.5s — Low rear follow: boots cross hard daylight and accelerate toward shade.\r\nSHOT 11-02 | 1.5–3s — Tight front angle, backing fast. The lead mask fills the frame; the doorway is still behind the camera.\r\nSHOT 11-03 | 3–4.5s — Side detail: a second guard holds a buttonless radio upright before his mask. A short kshh, no speech. He keeps moving.\r\nSHOT 11-04 | 4.5–6s — Close behind the lead shoulder. The operator nearly collides with him as he reaches the sill.\r\nSHOT 11-05 | 6–7.5s — Tight on a gloved hand against the door; everything beyond it remains hidden.\r\nSHOT 11-06 | 7.5–9s — At threshold height the door gives. The impact swings the camera off level; it catches the first guard passing through.\r\nSHOT 11-07 | 9–15s — Enter almost pressed to his back. For two beats his shoulder blocks the room. He moves left. The operator turns sharply toward the space he has uncovered, then retreats two short steps. A broad window, hanging textile and ordinary domestic floor enter the SAME widening view. Nobody is there. Hold just long enough to recognize: this is a different house. Do not cut to a second wide shot.\r\n\r\nSOUND: Running boots, radio squelch, breath inside masks, door impact, sudden hollow domestic room tone. NO MUSIC, NO DIALOGUE, NO NARRATION.\r\nEND BLOCK\r\nEND PROMPT",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "1080p"
+  },
+  "refs": [
+    "@GRP-005/V01",
+    "@LOC-049/V01",
+    "@PRP-028/V01"
+  ],
+  "sentRefs": [
+    "@GRP-005/V01",
+    "@LOC-049/V01",
+    "@PRP-028/V01"
+  ],
+  "convertedFrom": "39df084f-0bd8-43fa-98b5-01539e490090",
+  "createdAt": "2026-12-15T12:10:51.468Z",
+  "costCredits": 240,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261215_120950_70ccdc58-b0af-45d3-8134-aaa59fa32d18.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-15T12:09:50.394196Z",
+      "display_name": "Seedance 2.5",
+      "id": "70ccdc58-b0af-45d3-8134-aaa59fa32d18",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": false,
+        "draft_job_id": "39df084f-0bd8-43fa-98b5-01539e490090",
+        "duration": 15,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 1080,
+        "medias": [
+          {
+            "data": {
+              "id": "82fd3606-f858-4c29-bc38-90db0f72d901",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/82fd3606-f858-4c29-bc38-90db0f72d901.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "f14301cd-18f2-4dc4-9444-ecc128542f02",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/f14301cd-18f2-4dc4-9444-ecc128542f02.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "a7b15c10-8d61-4c09-8253-1b72db0327e9",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/a7b15c10-8d61-4c09-8253-1b72db0327e9.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "BEGIN PROMPT\r\nPLAN 11 | THE WRONG DOOR\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTER REFERENCE\r\n{{ZAHHAK_GUARD}} @Palace Guards (look 1) \r\nLOCATION REFERENCE\r\n{{LOC_OTHER_HOUSE}} @Abtin Faranak Shelter (look 1) — a domestic room with a broad rectangular window and a woven wall hanging. It is not the service shelter.\r\n\r\nSTART BLOCK\r\n\r\nBLOCKING AND LIGHT\r\nMasked guards move through a bright daytime lane toward one closed door. Do not show Faranak, Abtin, the newborn, their mattress or their window slit. Withhold the identifying interior architecture until the final camera movement. Guards move fast; the lead guard never waits theatrically at the door.\r\n\r\nCAMERA RHYTHM\r\nTight, unsettled handheld. Six quick cuts on the approach. At the entrance stay close, then make the reveal within a single moving shot.\r\n\r\nSHOT 11-01 | 0–1.5s — Low rear follow: boots cross hard daylight and accelerate toward shade.\r\nSHOT 11-02 | 1.5–3s — Tight front angle, backing fast. The lead mask fills the frame; the doorway is still behind the camera.\r\nSHOT 11-03 | 3–4.5s — Side detail: a second guard holds a buttonless radio upright before his mask. A short kshh, no speech. He keeps moving.\r\nSHOT 11-04 | 4.5–6s — Close behind the lead shoulder. The operator nearly collides with him as he reaches the sill.\r\nSHOT 11-05 | 6–7.5s — Tight on a gloved hand against the door; everything beyond it remains hidden.\r\nSHOT 11-06 | 7.5–9s — At threshold height the door gives. The impact swings the camera off level; it catches the first guard passing through.\r\nSHOT 11-07 | 9–15s — Enter almost pressed to his back. For two beats his shoulder blocks the room. He moves left. The operator turns sharply toward the space he has uncovered, then retreats two short steps. A broad window, hanging textile and ordinary domestic floor enter the SAME widening view. Nobody is there. Hold just long enough to recognize: this is a different house. Do not cut to a second wide shot.\r\n\r\nSOUND: Running boots, radio squelch, breath inside masks, door impact, sudden hollow domestic room tone. NO MUSIC, NO DIALOGUE, NO NARRATION.\r\nEND BLOCK\r\nEND PROMPT\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Palace Guards (GRP-005 V01); match it wherever Palace Guards appears.\n<<<image_2>>> is Abtin Faranak Shelter (LOC-049 V01); match it wherever Abtin Faranak Shelter appears.\n<<<image_3>>> is City Head Communicator (PRP-028 V01); match it wherever City Head Communicator appears.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "1080p",
+        "seed": 1233256672,
+        "speedramp": "auto",
+        "width": 1920
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261215_120950_70ccdc58-b0af-45d3-8134-aaa59fa32d18.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261215_120950_70ccdc58-b0af-45d3-8134-aaa59fa32d18_thumbnail.webp"
+    }
+  ]
+}

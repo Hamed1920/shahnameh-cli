@@ -1,0 +1,132 @@
+{
+  "jobId": "J-20261215-7ZZ",
+  "parentJobId": "J-20261212-1TW",
+  "hfJobId": "66e8259e-9aee-4ddc-8dbb-dd7e322001b7",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 04A-2",
+  "target": "SHM-EP018-SC020-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP018/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 04A-2 | THE RECEIVERS — TWO GUARDS, TWO SEPARATE PROPS\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION | SIX SHOTS\n\nCHARACTER REFERENCES:\n{{ZAHHAK_GUARD}} <<<image_2>>>  — use this costume and opaque mask for two separate guards per home \n{{FAMILY_1_CHILD_AGE_5}}  @— use the child's own costume and fully opaque handmade mask\n\nLOCATION REFERENCES: {{FAMILY_1_HOME}} <<<image_3>>>  {{FAMILY_2_HOME}} <<<image_4>>> {{FAMILY_3_HOME}} <<<image_5>>> \nPROP REFERENCES: {{PROP_SYRINGE}} {{PROP_BUTTONLESS_RADIO}} <<<image_6>>> \n\nSTART BLOCK\n\nDAY. All action takes place INSIDE the homes. Each home has two distinct guards on fixed marks:\n• SYRINGE GUARD stands on screen LEFT. He holds only the syringe, low beside his hip. His other hand is empty.\n• RADIO GUARD stands on screen RIGHT. He holds only the buttonless radio, upright near his covered mouth, speaking side angled toward himself. His other hand is empty.\nKeep the camera on the same side of the line between them. Props never change owners. Both guards are waiting. The syringe stays still and clear of anyone's body.\n\nEvery visible person, INCLUDING THE FIVE-YEAR-OLD CHILD, wears the exact rigid opaque mask from their reference. No visible human eyes, eyelids, mouth or face from any angle. The child appears only in Shot 02. No family members appear in the other shots.\n\nSHOT 01 | 00–03s | HOME 1 — FROM ONE GUARD TO THE OTHER\nLow 50mm view across the room. Start sharp on the syringe held motionless at the LEFT foreground guard's hip. Beyond it, a full step deeper on the RIGHT, the second guard has the radio at his mask. Make one deliberate rack focus from the syringe to the distant radio guard. Neither hand moves. It is the change of focus that connects them.\n\nSHOT 02 | 03–05.5s | HOME 1 — THE CHILD IN FRONT OF THE GUARD\nCut low beside the five-year-old. The child's MASKED profile occupies the near left edge; the radio guard stands several feet beyond, frame right. A strip of doorway light touches the outside edge of the child's mask. At a faint crackle, the child turns their whole head toward the handset. The mask turns with the head. Hold that unequal two-shot: the child low in frame, the standing guard above.\n\nSHOT 03 | 05.5–08s | HOME 2 — THE WAITING HAND\nHard cut to a low lateral close-up. The syringe guard's hand and hip occupy the left third. Side-window daylight makes the outline of the syringe readable against his dark uniform. His sleeve shifts once with his breathing. The hand stays down. From off-screen right comes the faint room noise of the other guard's open receiver. No family member is visible.\n\nSHOT 04 | 08–10.5s | HOME 2 — THE MESSAGE ENDS\nCut to the radio guard alone, tight right-side profile from below shoulder height. The handset sits naturally in front of his mask; the camera sees its narrow side. A short dry squelch breaks the silence. He holds still until it ends, then turns his masked head toward the syringe guard off-screen left. He does not speak.\n\nSHOT 05 | 10.5–13s | HOME 3 — BOTH MEN IN FOCUS\n24mm low angle from a few centimetres above a doorway sill. Deep focus. The syringe guard stands left in near profile, the syringe down at his side. Across an empty strip of sunlit floor, the radio guard stands right against\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Family Three Younger Child (CHR-028 V01); match it wherever Family Three Younger Child appears.",
+  "basePrompt": "PLAN 04A-2 | THE RECEIVERS — TWO GUARDS, TWO SEPARATE PROPS\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION | SIX SHOTS\n\nCHARACTER REFERENCES:\n{{ZAHHAK_GUARD}} @GRP-005/V01  — use this costume and opaque mask for two separate guards per home \n{{FAMILY_1_CHILD_AGE_5}}  @— use the child's own costume and fully opaque handmade mask\n\nLOCATION REFERENCES: {{FAMILY_1_HOME}} @LOC-045/V01  {{FAMILY_2_HOME}} @LOC-046/V01 {{FAMILY_3_HOME}} @LOC-047/V01 \nPROP REFERENCES: {{PROP_SYRINGE}} {{PROP_BUTTONLESS_RADIO}} @PRP-028/V01 \n\nSTART BLOCK\n\nDAY. All action takes place INSIDE the homes. Each home has two distinct guards on fixed marks:\n• SYRINGE GUARD stands on screen LEFT. He holds only the syringe, low beside his hip. His other hand is empty.\n• RADIO GUARD stands on screen RIGHT. He holds only the buttonless radio, upright near his covered mouth, speaking side angled toward himself. His other hand is empty.\nKeep the camera on the same side of the line between them. Props never change owners. Both guards are waiting. The syringe stays still and clear of anyone's body.\n\nEvery visible person, INCLUDING THE FIVE-YEAR-OLD CHILD, wears the exact rigid opaque mask from their reference. No visible human eyes, eyelids, mouth or face from any angle. The child appears only in Shot 02. No family members appear in the other shots.\n\nSHOT 01 | 00–03s | HOME 1 — FROM ONE GUARD TO THE OTHER\nLow 50mm view across the room. Start sharp on the syringe held motionless at the LEFT foreground guard's hip. Beyond it, a full step deeper on the RIGHT, the second guard has the radio at his mask. Make one deliberate rack focus from the syringe to the distant radio guard. Neither hand moves. It is the change of focus that connects them.\n\nSHOT 02 | 03–05.5s | HOME 1 — THE CHILD IN FRONT OF THE GUARD\nCut low beside the five-year-old. The child's MASKED profile occupies the near left edge; the radio guard stands several feet beyond, frame right. A strip of doorway light touches the outside edge of the child's mask. At a faint crackle, the child turns their whole head toward the handset. The mask turns with the head. Hold that unequal two-shot: the child low in frame, the standing guard above.\n\nSHOT 03 | 05.5–08s | HOME 2 — THE WAITING HAND\nHard cut to a low lateral close-up. The syringe guard's hand and hip occupy the left third. Side-window daylight makes the outline of the syringe readable against his dark uniform. His sleeve shifts once with his breathing. The hand stays down. From off-screen right comes the faint room noise of the other guard's open receiver. No family member is visible.\n\nSHOT 04 | 08–10.5s | HOME 2 — THE MESSAGE ENDS\nCut to the radio guard alone, tight right-side profile from below shoulder height. The handset sits naturally in front of his mask; the camera sees its narrow side. A short dry squelch breaks the silence. He holds still until it ends, then turns his masked head toward the syringe guard off-screen left. He does not speak.\n\nSHOT 05 | 10.5–13s | HOME 3 — BOTH MEN IN FOCUS\n24mm low angle from a few centimetres above a doorway sill. Deep focus. The syringe guard stands left in near profile, the syringe down at his side. Across an empty strip of sunlit floor, the radio guard stands right against",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "1080p"
+  },
+  "refs": [
+    "@CHR-028/V01",
+    "@GRP-005/V01",
+    "@LOC-045/V01",
+    "@LOC-046/V01",
+    "@LOC-047/V01",
+    "@PRP-028/V01"
+  ],
+  "sentRefs": [
+    "@CHR-028/V01",
+    "@GRP-005/V01",
+    "@LOC-045/V01",
+    "@LOC-046/V01",
+    "@LOC-047/V01",
+    "@PRP-028/V01"
+  ],
+  "convertedFrom": "75ab12a7-5dea-4cea-8f03-cfcd5161521a",
+  "createdAt": "2026-12-15T12:07:03.775Z",
+  "costCredits": 240,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261215_120557_66e8259e-9aee-4ddc-8dbb-dd7e322001b7.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-15T12:05:57.079877Z",
+      "display_name": "Seedance 2.5",
+      "id": "66e8259e-9aee-4ddc-8dbb-dd7e322001b7",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": false,
+        "draft_job_id": "75ab12a7-5dea-4cea-8f03-cfcd5161521a",
+        "duration": 15,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 1080,
+        "medias": [
+          {
+            "data": {
+              "id": "d88ec0f7-82ad-4145-9b5e-272a470148b1",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/d88ec0f7-82ad-4145-9b5e-272a470148b1.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "1c52b0df-c1e2-46f4-bae1-31ab01115488",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/1c52b0df-c1e2-46f4-bae1-31ab01115488.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "eb318c4d-d189-44a6-9904-d0fbde2c1dac",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/eb318c4d-d189-44a6-9904-d0fbde2c1dac.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "dd2e61f8-767d-4a1c-8efc-576edb8bd2b2",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/dd2e61f8-767d-4a1c-8efc-576edb8bd2b2.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "5e247f94-2dc7-4dfc-8584-097aaedf6382",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/5e247f94-2dc7-4dfc-8584-097aaedf6382.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "0c290d20-444c-46ff-ba1d-20234341b4b0",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/0c290d20-444c-46ff-ba1d-20234341b4b0.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "PLAN 04A-2 | THE RECEIVERS — TWO GUARDS, TWO SEPARATE PROPS\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION | SIX SHOTS\n\nCHARACTER REFERENCES:\n{{ZAHHAK_GUARD}} <<<image_2>>>  — use this costume and opaque mask for two separate guards per home \n{{FAMILY_1_CHILD_AGE_5}}  @— use the child's own costume and fully opaque handmade mask\n\nLOCATION REFERENCES: {{FAMILY_1_HOME}} <<<image_3>>>  {{FAMILY_2_HOME}} <<<image_4>>> {{FAMILY_3_HOME}} <<<image_5>>> \nPROP REFERENCES: {{PROP_SYRINGE}} {{PROP_BUTTONLESS_RADIO}} <<<image_6>>> \n\nSTART BLOCK\n\nDAY. All action takes place INSIDE the homes. Each home has two distinct guards on fixed marks:\n• SYRINGE GUARD stands on screen LEFT. He holds only the syringe, low beside his hip. His other hand is empty.\n• RADIO GUARD stands on screen RIGHT. He holds only the buttonless radio, upright near his covered mouth, speaking side angled toward himself. His other hand is empty.\nKeep the camera on the same side of the line between them. Props never change owners. Both guards are waiting. The syringe stays still and clear of anyone's body.\n\nEvery visible person, INCLUDING THE FIVE-YEAR-OLD CHILD, wears the exact rigid opaque mask from their reference. No visible human eyes, eyelids, mouth or face from any angle. The child appears only in Shot 02. No family members appear in the other shots.\n\nSHOT 01 | 00–03s | HOME 1 — FROM ONE GUARD TO THE OTHER\nLow 50mm view across the room. Start sharp on the syringe held motionless at the LEFT foreground guard's hip. Beyond it, a full step deeper on the RIGHT, the second guard has the radio at his mask. Make one deliberate rack focus from the syringe to the distant radio guard. Neither hand moves. It is the change of focus that connects them.\n\nSHOT 02 | 03–05.5s | HOME 1 — THE CHILD IN FRONT OF THE GUARD\nCut low beside the five-year-old. The child's MASKED profile occupies the near left edge; the radio guard stands several feet beyond, frame right. A strip of doorway light touches the outside edge of the child's mask. At a faint crackle, the child turns their whole head toward the handset. The mask turns with the head. Hold that unequal two-shot: the child low in frame, the standing guard above.\n\nSHOT 03 | 05.5–08s | HOME 2 — THE WAITING HAND\nHard cut to a low lateral close-up. The syringe guard's hand and hip occupy the left third. Side-window daylight makes the outline of the syringe readable against his dark uniform. His sleeve shifts once with his breathing. The hand stays down. From off-screen right comes the faint room noise of the other guard's open receiver. No family member is visible.\n\nSHOT 04 | 08–10.5s | HOME 2 — THE MESSAGE ENDS\nCut to the radio guard alone, tight right-side profile from below shoulder height. The handset sits naturally in front of his mask; the camera sees its narrow side. A short dry squelch breaks the silence. He holds still until it ends, then turns his masked head toward the syringe guard off-screen left. He does not speak.\n\nSHOT 05 | 10.5–13s | HOME 3 — BOTH MEN IN FOCUS\n24mm low angle from a few centimetres above a doorway sill. Deep focus. The syringe guard stands left in near profile, the syringe down at his side. Across an empty strip of sunlit floor, the radio guard stands right against\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Family Three Younger Child (CHR-028 V01); match it wherever Family Three Younger Child appears.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "1080p",
+        "seed": 1117333661,
+        "speedramp": "auto",
+        "width": 1920
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261215_120557_66e8259e-9aee-4ddc-8dbb-dd7e322001b7.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261215_120557_66e8259e-9aee-4ddc-8dbb-dd7e322001b7_thumbnail.webp"
+    }
+  ]
+}

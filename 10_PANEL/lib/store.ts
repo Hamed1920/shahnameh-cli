@@ -15,7 +15,7 @@ import { hasDraft, isVideoModel } from './models'
 import { foldEpisodeShots, nextEpisodeId, parseEpisodeDir, type EpisodeInfo } from './episodes'
 import { foldStudio, openSessionIds, type StudioSession } from './studio'
 import type {
-  ArchivedLook, AssetRow, AttemptEntry, BatchStatus, BatchView, Candidate, CatalogEntity, Entity, Filing, IndexOp,
+  ArchivedLook, AssetRow, AttemptEntry, FinalOf, BatchStatus, BatchView, Candidate, CatalogEntity, Entity, Filing, IndexOp,
   IndexOpResult, JobRequest, JobRequestEvent, Learning, LibraryData, LibraryEntity, PromptLibraryItem, QueueItem, RegenerationView,
   RegenerateSource, ResolvedReference, ReviewContext, ReviewDecision, LookUse, ShotMove, ShotMoveRequests, ShotMoves, StagingSidecar,
   WorkerStatus,
@@ -482,11 +482,27 @@ export async function getReviewContexts(
     getShotMoves(pr),
   ])
   const failed = (state?.failedDecisions ?? {}) as Record<string, string>
+  // Where each draft's own 1080p stands: a job made by Accept or by Send to 1080p, or the request still waiting for the worker.
+  const processedJobs = new Set((state?.processedJobs ?? []) as string[])
+  const processedRequests = new Set((state?.processedRequests ?? []) as string[])
+  const generatingJobs = await getGeneratingJobIds(pr, processedJobs)
+  const finalizeRequests = (await readJsonl<{ id: string; type?: string; jobId?: string }>(pr.P.jobRequests)).filter((r) => r?.type === 'finalize')
   // Jobs that ended without a take (every machine's state, merged), and why.
   const failedJobs = Object.fromEntries(
     Object.entries((state?.failedJobs ?? {}) as Record<string, { reason?: string }>).map(([id, f]) => [id, f?.reason ?? '']),
   )
   const jobs = new Map(queue.map((j) => [j.jobId, j]))
+  const finalsOf = (jobId: string): FinalOf[] => {
+    const made = (queue as (QueueJob & { stage?: string; enqueuedAt?: string })[])
+      .filter((q) => q.parentJobId === jobId && q.stage === 'final')
+      .sort((a, b) => String(a.enqueuedAt ?? '').localeCompare(String(b.enqueuedAt ?? '')))
+      .map((f, i): FinalOf => ({
+        jobId: f.jobId, version: i + 1,
+        state: generatingJobs.has(f.jobId) ? 'generating' : !processedJobs.has(f.jobId) ? 'queued' : failedJobs[f.jobId] !== undefined ? 'failed' : 'done',
+      }))
+    const asked = finalizeRequests.filter((r) => r.jobId === jobId && !processedRequests.has(r.id))
+    return [...made, ...asked.map((_, i): FinalOf => ({ jobId: null, version: made.length + i + 1, state: 'requested' }))]
+  }
   const standing = decisions.filter((d) => !failed[d.id])
   const decisionById = new Map(standing.map((d) => [d.id, d]))
 
@@ -533,6 +549,10 @@ export async function getReviewContexts(
         refs: job?.refs ?? [],
         number: u.number,
         effectivePrompt,
+        finals: finalsOf(u.jobId),
+        // The queue record is enough: the worker falls back to it when the staging record is gone.
+        canFinalize: !u.failed && job?.stage === 'draft',
+        finalizeCredits: job ? (prices.get(priceKey(job.model, { ...job.params, resolution: cfg.videoFinalResolution })) ?? null) : null,
       }
     }
 
@@ -583,6 +603,10 @@ export async function getReviewContexts(
       effectivePrompt: withRevisionNotes((s as StagingSidecar & { basePrompt?: string }).basePrompt ?? s.prompt, s.revisionNotes),
       attemptNumber,
       attemptFrom,
+      ownFinals: finalsOf(s.jobId),
+      canFinalize: s.stage === 'draft',
+      finals: [...history, { number: attemptNumber, finals: finalsOf(s.jobId) }, ...later]
+        .flatMap((e) => e.finals.map((f) => ({ number: e.number, jobId: f.jobId, state: f.state, version: f.version }))),
       cost: {
         regenerate: s.costCredits ?? prices.get(priceKey(s.model, s.params)) ?? null,
         final: s.stage === 'draft' ? (prices.get(priceKey(s.model, finalParams)) ?? null) : null,

@@ -224,6 +224,11 @@ export default async function QueuePage({ params }: PageProps<'/[project]/queue'
                       <ItemMenu key={q.jobId} as="tr" className={TR_CLASS} actions={menuFor(q, pr.slug, pr.code)}>
                         <Td className="font-mono text-xs">
                           <span className="font-medium text-fg">{q.jobId}</span>
+                          {q.stage === 'final' && (
+                            <Badge tone="good" className="ml-2">
+                              1080p{q.finalVersion ? ` v${q.finalVersion}` : ''} · {q.fromAttempt ? `from attempt ${q.fromAttempt}` : `of draft ${q.parentJobId ?? '?'}`}
+                            </Badge>
+                          )}
                           {generatingIds.has(q.jobId) && (
                             <Badge tone="accent" className="ml-2">
                               generating now

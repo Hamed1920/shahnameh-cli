@@ -1,0 +1,102 @@
+{
+  "jobId": "J-20261215-JW0",
+  "parentJobId": "J-20261212-FF5",
+  "hfJobId": "4f67b228-bc44-41d5-b0e9-26ce2d913077",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 04A-1 | THE SENDER",
+  "target": "SHM-EP018-SC021-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP018/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 04A-1 | THE SENDER\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION | THREE SHOTS\n\nCHARACTER REFERENCE: {{CHAR_LIAISON}} <<<image_1>>> \nLOCATION REFERENCE: {{LOC_UNDERGROUND_CRT_HALL}} <<<image_2>>> \nPROP REFERENCE: {{PROP_BUTTONLESS_RADIO}} <<<image_3>>> \n\nSTART BLOCK\n\nOnly Zahhak's liaison is visible. The setting is a dark underground stone hall with scattered CRT televisions on low cabinets. Zahhak stands off-screen left. Keep the screens softly out of focus. The liaison wears the exact rigid, opaque mask from the reference. His face and eyes remain completely concealed from every angle.\n\nThere is ONE radio. It stays in the liaison's RIGHT hand throughout. He holds it like an ordinary walkie-talkie, upright, with the speaking side toward his own covered mouth. His thumb rests naturally along the casing. The radio has no button to press.\n\nSHOT 01 | 00–05s | HE RECEIVES THE CUE\n50mm close three-quarter view from slightly below his left shoulder. His body is still; his masked head is turned toward Zahhak off-screen left. The radio rests at chest height. He listens for a beat, gives one small nod, then brings the radio up. Cut as his wrist settles. A passing change in CRT light grazes the surface of the mask without revealing anything beneath it.\n\nSHOT 02 | 05–10s | HE TRANSMITS\nHard cut to a tight right profile, just below mouth height. Match the hand position: the radio is already raised. The side of the handset, his knuckles and the edge of the rigid mask share the frame. He draws breath and says quietly, once, in Persian: «انجامش بده.» No movement in the mask. Leave a beat after the last word before his fingers relax.\n\nSHOT 03 | 10–15s | HE LISTENS\nHard cut behind his right shoulder, low enough to see the narrow gap between the handset and the mask. One blurred CRT sits across the dark aisle. A short, dry radio squelch ends the transmission. He keeps the handset raised, expecting a reply. None comes. Only near the end does his elbow drop a little.\n\nSOUND: Low CRT hum, sleeve movement, one breath, one spoken command, one transmission tail. No reply. NO MUSIC. NO OTHER DIALOGUE.\n\nEND BLOCK\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.",
+  "basePrompt": "PLAN 04A-1 | THE SENDER\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION | THREE SHOTS\n\nCHARACTER REFERENCE: {{CHAR_LIAISON}} @CHR-030/V01 \nLOCATION REFERENCE: {{LOC_UNDERGROUND_CRT_HALL}} @LOC-053/V01 \nPROP REFERENCE: {{PROP_BUTTONLESS_RADIO}} @PRP-027/V01 \n\nSTART BLOCK\n\nOnly Zahhak's liaison is visible. The setting is a dark underground stone hall with scattered CRT televisions on low cabinets. Zahhak stands off-screen left. Keep the screens softly out of focus. The liaison wears the exact rigid, opaque mask from the reference. His face and eyes remain completely concealed from every angle.\n\nThere is ONE radio. It stays in the liaison's RIGHT hand throughout. He holds it like an ordinary walkie-talkie, upright, with the speaking side toward his own covered mouth. His thumb rests naturally along the casing. The radio has no button to press.\n\nSHOT 01 | 00–05s | HE RECEIVES THE CUE\n50mm close three-quarter view from slightly below his left shoulder. His body is still; his masked head is turned toward Zahhak off-screen left. The radio rests at chest height. He listens for a beat, gives one small nod, then brings the radio up. Cut as his wrist settles. A passing change in CRT light grazes the surface of the mask without revealing anything beneath it.\n\nSHOT 02 | 05–10s | HE TRANSMITS\nHard cut to a tight right profile, just below mouth height. Match the hand position: the radio is already raised. The side of the handset, his knuckles and the edge of the rigid mask share the frame. He draws breath and says quietly, once, in Persian: «انجامش بده.» No movement in the mask. Leave a beat after the last word before his fingers relax.\n\nSHOT 03 | 10–15s | HE LISTENS\nHard cut behind his right shoulder, low enough to see the narrow gap between the handset and the mask. One blurred CRT sits across the dark aisle. A short, dry radio squelch ends the transmission. He keeps the handset raised, expecting a reply. None comes. Only near the end does his elbow drop a little.\n\nSOUND: Low CRT hum, sleeve movement, one breath, one spoken command, one transmission tail. No reply. NO MUSIC. NO OTHER DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "1080p"
+  },
+  "refs": [
+    "@CHR-030/V01",
+    "@LOC-053/V01",
+    "@PRP-027/V01"
+  ],
+  "sentRefs": [
+    "@CHR-030/V01",
+    "@LOC-053/V01",
+    "@PRP-027/V01"
+  ],
+  "convertedFrom": "c78e9ce1-c413-4ccc-a5cd-b8ade10ef0f9",
+  "createdAt": "2026-12-15T12:07:07.673Z",
+  "costCredits": 240,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261215_120611_4f67b228-bc44-41d5-b0e9-26ce2d913077.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-15T12:06:11.540739Z",
+      "display_name": "Seedance 2.5",
+      "id": "4f67b228-bc44-41d5-b0e9-26ce2d913077",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": false,
+        "draft_job_id": "c78e9ce1-c413-4ccc-a5cd-b8ade10ef0f9",
+        "duration": 15,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 1080,
+        "medias": [
+          {
+            "data": {
+              "id": "d1541251-9af3-4138-9c15-cba02b3226f6",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/d1541251-9af3-4138-9c15-cba02b3226f6.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "b21a230a-d9d9-4b4b-a99b-2f022c2fede2",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/b21a230a-d9d9-4b4b-a99b-2f022c2fede2.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "2f7a8f2f-ed9e-4af8-a13c-5318a72bb7a1",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/2f7a8f2f-ed9e-4af8-a13c-5318a72bb7a1.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "PLAN 04A-1 | THE SENDER\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION | THREE SHOTS\n\nCHARACTER REFERENCE: {{CHAR_LIAISON}} <<<image_1>>> \nLOCATION REFERENCE: {{LOC_UNDERGROUND_CRT_HALL}} <<<image_2>>> \nPROP REFERENCE: {{PROP_BUTTONLESS_RADIO}} <<<image_3>>> \n\nSTART BLOCK\n\nOnly Zahhak's liaison is visible. The setting is a dark underground stone hall with scattered CRT televisions on low cabinets. Zahhak stands off-screen left. Keep the screens softly out of focus. The liaison wears the exact rigid, opaque mask from the reference. His face and eyes remain completely concealed from every angle.\n\nThere is ONE radio. It stays in the liaison's RIGHT hand throughout. He holds it like an ordinary walkie-talkie, upright, with the speaking side toward his own covered mouth. His thumb rests naturally along the casing. The radio has no button to press.\n\nSHOT 01 | 00–05s | HE RECEIVES THE CUE\n50mm close three-quarter view from slightly below his left shoulder. His body is still; his masked head is turned toward Zahhak off-screen left. The radio rests at chest height. He listens for a beat, gives one small nod, then brings the radio up. Cut as his wrist settles. A passing change in CRT light grazes the surface of the mask without revealing anything beneath it.\n\nSHOT 02 | 05–10s | HE TRANSMITS\nHard cut to a tight right profile, just below mouth height. Match the hand position: the radio is already raised. The side of the handset, his knuckles and the edge of the rigid mask share the frame. He draws breath and says quietly, once, in Persian: «انجامش بده.» No movement in the mask. Leave a beat after the last word before his fingers relax.\n\nSHOT 03 | 10–15s | HE LISTENS\nHard cut behind his right shoulder, low enough to see the narrow gap between the handset and the mask. One blurred CRT sits across the dark aisle. A short, dry radio squelch ends the transmission. He keeps the handset raised, expecting a reply. None comes. Only near the end does his elbow drop a little.\n\nSOUND: Low CRT hum, sleeve movement, one breath, one spoken command, one transmission tail. No reply. NO MUSIC. NO OTHER DIALOGUE.\n\nEND BLOCK\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "1080p",
+        "seed": 1493064361,
+        "speedramp": "auto",
+        "width": 1920
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261215_120611_4f67b228-bc44-41d5-b0e9-26ce2d913077.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261215_120611_4f67b228-bc44-41d5-b0e9-26ce2d913077_thumbnail.webp"
+    }
+  ]
+}

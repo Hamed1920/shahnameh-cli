@@ -1,0 +1,134 @@
+{
+  "jobId": "J-20261215-4NV",
+  "parentJobId": "J-20261209-N8B",
+  "hfJobId": "269205d8-0159-46f0-a924-5af3a0729d51",
+  "attempt": 2,
+  "stage": "final",
+  "label": "PLAN 06",
+  "target": "SHM-EP018-SC006-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP018/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "BEGIN PROMPT\r\nPLAN 06 | FAMILY ONE: THEIR HANDS COME APART\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTER REFERENCES\r\n{{FAMILY_1_FATHER}} @Family One Father (look 1)  {{FAMILY_1_MOTHER}} @Family One Mother (look 1) {{FAMILY_1_CHILD_AGE_5}} @Family One Child (look 1) {{ZAHHAK_GUARD}} @Palace Guards (look 1) \r\nLOCATION REFERENCE\r\n{{LOC_HOUSE_1}} @Family One House (look 1) \r\n\r\nSTART BLOCK\r\n\r\nBLOCKING AND LIGHT\r\nOnly Family 1 and masked Zahhak guards. One narrow straight door. In side view the street is LEFT, the room RIGHT. The five-year-old starts beside the mother inside. The father steps between them and the incoming guards. The child stays inside throughout; both parents end outside. Broad daylight through the doorway makes the separation plainly visible. Rigid handmade masks stay fitted.\r\n\r\nCAMERA RHYTHM\r\nHandheld at child and chest height. Seven hard-cut setups, short whip pans driven by reaching hands and interrupted eyelines. Let focus miss once when a guard physically crosses the lens; recover on the people still trying to reach each other.\r\n\r\nSHOT 06-01 | 0–2s — From beside the child, the door bursts open. The father steps into the gap before the child can even see who entered.\r\nSHOT 06-02 | 2–4s — Tight from the father’s side. A guard forces him back; he doubles over, catches the jamb and tries to put his own body in the opening again.\r\nSHOT 06-03 | 4–6s — Low reverse. Mother crouches, takes the child’s hand and starts to draw the child out with her. The child runs two short steps toward her.\r\nSHOT 06-04 | 6–8s — At hand height: a guard’s body cuts between them. Mother is forced across the threshold; their fingers slip apart in clear view. Stay with the two empty hands for a fraction.\r\nSHOT 06-05 | 8–10s — Whip from mother outside to child inside. The child immediately tries again; the guard fills the gap. Autofocus snags on his sleeve, then catches the child searching past it.\r\nSHOT 06-06 | 10–12s — Exterior, close on mother’s profile. She turns back so hard she nearly loses her footing. Father reaches for the door beside her; neither can get through.\r\nSHOT 06-07 | 12–15s — From inside, the door is held half-open. The child reaches into the strip of daylight. On the far side the mother lowers her head until their eyes meet through the slit. Their hands still cannot meet.\r\n\r\nEND STATE: Parents outside; child inside with the guard. Hold this geography.\r\nSOUND: Door impact, shoes skidding, cloth pulled taut, broken breaths, small fingers brushing wood. NO MUSIC, NO DIALOGUE, NO NARRATION.\r\nEND BLOCK\r\nEND PROMPT\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Family One Father (CHR-019 V01); match it wherever Family One Father appears.\n<<<image_2>>> is Family One Mother (CHR-020 V01); match it wherever Family One Mother appears.\n<<<image_3>>> is Family One Child (CHR-021 V01); match it wherever Family One Child appears.\n<<<image_4>>> is Palace Guards (GRP-005 V01); match it wherever Palace Guards appears.\n<<<image_5>>> is Family One House (LOC-045 V01); match it wherever Family One House appears.\n<<<image_6>>> is City Head Communicator (PRP-028 V01); match it wherever City Head Communicator appears.",
+  "basePrompt": "BEGIN PROMPT\r\nPLAN 06 | FAMILY ONE: THEIR HANDS COME APART\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTER REFERENCES\r\n{{FAMILY_1_FATHER}} @Family One Father (look 1)  {{FAMILY_1_MOTHER}} @Family One Mother (look 1) {{FAMILY_1_CHILD_AGE_5}} @Family One Child (look 1) {{ZAHHAK_GUARD}} @Palace Guards (look 1) \r\nLOCATION REFERENCE\r\n{{LOC_HOUSE_1}} @Family One House (look 1) \r\n\r\nSTART BLOCK\r\n\r\nBLOCKING AND LIGHT\r\nOnly Family 1 and masked Zahhak guards. One narrow straight door. In side view the street is LEFT, the room RIGHT. The five-year-old starts beside the mother inside. The father steps between them and the incoming guards. The child stays inside throughout; both parents end outside. Broad daylight through the doorway makes the separation plainly visible. Rigid handmade masks stay fitted.\r\n\r\nCAMERA RHYTHM\r\nHandheld at child and chest height. Seven hard-cut setups, short whip pans driven by reaching hands and interrupted eyelines. Let focus miss once when a guard physically crosses the lens; recover on the people still trying to reach each other.\r\n\r\nSHOT 06-01 | 0–2s — From beside the child, the door bursts open. The father steps into the gap before the child can even see who entered.\r\nSHOT 06-02 | 2–4s — Tight from the father’s side. A guard forces him back; he doubles over, catches the jamb and tries to put his own body in the opening again.\r\nSHOT 06-03 | 4–6s — Low reverse. Mother crouches, takes the child’s hand and starts to draw the child out with her. The child runs two short steps toward her.\r\nSHOT 06-04 | 6–8s — At hand height: a guard’s body cuts between them. Mother is forced across the threshold; their fingers slip apart in clear view. Stay with the two empty hands for a fraction.\r\nSHOT 06-05 | 8–10s — Whip from mother outside to child inside. The child immediately tries again; the guard fills the gap. Autofocus snags on his sleeve, then catches the child searching past it.\r\nSHOT 06-06 | 10–12s — Exterior, close on mother’s profile. She turns back so hard she nearly loses her footing. Father reaches for the door beside her; neither can get through.\r\nSHOT 06-07 | 12–15s — From inside, the door is held half-open. The child reaches into the strip of daylight. On the far side the mother lowers her head until their eyes meet through the slit. Their hands still cannot meet.\r\n\r\nEND STATE: Parents outside; child inside with the guard. Hold this geography.\r\nSOUND: Door impact, shoes skidding, cloth pulled taut, broken breaths, small fingers brushing wood. NO MUSIC, NO DIALOGUE, NO NARRATION.\r\nEND BLOCK\r\nEND PROMPT",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "1080p"
+  },
+  "refs": [
+    "@CHR-019/V01",
+    "@CHR-020/V01",
+    "@CHR-021/V01",
+    "@GRP-005/V01",
+    "@LOC-045/V01",
+    "@PRP-028/V01"
+  ],
+  "sentRefs": [
+    "@CHR-019/V01",
+    "@CHR-020/V01",
+    "@CHR-021/V01",
+    "@GRP-005/V01",
+    "@LOC-045/V01",
+    "@PRP-028/V01"
+  ],
+  "convertedFrom": "105333b4-7817-48de-ae16-57560e550600",
+  "finalVersion": 1,
+  "fromAttempt": 6,
+  "createdAt": "2026-12-15T13:36:27.371Z",
+  "costCredits": 240,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261215_133345_269205d8-0159-46f0-a924-5af3a0729d51.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-15T13:33:45.625336Z",
+      "display_name": "Seedance 2.5",
+      "id": "269205d8-0159-46f0-a924-5af3a0729d51",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": false,
+        "draft_job_id": "105333b4-7817-48de-ae16-57560e550600",
+        "duration": 15,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 1080,
+        "medias": [
+          {
+            "data": {
+              "id": "fdf53a85-445e-492c-bd1d-da91464fb0e6",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/fdf53a85-445e-492c-bd1d-da91464fb0e6.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "7248f81c-2656-402f-8f74-f0bae4f59231",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/7248f81c-2656-402f-8f74-f0bae4f59231.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "192a7e0a-0afc-41f6-9b04-639ebef996d5",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/192a7e0a-0afc-41f6-9b04-639ebef996d5.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "bdbb6e68-1902-4fcb-ae6a-aefbe039dea1",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/bdbb6e68-1902-4fcb-ae6a-aefbe039dea1.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "3293cdfb-7235-4e7f-ad81-95a8aae726eb",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/3293cdfb-7235-4e7f-ad81-95a8aae726eb.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "63091578-0fb9-4ac1-9e5d-7f0d3216fc3c",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/63091578-0fb9-4ac1-9e5d-7f0d3216fc3c.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "BEGIN PROMPT\r\nPLAN 06 | FAMILY ONE: THEIR HANDS COME APART\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTER REFERENCES\r\n{{FAMILY_1_FATHER}} @Family One Father (look 1)  {{FAMILY_1_MOTHER}} @Family One Mother (look 1) {{FAMILY_1_CHILD_AGE_5}} @Family One Child (look 1) {{ZAHHAK_GUARD}} @Palace Guards (look 1) \r\nLOCATION REFERENCE\r\n{{LOC_HOUSE_1}} @Family One House (look 1) \r\n\r\nSTART BLOCK\r\n\r\nBLOCKING AND LIGHT\r\nOnly Family 1 and masked Zahhak guards. One narrow straight door. In side view the street is LEFT, the room RIGHT. The five-year-old starts beside the mother inside. The father steps between them and the incoming guards. The child stays inside throughout; both parents end outside. Broad daylight through the doorway makes the separation plainly visible. Rigid handmade masks stay fitted.\r\n\r\nCAMERA RHYTHM\r\nHandheld at child and chest height. Seven hard-cut setups, short whip pans driven by reaching hands and interrupted eyelines. Let focus miss once when a guard physically crosses the lens; recover on the people still trying to reach each other.\r\n\r\nSHOT 06-01 | 0–2s — From beside the child, the door bursts open. The father steps into the gap before the child can even see who entered.\r\nSHOT 06-02 | 2–4s — Tight from the father’s side. A guard forces him back; he doubles over, catches the jamb and tries to put his own body in the opening again.\r\nSHOT 06-03 | 4–6s — Low reverse. Mother crouches, takes the child’s hand and starts to draw the child out with her. The child runs two short steps toward her.\r\nSHOT 06-04 | 6–8s — At hand height: a guard’s body cuts between them. Mother is forced across the threshold; their fingers slip apart in clear view. Stay with the two empty hands for a fraction.\r\nSHOT 06-05 | 8–10s — Whip from mother outside to child inside. The child immediately tries again; the guard fills the gap. Autofocus snags on his sleeve, then catches the child searching past it.\r\nSHOT 06-06 | 10–12s — Exterior, close on mother’s profile. She turns back so hard she nearly loses her footing. Father reaches for the door beside her; neither can get through.\r\nSHOT 06-07 | 12–15s — From inside, the door is held half-open. The child reaches into the strip of daylight. On the far side the mother lowers her head until their eyes meet through the slit. Their hands still cannot meet.\r\n\r\nEND STATE: Parents outside; child inside with the guard. Hold this geography.\r\nSOUND: Door impact, shoes skidding, cloth pulled taut, broken breaths, small fingers brushing wood. NO MUSIC, NO DIALOGUE, NO NARRATION.\r\nEND BLOCK\r\nEND PROMPT\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Family One Father (CHR-019 V01); match it wherever Family One Father appears.\n<<<image_2>>> is Family One Mother (CHR-020 V01); match it wherever Family One Mother appears.\n<<<image_3>>> is Family One Child (CHR-021 V01); match it wherever Family One Child appears.\n<<<image_4>>> is Palace Guards (GRP-005 V01); match it wherever Palace Guards appears.\n<<<image_5>>> is Family One House (LOC-045 V01); match it wherever Family One House appears.\n<<<image_6>>> is City Head Communicator (PRP-028 V01); match it wherever City Head Communicator appears.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "1080p",
+        "seed": 792180072,
+        "speedramp": "auto",
+        "width": 1920
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261215_133345_269205d8-0159-46f0-a924-5af3a0729d51.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261215_133345_269205d8-0159-46f0-a924-5af3a0729d51_thumbnail.webp"
+    }
+  ]
+}

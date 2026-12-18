@@ -454,7 +454,7 @@ export function ReviewWorkspace({ items, catalog, episodeTitles, regenCfg, price
           active={i === current}
           near={planIndex >= 0 && Boolean(planOf(i)) && Math.abs(plans.indexOf(planOf(i)!) - planIndex) <= 1}
           onQueue={onQueue}
-          siblings={(planOf(i) ?? []).map((x) => ({ path: x.candidate.path, number: x.context.attemptNumber, stage: x.candidate.sidecar.stage, from: x.context.attemptFrom, here: x === i }))}
+          siblings={(planOf(i) ?? []).map((x) => ({ path: x.candidate.path, number: x.context.attemptNumber, stage: x.candidate.sidecar.stage, from: x.context.attemptFrom, finals: x.context.ownFinals, here: x === i }))}
           onOpen={setCurrentPath}
         />
       ))}

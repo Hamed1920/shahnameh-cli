@@ -21,3 +21,7 @@ export function studioPickSummary(p: { hfJobId: string; take: string; entity?: s
 export function regenerateSummary(p: { jobId: string; decisionId?: string }): string {
   return `Regenerate job ${p.jobId}${p.decisionId ? ` (decision ${p.decisionId})` : ''}`
 }
+
+export function finalizeSummary(p: { jobId: string }): string {
+  return `Send draft ${p.jobId} to 1080p`
+}

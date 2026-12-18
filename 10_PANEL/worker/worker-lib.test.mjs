@@ -453,3 +453,107 @@ test('finishesDraft: the tick decides; a note does not, changed refs/uploads/sou
   assert.equal(go({}, { sentRefs: undefined }).convert, false)
   assert.equal(go({}, { hfDraft: true }).reuse, true)
 })
+
+test('buildFinalJob: finishes the draft itself, or repeats its exact prompt; always 1080p, same shot', async () => {
+  const { buildFinalJob } = await import('./lib/final-job.mjs')
+  const entry = { params: [{ name: 'draft' }, { name: 'draft_job_id' }] }
+  const sidecar = {
+    jobId: 'J-1', model: 'seedance_2_5', stage: 'draft', target: 'SC001-SH0010', variant: 'V01', attempt: 2,
+    prompt: 'sent text', basePrompt: 'base text', hfDraft: true, hfJobId: 'hf-1',
+    refs: ['@CHR-001/V01'], sentRefs: ['@CHR-001/V01', '@LOC-001/V01'], params: { generate_audio: true, resolution: '480p' },
+  }
+  const go = (over = {}, cfg = { useHiggsfieldDrafts: true }) => buildFinalJob({
+    jobId: 'J-2', decision: {}, sidecar: { ...sidecar, ...over }, refs: sidecar.refs, entry, cfg,
+    params: { ...sidecar.params }, finalRes: '1080p', target: 'SC001-SH0010', enqueuedBy: 'panel:finalize',
+  })
+  const a = go()
+  assert.equal(a.convert, true)
+  assert.equal(a.record.draftJobId, 'hf-1')
+  assert.equal(a.record.stage, 'final')
+  assert.equal(a.record.parentJobId, 'J-1')
+  assert.equal(a.record.params.resolution, '1080p')
+  assert.equal(a.record.sentPrompt, 'sent text')
+  assert.deepEqual(a.record.refs, ['@CHR-001/V01', '@LOC-001/V01'])
+  assert.equal(a.record.enqueuedBy, 'panel:finalize')
+  const b = go({}, { useHiggsfieldDrafts: false })
+  assert.equal(b.convert, false)
+  assert.equal(b.record.draftJobId, undefined)
+  assert.equal(b.record.sentPrompt, 'sent text', 'a new generation with the exact prompt')
+  const c = go({ sentRefs: undefined })
+  assert.equal(c.reuse, false)
+  assert.equal(c.record.prompt, 'base text', 'older take: rebuilt from the base prompt')
+})
+
+test('finalizeProblem: only a draft with no final yet', async () => {
+  const { finalizeProblem } = await import('./lib/job-requests.mjs')
+  const src = { jobId: 'J-1', stage: 'draft' }
+  const sidecar = { stage: 'draft' }
+  assert.equal(finalizeProblem({ src, sidecar, queue: [src] }), null)
+  assert.match(finalizeProblem({ src: { ...src, stage: 'final' }, sidecar: { stage: 'final' }, queue: [] }), /only a draft/)
+  assert.equal(finalizeProblem({ src, sidecar, queue: [src, { jobId: 'J-9', parentJobId: 'J-1', stage: 'final' }] }), null, 'a second 1080p is allowed')
+  assert.match(finalizeProblem({ src: undefined, sidecar, queue: [] }), /not in the queue/)
+  // A revision of the draft is not its final.
+  assert.equal(finalizeProblem({ src, sidecar, queue: [src, { jobId: 'J-8', parentJobId: 'J-1', stage: 'draft' }] }), null)
+})
+
+test('sidecarFromQueue: a draft with no staging record is generated again, never finished', async () => {
+  const { sidecarFromQueue } = await import('./lib/job-requests.mjs')
+  const { buildFinalJob } = await import('./lib/final-job.mjs')
+  const src = { jobId: 'J-1', stage: 'draft', model: 'seedance_2_5', target: 'SC001-SH0010', variant: 'V01', prompt: 'p', basePrompt: 'bp', refs: ['@CHR-001/V01'], params: { duration: 10 } }
+  const sc = sidecarFromQueue(src)
+  const r = buildFinalJob({ jobId: 'J-2', decision: {}, sidecar: sc, refs: sc.refs, entry: { params: [{ name: 'draft' }, { name: 'draft_job_id' }] }, cfg: { useHiggsfieldDrafts: true }, params: sc.params, finalRes: '1080p', target: 'SC001-SH0010', enqueuedBy: 'panel:finalize' })
+  assert.equal(r.convert, false)
+  assert.equal(r.record.draftJobId, undefined)
+  assert.equal(r.record.prompt, 'bp')
+  assert.deepEqual(r.record.refs, ['@CHR-001/V01'])
+  assert.equal(r.record.params.resolution, '1080p')
+})
+
+test('shouldQueueFinal: noFinal queues nothing; convert:false still queues a final from scratch', async () => {
+  const { shouldQueueFinal } = await import('./lib/final-job.mjs')
+  assert.equal(shouldQueueFinal({ verdict: 'accepted' }), true)
+  assert.equal(shouldQueueFinal({ verdict: 'accepted', convert: false }), true)
+  assert.equal(shouldQueueFinal({ verdict: 'accepted', noFinal: true }), false)
+})
+
+test('finalize: a draft can be sent again; later 1080ps are new generations, versions count, a pending one needs a confirm', async () => {
+  const { buildFinalJob } = await import('./lib/final-job.mjs')
+  const { finalsOf, finalizeProblem } = await import('./lib/job-requests.mjs')
+  const entry = { params: [{ name: 'draft' }, { name: 'draft_job_id' }] }
+  const sidecar = {
+    jobId: 'J-1', model: 'seedance_2_5', stage: 'draft', target: 'SC001-SH0010', variant: 'V01', prompt: 'sent', basePrompt: 'base',
+    hfDraft: true, hfJobId: 'hf-1', refs: ['@CHR-001/V01'], sentRefs: ['@CHR-001/V01'], params: {},
+  }
+  const make = (made) => buildFinalJob({
+    jobId: 'J-2', decision: {}, sidecar, refs: sidecar.refs, entry, cfg: { useHiggsfieldDrafts: true }, params: {}, finalRes: '1080p',
+    target: 'SC001-SH0010', enqueuedBy: 'panel:finalize', version: made + 1, fromAttempt: 6, noConvert: made > 0,
+  })
+  const first = make(0)
+  assert.equal(first.record.draftJobId, 'hf-1')
+  assert.equal(first.record.finalVersion, 1)
+  assert.equal(first.record.fromAttempt, 6)
+  const second = make(1)
+  assert.equal(second.record.draftJobId, undefined, 'a draft is finished once')
+  assert.equal(second.record.sentPrompt, 'sent', 'the exact prompt again')
+  assert.deepEqual(second.record.refs, ['@CHR-001/V01'])
+  assert.equal(second.record.finalVersion, 2)
+  assert.equal(second.record.params.resolution, '1080p')
+
+  const queue = [
+    { jobId: 'J-1', stage: 'draft' },
+    { jobId: 'F-1', parentJobId: 'J-1', stage: 'final', enqueuedAt: '2026-01-01', draftJobId: 'hf-1' },
+    { jobId: 'F-2', parentJobId: 'J-1', stage: 'final', enqueuedAt: '2026-01-02' },
+    { jobId: 'X-1', parentJobId: 'J-1', stage: 'draft' },
+  ]
+  const done = async (id) => id === 'F-1'
+  const have = await finalsOf(queue, 'J-1', done)
+  assert.equal(have.made, 2)
+  assert.equal(have.pending, true, 'F-2 has not generated')
+  assert.equal(have.finishedItself, true)
+  assert.equal((await finalsOf(queue, 'J-1', async () => true)).pending, false)
+  assert.equal((await finalsOf([], 'J-1', done)).made, 0)
+  // Refusals unchanged
+  assert.equal(finalizeProblem({ src: queue[0], sidecar }), null, 'a draft that already has finals is still allowed')
+  assert.match(finalizeProblem({ src: undefined, sidecar }), /not in the queue/)
+  assert.match(finalizeProblem({ src: { stage: 'final' }, sidecar: { stage: 'final' } }), /only a draft/)
+})

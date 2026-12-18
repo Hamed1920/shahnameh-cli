@@ -1,14 +1,16 @@
 'use client'
 
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
-import { Check, ChevronDown, Columns2, Copy, GitBranch, History, TriangleAlert } from 'lucide-react'
+import { Check, ChevronDown, Columns2, Copy, GitBranch, History, Sparkles, TriangleAlert } from 'lucide-react'
+import { FinalBadges } from '@/components/finalize-button'
 import { RegenerateButton, type RegenerateConfig } from '@/components/regenerate-button'
 import { Button } from '@/components/ui/button'
 import { ContextMenu, type MenuEntry } from '@/components/ui/context-menu'
+import { makeAnotherLabel } from '@/lib/finalize'
 import { Badge } from '@/components/ui/text'
 import { TakeMedia } from '@/components/take-media'
 import { cn } from '@/lib/cn'
-import type { AttemptEntry, CatalogEntity } from '@/lib/types'
+import type { AttemptEntry, CatalogEntity, FinalOf } from '@/lib/types'
 
 // A fixed locale: with the default, the server (Node's locale) and the browser could
 // write the same date differently, and React would redraw the whole list to reconcile.
@@ -115,6 +117,9 @@ export function AttemptHistory({
   catalog,
   cfg,
   prices,
+  finalsFor,
+  pickedJobId = null,
+  onPickFinal,
 }: {
   /** Made before the take on screen. */
   history: AttemptEntry[]
@@ -127,6 +132,12 @@ export function AttemptHistory({
   /** What the "Continue from here" panel offers. */
   cfg: RegenerateConfig
   prices: Record<string, number>
+  /** An attempt's own 1080p, including one just requested from this page. */
+  finalsFor: (e: AttemptEntry) => FinalOf[]
+  /** The attempt selected for 1080p, if any. */
+  pickedJobId?: string | null
+  /** Select an attempt for 1080p: the banner on the page then asks to confirm. */
+  onPickFinal: (e: AttemptEntry) => void
 }) {
   // Right-click an attempt, or use its button: "Continue from here" opens the panel that fills in that
   // attempt's prompt, references and settings. Nothing is queued until Generate is pressed inside it.
@@ -151,6 +162,9 @@ export function AttemptHistory({
       },
       ...(h.effectivePrompt ? {} : { disabled: true as const }),
     },
+    ...(h.canFinalize
+      ? [{ label: makeAnotherLabel(h.number, finalsFor(h).length), icon: <Sparkles className="size-3.5" />, onSelect: () => onPickFinal(h) }]
+      : []),
     ...(h.video
       ? [{ label: comparing === h.key ? 'Stop comparing' : 'Compare with the current video', icon: <Columns2 className="size-3.5" />, onSelect: () => onCompare(comparing === h.key ? null : h) }]
       : []),
@@ -168,6 +182,8 @@ export function AttemptHistory({
       <ol className="space-y-3">
           {entries.map((h) => {
             const on = comparing === h.key
+            const fins = finalsFor(h)
+            const picked = pickedJobId === h.jobId
             return (
               <li
                 key={h.key}
@@ -177,7 +193,7 @@ export function AttemptHistory({
                 }}
                 className={cn(
                   'lit flex flex-col gap-5 rounded-xl border bg-panel p-4 transition-colors duration-200 sm:flex-row',
-                  on ? 'border-fg/60' : 'border-edge',
+                  picked ? 'border-accent' : on ? 'border-fg/60' : 'border-edge',
                 )}
               >
                 {h.video ? (
@@ -201,6 +217,8 @@ export function AttemptHistory({
                     {h.failed && <Badge tone="bad"><TriangleAlert aria-hidden className="mr-1 inline size-3" />failed, nothing made</Badge>}
                     {h.from !== null && <Badge tone="accent">branched from attempt {h.from}</Badge>}
                     {h.stage && <span className="ml-1 font-mono text-[11px] text-muted">{h.stage}</span>}
+                    <FinalBadges finals={fins} />
+                    {picked && <Badge tone="accent">selected for 1080p v{fins.length + 1}</Badge>}
                     {h.verdict === 'denied' && <Badge tone="bad">denied</Badge>}
                     {h.verdict === 'accepted' && <Badge tone="good">{h.stage === 'draft' ? 'draft approved' : 'accepted'}</Badge>}
                     {h.verdict === 'discarded' && <Badge tone="muted">discarded</Badge>}
@@ -213,6 +231,12 @@ export function AttemptHistory({
                         <Button type="button" size="sm" tone="outline" onClick={() => setContinuing(h)} className="h-7" title="Start the next attempt from this one: its prompt, references and settings, to look over first">
                           <GitBranch aria-hidden className="size-3.5" />
                           Continue from here
+                        </Button>
+                      )}
+                      {h.canFinalize && (
+                        <Button type="button" size="sm" tone={picked ? 'accent' : 'outline'} onClick={() => onPickFinal(h)} className="h-7" title="Render this draft at 1080p, whatever was decided about it">
+                          <Sparkles aria-hidden className="size-3.5" />
+                          {makeAnotherLabel(h.number, fins.length)}
                         </Button>
                       )}
                       {h.video && (

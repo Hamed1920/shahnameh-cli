@@ -34,7 +34,8 @@ import { runIndexOps } from './lib/index-ops.mjs'
 import { planJob } from './lib/plan.mjs'
 import { looksLikeWholePrompt } from './lib/note-shape.mjs'
 import { hasDraftStage, isVideoModel, newJobId, stageResolution } from './lib/batch.mjs'
-import { finishesDraft, modelEntry, soundOf } from './lib/model-schema.mjs'
+import { modelEntry, soundOf } from './lib/model-schema.mjs'
+import { buildFinalJob, shouldQueueFinal } from './lib/final-job.mjs'
 import { ensureFreshCatalog, loadCatalog } from './lib/models.mjs'
 import { configure as configureRequests, configureRunning, priceBatches, priceStudioTries, runJobRequests } from './lib/job-requests.mjs'
 
@@ -647,6 +648,9 @@ async function runGeneration(state, job, plan, { credits, sound, adopting }) {
     ...(hfDraft && { hfDraft: true }),
     // A final that is a draft finished, not generated again.
     ...(job.draftJobId && { convertedFrom: job.draftJobId }),
+    // Which 1080p of its draft this is, and (sent from Review) which attempt of the plan it came from.
+    ...(job.finalVersion && { finalVersion: job.finalVersion }),
+    ...(job.fromAttempt && { fromAttempt: job.fromAttempt }),
     createdAt: new Date().toISOString(),
     costCredits: credits ?? null,
     candidates,
@@ -794,7 +798,8 @@ async function runDecisions(state) {
         // final. Only a final render becomes the entity's asset.
         if (sidecar?.stage === 'draft') {
           await archiveDraft(d)
-          await enqueueFinal(d, sidecar, refs)
+          if (shouldQueueFinal(d)) await enqueueFinal(d, sidecar, refs)
+          else await log(`DRAFT ${sidecar.jobId} approved with no 1080p (another attempt is the one going to 1080p)`)
         } else {
           await promote(d, sidecar)
         }
@@ -888,10 +893,9 @@ function paramsFor(decision, sidecar) {
  * approved is the shot he gets.
  */
 async function enqueueFinal(decision, sidecar, refs) {
-  const stamp = new Date().toISOString().slice(0, 10).replace(/-/g, '')
-  const jobId = `J-${stamp}-${Math.random().toString(36).slice(2, 5).toUpperCase()}`
+  const jobId = newJobId()
   const finalRes = stageResolution(sidecar.model, 'final', cfg)
-  const params = { ...paramsFor(decision, sidecar), ...(finalRes && { resolution: finalRes }) }
+  const params = paramsFor(decision, sidecar)
 
   // The approved draft is what was approved, so its final sends the very same text and images:
   // not the prompt rebuilt from today's notes and rules, and never an earlier version of it.
@@ -901,27 +905,14 @@ async function enqueueFinal(decision, sidecar, refs) {
   // changed, or the reviewer unticked "Finish this exact draft" (finishesDraft). A note typed on
   // accepting is a remark kept in the review log: it neither blocks the finish nor reaches the final.
   const entry = modelEntry(loadCatalog(), sidecar.model)
-  const { convert, reuse } = finishesDraft({ decision, sidecar, refs, entry, cfg })
-
-  await appendJsonl(P.queue, {
-    jobId,
-    parentJobId: sidecar.jobId,
-    attempt: sidecar.attempt ?? 1,
-    stage: 'final',
-    target: await currentShotId(sidecar.target),
-    variant: sidecar.variant,
-    model: sidecar.model,
-    prompt: sidecar.basePrompt ?? sidecar.prompt,
-    basePrompt: sidecar.basePrompt ?? sidecar.prompt,
-    params,
-    ...(reuse && { sentPrompt: sidecar.prompt }),
-    ...(convert && { draftJobId: sidecar.hfJobId }),
-    refs: reuse ? sidecar.sentRefs : (refs ?? sidecar.refs ?? []),
-    revisionNotes: sidecar.revisionNotes ?? [],
-    label: sidecar.label ?? null,
-    enqueuedAt: new Date().toISOString(),
-    enqueuedBy: 'worker:final',
+  // Accepting a draft that already has a 1080p (sent from Review) makes another one: a new generation, version n+1.
+  const made = (await readJsonl(P.queue)).filter((q) => q.parentJobId === sidecar.jobId && q.stage === 'final').length
+  const { record, convert, reuse } = buildFinalJob({
+    jobId, decision, sidecar, refs, entry, cfg, params, finalRes,
+    target: await currentShotId(sidecar.target), enqueuedBy: 'worker:final',
+    version: made + 1, noConvert: made > 0,
   })
+  await appendJsonl(P.queue, record)
   await log(`FINAL QUEUED ${sidecar.jobId} -> ${jobId} at ${finalRes ?? 'its own resolution'}${convert ? ' by finishing the approved draft itself (no new generation)' : reuse ? " as a new generation with the approved draft's exact prompt" : ''}${'generate_audio' in params ? ` sound=${params.generate_audio}` : ''}`)
 }
 

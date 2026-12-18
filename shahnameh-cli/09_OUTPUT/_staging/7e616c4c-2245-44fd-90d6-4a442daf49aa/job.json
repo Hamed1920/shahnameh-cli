@@ -1,0 +1,132 @@
+{
+  "jobId": "J-20261215-K7E",
+  "parentJobId": "J-20261209-3FZ",
+  "hfJobId": "7e616c4c-2245-44fd-90d6-4a442daf49aa",
+  "attempt": 2,
+  "stage": "final",
+  "label": "PLAN 04",
+  "target": "SHM-EP018-SC004-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP018/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "BEGIN PROMPT\r\nPLAN 04 | HE GIVES THE ORDER WITH THE PICTURE STILL ON\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTER REFERENCES\r\n{{ZAHHAK}} @Zahhak (look 8)  {{COMMAND_LIAISON}} @Liaison Agent (look 1) \r\nLOCATION REFERENCE\r\n{{ZAHHAK_SECRET_UNDERGROUND_SURVEILLANCE_ROOM}} @Zahhak Surveillance Room (look 1) \r\nSCREEN CONTENT REFERENCE\r\n{{FEED_FAMILY_3_CHILDREN}} @Family Three Younger Child (look 1)  — reflected light and footage on the physical CRT only.\r\n\r\nSTART BLOCK\r\n\r\nCONTINUITY AND LIGHT\r\nThe dark underground hall has freestanding CRT televisions on low cabinets between massive stone arches. Only the actor playing Zahhak and the liaison are physically present. Use the prominent television at the RIGHT FOREGROUND of the room reference. The children's feed is still running. Mask on the stone floor immediately in front of the set; crown resting on its casing; staff leaning against its left side. Actor bent over, back to camera. Liaison waits several paces behind/right. Low practical spill and moving CRT light, no daylight. Black shoulder serpents continue subtle independent movement.\r\n\r\nCAMERA RHYTHM\r\nOne uninterrupted shot. Begin with the unsettled handheld camera left over from the break. Follow the actor's hand through the actual distance from the floor to his head. Settle into a slow push only when his breathing and posture return to Zahhak’s. No cut that hides the choice.\r\n\r\nSHOT 04-01 | 0–15s | FROM THE FLOOR BACK INTO THE ROLE\r\n0–4s: Start low behind his hip, on the mask beside the CRT cabinet. He reaches down and picks it up himself. Tilt up with his hand, moving directly behind his shoulder before his head enters frame. He puts the mask back on. His bare face is never seen, directly or in reflection.\r\n\r\n4–8s: Stay close as his right hand descends into frame and reaches forward to the crown on top of the television. Follow the hand all the way there. He lifts the crown clear of the casing and seats it deliberately over the masked head. Keep the children moving on the glass below him.\r\n\r\n8–11s: His left hand retrieves the staff from the cabinet’s left side. He takes his weight on it and straightens. One full audible breath. On the exhale his right wrist steadies. The camera comes level just behind his right shoulder. The liaison is still waiting; his radio has not moved.\r\n\r\n11–15s: Begin a very slow push. With his eyes still lowered toward the same children's image, Zahhak extends his right hand and completes the final command. Let the hand arrive and stop. Only THEN, soft in the background, the liaison acknowledges, raises the buttonless radio to his mask and begins transmitting. Stay with Zahhak through the brief closing squelch. The screen remains on.\r\n\r\nEND STATE: Crown and mask restored, staff in left hand, final order transmitted. Two people in the chamber.\r\nSOUND: Mask against cloth, crown lifted from the television, staff contacting stone, one full breath, low CRT hum, short radio squelch. NO MUSIC, NO AUDIBLE DIALOGUE, NO NARRATION.\r\nEND BLOCK\r\nEND PROMPT\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Zahhak (CHR-001 V08); match it wherever Zahhak appears.\n<<<image_2>>> is Liaison Agent (CHR-030 V01); match it wherever Liaison Agent appears.\n<<<image_3>>> is Zahhak Surveillance Room (LOC-053 V01); match it wherever Zahhak Surveillance Room appears.\n<<<image_4>>> is Staff - Bronze Cobra (PRP-001 V01); match it wherever Staff - Bronze Cobra appears.\n<<<image_5>>> is Liaison Agent Communicator (PRP-027 V01); match it wherever Liaison Agent Communicator appears.\n<<<image_6>>> is Family Three Younger Child (CHR-028 V01); match it wherever Family Three Younger Child appears.",
+  "basePrompt": "BEGIN PROMPT\r\nPLAN 04 | HE GIVES THE ORDER WITH THE PICTURE STILL ON\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTER REFERENCES\r\n{{ZAHHAK}} @Zahhak (look 8)  {{COMMAND_LIAISON}} @Liaison Agent (look 1) \r\nLOCATION REFERENCE\r\n{{ZAHHAK_SECRET_UNDERGROUND_SURVEILLANCE_ROOM}} @Zahhak Surveillance Room (look 1) \r\nSCREEN CONTENT REFERENCE\r\n{{FEED_FAMILY_3_CHILDREN}} @Family Three Younger Child (look 1)  — reflected light and footage on the physical CRT only.\r\n\r\nSTART BLOCK\r\n\r\nCONTINUITY AND LIGHT\r\nThe dark underground hall has freestanding CRT televisions on low cabinets between massive stone arches. Only the actor playing Zahhak and the liaison are physically present. Use the prominent television at the RIGHT FOREGROUND of the room reference. The children's feed is still running. Mask on the stone floor immediately in front of the set; crown resting on its casing; staff leaning against its left side. Actor bent over, back to camera. Liaison waits several paces behind/right. Low practical spill and moving CRT light, no daylight. Black shoulder serpents continue subtle independent movement.\r\n\r\nCAMERA RHYTHM\r\nOne uninterrupted shot. Begin with the unsettled handheld camera left over from the break. Follow the actor's hand through the actual distance from the floor to his head. Settle into a slow push only when his breathing and posture return to Zahhak’s. No cut that hides the choice.\r\n\r\nSHOT 04-01 | 0–15s | FROM THE FLOOR BACK INTO THE ROLE\r\n0–4s: Start low behind his hip, on the mask beside the CRT cabinet. He reaches down and picks it up himself. Tilt up with his hand, moving directly behind his shoulder before his head enters frame. He puts the mask back on. His bare face is never seen, directly or in reflection.\r\n\r\n4–8s: Stay close as his right hand descends into frame and reaches forward to the crown on top of the television. Follow the hand all the way there. He lifts the crown clear of the casing and seats it deliberately over the masked head. Keep the children moving on the glass below him.\r\n\r\n8–11s: His left hand retrieves the staff from the cabinet’s left side. He takes his weight on it and straightens. One full audible breath. On the exhale his right wrist steadies. The camera comes level just behind his right shoulder. The liaison is still waiting; his radio has not moved.\r\n\r\n11–15s: Begin a very slow push. With his eyes still lowered toward the same children's image, Zahhak extends his right hand and completes the final command. Let the hand arrive and stop. Only THEN, soft in the background, the liaison acknowledges, raises the buttonless radio to his mask and begins transmitting. Stay with Zahhak through the brief closing squelch. The screen remains on.\r\n\r\nEND STATE: Crown and mask restored, staff in left hand, final order transmitted. Two people in the chamber.\r\nSOUND: Mask against cloth, crown lifted from the television, staff contacting stone, one full breath, low CRT hum, short radio squelch. NO MUSIC, NO AUDIBLE DIALOGUE, NO NARRATION.\r\nEND BLOCK\r\nEND PROMPT",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "1080p"
+  },
+  "refs": [
+    "@CHR-001/V08",
+    "@CHR-030/V01",
+    "@LOC-053/V01",
+    "@PRP-001/V01",
+    "@PRP-027/V01",
+    "@CHR-028/V01"
+  ],
+  "sentRefs": [
+    "@CHR-001/V08",
+    "@CHR-030/V01",
+    "@LOC-053/V01",
+    "@PRP-001/V01",
+    "@PRP-027/V01",
+    "@CHR-028/V01"
+  ],
+  "convertedFrom": "fbe80486-271c-498e-94b1-09b0cba33bf9",
+  "createdAt": "2026-12-15T12:03:49.405Z",
+  "costCredits": 240,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261215_120248_7e616c4c-2245-44fd-90d6-4a442daf49aa.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-15T12:02:48.180867Z",
+      "display_name": "Seedance 2.5",
+      "id": "7e616c4c-2245-44fd-90d6-4a442daf49aa",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": false,
+        "draft_job_id": "fbe80486-271c-498e-94b1-09b0cba33bf9",
+        "duration": 15,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 1080,
+        "medias": [
+          {
+            "data": {
+              "id": "ce61fca5-6eaa-4340-82ff-6340b09b2c60",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/ce61fca5-6eaa-4340-82ff-6340b09b2c60.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "796055f7-30cc-4202-aa28-395d94b18433",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/796055f7-30cc-4202-aa28-395d94b18433.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "7fd10885-694b-44f3-9f76-d7694e2d22cf",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/7fd10885-694b-44f3-9f76-d7694e2d22cf.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "d3e82bad-0f45-410c-9c8c-3c74af2d1539",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/d3e82bad-0f45-410c-9c8c-3c74af2d1539.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "ab7731aa-0c7f-4824-a9d6-5ccf452bf802",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/ab7731aa-0c7f-4824-a9d6-5ccf452bf802.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "5747ab8b-af78-4aee-8023-919066c32981",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/5747ab8b-af78-4aee-8023-919066c32981.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "BEGIN PROMPT\r\nPLAN 04 | HE GIVES THE ORDER WITH THE PICTURE STILL ON\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTER REFERENCES\r\n{{ZAHHAK}} @Zahhak (look 8)  {{COMMAND_LIAISON}} @Liaison Agent (look 1) \r\nLOCATION REFERENCE\r\n{{ZAHHAK_SECRET_UNDERGROUND_SURVEILLANCE_ROOM}} @Zahhak Surveillance Room (look 1) \r\nSCREEN CONTENT REFERENCE\r\n{{FEED_FAMILY_3_CHILDREN}} @Family Three Younger Child (look 1)  — reflected light and footage on the physical CRT only.\r\n\r\nSTART BLOCK\r\n\r\nCONTINUITY AND LIGHT\r\nThe dark underground hall has freestanding CRT televisions on low cabinets between massive stone arches. Only the actor playing Zahhak and the liaison are physically present. Use the prominent television at the RIGHT FOREGROUND of the room reference. The children's feed is still running. Mask on the stone floor immediately in front of the set; crown resting on its casing; staff leaning against its left side. Actor bent over, back to camera. Liaison waits several paces behind/right. Low practical spill and moving CRT light, no daylight. Black shoulder serpents continue subtle independent movement.\r\n\r\nCAMERA RHYTHM\r\nOne uninterrupted shot. Begin with the unsettled handheld camera left over from the break. Follow the actor's hand through the actual distance from the floor to his head. Settle into a slow push only when his breathing and posture return to Zahhak’s. No cut that hides the choice.\r\n\r\nSHOT 04-01 | 0–15s | FROM THE FLOOR BACK INTO THE ROLE\r\n0–4s: Start low behind his hip, on the mask beside the CRT cabinet. He reaches down and picks it up himself. Tilt up with his hand, moving directly behind his shoulder before his head enters frame. He puts the mask back on. His bare face is never seen, directly or in reflection.\r\n\r\n4–8s: Stay close as his right hand descends into frame and reaches forward to the crown on top of the television. Follow the hand all the way there. He lifts the crown clear of the casing and seats it deliberately over the masked head. Keep the children moving on the glass below him.\r\n\r\n8–11s: His left hand retrieves the staff from the cabinet’s left side. He takes his weight on it and straightens. One full audible breath. On the exhale his right wrist steadies. The camera comes level just behind his right shoulder. The liaison is still waiting; his radio has not moved.\r\n\r\n11–15s: Begin a very slow push. With his eyes still lowered toward the same children's image, Zahhak extends his right hand and completes the final command. Let the hand arrive and stop. Only THEN, soft in the background, the liaison acknowledges, raises the buttonless radio to his mask and begins transmitting. Stay with Zahhak through the brief closing squelch. The screen remains on.\r\n\r\nEND STATE: Crown and mask restored, staff in left hand, final order transmitted. Two people in the chamber.\r\nSOUND: Mask against cloth, crown lifted from the television, staff contacting stone, one full breath, low CRT hum, short radio squelch. NO MUSIC, NO AUDIBLE DIALOGUE, NO NARRATION.\r\nEND BLOCK\r\nEND PROMPT\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Zahhak (CHR-001 V08); match it wherever Zahhak appears.\n<<<image_2>>> is Liaison Agent (CHR-030 V01); match it wherever Liaison Agent appears.\n<<<image_3>>> is Zahhak Surveillance Room (LOC-053 V01); match it wherever Zahhak Surveillance Room appears.\n<<<image_4>>> is Staff - Bronze Cobra (PRP-001 V01); match it wherever Staff - Bronze Cobra appears.\n<<<image_5>>> is Liaison Agent Communicator (PRP-027 V01); match it wherever Liaison Agent Communicator appears.\n<<<image_6>>> is Family Three Younger Child (CHR-028 V01); match it wherever Family Three Younger Child appears.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "1080p",
+        "seed": 471447021,
+        "speedramp": "auto",
+        "width": 1920
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261215_120248_7e616c4c-2245-44fd-90d6-4a442daf49aa.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261215_120248_7e616c4c-2245-44fd-90d6-4a442daf49aa_thumbnail.webp"
+    }
+  ]
+}

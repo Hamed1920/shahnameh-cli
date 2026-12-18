@@ -1,0 +1,132 @@
+{
+  "jobId": "J-20261215-XX4",
+  "parentJobId": "J-20261211-TPO",
+  "hfJobId": "de4aa427-39a6-4c8a-b8e6-781a1be9d058",
+  "attempt": 3,
+  "stage": "final",
+  "label": "PLAN 03",
+  "target": "SHM-EP018-SC003-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP018/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "BEGIN PROMPT\r\nPLAN 03 | THE CHILD MOVES; THE ACTOR STOPS\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTERS: {{CHAR_ZAHHAK}} @Zahhak (look 8) {{CHAR_LIAISON}} @Liaison Agent (look 1) \r\nLOCATION: {{LOC_UNDERGROUND_CRT_HALL}} @Zahhak Surveillance Room (look 1) \r\nPLAYBACK: {{FEED_FAMILY_3_CHILDREN}} @\r\nPROPS: {{PROP_MASK}} {{PROP_CROWN}} {{PROP_STAFF}} {{PROP_BUTTONLESS_RADIO}} @Liaison Agent Communicator (look 1) \r\n\r\nSTART BLOCK\r\nIn the dark arched hall, Zahhak faces the low CRT on the right side of the aisle. The liaison waits several paces behind, out of focus, radio lowered. Nobody else is inside the fictional room. Keep the established actor's REAL HAIR beneath the crown: visible hair at the temples, above the ears and across the back of his head. Crown and mask are removable objects; his hair belongs to his head. Preserve its texture and hairline throughout removal. No bald scalp, shaved head, bald cap or face reveal.\r\n\r\n00–03 | Close over Zahhak's left shoulder. On the CRT, the children are held inside their home. One watches the doorway. Zahhak rests his staff against the cabinet's left side. The children remain framed by the physical edges of the television.\r\n03–06 | Side close-up, mask and curved glass inches apart. He begins to give the waiting order, but only breath comes out. His fingers touch the glass over a child's sleeve. In the moving footage the child draws back. His fingers stay on the bare patch of glass.\r\n06–09 | Cut to his hand feeling for the crown. He takes it off and puts it on TOP of the cabinet. The camera sees his hair spring free where the crown compressed it. Hold long enough to read real strands in the CRT spill.\r\n09–12 | From behind his shoulder, he pulls the rigid mask forward, clear of his face. His fingers open. The mask drops to the FLOOR. Crown stays on the cabinet. Hair stays on his head. His turned shoulder conceals his bare face.\r\n12–15 | The operator reacts a beat late: the handheld frame tips, slips off the actor and drops toward floor height. For an instant a light-stand foot and the tip of a sound cable enter the edge of the picture. Finish crooked, still recording: mask on the floor, the actor standing beyond it. No cut to black.\r\n\r\nSOUND: CRT hum, a fingernail touching glass, crown settling softly, then the distinct hard sound of the mask hitting stone. No command, score or added sting.\r\nEND BLOCK\r\nEND PROMPT\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Zahhak (CHR-001 V08); match it wherever Zahhak appears.\n<<<image_2>>> is Liaison Agent (CHR-030 V01); match it wherever Liaison Agent appears.\n<<<image_3>>> is Zahhak Surveillance Room (LOC-053 V01); match it wherever Zahhak Surveillance Room appears.\n<<<image_4>>> is Staff - Bronze Cobra (PRP-001 V01); match it wherever Staff - Bronze Cobra appears.\n<<<image_5>>> is Liaison Agent Communicator (PRP-027 V01); match it wherever Liaison Agent Communicator appears.\n<<<image_6>>> is Family Three Younger Child (CHR-028 V01); match it wherever Family Three Younger Child appears.",
+  "basePrompt": "BEGIN PROMPT\r\nPLAN 03 | THE CHILD MOVES; THE ACTOR STOPS\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTERS: {{CHAR_ZAHHAK}} @Zahhak (look 8) {{CHAR_LIAISON}} @Liaison Agent (look 1) \r\nLOCATION: {{LOC_UNDERGROUND_CRT_HALL}} @Zahhak Surveillance Room (look 1) \r\nPLAYBACK: {{FEED_FAMILY_3_CHILDREN}} @\r\nPROPS: {{PROP_MASK}} {{PROP_CROWN}} {{PROP_STAFF}} {{PROP_BUTTONLESS_RADIO}} @Liaison Agent Communicator (look 1) \r\n\r\nSTART BLOCK\r\nIn the dark arched hall, Zahhak faces the low CRT on the right side of the aisle. The liaison waits several paces behind, out of focus, radio lowered. Nobody else is inside the fictional room. Keep the established actor's REAL HAIR beneath the crown: visible hair at the temples, above the ears and across the back of his head. Crown and mask are removable objects; his hair belongs to his head. Preserve its texture and hairline throughout removal. No bald scalp, shaved head, bald cap or face reveal.\r\n\r\n00–03 | Close over Zahhak's left shoulder. On the CRT, the children are held inside their home. One watches the doorway. Zahhak rests his staff against the cabinet's left side. The children remain framed by the physical edges of the television.\r\n03–06 | Side close-up, mask and curved glass inches apart. He begins to give the waiting order, but only breath comes out. His fingers touch the glass over a child's sleeve. In the moving footage the child draws back. His fingers stay on the bare patch of glass.\r\n06–09 | Cut to his hand feeling for the crown. He takes it off and puts it on TOP of the cabinet. The camera sees his hair spring free where the crown compressed it. Hold long enough to read real strands in the CRT spill.\r\n09–12 | From behind his shoulder, he pulls the rigid mask forward, clear of his face. His fingers open. The mask drops to the FLOOR. Crown stays on the cabinet. Hair stays on his head. His turned shoulder conceals his bare face.\r\n12–15 | The operator reacts a beat late: the handheld frame tips, slips off the actor and drops toward floor height. For an instant a light-stand foot and the tip of a sound cable enter the edge of the picture. Finish crooked, still recording: mask on the floor, the actor standing beyond it. No cut to black.\r\n\r\nSOUND: CRT hum, a fingernail touching glass, crown settling softly, then the distinct hard sound of the mask hitting stone. No command, score or added sting.\r\nEND BLOCK\r\nEND PROMPT",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "1080p"
+  },
+  "refs": [
+    "@CHR-001/V08",
+    "@CHR-030/V01",
+    "@LOC-053/V01",
+    "@PRP-001/V01",
+    "@PRP-027/V01",
+    "@CHR-028/V01"
+  ],
+  "sentRefs": [
+    "@CHR-001/V08",
+    "@CHR-030/V01",
+    "@LOC-053/V01",
+    "@PRP-001/V01",
+    "@PRP-027/V01",
+    "@CHR-028/V01"
+  ],
+  "convertedFrom": "7d60b3ac-6e6f-4ac0-8d18-421bf82a351f",
+  "createdAt": "2026-12-15T11:44:10.491Z",
+  "costCredits": 240,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261215_114249_de4aa427-39a6-4c8a-b8e6-781a1be9d058.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-15T11:42:49.508809Z",
+      "display_name": "Seedance 2.5",
+      "id": "de4aa427-39a6-4c8a-b8e6-781a1be9d058",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": false,
+        "draft_job_id": "7d60b3ac-6e6f-4ac0-8d18-421bf82a351f",
+        "duration": 15,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 1080,
+        "medias": [
+          {
+            "data": {
+              "id": "ab7f52b3-445a-4794-ab4f-36fa467a2ce4",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/ab7f52b3-445a-4794-ab4f-36fa467a2ce4.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "4e838508-b6a8-4043-bee3-c2ba6787eba7",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/4e838508-b6a8-4043-bee3-c2ba6787eba7.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "6b2ac463-c4da-4853-91a4-4e1e06506b91",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/6b2ac463-c4da-4853-91a4-4e1e06506b91.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "1574b42d-698f-475a-b39c-2b32ea7b7d6f",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/1574b42d-698f-475a-b39c-2b32ea7b7d6f.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "03182a2e-2718-4dda-a812-c1e452510f05",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/03182a2e-2718-4dda-a812-c1e452510f05.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "2d848235-f0e1-4a40-bd56-ad4efbb45316",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/2d848235-f0e1-4a40-bd56-ad4efbb45316.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "BEGIN PROMPT\r\nPLAN 03 | THE CHILD MOVES; THE ACTOR STOPS\r\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTERS: {{CHAR_ZAHHAK}} @Zahhak (look 8) {{CHAR_LIAISON}} @Liaison Agent (look 1) \r\nLOCATION: {{LOC_UNDERGROUND_CRT_HALL}} @Zahhak Surveillance Room (look 1) \r\nPLAYBACK: {{FEED_FAMILY_3_CHILDREN}} @\r\nPROPS: {{PROP_MASK}} {{PROP_CROWN}} {{PROP_STAFF}} {{PROP_BUTTONLESS_RADIO}} @Liaison Agent Communicator (look 1) \r\n\r\nSTART BLOCK\r\nIn the dark arched hall, Zahhak faces the low CRT on the right side of the aisle. The liaison waits several paces behind, out of focus, radio lowered. Nobody else is inside the fictional room. Keep the established actor's REAL HAIR beneath the crown: visible hair at the temples, above the ears and across the back of his head. Crown and mask are removable objects; his hair belongs to his head. Preserve its texture and hairline throughout removal. No bald scalp, shaved head, bald cap or face reveal.\r\n\r\n00–03 | Close over Zahhak's left shoulder. On the CRT, the children are held inside their home. One watches the doorway. Zahhak rests his staff against the cabinet's left side. The children remain framed by the physical edges of the television.\r\n03–06 | Side close-up, mask and curved glass inches apart. He begins to give the waiting order, but only breath comes out. His fingers touch the glass over a child's sleeve. In the moving footage the child draws back. His fingers stay on the bare patch of glass.\r\n06–09 | Cut to his hand feeling for the crown. He takes it off and puts it on TOP of the cabinet. The camera sees his hair spring free where the crown compressed it. Hold long enough to read real strands in the CRT spill.\r\n09–12 | From behind his shoulder, he pulls the rigid mask forward, clear of his face. His fingers open. The mask drops to the FLOOR. Crown stays on the cabinet. Hair stays on his head. His turned shoulder conceals his bare face.\r\n12–15 | The operator reacts a beat late: the handheld frame tips, slips off the actor and drops toward floor height. For an instant a light-stand foot and the tip of a sound cable enter the edge of the picture. Finish crooked, still recording: mask on the floor, the actor standing beyond it. No cut to black.\r\n\r\nSOUND: CRT hum, a fingernail touching glass, crown settling softly, then the distinct hard sound of the mask hitting stone. No command, score or added sting.\r\nEND BLOCK\r\nEND PROMPT\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Zahhak (CHR-001 V08); match it wherever Zahhak appears.\n<<<image_2>>> is Liaison Agent (CHR-030 V01); match it wherever Liaison Agent appears.\n<<<image_3>>> is Zahhak Surveillance Room (LOC-053 V01); match it wherever Zahhak Surveillance Room appears.\n<<<image_4>>> is Staff - Bronze Cobra (PRP-001 V01); match it wherever Staff - Bronze Cobra appears.\n<<<image_5>>> is Liaison Agent Communicator (PRP-027 V01); match it wherever Liaison Agent Communicator appears.\n<<<image_6>>> is Family Three Younger Child (CHR-028 V01); match it wherever Family Three Younger Child appears.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "1080p",
+        "seed": 1893455210,
+        "speedramp": "auto",
+        "width": 1920
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261215_114249_de4aa427-39a6-4c8a-b8e6-781a1be9d058.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261215_114249_de4aa427-39a6-4c8a-b8e6-781a1be9d058_thumbnail.webp"
+    }
+  ]
+}

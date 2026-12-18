@@ -38,6 +38,9 @@ export interface StagingSidecar {
   parentJobId: string | null
   hfJobId: string
   attempt: number
+  /** A 1080p of a draft: which version of it, and which attempt of the plan it came from (when sent from Review). */
+  finalVersion?: number
+  fromAttempt?: number
   /** Made as a Higgsfield draft, so that approving it untouched can finish this very draft at full quality. */
   hfDraft?: boolean
   /** draft = cheap preview; approving it queues the final. null for stills. */
@@ -116,6 +119,8 @@ export interface ReviewDecision {
   regenStage?: 'draft' | 'final'
   /** Only false is ever written: an accepted draft the reviewer asked to render again from scratch instead of finishing it. */
   convert?: boolean
+  /** Only true is ever written: an accepted draft that queues NO 1080p (another attempt of the plan is the one going to 1080p). */
+  noFinal?: boolean
 }
 
 export interface ReviewUpload {
@@ -258,6 +263,10 @@ export interface QueueItem {
   studio?: { sessionId: string; genId: string; proposal?: { kind: string; name: string; description?: string } }
   /** Runs ahead of batch work: someone is waiting on it in an open dialog. */
   priority?: boolean
+  /** A 1080p of a draft: which version of it (1, 2...) and, when sent from Review, which attempt it came from. */
+  stage?: 'draft' | 'final' | null
+  finalVersion?: number
+  fromAttempt?: number
 }
 
 /** A prompt reference token paired with the asset it resolved to, if any. */
@@ -270,6 +279,15 @@ export interface ResolvedReference {
   stale?: string
   /** A token for the same entity that does resolve today, offered as a one-click fix. */
   suggest?: { token: string; path: string }
+}
+
+/** What became of sending a draft to 1080p (lib/finalize.ts): the final's job, and where it stands. */
+export interface FinalOf {
+  /** The final's job id; null while the request has not been turned into a job yet. */
+  jobId: string | null
+  /** 1 for the first 1080p of this draft, 2 for the next... */
+  version: number
+  state: 'requested' | 'queued' | 'generating' | 'done' | 'failed'
 }
 
 /** One earlier attempt at the same shot, for the review history. */
@@ -313,6 +331,11 @@ export interface AttemptEntry {
   /** Project-relative video, where the worker left it. Null if it cannot be found. */
   video: string | null
   refs: string[]
+  /** This draft's own 1080p versions, oldest first (from Accept or from Send to 1080p). Empty when it has none. */
+  finals: FinalOf[]
+  /** A draft that generated: it can be sent to 1080p from here, as often as wanted, whatever was decided about it. */
+  canFinalize: boolean
+  finalizeCredits: number | null
 }
 
 /** Everything the review page shows about a candidate beyond the file itself. */
@@ -334,6 +357,11 @@ export interface ReviewContext {
   attemptNumber: number
   /** The attempt this take was continued from, when that is not simply the one before it. */
   attemptFrom: number | null
+  /** The same three as on an AttemptEntry, for the take on screen. */
+  ownFinals: FinalOf[]
+  canFinalize: boolean
+  /** Every 1080p of every attempt of this plan, the take on screen included. */
+  finals: { number: number; jobId: string | null; state: FinalOf['state']; version: number }[]
   /** Credit estimates, null when there is nothing to go on. */
   cost: { regenerate: number | null; final: number | null; /** One more try as a cheap draft: what Deny costs on a final. */ draft: number | null }
 }
@@ -580,6 +608,8 @@ export type JobRequest =
       /** Images added in the dialog. The worker files them before it queues anything. */
       uploads?: ReviewUpload[]
     })
+  /** An earlier draft take sent to 1080p (worker/lib/job-requests.mjs 'finalize'). */
+  | (JobRequestBase & { type: 'finalize'; jobId: string; decisionId?: string; /** The attempt's number on Review, for naming its 1080p. */ attemptNumber?: number; /** Confirmed as "another 1080p" of a draft that already has one waiting. */ again?: boolean })
   /** Fetch the Higgsfield model list again (worker/lib/models.mjs). */
   | (JobRequestBase & { type: 'models.refresh' })
   /** A generation that failed: run it again as queued, on the machine that asks... */
