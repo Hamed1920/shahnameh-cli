@@ -1,6 +1,6 @@
 {
  "_comment": "Written by the worker from `higgsfield model list` / `model get` (worker/lib/models.mjs). Do not edit by hand; refresh from the Prompts page or restart a worker once it is a day old.",
- "fetchedAt": "2026-12-14T16:56:52.299Z",
+ "fetchedAt": "2026-12-18T09:20:42.887Z",
  "models": {
   "3d_jutsu_angles": {
    "job_type": "3d_jutsu_angles",
@@ -2607,7 +2607,9 @@
       "4:3",
       "1:1",
       "3:4",
-      "9:16"
+      "9:16",
+      "UHD",
+      "DCI"
      ]
     },
     {
@@ -2623,6 +2625,16 @@
      "required": false,
      "min": 2,
      "max": 45
+    },
+    {
+     "name": "dynamic_range",
+     "type": "string|null",
+     "default": null,
+     "required": false,
+     "enum": [
+      "sdr",
+      "hdr"
+     ]
     },
     {
      "name": "end_image",
@@ -2667,7 +2679,8 @@
      "enum": [
       "480p",
       "720p",
-      "1080p"
+      "1080p",
+      "4k"
      ]
     },
     {
@@ -2687,7 +2700,11 @@
     "(params.start_image == null && params.end_image == null) || (size(params.image_references) + size(params.video_references) + size(params.audio_references) == 0)",
     "params.mode != \"video_edit\" || (size(params.video_references) == 1 && params.start_image == null && params.end_image == null)",
     "params.mode != \"video_extend\" || (size(params.video_references) >= 1 && params.start_image == null && params.end_image == null)",
-    "params.mode != \"video_extend\" || (size(params.image_references) == 0 && size(params.audio_references) == 0)"
+    "params.mode != \"video_extend\" || (size(params.image_references) == 0 && size(params.audio_references) == 0)",
+    "params.dynamic_range == null || params.resolution == \"4k\"",
+    "!(params.aspect_ratio in [\"UHD\", \"DCI\"]) || params.resolution == \"4k\"",
+    "params.resolution != \"4k\" || params.mode == \"generate\" || params.aspect_ratio == \"auto\"",
+    "params.resolution != \"4k\" || size(params.prompt) <= 20000"
    ],
    "ruleDetails": [
     {
@@ -2705,6 +2722,22 @@
     {
      "cel": "params.mode != \"video_extend\" || (size(params.image_references) == 0 && size(params.audio_references) == 0)",
      "message": "video extension does not accept image or audio references"
+    },
+    {
+     "cel": "params.dynamic_range == null || params.resolution == \"4k\"",
+     "message": "dynamic_range requires 4k resolution"
+    },
+    {
+     "cel": "!(params.aspect_ratio in [\"UHD\", \"DCI\"]) || params.resolution == \"4k\"",
+     "message": "UHD and DCI aspect ratios require 4k resolution"
+    },
+    {
+     "cel": "params.resolution != \"4k\" || params.mode == \"generate\" || params.aspect_ratio == \"auto\"",
+     "message": "4k video editing and extension require auto aspect ratio"
+    },
+    {
+     "cel": "params.resolution != \"4k\" || size(params.prompt) <= 20000",
+     "message": "a 4k prompt takes up to 20000 characters"
     }
    ],
    "refs": {
@@ -2718,11 +2751,12 @@
    },
    "stages": {
     "draft": "480p",
-    "final": "1080p",
+    "final": "4k",
     "options": [
      "480p",
      "720p",
-     "1080p"
+     "1080p",
+     "4k"
     ]
    }
   },
@@ -3779,6 +3813,133 @@
    },
    "sound": null,
    "stages": null
+  },
+  "kling_4_5_preview": {
+   "job_type": "kling_4_5_preview",
+   "display_name": "Kling 4.5 Preview",
+   "type": "video",
+   "usable": true,
+   "params": [
+    {
+     "name": "aspect_ratio",
+     "type": "string",
+     "default": "16:9",
+     "required": false,
+     "enum": [
+      "21:9",
+      "16:9",
+      "4:3",
+      "1:1",
+      "3:4",
+      "9:16",
+      "auto"
+     ]
+    },
+    {
+     "name": "batch_size",
+     "type": "integer",
+     "default": 1,
+     "required": false,
+     "enum": [
+      "1"
+     ]
+    },
+    {
+     "name": "draft",
+     "type": "boolean",
+     "default": false,
+     "required": false
+    },
+    {
+     "name": "draft_job_id",
+     "type": "string|null",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "draft_upscale_model",
+     "type": "string|null",
+     "default": null,
+     "required": false,
+     "enum": [
+      "kling_4_5_preview"
+     ]
+    },
+    {
+     "name": "duration",
+     "type": "integer",
+     "default": 10,
+     "required": false,
+     "min": 3,
+     "max": 45
+    },
+    {
+     "name": "end_image",
+     "type": "object|null",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "folder_id",
+     "type": "string|null",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "image_references",
+     "type": "array",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "prompt",
+     "type": "string",
+     "default": "",
+     "required": false
+    },
+    {
+     "name": "prompt_mode",
+     "type": "string|null",
+     "default": null,
+     "required": false,
+     "enum": [
+      "director",
+      "precision"
+     ]
+    },
+    {
+     "name": "resolution",
+     "type": "string",
+     "default": "1080p",
+     "required": false,
+     "enum": [
+      "480p",
+      "1080p"
+     ]
+    },
+    {
+     "name": "start_image",
+     "type": "object|null",
+     "default": null,
+     "required": false
+    }
+   ],
+   "rules": [],
+   "ruleDetails": [],
+   "refs": {
+    "param": "image_references",
+    "max": 12,
+    "min": 0
+   },
+   "sound": null,
+   "stages": {
+    "draft": "480p",
+    "final": "1080p",
+    "options": [
+     "480p",
+     "1080p"
+    ]
+   }
   },
   "kling_image_4_0": {
    "job_type": "kling_image_4_0",
@@ -5046,6 +5207,150 @@
     ]
    }
   },
+  "muse_image_2_0": {
+   "job_type": "muse_image_2_0",
+   "display_name": "Muse Image 2.0",
+   "type": "image",
+   "usable": true,
+   "params": [
+    {
+     "name": "aspect_ratio",
+     "type": "string",
+     "default": "auto",
+     "required": false,
+     "enum": [
+      "auto",
+      "1:1",
+      "16:9",
+      "9:16",
+      "4:3",
+      "3:4",
+      "3:2",
+      "2:3",
+      "4:5",
+      "5:4",
+      "21:9"
+     ]
+    },
+    {
+     "name": "image_references",
+     "type": "array",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "prompt",
+     "type": "string",
+     "default": null,
+     "required": true
+    },
+    {
+     "name": "resolution",
+     "type": "string",
+     "default": "1k",
+     "required": false,
+     "enum": [
+      "1k",
+      "2k"
+     ]
+    }
+   ],
+   "rules": [],
+   "ruleDetails": [],
+   "refs": {
+    "param": "image_references",
+    "max": 12,
+    "min": 0
+   },
+   "sound": null,
+   "stages": null
+  },
+  "muse_video_2_0": {
+   "job_type": "muse_video_2_0",
+   "display_name": "Muse Video 2.0",
+   "type": "video",
+   "usable": true,
+   "params": [
+    {
+     "name": "aspect_ratio",
+     "type": "string",
+     "default": "16:9",
+     "required": false,
+     "enum": [
+      "16:9",
+      "9:16",
+      "4:3",
+      "3:4",
+      "1:1",
+      "21:9"
+     ]
+    },
+    {
+     "name": "audio_references",
+     "type": "array",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "duration",
+     "type": "integer",
+     "default": 5,
+     "required": false,
+     "min": 4,
+     "max": 30
+    },
+    {
+     "name": "image_references",
+     "type": "array",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "mode",
+     "type": "string",
+     "default": "generate",
+     "required": false,
+     "enum": [
+      "generate",
+      "video_edit",
+      "video_extend"
+     ]
+    },
+    {
+     "name": "prompt",
+     "type": "string",
+     "default": null,
+     "required": true
+    },
+    {
+     "name": "video_references",
+     "type": "array",
+     "default": null,
+     "required": false
+    }
+   ],
+   "rules": [
+    "params.mode != \"video_edit\" || (size(params.video_references) == 1 && size(params.audio_references) == 0)",
+    "params.mode != \"video_extend\" || (size(params.video_references) == 1 && size(params.image_references) == 0 && size(params.audio_references) == 0)"
+   ],
+   "ruleDetails": [
+    {
+     "cel": "params.mode != \"video_edit\" || (size(params.video_references) == 1 && size(params.audio_references) == 0)",
+     "message": "video editing requires exactly one video and no audio"
+    },
+    {
+     "cel": "params.mode != \"video_extend\" || (size(params.video_references) == 1 && size(params.image_references) == 0 && size(params.audio_references) == 0)",
+     "message": "video extension requires exactly one video and nothing else"
+    }
+   ],
+   "refs": {
+    "param": "image_references",
+    "max": 12,
+    "min": 0
+   },
+   "sound": null,
+   "stages": null
+  },
   "nano_banana": {
    "job_type": "nano_banana",
    "display_name": "Nano Banana",
@@ -5699,6 +6004,76 @@
     "param": "image_references",
     "max": 12,
     "min": 0
+   },
+   "sound": null,
+   "stages": null
+  },
+  "nano_banana_3_layer_separation": {
+   "job_type": "nano_banana_3_layer_separation",
+   "display_name": "Nano Banana 3 Layer Separation",
+   "type": "image",
+   "usable": true,
+   "params": [
+    {
+     "name": "image_references",
+     "type": "array",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "layer_count",
+     "type": "integer",
+     "default": 4,
+     "required": false
+    },
+    {
+     "name": "mask",
+     "type": "object|null",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "prompt",
+     "type": "string|null",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "resolution",
+     "type": "string",
+     "default": "1k",
+     "required": false,
+     "enum": [
+      "1k",
+      "2k",
+      "4k"
+     ]
+    },
+    {
+     "name": "thinking_level",
+     "type": "string",
+     "default": "medium",
+     "required": false,
+     "enum": [
+      "minimal",
+      "medium",
+      "high"
+     ]
+    }
+   ],
+   "rules": [
+    "size(params.image_references) == 1"
+   ],
+   "ruleDetails": [
+    {
+     "cel": "size(params.image_references) == 1",
+     "message": "exactly one image_references entry is required"
+    }
+   ],
+   "refs": {
+    "param": "image_references",
+    "max": 1,
+    "min": 1
    },
    "sound": null,
    "stages": null
@@ -6801,6 +7176,12 @@
       "std",
       "fast"
      ]
+    },
+    {
+     "name": "preset_id",
+     "type": "string|null",
+     "default": null,
+     "required": false
     },
     {
      "name": "prompt",
