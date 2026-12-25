@@ -14,7 +14,7 @@ import { panelProvider } from '@/lib/job-requests'
 import { getProjectVersion } from '@/lib/live'
 import { getProject, publicInfo } from '@/lib/projects'
 import { isBlocks } from '@/lib/structure'
-import { apiKeyPresent } from '@/worker/lib/provider-setting.mjs'
+import { hasApiKey } from '@/lib/api-key'
 import { getGeneratingJobIds, getLearnings, getPending, getQueue, getWaitingJobs, getWorkerState, getWorkerStatus } from '@/lib/store'
 
 export async function generateMetadata({ params }: LayoutProps<'/[project]'>): Promise<Metadata> {
@@ -106,7 +106,7 @@ export default async function ProjectLayout({ children, params }: LayoutProps<'/
             provider={provider}
             canSwitchProvider={canSwitchProvider}
             // Only whether there is one: nothing of the key itself goes to the browser.
-            apiKeySet={apiKeyPresent()}
+            apiKeySet={hasApiKey()}
             held={waiting.filter((q) => heldIds.has(q.jobId)).length}
           />
           {/* A size container, so a page's sticky bar can bleed to its full width (StickyHeader). */}

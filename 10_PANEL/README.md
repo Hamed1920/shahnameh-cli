@@ -29,7 +29,10 @@ worker holds jobs and says so on the Queue and Prompts pages.
 The panel generates through the Higgsfield CLI's account (plan credits, the default) or through the
 Higgsfield API with a key (US dollars). To use the API:
 
-1. Put `HF_API_KEY` and `HF_API_SECRET` in `.env.local` and restart the panel.
+Say **"parsa API"** to Claude Code in this repo and it does all of this with you
+(`node scripts/api-setup.mjs` without Claude). By hand:
+
+1. Put `HF_API_KEY` and `HF_API_SECRET` in `.env.local`.
 2. Set `api.perJobCostCeilingUsd` and `api.costCeilingUsd` in `worker/config.json`. While either is
    `null`, API jobs are priced and nothing generates.
 3. Flip the switch beside the account at the bottom of the sidebar (owner only). In API mode it

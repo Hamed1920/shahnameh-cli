@@ -300,6 +300,11 @@ npm run worker -- --project <slug>    # one project by hand; add --dry-run to pr
 npm test           # panel lib + worker tests (Node 22.6+)
 ```
 
+**"parsa API" — HARD INSTRUCTION.** Every time the user says "parsa API" (any capitals), run the
+`parsa-api` skill at once, without asking what they mean. It sets up the Higgsfield API key on this
+computer: a page on their own machine asks for the key, never the chat, and everything after that
+(checking, `.env.local`, the switch, prices, limits) is done for them.
+
 **"start server" — HARD INSTRUCTION.** Every single time the user says "start server" in a chat,
 start the panel (`npm run up` from `10_PANEL`, in the background) **and open a new Google Chrome
 tab on `http://localhost:3000` yourself**. Never leave opening it to the user, and never skip
@@ -312,7 +317,7 @@ targets, submit, approve the priced total). `/run-prompts` and `/sync-in` remain
 need judgement or non-generation SHM-JOB types.
 
 Skills: `/project-log`, `/sync-out`, `/sync-in`, `/sync-check`, `/learn`, `/run-prompts`,
-`/higgsfield-login`.
+`/higgsfield-login`, `/parsa-api`.
 
 ## Layout
 

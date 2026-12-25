@@ -4,6 +4,7 @@ import { cliProblem, hfJson } from '../worker/lib/hf.mjs'
 // api.mjs itself, not providers/index.mjs: that also loads the CLI provider, which the panel never needs.
 import { api } from '../worker/lib/providers/api.mjs'
 import { parseLedger, spentInWindow } from '../worker/lib/spend.mjs'
+import { hasApiKey } from './api-key.ts'
 import { panelProvider } from './job-requests.ts'
 import type { Provider } from './money'
 import { listProjects } from './projects.ts'
@@ -66,6 +67,7 @@ async function askCli(): Promise<Asked> {
 async function askApi(): Promise<Asked> {
   const blocked = apiBlockedReason()
   if (blocked) return { ok: false, provider: 'api', reason: blocked }
+  hasApiKey() // picks up a key added since the panel started
   const a = (await api.account()) as { ok: boolean; label?: string; reason?: string }
   return a.ok
     ? { ok: true, provider: 'api', label: a.label ?? 'API key' }

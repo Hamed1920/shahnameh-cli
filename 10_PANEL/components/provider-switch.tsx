@@ -13,7 +13,7 @@ const OPTIONS: readonly { value: Provider; label: string; means: string }[] = [
   { value: 'api', label: 'API', means: 'The API key on this computer. Spends US dollars.' },
 ]
 
-const NO_KEY = 'No API key on this computer. Add it to 10_PANEL/.env.local and restart the panel.'
+const NO_KEY = 'No API key on this computer. Say "parsa API" to Claude in this folder to add one.'
 
 /**
  * CLI or API, beside the account in the sidebar.

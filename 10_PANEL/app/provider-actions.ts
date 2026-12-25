@@ -2,9 +2,10 @@
 
 import { revalidatePath } from 'next/cache'
 import { gate } from '@/lib/actor'
+import { hasApiKey } from '@/lib/api-key'
 import { freshCatalog } from '@/lib/catalog'
 import { projectsDir } from '@/lib/projects'
-import { PROVIDERS, apiKeyPresent, setProvider } from '@/worker/lib/provider-setting.mjs'
+import { PROVIDERS, setProvider } from '@/worker/lib/provider-setting.mjs'
 
 /**
  * Flip how this machine generates: the CLI's credits or the API's dollars.
@@ -17,8 +18,8 @@ export async function switchProvider(project: string, provider: string): Promise
   const g = await gate(project, 'workers.control')
   if (!g.ok) return { ok: false, error: g.error }
   if (!PROVIDERS.includes(provider)) return { ok: false, error: 'Choose CLI or API.' }
-  if (provider === 'api' && !apiKeyPresent()) {
-    return { ok: false, error: 'No API key on this computer. Add HF_API_KEY and HF_API_SECRET to 10_PANEL/.env.local, then restart the panel.' }
+  if (provider === 'api' && !hasApiKey()) {
+    return { ok: false, error: 'No API key on this computer. Say "parsa API" to Claude in this folder to add one.' }
   }
   try {
     setProvider(provider, projectsDir())

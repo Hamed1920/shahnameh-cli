@@ -123,6 +123,11 @@ By default the worker uses the Higgsfield account you signed in to, and spends i
 It can use an **API key** instead, which spends **US dollars** you have added at
 **https://console.higgsfield.ai**. You can switch back and forth.
 
+**The easy way:** open Claude Code in this folder and type **`parsa API`**. A page opens in your
+browser. Paste your key there, and Claude does the rest.
+
+**By hand:**
+
 1. Get your key from the console. It has two parts: a key ID and a secret.
 2. In the `10_PANEL` folder, open the file `.env.local` with Notepad. If there is none, create it (save it with that
    exact name, not `.env.local.txt`).
@@ -134,7 +139,7 @@ It can use an **API key** instead, which spends **US dollars** you have added at
    ```
 
    Keep the key private. Don't send it in a chat or an email.
-4. Stop the panel and the worker and start them again (Parts 5 and 2).
+4. Reload the panel's page. It finds the key by itself.
 5. In the panel, use the **CLI / API** switch at the bottom of the left menu. Only the owner can.
 6. Before anything can be generated through the API, two dollar limits have to be set. Ask Claude
    Code to *"set the API spend limits"* and say the amounts. Until then, prices are shown but
@@ -427,7 +432,7 @@ them (the commands above), run `git pull` on the worker's computer, and that wor
 | **"Port 3000 is in use"** | The panel is already running in another window. Use that one, or close all PowerShell windows and start again. |
 | **"Cannot find module"** or **"next is not recognized"** | The panel's parts are missing. Do Part 1, Step 6 (`npm.cmd install` in `10_PANEL`). |
 | **Worker says `HOLD ... not authenticated`** | The Higgsfield sign-in expired. Do Part 1, Step 5 again, then restart the worker. |
-| **The CLI / API switch is greyed out** | No API key was found. Check the two lines in `10_PANEL\.env.local`, then restart the panel. |
+| **The CLI / API switch is greyed out** | No API key was found. Type `parsa API` in Claude Code, or check the two lines in `10_PANEL\.env.local`. |
 | **`the Higgsfield API key was not accepted`** | The key is wrong or was removed. Copy it again from the console. |
 | **A message about balance or adding funds** | Add money at console.higgsfield.ai. The job then runs. |
 | **`set the API spend limits`** | See *Using an API key instead*, step 6. Nothing was spent. |

@@ -237,11 +237,11 @@ describes each.
 
 | Reason | What it means, what to do |
 |---|---|
-| `no Higgsfield API key is set: add HF_API_KEY and HF_API_SECRET to 10_PANEL/.env.local` | Both are needed. Add them and restart the panel. |
+| `no Higgsfield API key is set: add HF_API_KEY and HF_API_SECRET to 10_PANEL/.env.local` | Both are needed. Say "parsa API" to Claude Code, or add them by hand. |
 | `... has characters a key cannot have; paste them again` | Something stray came along with the copy. |
 | `the Higgsfield API key was not accepted` | `401`. Wrong, revoked or mistyped key. |
 | `the Higgsfield API refused: not enough funds, or the key is disabled or expired; ...` | `403` with no code that says which. Check the balance and the key; the job runs on a later pass. |
-| `this Higgsfield API key is disabled: ...` / `... has expired: ...` | `403` with `api_key_disabled` / `api_key_expired`. Replace the key and restart the panel. |
+| `this Higgsfield API key is disabled: ...` / `... has expired: ...` | `403` with `api_key_disabled` / `api_key_expired`. Replace the key ("parsa API"). |
 | `the Higgsfield API refused for lack of funds: add funds in the Higgsfield console` | `402`. Add funds; the job runs on a later pass. |
 | `set the API spend limits (api.perJobCostCeilingUsd and api.costCeilingUsd in worker/config.json) before anything generates through the API` | Expected until both limits are set. Nothing was spent. |
 | `<model> is not available through the Higgsfield API; switch to CLI for this model` | The model is not in `API_CATALOG.json`. Nothing is substituted. |
