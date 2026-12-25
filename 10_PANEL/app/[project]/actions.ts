@@ -10,6 +10,8 @@ import { Invalid, parseJsonArray, readUploads, type PendingUpload } from '@/lib/
 import { getCandidates, getLearnings, resolveRefToken } from '@/lib/store'
 import { revalidateProject } from '@/lib/revalidate'
 import { gate, whoStamp } from '@/lib/actor'
+import { panelProvider, providerMismatch } from '@/lib/job-requests'
+import type { Provider } from '@/lib/money'
 import type { Project } from '@/lib/projects'
 import { MACHINE } from '@/worker/lib/machine.mjs'
 import type { Candidate, Learning, ReviewDecision, Verdict } from '@/lib/types'
@@ -152,10 +154,16 @@ export async function decide(
       ? formData.get('regenStage') === 'final' ? 'final' : 'draft'
       : null
 
+  // Read once: what is checked against the page is what the record is stamped with.
+  const provider = panelProvider()
+
   // Accepting a draft buys the final and denying with requeue buys a revision: both spend (worker.mjs runDecisions).
   if (regenerates) {
     const spend = await gate(pr.slug, 'review.decide.spend')
     if (!spend.ok) return { ok: false, error: spend.error }
+    // Optional field: what the page was showing prices in. Checked on validateOnly and again on the real submit.
+    const moved = providerMismatch(formData.get('shownProvider'), provider)
+    if (moved) return { ok: false, error: moved }
   }
 
   // A discard files nothing: uploads and reference edits on the form are ignored.
@@ -178,12 +186,14 @@ export async function decide(
   // seconds of Undo. Errors must surface now, while the reviewer is still here.
   if (formData.get('validateOnly') === '1') return { ok: true }
 
-  const record: ReviewDecision = {
+  const record: ReviewDecision & { provider: Provider } = {
     id,
     ts: new Date().toISOString(),
     ...whoStamp(actor),
     // The machine that decided: only its worker applies it (worker/lib/machine.mjs).
     machine: MACHINE,
+    // What any job this decision causes is generated through. From the switch, never the form.
+    provider,
     candidate: candidatePath,
     jobId: candidate.sidecar.jobId,
     hfJobId: candidate.hfJobId,

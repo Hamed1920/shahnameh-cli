@@ -7,13 +7,15 @@ import { DOCUMENT_EXT, MAX_DOCUMENTS, MAX_DOCUMENT_BYTES, documentToText } from 
 import { appendJobRequest, newBatchId, newRequestId } from '@/lib/job-requests'
 import { gate, gateMode, whoStamp } from '@/lib/actor'
 import { authEnabled } from '@/lib/actor-core'
-import { batchSummary } from '@/lib/approval-summary'
+import { batchSummary, expectedTotals } from '@/lib/approval-summary'
 import { approvableBatch, doApproveBatch, type ApproveBatchPayload } from '@/lib/exec/batch'
 import { proposeApproval } from '@/lib/propose'
+import type { Amount } from '@/lib/money'
 import { requireProject } from '@/lib/projects'
 import { isBlocks } from '@/lib/structure'
 import { revalidateProject } from '@/lib/revalidate'
-import { getBatches, getCatalog, getQueue, getShotMoves, getWorkerConfig, readJsonl, resolveRefToken } from '@/lib/store'
+import { getBatches, getCatalog, getQueue, getShotMoves, getWorkerConfig, panelProvider, readJsonl, resolveRefToken } from '@/lib/store'
+import { providerConfig } from '@/lib/finalize'
 import fs from 'node:fs/promises'
 import path from 'node:path'
 import { MAX_ADD_TOTAL_BYTES, MAX_ADD_UPLOADS } from '@/lib/indexing'
@@ -112,7 +114,7 @@ export async function submitBatch(formData: FormData): Promise<{ ok: boolean; ba
   if (payload.rows.length > 200) return { ok: false, error: 'At most 200 prompts in one batch.' }
 
   const [catalog, cfg] = await Promise.all([getCatalog(pr), getWorkerConfig()])
-  const rowCfg: RowConfig = { code: pr.code, pinned: (cfg.pinnedModels as string[] | undefined) ?? [], blocks: isBlocks(pr) }
+  const rowCfg: RowConfig = { code: pr.code, pinned: (providerConfig(cfg, panelProvider()).pinnedModels as string[] | undefined) ?? [], blocks: isBlocks(pr) }
   const rowErrors: Record<string, string[]> = {}
   for (const row of payload.rows) {
     const problems = checkRow(row, catalog, payload.rows, payload.defaults, rowCfg)
@@ -218,10 +220,11 @@ export async function generateFromPrompt(formData: FormData): Promise<{ ok: bool
   return { ok: true, batchId }
 }
 
-export async function approveBatch(project: string, batchId: string, expectedTotal: number | null): Promise<{ ok: boolean; error?: string; pending?: boolean; message?: string }> {
+export async function approveBatch(project: string, batchId: string, expected: Amount | null): Promise<{ ok: boolean; error?: string; pending?: boolean; message?: string }> {
   const g = await gateMode(project, 'batch.approve')
   if (!g.ok) return { ok: false, error: g.error }
-  const payload: ApproveBatchPayload = { batchId, expectedTotal: expectedTotal == null ? null : Number(expectedTotal) }
+  // The figure on the button, in the unit the batch was priced in: the worker refuses if it moved.
+  const payload: ApproveBatchPayload = { batchId, ...expectedTotals(expected) }
   if (g.mode === 'propose') {
     // Someone who must ask: nothing is appended and nothing can spend until Hamed approves.
     const found = await approvableBatch(project, batchId)
@@ -234,7 +237,7 @@ export async function approveBatch(project: string, batchId: string, expectedTot
   // The Activity Log: only a blocks project with login on (it needs the database). The JSONL record is untouched.
   if (result.ok && authEnabled() && isBlocks(await requireProject(project))) {
     const { audit } = await import('@/lib/audit')
-    await audit({ project, actor: g.actor, action: 'batch.approve', objectType: 'batch', objectId: batchId, detail: { expectedTotal: payload.expectedTotal } })
+    await audit({ project, actor: g.actor, action: 'batch.approve', objectType: 'batch', objectId: batchId, detail: payload.expectedTotalUsd != null ? { expectedTotalUsd: payload.expectedTotalUsd } : { expectedTotal: payload.expectedTotal } })
   }
   return result
 }

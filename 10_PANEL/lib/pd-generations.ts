@@ -18,6 +18,7 @@ import {
   type MappedOutput, type RawDecision, type RawJob, type RawRequest, type RawSidecar,
 } from './pd-gen-map.ts'
 import type { Project } from './projects'
+import { parseLedger } from '../worker/lib/spend.mjs'
 import { getDecisions, getJobRequests, getQueue, getShotMoves, getWorkerState, readText } from './store'
 import { displayOf } from './pd/keys.ts'
 
@@ -148,6 +149,8 @@ export interface GenerationState {
   decision: 'accepted' | 'denied' | 'discarded' | 'pending'
   /** Project-relative path of the file as it is now, or null. */
   file: string | null
+  /** What an API take cost. The database has a credits column only, so this comes from the files. */
+  costUsd: number | null
 }
 
 /**
@@ -160,7 +163,12 @@ export async function resolveGenerationFiles(
 ): Promise<Map<string, GenerationState>> {
   const out = new Map<string, GenerationState>()
   if (gens.length === 0) return out
-  const [outputs, decided] = await Promise.all([readOutputs(pr), getDecidedEntries(pr)])
+  const [outputs, decided, ledger] = await Promise.all([readOutputs(pr), getDecidedEntries(pr), readText(pr.P.ledger)])
+  // The sidecar says what an API take cost; the ledger still knows if the sidecar is gone.
+  const usdByHf = new Map(parseLedger(ledger).rows.flatMap((r) => {
+    const usd = Number(r.cost_usd)
+    return r.hf_job_id && r.cost_usd && Number.isFinite(usd) ? [[r.hf_job_id, usd] as const] : []
+  }))
   const byKey = new Map(outputs.map((o) => [o.key, o]))
   const decidedByKey = new Map<string, (typeof decided)[number]>()
   for (const e of decided) {
@@ -177,7 +185,7 @@ export async function resolveGenerationFiles(
         try { await fs.access(path.join(pr.P.root, rel)); file = rel; break } catch { /* next */ }
       }
     }
-    out.set(key, { decision: byKey.get(key)?.verdict ?? 'pending', file })
+    out.set(key, { decision: byKey.get(key)?.verdict ?? 'pending', file, costUsd: byKey.get(key)?.costUsd ?? usdByHf.get(g.hfJobId ?? '') ?? null })
   }
   return out
 }

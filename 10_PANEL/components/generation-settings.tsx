@@ -1,6 +1,7 @@
 'use client'
 
 import { Plus, X } from 'lucide-react'
+import { useShownProvider } from '@/components/catalog-sync'
 import { IndexPicker } from '@/components/index-picker'
 import { Button } from '@/components/ui/button'
 import { Checkbox } from '@/components/ui/checkbox'
@@ -9,6 +10,7 @@ import { Field, Input, Select } from '@/components/ui/field'
 import { ModelPicker } from '@/components/model-picker'
 import { priceKey } from '@/lib/batch-rules'
 import { cn } from '@/lib/cn'
+import { formatAmount, type Amount } from '@/lib/money'
 import {
   aspectRatiosFor, clampDuration, durationOptions, extraParams, hasDraft, hasSound, isVideoModel, stageResolutionFor, type ModelParam,
 } from '@/lib/models'
@@ -154,8 +156,9 @@ function QualityToggle({
   model: string
   duration: string
   sound: boolean
-  prices?: Record<string, number>
+  prices?: Record<string, Amount>
 }) {
+  const shown = useShownProvider()
   const options = [
     { stage: 'draft' as const, label: 'Draft', resolution: stageResolutionFor(model, 'draft', cfg) ?? cfg.videoDraftResolution },
     { stage: 'final' as const, label: 'Final', resolution: stageResolutionFor(model, 'final', cfg) ?? cfg.videoFinalResolution },
@@ -165,7 +168,7 @@ function QualityToggle({
       <span className="block text-[12.5px] text-muted">Quality</span>
       <div className="grid grid-cols-2 gap-2">
         {options.map((o) => {
-          const credits = prices?.[priceKey(model, { resolution: o.resolution, duration, generate_audio: sound })]
+          const price = prices?.[priceKey(model, { resolution: o.resolution, duration, generate_audio: sound })]
           const on = value === o.stage
           return (
             <button
@@ -183,7 +186,7 @@ function QualityToggle({
                 <span className="font-mono text-[11.5px] text-muted">{o.resolution}</span>
               </span>
               <span className="mt-0.5 block font-mono text-[11px] text-faint tabular-nums">
-                {credits != null ? `≈ ${credits} cr` : 'priced when it runs'}
+                {price ? `≈ ${price.unit === 'credits' ? `${price.value} cr` : formatAmount(price)}` : 'priced when it runs'}
               </span>
             </button>
           )
@@ -191,7 +194,7 @@ function QualityToggle({
       </div>
       <p className="text-[11.5px] leading-relaxed text-faint">
         A draft you accept is re-run at {options[1].resolution} on its own, so the final is only paid for once it is
-        worth having.
+        worth having.{shown === 'api' && ' Through the API the final is a new generation and may differ from the draft.'}
       </p>
     </div>
   )
@@ -213,7 +216,7 @@ export function GenerationSettings({
   picker: boolean
   onPicker: (open: boolean) => void
   /** Last real price per priceKey, from the ledger. Absent while unknown. */
-  prices?: Record<string, number>
+  prices?: Record<string, Amount>
   /** False where the dialog shows references itself, as thumbnails (Regenerate). */
   showRefs?: boolean
 }) {

@@ -22,6 +22,7 @@ import {
   type EpisodeChoice, type EpisodeOption,
 } from '@/lib/episodes'
 import { MAX_TAG_LENGTH, cleanTag, moveWithin, tagKey, type GalleryState } from '@/lib/gallery'
+import type { Amount } from '@/lib/money'
 import type { CatalogEntity, RegenerateSource, RegenerationView, ShotMoveFailure } from '@/lib/types'
 import { setLike, setOrder, setTag } from './actions'
 
@@ -43,7 +44,8 @@ export interface GalleryTake {
   notes: string
   isVideo: boolean
   canRegenerate: boolean
-  credits: number | null
+  /** What generating it again costs through the provider switched on. */
+  cost: Amount | null
   source: RegenerateSource | null
   regenerations: RegenerationView[]
 }
@@ -68,7 +70,7 @@ export function GalleryView({
   tags: string[]
   catalog: CatalogEntity[]
   cfg: RegenerateConfig
-  prices: Record<string, number>
+  prices: Record<string, Amount>
   /**
    * Every episode the project has, titled or not, with or without accepted work
    * in it. The filters below are built from the takes instead -- an episode with
@@ -693,7 +695,7 @@ function TakeCard({
   onPick: (shift: boolean) => void
   catalog: CatalogEntity[]
   cfg: RegenerateConfig
-  prices: Record<string, number>
+  prices: Record<string, Amount>
 }) {
   const [adding, setAdding] = useState(false)
   const [draft, setDraft] = useState('')
@@ -833,7 +835,7 @@ function TakeCard({
           <RegenerateButton
             jobId={take.jobId}
             decisionId={take.decisionId}
-            credits={take.credits}
+            cost={take.cost}
             source={take.source}
             catalog={catalog}
             cfg={cfg}

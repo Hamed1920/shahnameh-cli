@@ -5,9 +5,10 @@ import { rebaseFiledPath, takeNumber } from './filed-take'
 import type { Project } from './projects'
 import {
   getAssets, getDecisions, getWorkerConfig, getFilings, getGeneratingJobIds, getPriceTable, getQueue, getRegenerations, getShotMoves,
-  getWorkerState, priceKey, readText as readStoreText, referenceResolver,
+  getWorkerState, panelProvider, priceKey, readText as readStoreText, referenceResolver,
 } from './store'
-import { finalizeProblem } from './finalize'
+import { finalizeProblem, recordProvider } from './finalize'
+import { amountOf, type Amount, type Provider } from './money'
 import type { Filing, QueueItem, RegenerateSource, RegenerationView, ReviewDecision, StagingSidecar } from './types'
 
 /**
@@ -56,16 +57,18 @@ export interface DecidedEntry {
   filings: Filing[]
   /** Regenerate requests made from this card, newest last. */
   regenerations: RegenerationView[]
-  /** What one more take of this job costs, from the ledger, if known. */
-  regenerateCredits: number | null
+  /** What one more take of this job would cost through the provider switched on now, if known. */
+  regenerateCost: Amount | null
+  /** What this take was made with. */
+  provider: Provider
   isVideo: boolean
   /**
    * An earlier draft that can still be sent to 1080p: it generated, its record is kept, and it has no
    * final of its own, queued or done. See lib/finalize.ts.
    */
   canFinalize: boolean
-  /** What its 1080p final should cost, from the price table, if known. */
-  finalizeCredits: number | null
+  /** What its 1080p final should cost through the provider switched on now, if known. */
+  finalizeCost: Amount | null
   /** How many 1080p versions of this draft exist already (Accept's and Send to 1080p's). */
   finalsMade: number
   /** When this take IS a 1080p: which version, and from which attempt of the plan (when it was sent from Review). */
@@ -124,6 +127,7 @@ export async function getDecidedEntries(pr: Project): Promise<DecidedEntry[]> {
   /** A shot id, and a file, as they are now: footage can have changed episode since. */
   const nowShot = (id: string) => shotMoves.shot[id] ?? id
   const nowFile = (rel: string) => shotMoves.file[rel] ?? rel
+  const nextProvider = panelProvider()
   const finalResolution = String((await getWorkerConfig()).videoFinalResolution ?? '1080p')
   const failed = (state?.failedDecisions ?? {}) as Record<string, string>
   const processedDecisions = new Set((state?.processedDecisions ?? []) as string[])
@@ -254,7 +258,9 @@ export async function getDecidedEntries(pr: Project): Promise<DecidedEntry[]> {
       })
       // The queue record is what a regeneration re-runs; its params give the price key.
       const q = queueById.get(d.jobId) as (QueueItem & { basePrompt?: string; stage?: 'draft' | 'final' | null; revisionNotes?: string[] }) | undefined
-      const regenerateCredits = s?.costCredits ?? (q ? prices.get(priceKey(q.model, q.params)) ?? null : null)
+      const provider = recordProvider(s ?? (q as { provider?: string } | undefined))
+      // What the take cost only stands for the next one while the switch is on the same provider.
+      const regenerateCost = (s && provider === nextProvider ? amountOf(s) : null) ?? (q ? prices.get(priceKey(q.model, q.params)) ?? null : null)
       // References to start from. The queue record alone loses two things: what
       // the accept decision changed (the worker gives that only to the follow-up
       // final) and nothing about looks archived since. So: the decision's list,
@@ -302,14 +308,15 @@ export async function getDecidedEntries(pr: Project): Promise<DecidedEntry[]> {
         followUp,
         filings: mine,
         regenerations: regenerations.get(d.jobId) ?? [],
-        regenerateCredits,
+        regenerateCost,
+        provider,
         isVideo: /^(seedance|kling|veo|wan|hailuo|grok_video)/.test(d.model ?? ''),
         canFinalize: d.verdict !== 'discarded' && status === 'applied' && finalizeProblem({
           stage, hasSidecar: Boolean(s || q),
         }) === null,
         finalsMade,
         finalOrigin: q && q.stage === 'final' ? { version: q.finalVersion ?? null, fromAttempt: q.fromAttempt ?? null, draftJobId: q.parentJobId ?? null } : null,
-        finalizeCredits: q ? prices.get(priceKey(q.model, { ...q.params, resolution: finalResolution })) ?? null : null,
+        finalizeCost: q ? prices.get(priceKey(q.model, { ...q.params, resolution: finalResolution })) ?? null : null,
         source,
       }
     }),

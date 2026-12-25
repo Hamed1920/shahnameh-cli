@@ -1,0 +1,538 @@
+{
+ "_comment": "Written by scripts/build-api-catalog.mjs from the public Higgsfield API docs. Do not edit by hand; run the script again. The worker never writes it.",
+ "provider": "api",
+ "fetchedAt": "2026-12-25T08:53:15.657Z",
+ "index": "https://docs.higgsfield.ai/docs/llms.txt",
+ "models": {
+  "grok_image_2_0": {
+   "job_type": "grok_image_2_0",
+   "display_name": "Grok Image 2.0",
+   "type": "image",
+   "usable": true,
+   "params": [
+    {
+     "name": "aspect_ratio",
+     "type": "string",
+     "default": "auto",
+     "required": false,
+     "enum": [
+      "auto",
+      "1:1",
+      "1:2",
+      "2:1",
+      "3:2",
+      "2:3",
+      "4:3",
+      "3:4",
+      "16:9",
+      "9:16"
+     ]
+    },
+    {
+     "name": "image_references",
+     "type": "array",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "prompt",
+     "type": "string",
+     "default": null,
+     "required": true
+    },
+    {
+     "name": "quality",
+     "type": "string",
+     "default": "medium",
+     "required": false,
+     "enum": [
+      "low",
+      "medium"
+     ]
+    },
+    {
+     "name": "resolution",
+     "type": "string",
+     "default": "1k",
+     "required": false,
+     "enum": [
+      "1k",
+      "2k"
+     ]
+    }
+   ],
+   "rules": [
+    "size(params.image_references) <= 10"
+   ],
+   "ruleDetails": [
+    {
+     "cel": "size(params.image_references) <= 10",
+     "message": "at most 10 image_references are allowed"
+    }
+   ],
+   "refs": {
+    "param": "image_references",
+    "max": 10,
+    "min": 0
+   },
+   "sound": null,
+   "stages": null,
+   "api": {
+    "endpoints": {
+     "text": {
+      "path": "/xai/grok-imagine-image-2.0",
+      "params": [
+       "aspect_ratio",
+       "prompt",
+       "quality",
+       "resolution"
+      ]
+     },
+     "refs": {
+      "path": "/xai/grok-imagine-image-2.0",
+      "params": [
+       "aspect_ratio",
+       "image_references",
+       "prompt",
+       "quality",
+       "resolution"
+      ]
+     }
+    },
+    "fields": {
+     "image_references": "image_urls"
+    },
+    "imageToken": "@Image{n}",
+    "limits": {
+     "image_references": 10
+    },
+    "sources": [
+     "https://docs.higgsfield.ai/docs/models/grok-image-2/generate-and-edit.md"
+    ]
+   }
+  },
+  "muse_image_2_0": {
+   "job_type": "muse_image_2_0",
+   "display_name": "Muse Image 2.0",
+   "type": "image",
+   "usable": true,
+   "params": [
+    {
+     "name": "aspect_ratio",
+     "type": "string",
+     "default": "9:16",
+     "required": false,
+     "enum": [
+      "auto",
+      "1:1",
+      "16:9",
+      "9:16",
+      "4:3",
+      "3:4",
+      "3:2",
+      "2:3",
+      "4:5",
+      "5:4",
+      "21:9"
+     ]
+    },
+    {
+     "name": "image_references",
+     "type": "array",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "prompt",
+     "type": "string",
+     "default": null,
+     "required": true
+    },
+    {
+     "name": "resolution",
+     "type": "string",
+     "default": "2k",
+     "required": false,
+     "enum": [
+      "1k",
+      "2k"
+     ]
+    }
+   ],
+   "rules": [
+    "size(params.image_references) <= 10"
+   ],
+   "ruleDetails": [
+    {
+     "cel": "size(params.image_references) <= 10",
+     "message": "at most 10 image_references are allowed"
+    }
+   ],
+   "refs": {
+    "param": "image_references",
+    "max": 10,
+    "min": 0
+   },
+   "sound": null,
+   "stages": null,
+   "api": {
+    "endpoints": {
+     "text": {
+      "path": "/meta/muse-image-2.0/text-to-image",
+      "params": [
+       "aspect_ratio",
+       "prompt",
+       "resolution"
+      ]
+     },
+     "refs": {
+      "path": "/meta/muse-image-2.0/edit",
+      "params": [
+       "aspect_ratio",
+       "image_references",
+       "prompt",
+       "resolution"
+      ]
+     }
+    },
+    "fields": {
+     "image_references": "image_urls"
+    },
+    "imageToken": "@Image{n}",
+    "limits": {
+     "image_references": 10
+    },
+    "sources": [
+     "https://docs.higgsfield.ai/docs/models/muse-image-2-0/text-to-image.md",
+     "https://docs.higgsfield.ai/docs/models/muse-image-2-0/edit.md"
+    ]
+   }
+  },
+  "seedance_2_0": {
+   "job_type": "seedance_2_0",
+   "display_name": "Seedance 2.0",
+   "type": "video",
+   "usable": true,
+   "params": [
+    {
+     "name": "aspect_ratio",
+     "type": "string",
+     "default": "16:9",
+     "required": false,
+     "enum": [
+      "16:9",
+      "4:3",
+      "1:1",
+      "3:4",
+      "9:16",
+      "21:9"
+     ]
+    },
+    {
+     "name": "audio_references",
+     "type": "array",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "duration",
+     "type": "integer",
+     "default": 5,
+     "required": false,
+     "min": 4,
+     "max": 15
+    },
+    {
+     "name": "generate_audio",
+     "type": "boolean",
+     "default": true,
+     "required": false
+    },
+    {
+     "name": "image_references",
+     "type": "array",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "prompt",
+     "type": "string",
+     "default": null,
+     "required": true
+    },
+    {
+     "name": "resolution",
+     "type": "string",
+     "default": "720p",
+     "required": false,
+     "enum": [
+      "480p",
+      "720p",
+      "1080p",
+      "4k"
+     ]
+    },
+    {
+     "name": "video_references",
+     "type": "array",
+     "default": null,
+     "required": false
+    }
+   ],
+   "rules": [
+    "size(params.image_references) <= 9",
+    "size(params.audio_references) <= 3",
+    "size(params.video_references) <= 3"
+   ],
+   "ruleDetails": [
+    {
+     "cel": "size(params.image_references) <= 9",
+     "message": "at most 9 image_references are allowed"
+    },
+    {
+     "cel": "size(params.audio_references) <= 3",
+     "message": "at most 3 audio_references are allowed"
+    },
+    {
+     "cel": "size(params.video_references) <= 3",
+     "message": "at most 3 video_references are allowed"
+    }
+   ],
+   "refs": {
+    "param": "image_references",
+    "max": 9,
+    "min": 0
+   },
+   "sound": {
+    "param": "generate_audio",
+    "kind": "bool"
+   },
+   "stages": {
+    "draft": "480p",
+    "final": "4k",
+    "options": [
+     "480p",
+     "720p",
+     "1080p",
+     "4k"
+    ]
+   },
+   "api": {
+    "endpoints": {
+     "text": {
+      "path": "/bytedance/seedance-2.0/text-to-video",
+      "params": [
+       "aspect_ratio",
+       "duration",
+       "generate_audio",
+       "prompt",
+       "resolution"
+      ]
+     },
+     "refs": {
+      "path": "/bytedance/seedance-2.0/reference-to-video",
+      "params": [
+       "aspect_ratio",
+       "audio_references",
+       "duration",
+       "generate_audio",
+       "image_references",
+       "prompt",
+       "resolution",
+       "video_references"
+      ]
+     }
+    },
+    "fields": {
+     "image_references": "image_urls",
+     "audio_references": "audio_urls",
+     "video_references": "video_urls"
+    },
+    "imageToken": "@Image{n}",
+    "limits": {
+     "image_references": 9,
+     "audio_references": 3,
+     "video_references": 3
+    },
+    "audioNeedsVisual": true,
+    "sources": [
+     "https://docs.higgsfield.ai/docs/models/seedance-2/text-to-video.md",
+     "https://docs.higgsfield.ai/docs/models/seedance-2/reference-to-video.md"
+    ]
+   }
+  },
+  "seedance_2_5": {
+   "job_type": "seedance_2_5",
+   "display_name": "Seedance 2.5",
+   "type": "video",
+   "usable": true,
+   "params": [
+    {
+     "name": "aspect_ratio",
+     "type": "string",
+     "default": "16:9",
+     "required": false,
+     "enum": [
+      "16:9",
+      "4:3",
+      "1:1",
+      "3:4",
+      "9:16",
+      "21:9"
+     ]
+    },
+    {
+     "name": "audio_references",
+     "type": "array",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "bitrate_mode",
+     "type": "string",
+     "default": "high",
+     "required": false,
+     "enum": [
+      "standard",
+      "high"
+     ]
+    },
+    {
+     "name": "duration",
+     "type": "integer",
+     "default": 5,
+     "required": false,
+     "min": 4,
+     "max": 30
+    },
+    {
+     "name": "generate_audio",
+     "type": "boolean",
+     "default": true,
+     "required": false
+    },
+    {
+     "name": "image_references",
+     "type": "array",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "output_format",
+     "type": "string",
+     "default": "mp4",
+     "required": false,
+     "enum": [
+      "mp4",
+      "mov"
+     ]
+    },
+    {
+     "name": "prompt",
+     "type": "string",
+     "default": null,
+     "required": true
+    },
+    {
+     "name": "resolution",
+     "type": "string",
+     "default": "720p",
+     "required": false,
+     "enum": [
+      "480p",
+      "720p",
+      "1080p"
+     ]
+    },
+    {
+     "name": "video_references",
+     "type": "array",
+     "default": null,
+     "required": false
+    }
+   ],
+   "rules": [
+    "size(params.image_references) <= 30",
+    "size(params.audio_references) <= 10",
+    "size(params.video_references) <= 10"
+   ],
+   "ruleDetails": [
+    {
+     "cel": "size(params.image_references) <= 30",
+     "message": "at most 30 image_references are allowed"
+    },
+    {
+     "cel": "size(params.audio_references) <= 10",
+     "message": "at most 10 audio_references are allowed"
+    },
+    {
+     "cel": "size(params.video_references) <= 10",
+     "message": "at most 10 video_references are allowed"
+    }
+   ],
+   "refs": {
+    "param": "image_references",
+    "max": 30,
+    "min": 0
+   },
+   "sound": {
+    "param": "generate_audio",
+    "kind": "bool"
+   },
+   "stages": {
+    "draft": "480p",
+    "final": "1080p",
+    "options": [
+     "480p",
+     "720p",
+     "1080p"
+    ]
+   },
+   "api": {
+    "endpoints": {
+     "text": {
+      "path": "/bytedance/seedance-2.5/text-to-video",
+      "params": [
+       "aspect_ratio",
+       "bitrate_mode",
+       "duration",
+       "generate_audio",
+       "output_format",
+       "prompt",
+       "resolution"
+      ]
+     },
+     "refs": {
+      "path": "/bytedance/seedance-2.5/reference-to-video",
+      "params": [
+       "aspect_ratio",
+       "audio_references",
+       "bitrate_mode",
+       "duration",
+       "generate_audio",
+       "image_references",
+       "prompt",
+       "resolution",
+       "video_references"
+      ]
+     }
+    },
+    "fields": {
+     "image_references": "image_urls",
+     "audio_references": "audio_urls",
+     "video_references": "video_urls"
+    },
+    "imageToken": "@Image{n}",
+    "limits": {
+     "image_references": 30,
+     "audio_references": 10,
+     "video_references": 10
+    },
+    "sources": [
+     "https://docs.higgsfield.ai/docs/models/seedance-2-5/text-to-video.md",
+     "https://docs.higgsfield.ai/docs/models/seedance-2-5/reference-to-video.md"
+    ]
+   }
+  }
+ }
+}

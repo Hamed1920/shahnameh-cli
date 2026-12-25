@@ -79,3 +79,15 @@ test('a session is gone as soon as its close is asked for, and back if the close
   assert.deepEqual(openSessionIds(requests, []), [])
   assert.deepEqual(openSessionIds(requests, [{ event: 'rejected', reqId: 'r2' }]), [S])
 })
+test('a try keeps the unit and provider it was priced in', () => {
+  const requests = [price('r1', 'g1'), price('r2', 'g2', { provider: 'api' })]
+  const events = [
+    { event: 'studio.priced', reqId: 'r1', sessionId: S, genId: 'g1', credits: 2, count: 2, total: 4 },
+    { event: 'studio.priced', reqId: 'r2', sessionId: S, genId: 'g2', provider: 'api', usd: 0.047, credits: null, count: 2, totalUsd: 0.094, total: null },
+  ]
+  const s = foldStudio(S, { requests, events, queue: [], processedJobs: [], held: {}, staged: [], generating: [] })
+  assert.deepEqual(s.tries.map((t) => [t.provider, t.cost, t.total, t.status, t.reason]), [
+    ['cli', { unit: 'credits', value: 2 }, { unit: 'credits', value: 4 }, 'priced', null],
+    ['api', { unit: 'usd', value: 0.047 }, { unit: 'usd', value: 0.094 }, 'priced', null],
+  ])
+})

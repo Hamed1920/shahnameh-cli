@@ -1,6 +1,7 @@
 // End-to-end flows against the sandbox worker. Appends what the panel would append and checks what the worker does.
 import fs from 'node:fs'
 import path from 'node:path'
+import { MACHINE } from '../worker/lib/machine.mjs'
 
 const ROOT = process.argv[2]
 if (!ROOT) { console.error('Usage: node scripts/sandbox-flows.mjs <project folder>'); process.exit(2) }
@@ -10,7 +11,7 @@ const P = {
   req: path.join(ROOT, '00_PROJECT/review/JOB_REQUESTS.jsonl'),
   res: path.join(ROOT, '00_PROJECT/queue/JOB_REQUEST_RESULTS.jsonl'),
   queue: path.join(ROOT, '00_PROJECT/queue/QUEUE.jsonl'),
-  state: path.join(ROOT, '00_PROJECT/queue/state.json'),
+  state: path.join(ROOT, `00_PROJECT/queue/state.${MACHINE}.json`),
   entities: path.join(ROOT, '00_PROJECT/registry/ENTITIES.csv'),
   staging: path.join(ROOT, '09_OUTPUT/_staging'),
   lock: path.join(ROOT, '00_PROJECT/queue/worker.lock'),
@@ -33,7 +34,7 @@ const LOOK = (() => {
 const REF = '@CHR-001/' + LOOK
 
 const jsonl = (f) => (fs.existsSync(f) ? fs.readFileSync(f, 'utf8').trim().split('\n').filter(Boolean).map((l) => JSON.parse(l)) : [])
-const append = (f, o) => fs.appendFileSync(f, JSON.stringify(o) + '\n')
+const append = (f, o) => fs.appendFileSync(f, JSON.stringify({ ...o, machine: MACHINE }) + '\n') // only this machine's worker acts on it
 const state = () => JSON.parse(fs.readFileSync(P.state, 'utf8'))
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
 let n = 0
@@ -146,9 +147,9 @@ ok(child3.basePrompt === 'A completely rewritten prompt.' && child3.prompt === c
 ok(JSON.stringify(child3.refs) === JSON.stringify([REF]) && child3.variant === 'V02', 'override: refs and look replaced')
 ok(child3.stage === 'draft' && child3.params.resolution === '480p' && child3.params.aspect_ratio === '9:16' && child3.params.duration === 5 && child3.params.generate_audio === true, 'override: draft resolution follows the stage, aspect, duration, sound applied')
 const R4 = id()
-append(P.req, { id: R4, ts: new Date().toISOString(), reviewer: 'test', type: 'regenerate', jobId: SRC, decisionId: 'rev_mu19vrjsbra1', refs: ['@CHR-001/V09'] })
+append(P.req, { id: R4, ts: new Date().toISOString(), reviewer: 'test', type: 'regenerate', jobId: SRC, decisionId: 'rev_mu19vrjsbra1', refs: ['@CHR-001/V99'] })
 const r4 = await until(() => jsonl(P.res).find((e) => e.reqId === R4), 'bad ref regenerate handled')
-ok(r4.event === 'rejected' && String(r4.reason).includes('reference @CHR-001/V09'), 'override with an unresolvable reference refused')
+ok(r4.event === 'rejected' && String(r4.reason).includes('reference @CHR-001/V99'), 'override with an unresolvable reference refused')
 
 // ------------------------------------------------ 6. unknown regenerate target refused
 const R2 = id()
@@ -159,6 +160,7 @@ ok(r2.event === 'rejected', 'unknown job refused')
 // ------------------------------------------------ 7. graceful stop
 fs.writeFileSync(P.stop, 'now')
 await until(() => !fs.existsSync(P.lock), 'worker stopped and released the lock', 30000)
-ok(!fs.existsSync(P.stop), 'stop flag consumed')
+ok(fs.existsSync(P.stop), 'the stop flag stays, so nothing starts the worker again by itself')
+fs.unlinkSync(P.stop)
 ok(state().processedRequests.length >= 7, `state.processedRequests has ${state().processedRequests.length} ids`)
 console.log('ALL FLOWS PASSED')

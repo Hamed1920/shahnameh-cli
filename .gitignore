@@ -42,6 +42,8 @@
 /.generate.lock
 /.generate-slots/
 /.workers-paused
+# CLI or API: this machine's choice (worker/lib/provider-setting.mjs).
+/.provider.json
 # The model-list refresh lock, and a sandbox's own copy of the model list.
 .catalog.lock
 .model-catalog.json
@@ -92,6 +94,8 @@ next-env.d.ts
 */00_PROJECT/queue/worker.stop
 */00_PROJECT/queue/worker.now
 */00_PROJECT/queue/*.log
+# API submissions in flight on this machine, kept so a crash resumes them (worker/lib/providers/api.mjs).
+*/00_PROJECT/queue/api/
 */00_PROJECT/registry/*.bak
 *.tmp
 

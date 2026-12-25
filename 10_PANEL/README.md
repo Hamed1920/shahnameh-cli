@@ -24,6 +24,23 @@ the page renders but never responds. The Higgsfield CLI needs a workspace chosen
 machine (`higgsfield workspace list`, then `higgsfield workspace set <id>`); until then the
 worker holds jobs and says so on the Queue and Prompts pages.
 
+## CLI or API
+
+The panel generates through the Higgsfield CLI's account (plan credits, the default) or through the
+Higgsfield API with a key (US dollars). To use the API:
+
+1. Put `HF_API_KEY` and `HF_API_SECRET` in `.env.local` and restart the panel.
+2. Set `api.perJobCostCeilingUsd` and `api.costCeilingUsd` in `worker/config.json`. While either is
+   `null`, API jobs are priced and nothing generates.
+3. Flip the switch beside the account at the bottom of the sidebar (owner only). In API mode it
+   reads "API key connected" and shows the dollars spent in the last 24 hours.
+
+The switch is this machine's (`.provider.json` at the repo root, untracked). It decides only what
+new requests and decisions are stamped with; a job always runs with its own stamp. Credits and
+dollars are never added together. The API has fewer models (`worker/API_CATALOG.json`), and a
+draft's 1080p there is a new generation. Details and troubleshooting:
+[docs/reference/HIGGSFIELD-API.md](../docs/reference/HIGGSFIELD-API.md).
+
 > If PowerShell blocks `npm` with "running scripts is disabled", either use `npm.cmd run dev`
 > or set the standard developer policy once:
 > `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned`
@@ -31,7 +48,7 @@ worker holds jobs and says so on the Queue and Prompts pages.
 ## The loop
 
 ```
-enqueue ──> QUEUE.jsonl ──> worker ──> higgsfield generate ──> download
+enqueue ──> QUEUE.jsonl ──> worker ──> higgsfield (CLI or API) ──> download
                                                                   │
                                                        09_OUTPUT/_staging/<hfJobId>/
                                                                   │
@@ -253,8 +270,14 @@ npm run worker:dry    # plan and price only - generates nothing, spends nothing
 | `defaultImageModel` / `defaultVideoModel` | `nano_banana_pro` / `seedance_2_5`; `pinnedModels` only orders the pickers |
 | `maxJobsPerRun` | cap per pass |
 | `maxAttempts` | after this many failed revisions the loop stops and asks for a human rethink |
+| `api.perJobCostCeilingUsd` | API: a single job above this many dollars is held. `null` holds every API job |
+| `api.costCeilingUsd` | API: ceiling in dollars over `costWindowHours`, counted across every machine (one key, one balance). `null` holds every API job |
+| `api.maxConcurrentGenerations` | API generations running at once on this machine |
+| `api.waitTimeout` | how long an accepted API request is polled |
+| `api.defaultVideoModel` / `api.defaultImageModel` / `api.pinnedModels` | the same as above, for the API's models |
 
-Every job is priced with `higgsfield generate cost` **before** `generate create`. A job whose
+The `...Credits` limits are for the CLI, the `api.` ones for the API. Every job is priced
+(`higgsfield generate cost`, or the API's estimate endpoint) **before** it is created. A job whose
 references cannot be resolved is skipped before any spend.
 
 Models come from `worker/MODEL_CATALOG.json`, which the worker fetches from `higgsfield model
@@ -271,6 +294,8 @@ the reference limit and how references are sent all come from it (`worker/lib/mo
 | `SHM_MACHINE` | the host name — stamped on every record |
 | `SHM_REVIEWER` | `hamed` — recorded on every decision |
 | `SHM_HIGGSFIELD_JS` | the real CLI; point it at `scripts/stub-higgsfield.js` to spend nothing |
+| `HF_API_KEY` / `HF_API_SECRET` | none; the Higgsfield API key, from `.env.local` |
+| `SHM_HIGGSFIELD_API_BASE` | the real API; loopback addresses only, for `scripts/stub-api.mjs` |
 | `SHM_MODEL_CATALOG` | `worker/MODEL_CATALOG.json` (beside the sandbox when the stub is in use) |
 | `SHM_GIT_GUARD` | on; `off` skips the "pull first" check |
 
@@ -281,7 +306,9 @@ The worker can be pointed at a copy of a project with `SHM_ROOT` (or of the whol
 `SHM_HIGGSFIELD_JS`. `scripts/stub-higgsfield.js` answers `auth token`, `model get`,
 `generate cost` (12 credits for an image, 37.5 / 135 for a 480p / 1080p video) and
 `generate create` (a completed job whose `result_url` is served by `scripts/sandbox-serve.mjs`),
-and logs every argv to `STUB_LOG`. **A sandbox worker without the stub spends real credits.**
+and logs every argv to `STUB_LOG`. **A sandbox worker without the stub spends real credits.** For the API, `scripts/stub-api.mjs`
+is the stand-in: set `SHM_HIGGSFIELD_API_BASE` to the address it prints (without it, a sandbox's
+API jobs are blocked and never reach the real API).
 
 ```powershell
 robocopy "D:\...\Shahnameh CLI" C:\path\to\sandbox /E /XD node_modules .next .git .agents /XF worker.lock

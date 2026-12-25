@@ -1,9 +1,12 @@
 import {
   getCandidates, getDecisions, getEpisodes, getFilings, getGeneratingJobIds, getPriceTable, getQueue, getWorkerState, getWorkerStatus,
-  priceKey, readJsonl, readTail,
+  getWorkerConfig, panelProvider, priceKey, readJsonl, readTail,
 } from '@/lib/store'
 import { FailedActions } from './failed-actions'
 import { jobLabel } from '@/lib/activity'
+import { freshCatalog } from '@/lib/catalog'
+import { apiLimitsNotice, recordProvider, retryNote } from '@/lib/finalize'
+import { modelProblemOf } from '@/lib/models'
 import { plainReason } from '@/lib/plain'
 import { listProjects, requireProject } from '@/lib/projects'
 import { workersPaused } from '@/lib/worker-guard'
@@ -48,6 +51,8 @@ export default async function QueuePage({ params }: PageProps<'/[project]/queue'
     // The end of the worker's own log, for the folded section at the foot of the page.
     readTail(pr.P.workerLog, 24 * 1024),
   ])
+  // So a model the API does not offer is said on its Retry row.
+  freshCatalog()
   const logLines = logTail.trimEnd().split('\n').slice(-120).reverse()
   const jobById = new Map(queue.map((q) => [q.jobId, q]))
   const failedIds = Object.keys((state?.failedDecisions ?? {}) as Record<string, string>)
@@ -99,6 +104,11 @@ export default async function QueuePage({ params }: PageProps<'/[project]/queue'
     { label: 'Denied', value: denied },
   ]
 
+  // Said here because a job waiting on it looks like a worker that does nothing.
+  const limits = panelProvider() === 'api' || waiting.some((q) => recordProvider(q) === 'api')
+    ? apiLimitsNotice(await getWorkerConfig())
+    : null
+
   return (
     <div className="space-y-16">
       <PageHeader title="Queue & worker" eyebrow="Generation" meta={<WorkerControls status={worker} generating={generating} />} />
@@ -110,6 +120,8 @@ export default async function QueuePage({ params }: PageProps<'/[project]/queue'
           </Reveal>
         ))}
       </div>
+
+      {limits && <p role="status" className="border-l-2 border-bad pl-3 text-[13px] leading-relaxed text-muted">{limits}</p>}
 
       <WorkerSwitch paused={workersPaused()} running={runningWorkers} />
 
@@ -130,6 +142,8 @@ export default async function QueuePage({ params }: PageProps<'/[project]/queue'
                 const q = jobById.get(jobId)
                 const retry = retryState.get(jobId)
                 const machine = (q as { machine?: string } | undefined)?.machine
+                // A retry goes through the switch as it stands; an adoption only fetches, so it stays where it was made.
+                const retryVia = q && (q as { adoptHfJobId?: string }).adoptHfJobId ? recordProvider(q) : panelProvider()
                 return (
                   <Tr key={jobId}>
                     <Td className="text-xs text-fg">
@@ -148,7 +162,8 @@ export default async function QueuePage({ params }: PageProps<'/[project]/queue'
                         <FailedActions
                           project={pr.slug}
                           jobId={jobId}
-                          credits={prices.get(priceKey(q.model, q.params)) ?? null}
+                          cost={(retryVia === panelProvider() ? prices.get(priceKey(q.model, q.params)) : null) ?? null}
+                          note={retryNote(recordProvider(q), retryVia, retryVia === 'api' ? modelProblemOf(q.model, 'api') : null)}
                           sent={retry?.sent ?? false}
                         />
                       ) : (
@@ -227,6 +242,11 @@ export default async function QueuePage({ params }: PageProps<'/[project]/queue'
                           {q.stage === 'final' && (
                             <Badge tone="good" className="ml-2">
                               1080p{q.finalVersion ? ` v${q.finalVersion}` : ''} · {q.fromAttempt ? `from attempt ${q.fromAttempt}` : `of draft ${q.parentJobId ?? '?'}`}
+                            </Badge>
+                          )}
+                          {recordProvider(q) === 'api' && (
+                            <Badge className="ml-2">
+                              API
                             </Badge>
                           )}
                           {generatingIds.has(q.jobId) && (

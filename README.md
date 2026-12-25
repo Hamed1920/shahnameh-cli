@@ -19,6 +19,8 @@ New projects are started from the panel's project picker ("start a new project")
 ## Start
 
 Windows 11, Node 24 LTS (22.6 at least), Git with LFS, the Higgsfield CLI signed in.
+A Higgsfield API key can be used instead of the CLI account (billed in US dollars): see
+[docs/reference/HIGGSFIELD-API.md](docs/reference/HIGGSFIELD-API.md).
 
 ```powershell
 git lfs install                           # once per machine
@@ -53,8 +55,9 @@ documented in [10_PANEL/README.md](10_PANEL/README.md).
   Only the CLI and the worker allocate numbers, and a number is never reused.
 - **The worker is the only process that moves asset files or edits the CSV registries.** The
   panel only appends requests to JSONL.
-- **Never spend credits without pricing first.** Spend is capped per job and over a rolling
-  window, per machine (`10_PANEL/worker/config.json`).
+- **Never spend without pricing first.** Spend is capped per job and over a rolling window
+  (`10_PANEL/worker/config.json`): in credits per machine for the CLI, in dollars across machines
+  for the API.
 - **Nothing is deleted from the index.** Retired entities keep their number; archived looks can be
   restored.
 

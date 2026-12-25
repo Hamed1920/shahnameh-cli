@@ -3,6 +3,7 @@
 import { useEffect, useState } from 'react'
 import { useRouter } from 'next/navigation'
 import { RefreshCw } from 'lucide-react'
+import { useShownProvider } from '@/components/catalog-sync'
 import { useProject } from '@/components/project-context'
 import { Button } from '@/components/ui/button'
 import { catalog, modelsFor } from '@/lib/models'
@@ -21,6 +22,7 @@ export function ModelListStatus() {
   const [note, setNote] = useState<{ text: string; bad: boolean } | null>(null)
   const video = modelsFor('video').length
   const image = modelsFor('image').length
+  const api = useShownProvider() === 'api'
   const fetchedAt = catalog().fetchedAt
   const at = fetchedAt ? new Date(fetchedAt) : null
 
@@ -52,6 +54,18 @@ export function ModelListStatus() {
     t = setTimeout(tick, 2000)
     return () => clearTimeout(t)
   }, [reqId, project.slug, router])
+
+  // The API's list ships with the panel, so there is nothing to fetch again.
+  if (api) {
+    return (
+      <div className="flex min-h-7 flex-wrap items-center gap-x-3 gap-y-1 text-xs text-faint">
+        <span>
+          {video} video and {image} image models available through the Higgsfield API. A prompt for any other model needs the CLI:
+          switch at the side, then send it.
+        </span>
+      </div>
+    )
+  }
 
   return (
     <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-faint">

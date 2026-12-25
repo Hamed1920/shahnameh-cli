@@ -2,7 +2,8 @@ import { getDecidedEntries } from '@/lib/decided'
 import { requireProject } from '@/lib/projects'
 import { allTags } from '@/lib/gallery'
 import { getGalleryState } from '@/lib/gallery-log'
-import { getCatalog, getEpisodes, getPriceTable, getShotMoveRequests, getWorkerConfig } from '@/lib/store'
+import { providerConfig } from '@/lib/finalize'
+import { getCatalog, getEpisodes, getPriceTable, getShotMoveRequests, getWorkerConfig, panelProvider } from '@/lib/store'
 import type { RegenerateConfig } from '@/components/regenerate-button'
 import { GalleryView, type GalleryTake } from './gallery/gallery-view'
 
@@ -31,7 +32,7 @@ export default async function GalleryPage({ params }: PageProps<'/[project]'>) {
   const nextEpisode = episodes[episodes.length - 1].id
 
   const regenCfg: RegenerateConfig = {
-    pinned: (cfg.pinnedModels as string[] | undefined) ?? [],
+    pinned: (providerConfig(cfg, panelProvider()).pinnedModels as string[] | undefined) ?? [],
     aspectRatios: (cfg.aspectRatios as string[]) ?? ['16:9', '9:16', '1:1'],
     videoDurations: (cfg.videoDurations as number[]) ?? [5, 10, 15],
     videoDraftResolution: String(cfg.videoDraftResolution ?? '480p'),
@@ -56,7 +57,7 @@ export default async function GalleryPage({ params }: PageProps<'/[project]'>) {
       notes: e.notes,
       isVideo: e.isVideo,
       canRegenerate: e.status === 'applied',
-      credits: e.regenerateCredits,
+      cost: e.regenerateCost,
       source: e.source,
       regenerations: e.regenerations,
     }))

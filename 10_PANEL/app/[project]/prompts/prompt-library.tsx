@@ -3,6 +3,7 @@
 import { useMemo, useState } from 'react'
 import { Check, Coins, LoaderCircle, Search, Sparkles } from 'lucide-react'
 import { approveBatch, generateFromPrompt } from './actions'
+import { priceText } from '@/lib/finalize'
 import { useProject } from '@/components/project-context'
 import { useToast } from '@/components/toast'
 import { GenerationSettings, setExtra, settingsFrom, type GenerationConfig, type GenerationSettingsValue } from '@/components/generation-settings'
@@ -224,7 +225,7 @@ function GenerateDialog({
       <Button type="button" tone="ghost" onClick={onClose}>{status === 'queued' || status === 'rejected' || status === 'discarded' ? 'Close' : 'Later'}</Button>
       {status === 'priced' && (
         <Button type="button" tone="good" pending={busy} pendingLabel="Approving" onClick={approve}>
-          <Check aria-hidden className="size-3.5" /> Approve{batch?.total != null ? ` · ${batch.total} credits` : ''}
+          <Check aria-hidden className="size-3.5" /> Approve{batch?.total ? ` · ${priceText(batch.total)}` : ''}
         </Button>
       )}
     </>

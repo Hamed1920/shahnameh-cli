@@ -2,8 +2,9 @@ import { WorkerControls } from '@/components/worker-controls'
 import { PageHeader } from '@/components/ui/text'
 import {
   getBatches, getCatalog, getEpisodes, getGeneratingJobId, getKnownShots, getPromptLibrary, getRecentRefs, getWorkerConfig,
-  getWorkerState, getWorkerStatus,
+  getWorkerState, getWorkerStatus, panelProvider,
 } from '@/lib/store'
+import { apiLimitsNotice, providerConfig } from '@/lib/finalize'
 import { clampDuration } from '@/lib/models'
 import { requireProject } from '@/lib/projects'
 import { isBlocks } from '@/lib/structure'
@@ -28,8 +29,14 @@ export default async function PromptsPage({ params }: PageProps<'/[project]/prom
   ])
   const generating = await getGeneratingJobId(pr, new Set((state?.processedJobs ?? []) as string[]))
 
-  const pinned = (cfg.pinnedModels as string[] | undefined) ?? []
-  const defaultModel = String(cfg.defaultVideoModel ?? cfg.defaultImageModel ?? '')
+  // The API has its own models, so its own default and pinned list.
+  const provider = panelProvider()
+  const own = providerConfig(cfg, provider)
+  const pinned = (own.pinnedModels as string[] | undefined) ?? []
+  const defaultModel = String(own.defaultVideoModel ?? own.defaultImageModel ?? '')
+  const limits = provider === 'api' || batches.some((b) => b.provider === 'api' && !['queued', 'discarded', 'rejected'].includes(b.status))
+    ? apiLimitsNotice(cfg)
+    : null
   const defaults: BatchDefaults = {
     model: defaultModel,
     aspect_ratio: '16:9',
@@ -42,12 +49,13 @@ export default async function PromptsPage({ params }: PageProps<'/[project]/prom
     code: pr.code,
     blocks: isBlocks(pr),
     pinned,
-    defaultImageModel: String(cfg.defaultImageModel ?? 'nano_banana_pro'),
+    defaultImageModel: String(own.defaultImageModel ?? 'nano_banana_pro'),
     aspectRatios: (cfg.aspectRatios as string[]) ?? ['16:9', '9:16', '1:1'],
     videoDurations: (cfg.videoDurations as number[]) ?? [5, 10, 15],
     videoDraftResolution: String(cfg.videoDraftResolution ?? '480p'),
     videoFinalResolution: String(cfg.videoFinalResolution ?? '1080p'),
     defaults,
+    apiNotice: provider === 'api' ? limits : null,
   }
 
   return (
@@ -59,6 +67,7 @@ export default async function PromptsPage({ params }: PageProps<'/[project]/prom
           the total before anything generates. New scenes and new entities get their number when you approve.
         </PageHeader>
         <ModelListStatus />
+        {limits && <p role="status" className="border-l-2 border-bad pl-3 text-[13px] leading-relaxed text-muted">{limits}</p>}
       </div>
 
       <PromptIntake catalog={catalog} cfg={intakeCfg} knownShots={knownShots} recentRefs={recentRefs} episodes={episodes} />

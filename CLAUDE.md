@@ -136,16 +136,20 @@ Run `/project-log` at the start of a session, or read directly:
   is what reads it forward. Don't be tempted to edit the history instead.
 - **When testing a worker against a sandbox copy (`SHM_PROJECTS`, or `SHM_ROOT` on a copied
   project folder), it still spends real credits** unless `SHM_HIGGSFIELD_JS` points at the stub
-  CLI. Mark every sandbox queue job processed before any non-dry pass.
+  CLI. Mark every sandbox queue job processed before any non-dry pass. API jobs in a sandbox need
+  the fake API and are blocked otherwise (see **CLI or API**).
 - **Never mark a learning `approved` yourself** — only Hamed does, in the panel. Only approved
   rules reach a prompt.
-- **Never spend credits without pricing first.** `generate cost` before `generate create`.
+- **Never spend credits without pricing first.** `generate cost` before `generate create`; on the
+  API, the estimate endpoint before any submission (see **CLI or API**).
 - **Models come from the catalogue.** `10_PANEL/worker/MODEL_CATALOG.json` is fetched by the
   worker from `higgsfield model list` / `model get`; never edit it by hand. Image vs video, the
   reference limit, and whether references go as a list or a start frame all come from it
-  (`worker/lib/model-schema.mjs`), never from a model's name. Defaults: `seedance_2_5` for video,
+  (`worker/lib/model-schema.mjs`), never from a model's name. (The API's catalogue is a separate,
+  committed file; see **CLI or API**.) Defaults: `seedance_2_5` for video,
   `nano_banana_pro` for images; `pinnedModels` in `config.json` only orders the pickers.
-- **The spend ceiling is a rolling window, per machine's account.** `costCeilingCredits` per
+- **The spend ceiling is a rolling window, per machine's account** (CLI; the API's dollar ceiling
+  is under **CLI or API**). `costCeilingCredits` per
   `costWindowHours` in `10_PANEL/worker/config.json`, summed from **every** project's
   `00_PROJECT/sync/JOB_LEDGER.csv` rows that **this machine** spent (the `machine` column), because
   every project on a machine spends from the one Higgsfield account its CLI is signed into
@@ -157,7 +161,9 @@ Run `/project-log` at the start of a session, or read directly:
   `.generate-slots/` whose note reserves its credits until its ledger row is written, and the
   spend ceiling counts those reservations as spent. `.generate.lock` at the repo root is held
   only while a worker checks the ceiling and takes a slot, so two projects can never both reserve
-  the same remaining room. A job Higgsfield refuses for being over its parallel limit is held and
+  the same remaining room. API generations have
+  their own cap (`api.maxConcurrentGenerations`) and slot files. A job Higgsfield refuses for being
+  over its parallel limit is held and
   tried again, never failed. A stop lets running generations finish; it only stops new ones.
 - **Every machine runs its own workers; each record belongs to one machine.** The panel and the
   worker stamp `machine` (the host name, or `SHM_MACHINE`) on every request, decision, index op
@@ -179,12 +185,47 @@ Run `/project-log` at the start of a session, or read directly:
   same project refuses to start, and one that finds its lock taken starts nothing more and exits.
   Five Shahnameh workers after five sleeps once generated every job of a batch five times
   (2026-12-06). Before starting a server, check for one already running and use or stop it;
-  never start a second on another port. A job id is also sent to Higgsfield at most once.
+  never start a second on another port. A job id is also sent to Higgsfield at most once (the API
+  may resend an unanswered submission, only with the same idempotency key and body, which cannot
+  buy it twice).
 - **A worker refuses to start** if its machine's `queue/state.<machine>.json` is corrupt, or if
   that file does not exist yet and neither does a sound `queue/state.json` to seed it from, while
   the queue, review log, job requests or index ops have history — starting would replay them and
   spend again, so restore the state files from git first. It also refuses if `SHM_HIGGSFIELD_JS` names a file that
   does not exist, rather than falling back to the real CLI.
+
+## CLI or API
+
+Two ways to generate. **CLI** (the default): the account the Higgsfield CLI is signed into, plan
+credits. **API**: the key `HF_API_KEY` / `HF_API_SECRET` in `10_PANEL/.env.local`, US dollars from
+a prepaid balance. Code: `10_PANEL/worker/lib/providers/`. Surface, setup and what is still
+unverified: `docs/reference/HIGGSFIELD-API.md`. The hard rules above apply to both.
+
+- **The switch belongs to the machine, the stamp to the record.** The sidebar switch (owner only)
+  writes `.provider.json` at the repo root, untracked; missing means `cli`. The panel stamps
+  `provider` on every request and decision it writes, and **the worker never reads the switch**:
+  a job runs with the stamp of what caused it (an approval uses the provider its batch or studio
+  session was priced on). No stamp means `cli`; an unknown value is refused, never defaulted.
+- **Credits and dollars are never mixed**: never added, compared or shown as each other. In
+  `JOB_LEDGER.csv` an API row has `provider` `api` and `cost_usd`, with `cost` blank. Ceilings,
+  slots and spend windows are counted per provider; the API window counts **every machine's**
+  rows, since one key spends one balance.
+- **A null limit holds everything.** `api.perJobCostCeilingUsd` and `api.costCeilingUsd` in
+  `worker/config.json` start as `null`: API batches price and nothing generates until both are
+  positive numbers. Only Hamed or the user chooses them.
+- **`<project>/00_PROJECT/queue/api/`** (untracked) holds each API submission's endpoint, body and
+  idempotency key until its ledger row is written, plus the upload cache. **Never delete or edit a
+  `<jobId>.json` there**: it is what stops a crash from buying the same job twice. The one
+  exception is a record the worker reports as damaged, and only after checking the Higgsfield
+  console. A job with a record may already be bought, so it resumes even over a ceiling and cannot
+  be cancelled.
+- **The API has its own catalogue**, the committed `worker/API_CATALOG.json`, built by
+  `10_PANEL/scripts/build-api-catalog.mjs`. A model it lacks is refused ("switch to CLI"), never
+  swapped. Seedance 2.5 there stops at
+  1080p (2.0 reaches 4k) and a draft's final is a new generation.
+- **Never call the real API to test.** Use `scripts/stub-api.mjs` through
+  `SHM_HIGGSFIELD_API_BASE` (loopback only); a sandbox (`SHM_HIGGSFIELD_JS` set) without it is
+  blocked. The key is never printed, logged, committed or asked for in chat.
 
 ## Login and roles
 
@@ -246,7 +287,8 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File "tools\Ingest-Jobs.ps1" 
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File "tools\Move-ToProjects.ps1" -WhatIf
 
 # the panel renders but does not respond, or workers will not start: read-only report
-# of this machine (Node, CLI workspace, ports, .next age, worker logs) to %TEMP%\fmfd-panel-check.txt
+# of this machine (Node, CLI workspace, CLI/API switch, key yes/no, ports, .next age, worker logs)
+# to %TEMP%\fmfd-panel-check.txt
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File "tools\Check-Panel.ps1"
 ```
 
@@ -278,12 +320,14 @@ Skills: `/project-log`, `/sync-out`, `/sync-in`, `/sync-check`, `/learn`, `/run-
 10_PANEL/       Next.js review panel + generation worker — the system's only code
 tools/          Validate-Project, Build-ContextPack, Ingest-Jobs, Move-ToProjects, Check-Panel, Shm-Common
 docs/           INDEXING.md, SYNC_PROTOCOL.md, VISION-BATCH-ADD.md (parked), reference/HIGGSFIELD-CLI.md
+                and HIGGSFIELD-API.md
 templates/      project/ — the skeleton the panel copies to start a new film
 shahnameh-cli/  a project (code SHM). Any top-level folder with a project.json is one.
 .generate.lock  machine-wide: held while a worker reserves spend and a slot. Never committed.
 .generate-slots/ machine-wide: one lock per generation running. Never committed.
 .workers-paused "Stop all workers" on the Queue page is in force. Never committed.
 .panel.lock     machine-wide: held by the one panel server running. Never committed.
+.provider.json  machine-wide: the CLI / API switch. Never committed.
 ```
 
 Inside a project:
@@ -312,7 +356,8 @@ download every render.
   until opted in. Do not convert it to a denylist. A new top-level folder must be added to it —
   including a new project, which adds its own line (`!/<slug>/`), written by the panel when it
   creates the project.
-- **Every machine works; the only difference is the Higgsfield account its CLI is signed into.**
+- **Every machine works; the only difference is the Higgsfield account its CLI is signed into**
+  (and, where the switch says API, the key in its `.env.local`).
   The panel's server starts one worker per project on every machine and keeps them running
   (`lib/worker-supervisor.ts`); see "Every machine runs its own workers" above for why two machines
   never act on the same thing. The state files (`queue/state.<machine>.json`) are tracked on

@@ -20,7 +20,7 @@ export function mergeStates(states: State[]): State | null {
         out[k] = [...new Set([...((out[k] as unknown[]) ?? []), ...v])]
       } else if (MAPS.includes(k) && v && typeof v === 'object') {
         out[k] = { ...((out[k] as object) ?? {}), ...(v as object) }
-      } else if (k === 'spentCredits' && typeof v === 'number') {
+      } else if ((k === 'spentCredits' || k === 'spentUsd') && typeof v === 'number') {
         out[k] = ((out[k] as number) ?? 0) + v
       } else if (k === 'updatedAt' && typeof v === 'string') {
         if (!out[k] || v > String(out[k])) out[k] = v

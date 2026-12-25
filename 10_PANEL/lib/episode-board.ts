@@ -1,8 +1,9 @@
 import fs from 'node:fs/promises'
 import path from 'node:path'
 import { idRx } from '../worker/lib/ids.mjs'
+import { parseLedger } from '../worker/lib/spend.mjs'
+import { amountOf, roundUsd } from './money'
 import { isFiledShot } from './asset'
-import { parseCsv } from './csv'
 import { getDecidedEntries } from './decided'
 import {
   getCandidates, getEpisodes, getGeneratingJobIds, getQueue, getShotMoveRequests, getShotMoves, getWorkerState,
@@ -61,6 +62,7 @@ export async function getEpisodeBoard(pr: Project): Promise<EpisodeBoard[]> {
         file: null,
         takes: 0,
         credits: 0,
+        usd: 0,
         movingTo: requests.pending[shot] ?? null,
         outputs: [],
         plan: [],
@@ -178,8 +180,11 @@ export async function getEpisodeBoard(pr: Project): Promise<EpisodeBoard[]> {
   for (const l of ledger) {
     if (l.state !== 'GENERATED') continue
     const r = rows.get(now(String(l.resolved_target || l.target || '')))
-    const cost = parseFloat(l.cost)
-    if (r && Number.isFinite(cost)) r.credits += cost
+    // An API row has its dollars in cost_usd and no credits (worker/lib/spend.mjs).
+    const cost = amountOf(l)
+    if (!r || !cost) continue
+    if (cost.unit === 'usd') r.usd = roundUsd(r.usd + cost.value)
+    else r.credits += cost.value
   }
 
   // Oldest first: the history reads forward. A filed take has a take number to
@@ -215,6 +220,7 @@ export async function getEpisodeBoard(pr: Project): Promise<EpisodeBoard[]> {
         planned: count('planned'),
       },
       credits: scenes.reduce((n, s) => n + s.credits, 0),
+      usd: roundUsd(scenes.reduce((n, s) => n + s.usd, 0)),
     }
   })
 }
@@ -248,7 +254,7 @@ async function shotFilesOnDisk(pr: Project): Promise<Map<string, string[]>> {
 /** JOB_LEDGER.csv as rows. The spend ceiling reads the same file, per project. */
 async function readLedgerRows(pr: Project): Promise<Record<string, string>[]> {
   try {
-    return parseCsv(await fs.readFile(pr.P.ledger, 'utf8'))
+    return parseLedger(await fs.readFile(pr.P.ledger, 'utf8')).rows
   } catch {
     return []
   }

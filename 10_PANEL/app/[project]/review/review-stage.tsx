@@ -5,6 +5,7 @@ import { AnimatePresence, motion } from 'motion/react'
 import { Coins, Pause, Play, RotateCcw, Sparkles, Trash2, X } from 'lucide-react'
 import { decide, type ActionResult } from '../actions'
 import { AttemptHistory } from '@/components/attempt-history'
+import { useShownProvider } from '@/components/catalog-sync'
 import { FinalBadges, FinalPickBanner, FinalTarget, type FinalPick } from '@/components/finalize-button'
 import type { RegenerateConfig } from '@/components/regenerate-button'
 import { MentionTextarea } from '@/components/mention-textarea'
@@ -22,7 +23,8 @@ import { hasSound } from '@/lib/models'
 import { looksLikeWholePrompt } from '@/lib/note-shape'
 import { useAssetUrls, useProject } from '@/components/project-context'
 import { cn } from '@/lib/cn'
-import { finalLabel, finalsSummary, makeAnotherLabel } from '@/lib/finalize'
+import { estimateText, finalLabel, finalsSummary, makeAnotherLabel, newGenerationNote, recordProvider } from '@/lib/finalize'
+import type { Amount } from '@/lib/money'
 import type { AttemptEntry, CatalogEntity, FinalOf, ReviewItem, Verdict } from '@/lib/types'
 
 export interface QueuedDecision {
@@ -95,7 +97,7 @@ export function ReviewStage({
   item: ReviewItem
   catalog: CatalogEntity[]
   regenCfg: RegenerateConfig
-  prices: Record<string, number>
+  prices: Record<string, Amount>
   active: boolean
   /** Next to the active one on the strip: load its video now, so moving to it is instant. */
   near?: boolean
@@ -109,6 +111,8 @@ export function ReviewStage({
   const [seen, setSeen] = useState(active || near)
   if ((active || near) && !seen) setSeen(true)
   const project = useProject()
+  // What the next click generates through; prices in ctx.cost are for it too.
+  const shown = useShownProvider()
   const { assetUrl } = useAssetUrls()
   const { candidate, context: ctx } = item
   const s = candidate.sidecar
@@ -156,9 +160,9 @@ export function ReviewStage({
     ...sent.filter((x) => x.jobId === jobId && x.base >= server.length).map((x): FinalOf => ({ jobId: null, version: x.base + 1, state: 'requested' })),
   ]
   const markSent = (jobId: string, number: number, base: number) => setSent((x) => [...x, { jobId, number, base }])
-  const pickEntry = (e: AttemptEntry) => setPick({ number: e.number, jobId: e.jobId, decisionId: e.decisionId, credits: e.finalizeCredits, made: finalsFor(e.jobId, e.finals).length })
+  const pickEntry = (e: AttemptEntry) => setPick({ number: e.number, jobId: e.jobId, decisionId: e.decisionId, cost: e.finalizeCost, draft: e.provider, made: finalsFor(e.jobId, e.finals).length })
   const ownFinals = finalsFor(s.jobId, ctx.ownFinals)
-  const pickOwn = () => setPick({ number: ctx.attemptNumber, jobId: s.jobId, decisionId: '', credits: ctx.cost.final, made: ownFinals.length })
+  const pickOwn = () => setPick({ number: ctx.attemptNumber, jobId: s.jobId, decisionId: '', cost: ctx.cost.final, draft: recordProvider(s), made: ownFinals.length })
   // Another attempt of this plan is the one going to 1080p: selected here, sent from here, or sent before.
   const pickOther = pick && pick.jobId !== s.jobId ? pick : null
   const sentOther = sent.filter((x) => x.jobId !== s.jobId).at(-1)
@@ -207,6 +211,8 @@ export function ReviewStage({
     setChecking(true)
     const fd = new FormData(form.current)
     edits.serialize(fd, regenerates)
+    // Refused if the switch moved since this page showed its price (lib/job-requests.ts).
+    fd.set('shownProvider', shown)
     const check = new FormData()
     for (const [k, v] of fd.entries()) check.append(k, v)
     check.set('validateOnly', '1')
@@ -231,7 +237,7 @@ export function ReviewStage({
         return res
       },
     })
-  }, [verdict, checking, notes, replacing, draftPrompt, edits, regenerates, onQueue, candidate.path, title])
+  }, [verdict, checking, notes, replacing, draftPrompt, edits, regenerates, onQueue, candidate.path, title, shown])
 
   // Shortcuts belong to the visible stage only.
   useEffect(() => {
@@ -270,7 +276,9 @@ export function ReviewStage({
       : edits.uploads.length > 0 ? 'An image was added'
         : isVideoJob && sound !== !wasSilent ? 'The sound setting changed'
           : null
-  const canFinish = verdict === 'accepted' && s.stage === 'draft' && Boolean(s.hfDraft)
+  // Set when the 1080p cannot be this exact draft: it runs through the API, or the draft was made there.
+  const newNote = s.stage === 'draft' ? newGenerationNote(shown, recordProvider(s)) : null
+  const canFinish = verdict === 'accepted' && s.stage === 'draft' && Boolean(s.hfDraft) && !newNote
   const finishTick = finishTouched ? finish : !hasOther
   const queuesDraft = verdict === 'accepted' && s.stage === 'draft'
   // Accept queues a 1080p of this draft unless another attempt carries it and the box is off: then none at all.
@@ -280,26 +288,24 @@ export function ReviewStage({
 
   const costLine = (() => {
     if (!verdict) return null
-    if (verdict === 'discarded') return 'Out of Review, kept in _discarded. Nothing is filed or generated. No credits.'
-    if (verdict === 'denied' && !requeue) return 'Nothing is generated. No credits.'
+    const free = shown === 'api' ? 'Nothing is charged.' : 'No credits.'
+    if (verdict === 'discarded') return `Out of Review, kept in _discarded. Nothing is filed or generated. ${free}`
+    if (verdict === 'denied' && !requeue) return `Nothing is generated. ${free}`
     if (verdict === 'denied') {
       if (isFinal && redo === 'draft') {
-        const c = ctx.cost.draft
-        return `Rejects this 1080p and tries again as a cheap draft · ${c != null ? `≈ ${c} credits` : 'priced by the worker before it runs'}`
+        return `Rejects this 1080p and tries again as a cheap draft · ${estimateText(ctx.cost.draft)}`
       }
-      const c = ctx.cost.regenerate
-      if (isFinal) return `Runs this 1080p again with your changes · ${c != null ? `≈ ${c} credits` : 'priced by the worker before it runs'}`
-      return `Regenerates this ${s.stage ?? 'job'} · ${c != null ? `≈ ${c} credits` : 'priced by the worker before it runs'}`
+      if (isFinal) return `Runs this 1080p again with your changes · ${estimateText(ctx.cost.regenerate)}`
+      return `Regenerates this ${s.stage ?? 'job'} · ${estimateText(ctx.cost.regenerate)}`
     }
-    if (skipFinal) return `Attempt ${ctx.attemptNumber}: approved as a draft only. No 1080p of it, no credits.`
+    if (skipFinal) return `Attempt ${ctx.attemptNumber}: approved as a draft only. No 1080p of it, ${shown === 'api' ? 'nothing charged' : 'no credits'}.`
     if (s.stage === 'draft') {
-      const c = ctx.cost.final
-      const price = c != null ? `≈ ${c} credits` : 'priced by the worker before it runs'
+      const price = estimateText(ctx.cost.final)
       // Higgsfield prices the finish like a fresh 1080p (checked with `generate cost`), so the figure is the same.
       if (finishing) return `Attempt ${ctx.attemptNumber}: finishes this exact draft at 1080p, no new generation. Priced like any 1080p of this length · ${price}`
-      return `Attempt ${ctx.attemptNumber}: generates a new 1080p from scratch · ${price}`
+      return `Attempt ${ctx.attemptNumber}: generates a new 1080p from scratch · ${price}${newNote ? `. ${newNote}` : ''}`
     }
-    return 'Files the shot. No credits.'
+    return `Files the shot. ${free}`
   })()
 
   return (
@@ -637,7 +643,8 @@ export function ReviewStage({
                     {(hasOther || queuesDraft) && (
                       <FinalTarget
                         thisNumber={ctx.attemptNumber}
-                        thisCredits={ctx.cost.final}
+                        thisCost={ctx.cost.final}
+                        thisDraft={recordProvider(s)}
                         thisMade={ownFinals.length}
                         queuesThis={queuesThis}
                         pick={pickOther}

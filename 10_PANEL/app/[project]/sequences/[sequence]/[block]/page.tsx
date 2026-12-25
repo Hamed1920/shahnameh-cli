@@ -8,7 +8,9 @@ import { Badge, PageHeader, SectionHeading } from '@/components/ui/text'
 import { NoteItem } from '@/components/review-notes'
 import { gLabel } from '@/lib/pd/numbering'
 import { continuityWarning } from '@/lib/pd/submission'
-import { getBatches, getCatalog, getWorkerConfig } from '@/lib/store'
+import { getBatches, getCatalog, getWorkerConfig, panelProvider } from '@/lib/store'
+import { providerConfig } from '@/lib/finalize'
+import { formatAmount } from '@/lib/money'
 import { sequencePage } from '../../guard'
 import { StatusLabel } from '../../status'
 import { GenerationReviewControls, MarkRead, ResolutionSelect } from './review-controls'
@@ -67,9 +69,11 @@ export default async function BlockPage({ params }: PageProps<'/[project]/sequen
     .filter((b) => b.jobs.some((j) => j.target === block.internalId) && b.status !== 'discarded')
     .filter((b) => b.status !== 'queued' || Date.now() - new Date(b.submittedAt).getTime() < 10 * 60 * 1000)
 
-  const defaultModel = String(cfg.defaultVideoModel ?? cfg.defaultImageModel ?? '')
+  // The API has its own models, so its own default and pinned list.
+  const own = providerConfig(cfg, panelProvider())
+  const defaultModel = String(own.defaultVideoModel ?? own.defaultImageModel ?? '')
   const genCfg = {
-    pinned: (cfg.pinnedModels as string[] | undefined) ?? [],
+    pinned: (own.pinnedModels as string[] | undefined) ?? [],
     aspectRatios: (cfg.aspectRatios as string[]) ?? ['16:9', '9:16', '1:1'],
     videoDurations: (cfg.videoDurations as number[]) ?? [5, 10, 15],
     videoDraftResolution: String(cfg.videoDraftResolution ?? '480p'),
@@ -138,7 +142,7 @@ export default async function BlockPage({ params }: PageProps<'/[project]/sequen
                     <dt className="text-faint">Prompt</dt><dd className="font-mono text-muted">{pv ? `pv${pv}` : '—'}</dd>
                     <dt className="text-faint">By</dt><dd className="text-muted">{g.createdBy ?? '—'}</dd>
                     <dt className="text-faint">When</dt><dd className="text-muted">{when(g.createdAt)}</dd>
-                    <dt className="text-faint">Cost</dt><dd className="text-muted tabular-nums">{g.costCredits != null ? `${Number(g.costCredits)} credits` : '—'}</dd>
+                    <dt className="text-faint">Cost</dt><dd className="text-muted tabular-nums">{g.costCredits != null ? `${Number(g.costCredits)} credits` : st?.costUsd != null ? formatAmount({ unit: 'usd', value: st.costUsd }) : '—'}</dd>
                   </dl>
                   <GenerationReviewControls
                     project={pr.slug} blockId={block.id}

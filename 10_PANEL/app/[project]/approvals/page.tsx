@@ -1,4 +1,5 @@
 import { notFound } from 'next/navigation'
+import { panelProvider } from '@/lib/store'
 import { EmptyState } from '@/components/ui/card'
 import { Table, Td, Th, Thead, Tr } from '@/components/ui/table'
 import { Badge, PageHeader, SectionHeading } from '@/components/ui/text'
@@ -32,7 +33,7 @@ export default async function ApprovalsPage({ params }: PageProps<'/[project]/ap
   return (
     <div className="space-y-14">
       <PageHeader title="Approvals" eyebrow={`Inbox · ${pr.code}`}>
-        Things your agents asked to do that spend credits or change the film. Nothing runs until you approve it.
+        Things your agents asked to do that spend {panelProvider() === 'api' ? 'money' : 'credits'} or change the film. Nothing runs until you approve it.
       </PageHeader>
 
       <section>

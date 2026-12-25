@@ -18,7 +18,8 @@ import { BlocksDecided } from './blocks-decided'
 import { sequencePage } from '../sequences/guard'
 import { cn } from '@/lib/cn'
 import { episodeLabel, episodesIn, shortEpisode, NO_EPISODE_LABEL, type EpisodeOption } from '@/lib/episodes'
-import { getCatalog, getEpisodes, getPriceTable, getShotMoveRequests, getWorkerConfig } from '@/lib/store'
+import { providerConfig } from '@/lib/finalize'
+import { getCatalog, getEpisodes, getPriceTable, getShotMoveRequests, getWorkerConfig, panelProvider } from '@/lib/store'
 import type { RegenerateConfig } from '@/components/regenerate-button'
 
 export const dynamic = 'force-dynamic'
@@ -227,7 +228,7 @@ export default async function DecidedPage({ params, searchParams }: PageProps<'/
   const matches = (e: DecidedEntry) => (ep === 'none' ? e.episode === null : !ep || e.episode === ep)
   const entries = all.filter(matches)
   const regenCfg: RegenerateConfig = {
-    pinned: (cfg.pinnedModels as string[] | undefined) ?? [],
+    pinned: (providerConfig(cfg, panelProvider()).pinnedModels as string[] | undefined) ?? [],
     aspectRatios: (cfg.aspectRatios as string[]) ?? ['16:9', '9:16', '1:1'],
     videoDurations: (cfg.videoDurations as number[]) ?? [5, 10, 15],
     videoDraftResolution: String(cfg.videoDraftResolution ?? '480p'),
@@ -311,13 +312,13 @@ export default async function DecidedPage({ params, searchParams }: PageProps<'/
                   <DecisionDetails decision={e.decision} filings={e.filings} failed={e.failedReason ?? undefined} />
                   <Location entry={e} />
                   {e.canFinalize && (
-                    <FinalizeButton jobId={e.decision.jobId} decisionId={e.decision.id} credits={e.finalizeCredits} made={e.finalsMade} resolution={regenCfg.videoFinalResolution} />
+                    <FinalizeButton jobId={e.decision.jobId} decisionId={e.decision.id} cost={e.finalizeCost} draft={e.provider} made={e.finalsMade} resolution={regenCfg.videoFinalResolution} />
                   )}
                   {e.status === 'applied' && (
                     <RegenerateButton
                       jobId={e.decision.jobId}
                       decisionId={e.decision.id}
-                      credits={e.regenerateCredits}
+                      cost={e.regenerateCost}
                       source={e.source}
                       catalog={catalog}
                       cfg={regenCfg}
@@ -355,7 +356,7 @@ export default async function DecidedPage({ params, searchParams }: PageProps<'/
                     <DecisionDetails decision={e.decision} filings={e.filings} failed={e.failedReason ?? undefined} />
                     <Location entry={e} />
                     {e.canFinalize && (
-                      <FinalizeButton jobId={e.decision.jobId} decisionId={e.decision.id} credits={e.finalizeCredits} made={e.finalsMade} resolution={regenCfg.videoFinalResolution} />
+                      <FinalizeButton jobId={e.decision.jobId} decisionId={e.decision.id} cost={e.finalizeCost} draft={e.provider} made={e.finalsMade} resolution={regenCfg.videoFinalResolution} />
                     )}
                   </div>
                 </Card>

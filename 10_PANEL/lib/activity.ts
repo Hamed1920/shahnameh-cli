@@ -1,3 +1,5 @@
+import { batchPricedTitle } from './finalize'
+import { amountOf } from './money'
 import type { Project } from './projects'
 import { getCandidates, getDecisions, getFilings, getQueue, getWorkerState, readJsonl } from './store'
 import type { IndexOp, IndexOpResult, IndexOpType, JobRequestEvent } from './types'
@@ -83,7 +85,7 @@ export async function getActivity(pr: Project, limit = 50): Promise<ActivityItem
       case 'priced':
         out.push({
           id, ts: e.ts, tone: 'info',
-          title: `Batch priced: ${e.total.toLocaleString('en-GB')} credits`,
+          title: batchPricedTitle(amountOf({ provider: e.provider, total: e.total, totalUsd: e.totalUsd })),
           detail: e.unpriced ? `${plural(e.unpriced, 'row')} could not be priced` : 'Approve it on the Prompts page to start',
           href: '/prompts',
         })

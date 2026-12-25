@@ -19,15 +19,22 @@ import { parseDurationProbe, summarizeModel } from './model-schema.mjs'
  * A worker running against the stub CLI (SHM_HIGGSFIELD_JS) keeps its own copy
  * beside the sandbox projects, so a test run can never replace the real list
  * with the stub's four-model fixture.
+ *
+ * The API has its own list, API_CATALOG.json, asked for with provider 'api'. It
+ * is built from the public docs by scripts/build-api-catalog.mjs and committed:
+ * the API has no list endpoint, so nothing here ever fetches or writes it.
  */
 
 const HERE = path.dirname(fileURLToPath(import.meta.url))
 const REAL = path.resolve(HERE, '..', 'MODEL_CATALOG.json')
+const API = path.resolve(HERE, '..', 'API_CATALOG.json')
 
 export const CATALOG_KINDS = ['image', 'video']
 export const CATALOG_MAX_AGE_MS = 24 * 3600_000
 
-export function catalogPath() {
+export function catalogPath(provider = 'cli') {
+  if (provider === 'api') return API
+  if (provider !== 'cli') throw new Error(`unknown provider '${provider}'`)
   if (process.env.SHM_MODEL_CATALOG) return path.resolve(process.env.SHM_MODEL_CATALOG)
   if (process.env.SHM_HIGGSFIELD_JS) {
     const dir = process.env.SHM_PROJECTS ?? (process.env.SHM_ROOT ? path.dirname(path.resolve(process.env.SHM_ROOT)) : HERE)
@@ -36,24 +43,24 @@ export function catalogPath() {
   return REAL
 }
 
-let cached = null
-let cachedMtime = 0
+const caches = { cli: { catalog: null, mtime: 0 }, api: { catalog: null, mtime: 0 } }
 
-/** The catalogue, or null before the first fetch. Re-read when the file changes. */
-export function loadCatalog() {
-  const file = catalogPath()
+/** The provider's catalogue, or null before the first fetch. Re-read when the file changes. */
+export function loadCatalog(provider = 'cli') {
+  const file = catalogPath(provider)
+  const cache = caches[provider]
   let mtime = 0
-  try { mtime = fsSync.statSync(/*turbopackIgnore: true*/ file).mtimeMs } catch { return cached }
-  if (cached && mtime === cachedMtime) return cached
+  try { mtime = fsSync.statSync(/*turbopackIgnore: true*/ file).mtimeMs } catch { return cache.catalog }
+  if (cache.catalog && mtime === cache.mtime) return cache.catalog
   try {
-    cached = JSON.parse(fsSync.readFileSync(/*turbopackIgnore: true*/ file, 'utf8'))
-    cachedMtime = mtime
+    cache.catalog = JSON.parse(fsSync.readFileSync(/*turbopackIgnore: true*/ file, 'utf8'))
+    cache.mtime = mtime
   } catch { /* a torn write: keep the last good copy */ }
-  return cached
+  return cache.catalog
 }
 
-export function catalogAge(catalog = loadCatalog()) {
-  const at = Date.parse(catalog?.fetchedAt ?? '')
+export function catalogAge(provider = 'cli') {
+  const at = Date.parse(loadCatalog(provider)?.fetchedAt ?? '')
   return Number.isFinite(at) ? Date.now() - at : Infinity
 }
 
@@ -94,6 +101,8 @@ async function withDurationBounds(entry, previous) {
  * cannot drop a model the account has.
  */
 export async function refreshCatalog({ lockDir, log = async () => {} } = {}) {
+  // This writes the CLI's list only. SHM_MODEL_CATALOG must not be able to aim it at the committed API one.
+  if (path.relative(catalogPath(), API) === '') return { ok: false, error: 'the API catalogue is not fetched from the CLI' }
   const lock = path.join(lockDir ?? path.dirname(catalogPath()), '.catalog.lock')
   if (!(await acquireFileLock(lock, { note: 'model catalogue refresh' }))) return { ok: false, error: 'another worker is refreshing' }
   try {

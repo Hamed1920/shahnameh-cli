@@ -6,6 +6,7 @@ import { EmptyState, StatTile } from '@/components/ui/card'
 import { Reveal } from '@/components/ui/reveal'
 import { Badge, PageHeader, SectionHeading } from '@/components/ui/text'
 import { EPISODE_RX, episodeLabel, shortEpisode, type EpisodeOption } from '@/lib/episodes'
+import { totalsText } from '@/lib/finalize'
 import { getAcceptedTakes, getEpisodeBoard } from '@/lib/episode-board'
 import { inPromptOrder, shotStops } from '@/lib/play-through'
 import { requireProject } from '@/lib/projects'
@@ -49,7 +50,7 @@ export default async function EpisodePage({ params }: PageProps<'/[project]/epis
     { label: 'Shots', value: ep.counts.scenes },
     { label: 'Finals filed', value: filed },
     { label: 'In flight', value: ep.counts.working + ep.counts.review },
-    { label: 'Credits', value: credits(ep.credits) },
+    { label: ep.usd > 0 ? 'Spent' : 'Credits', value: totalsText(ep, credits, false) },
   ]
 
   return (

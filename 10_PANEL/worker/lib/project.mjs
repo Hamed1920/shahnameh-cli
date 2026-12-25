@@ -4,7 +4,7 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { parseCsv, toCsv } from './csv.mjs'
 import { codeProblem, episodeFolderName, idRx, slugProblem } from './ids.mjs'
-import { spentInWindow } from './spend.mjs'
+import { parseLedger, spentInWindow } from './spend.mjs'
 import { MACHINE } from './machine.mjs'
 
 const HERE = path.dirname(fileURLToPath(import.meta.url))
@@ -77,6 +77,8 @@ export const P = {
   // machine's first state, and never written again.
   legacyState: path.join(ROOT, '00_PROJECT', 'queue', 'state.json'),
   queueDir: path.join(ROOT, '00_PROJECT', 'queue'),
+  /** The API provider's own records: one per submitted job, and the upload cache. Never committed. */
+  apiJobs: path.join(ROOT, '00_PROJECT', 'queue', 'api'),
   log: path.join(ROOT, '00_PROJECT', 'queue', 'worker.log'),
   lock: path.join(ROOT, '00_PROJECT', 'queue', 'worker.lock'),
   staging: path.join(ROOT, '09_OUTPUT', '_staging'),
@@ -137,6 +139,11 @@ export async function appendJsonl(file, record) {
 
 export async function readCsv(file) {
   return parseCsv(await readText(file))
+}
+
+/** A JOB_LEDGER.csv, read so that a union-merged one is neither doubled nor missing columns (spend.mjs). */
+export async function readLedger(file = P.ledger) {
+  return parseLedger(await readText(file))
 }
 
 /**
@@ -294,15 +301,21 @@ export function ledgerFiles() {
 }
 
 /**
- * Credits this machine spent on generations in the last `hours`, across EVERY
- * project: they all spend from the one Higgsfield account this machine's CLI is
- * signed into, so the ceiling is that account's. Another machine's rows (its own
- * account) do not count. See spend.mjs for why this is a rolling window.
+ * What was spent on generations in the last `hours`, across EVERY project, in the
+ * provider's unit. 'cli': this machine's credits, since the ceiling belongs to the
+ * account its CLI is signed into and another machine has its own. 'api': dollars
+ * from every machine's rows, since one key spends one balance. See spend.mjs for
+ * why this is a rolling window.
+ *
+ * @param {number} hours
+ * @param {'cli' | 'api'} [provider]
  */
-export async function spentWithin(hours) {
+export async function spentWithin(hours, provider = 'cli') {
+  // A typo here would read as "nothing spent" and open the ceiling.
+  if (provider !== 'cli' && provider !== 'api') throw new Error(`unknown provider '${provider}'`)
   const rows = []
-  for (const file of ledgerFiles()) rows.push(...(await readCsv(file)).rows)
-  return spentInWindow(rows, hours, Date.now(), MACHINE)
+  for (const file of ledgerFiles()) rows.push(...(await readLedger(file)).rows)
+  return spentInWindow(rows, hours, Date.now(), MACHINE, provider)
 }
 
 /**

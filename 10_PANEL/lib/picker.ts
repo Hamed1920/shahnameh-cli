@@ -1,8 +1,10 @@
 import { thumbUrl } from './asset'
-import { parseCsv } from './csv'
 import { listProjects, type Project } from './projects'
+import { apiLimitsNotice } from './finalize'
+import { amountOf, roundUsd, type Provider } from './money'
 import { getAssets, getEntities, getQueue, getWorkerConfig, getWorkerState, getWorkerStatus } from './store'
-import { spentInWindow } from '../worker/lib/spend.mjs'
+import { parseLedger, spentInWindow } from '../worker/lib/spend.mjs'
+import { panelProvider } from './job-requests'
 import { MACHINE } from '../worker/lib/machine.mjs'
 import fs from 'node:fs/promises'
 import path from 'node:path'
@@ -47,18 +49,26 @@ export interface FilmRow {
   looks: number
   /** Lifetime credits this film has spent, across every generation in its ledger. */
   credits: number
+  /** Lifetime dollars through the API. Never added to the credits. */
+  usd: number
   queued: number
   /** Queued but refused for now -- over the ceiling, or not logged in. */
   held: number
   running: boolean
   /** Why the panel is not keeping a worker alive here, when it isn't. */
   workerOff: string | null
-  /** This film's share of the rolling window, summed into the account figure. */
+  /** This film's share of the rolling window, in the unit of the provider switched on, summed into the account figure. */
   windowSpend: number
 }
 
-/** The rolling spend ceiling, which is account-wide: every film draws on one Higgsfield account. */
+/**
+ * The rolling spend ceiling, which is account-wide: every film draws on one Higgsfield account.
+ * `spent` and `ceiling` are in the provider's unit: credits, or the API key's dollars.
+ */
 export interface AccountSpend {
+  provider: Provider
+  /** Why API jobs will wait, while the dollar limits are not set. */
+  notice: string | null
   spent: number
   ceiling: number
   hours: number
@@ -67,20 +77,21 @@ export interface AccountSpend {
 
 async function readLedger(file: string) {
   try {
-    return parseCsv(await fs.readFile(file, 'utf8'))
+    return parseLedger(await fs.readFile(file, 'utf8')).rows
   } catch {
     return []
   }
 }
 
 /** Every generation this film has ever paid for. spentInWindow answers the other question. */
-function lifetimeCredits(rows: Record<string, string>[]): number {
-  let total = 0
+function lifetimeSpend(rows: Record<string, string>[]): { credits: number; usd: number } {
+  const total = { credits: 0, usd: 0 }
   for (const r of rows) {
     if (r.state !== 'GENERATED') continue
-    const cost = parseFloat(r.cost)
-    if (Number.isFinite(cost)) total += cost
+    const cost = amountOf(r)
+    if (cost) total[cost.unit] += cost.value
   }
+  total.usd = roundUsd(total.usd)
   return total
 }
 
@@ -114,7 +125,7 @@ async function recentFrames(pr: Project, assets: Awaited<ReturnType<typeof getAs
   return frames
 }
 
-async function filmRow(pr: Project, hours: number): Promise<FilmRow> {
+async function filmRow(pr: Project, hours: number, provider: Provider): Promise<FilmRow> {
   const [assets, entities, queue, state, worker, ledger] = await Promise.all([
     getAssets(pr),
     getEntities(pr),
@@ -139,13 +150,13 @@ async function filmRow(pr: Project, hours: number): Promise<FilmRow> {
     frames: await recentFrames(pr, assets),
     entities: entities.filter((e) => e.status !== 'RETIRED').length,
     looks: assets.filter((a) => a.status !== 'RETIRED').length,
-    credits: lifetimeCredits(ledger),
+    ...lifetimeSpend(ledger),
     queued: waiting.length,
     held: waiting.filter((q) => heldIds.has(q.jobId)).length,
     running: worker.running,
     workerOff: worker.autostartOff ?? null,
-    // This machine's account: another machine spends from its own.
-    windowSpend: spentInWindow(ledger, hours, Date.now(), MACHINE),
+    // Credits are this machine's account; the API key is one balance across machines.
+    windowSpend: spentInWindow(ledger, hours, Date.now(), MACHINE, provider),
   }
 }
 
@@ -162,6 +173,7 @@ function degraded(pr: Project): FilmRow {
     entities: 0,
     looks: 0,
     credits: 0,
+    usd: 0,
     queued: 0,
     held: 0,
     running: false,
@@ -179,17 +191,23 @@ export interface PickerData {
 export async function getPickerData(): Promise<PickerData> {
   const [projects, cfg] = await Promise.all([listProjects(), getWorkerConfig()])
   const hours = Number(cfg.costWindowHours) || 24
-  const ceiling = Number(cfg.costCeilingCredits) || 0
+  const provider = panelProvider()
+  const api = (cfg.api ?? {}) as Record<string, unknown>
+  const ceiling = Number(provider === 'api' ? api.costCeilingUsd : cfg.costCeilingCredits) || 0
 
   const films = await Promise.all(
-    projects.map((pr) => filmRow(pr, hours).catch(() => degraded(pr))),
+    projects.map((pr) => filmRow(pr, hours, provider).catch(() => degraded(pr))),
   )
 
-  const spent = films.reduce((sum, f) => sum + f.windowSpend, 0)
+  const sum = films.reduce((n, f) => n + f.windowSpend, 0)
+  const spent = provider === 'api' ? roundUsd(sum) : sum
 
   return {
     films,
-    spend: { spent, ceiling, hours, over: ceiling > 0 && spent >= ceiling },
+    spend: {
+      provider, spent, ceiling, hours, over: ceiling > 0 && spent >= ceiling,
+      notice: provider === 'api' ? apiLimitsNotice(cfg) : null,
+    },
     taken: { slugs: projects.map((p) => p.slug), codes: projects.map((p) => p.code) },
   }
 }

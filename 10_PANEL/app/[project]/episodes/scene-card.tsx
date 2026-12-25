@@ -6,6 +6,7 @@ import { TakesDialog } from './takes-dialog'
 import { TakeMedia } from '@/components/take-media'
 import { assetUrl } from '@/lib/asset'
 import { cn } from '@/lib/cn'
+import { totalsText } from '@/lib/finalize'
 import { shortEpisode, type EpisodeOption } from '@/lib/episodes'
 import type { EpisodeScene } from '@/lib/types'
 
@@ -102,9 +103,9 @@ export function SceneCard({
         <div className="flex items-baseline gap-2">
           <span className="text-[13px] text-fg" title={scene.shot}>{shotLabel(scene.scene)}</span>
           {scene.label && <span className="min-w-0 truncate text-[12.5px] text-muted">{scene.label}</span>}
-          {scene.credits > 0 && (
-            <span className="ml-auto font-mono text-[10.5px] text-faint tabular-nums" title="Credits spent on this shot">
-              {credits(scene.credits)}
+          {(scene.credits > 0 || scene.usd > 0) && (
+            <span className="ml-auto font-mono text-[10.5px] text-faint tabular-nums" title={scene.usd > 0 ? 'Spent on this shot' : 'Credits spent on this shot'}>
+              {totalsText(scene, credits, false)}
             </span>
           )}
         </div>

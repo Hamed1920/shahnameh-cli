@@ -1,7 +1,7 @@
 'use server'
 
 import fsp from 'node:fs/promises'
-import { appendJobRequest, newRequestId } from '@/lib/job-requests'
+import { appendJobRequest, newRequestId, providerMismatch } from '@/lib/job-requests'
 import { gate, whoStamp } from '@/lib/actor'
 import { listProjects, requireProject } from '@/lib/projects'
 import { revalidateProject } from '@/lib/revalidate'
@@ -17,10 +17,14 @@ export async function actOnFailedJob(
   project: string,
   jobId: string,
   action: 'retry' | 'dismiss',
+  /** The provider the page was showing; only a retry spends, so only it is checked. */
+  shownProvider?: string,
 ): Promise<{ ok: boolean; error?: string }> {
   const g = await gate(project, action === 'retry' ? 'job.retry' : 'job.dismiss')
   if (!g.ok) return { ok: false, error: g.error }
   const { actor } = g
+  const moved = action === 'retry' ? providerMismatch(shownProvider) : null
+  if (moved) return { ok: false, error: moved }
   const pr = await requireProject(project)
   const [queue, state] = await Promise.all([getQueue(pr), getWorkerState(pr)])
   if (!queue.some((q) => q.jobId === jobId)) return { ok: false, error: 'That job is not in the queue any more.' }

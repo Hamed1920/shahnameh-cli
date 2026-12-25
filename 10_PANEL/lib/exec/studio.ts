@@ -1,5 +1,6 @@
 import type { Actor } from '@/lib/actor-core'
 import { whoStamp } from '@/lib/actor'
+import { carriedTotals, type ApprovedTotal } from '@/lib/approval-summary'
 import { KINDS, UPLOAD_ROLES, isAscii } from '@/lib/indexing'
 import { appendJobRequest, newRequestId } from '@/lib/job-requests'
 import { requireProject } from '@/lib/projects'
@@ -30,7 +31,7 @@ export async function run(fn: () => Promise<void>): Promise<Result> {
   }
 }
 
-export type StudioApprovePayload = { sessionId: string; genId: string; expectedTotal: number | null }
+export type StudioApprovePayload = { sessionId: string; genId: string } & ApprovedTotal
 
 /** The priced Generate button, clicked: this is the approval. The worker refuses if the price moved. */
 export async function doStudioApprove(project: string, p: StudioApprovePayload, actor: Actor): Promise<Result> {
@@ -38,7 +39,7 @@ export async function doStudioApprove(project: string, p: StudioApprovePayload, 
   if (!SESSION_RX.test(p.sessionId) || !GEN_RX.test(p.genId)) return { ok: false, error: 'Bad try.' }
   await appendJobRequest(pr, {
     id: newRequestId(), ts: new Date().toISOString(), ...whoStamp(actor), type: 'studio.approve',
-    sessionId: p.sessionId, genId: p.genId, expectedTotal: p.expectedTotal,
+    sessionId: p.sessionId, genId: p.genId, ...carriedTotals(p),
   })
   revalidateProject(pr.slug)
   return { ok: true }

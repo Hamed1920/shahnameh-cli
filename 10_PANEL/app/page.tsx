@@ -3,6 +3,7 @@ import { Logo } from '@/components/logo'
 import { Reveal } from '@/components/ui/reveal'
 import { cn } from '@/lib/cn'
 import { authEnabled } from '@/lib/actor-core'
+import { formatAmount } from '@/lib/money'
 import { getPickerData, type AccountSpend, type FilmRow, type Frame } from '@/lib/picker'
 import { FilmStrip } from './film-strip'
 import { NewFilm } from './new-film'
@@ -21,6 +22,7 @@ export const dynamic = 'force-dynamic'
  */
 
 const n = (x: number) => Math.round(x).toLocaleString('en-US')
+const usd = (value: number) => formatAmount({ unit: 'usd', value })
 
 export default async function ProjectsPage() {
   const { films, spend, taken } = await getPickerData()
@@ -71,11 +73,13 @@ function Masthead({ spend, count, accounts }: { spend: AccountSpend; count: numb
         </Link>
       )}
 
-      {spend.ceiling > 0 && (
+      {(spend.ceiling > 0 || spend.provider === 'api') && (
         <div className="w-full max-w-[280px]">
           <p className="flex items-baseline justify-between font-mono text-[11px] tabular-nums">
             <span className={spend.over ? 'text-bad' : 'text-muted'}>
-              {n(spend.spent)} / {n(spend.ceiling)} credits
+              {spend.provider === 'api'
+                ? <>{usd(spend.spent)}{spend.ceiling > 0 ? ` / ${usd(spend.ceiling)}` : ' spent through the API'}</>
+                : <>{n(spend.spent)} / {n(spend.ceiling)} credits</>}
             </span>
             <span className="text-faint">{spend.hours}h window</span>
           </p>
@@ -84,7 +88,7 @@ function Masthead({ spend, count, accounts }: { spend: AccountSpend; count: numb
             aria-valuenow={Math.round(spend.spent)}
             aria-valuemin={0}
             aria-valuemax={Math.round(spend.ceiling)}
-            aria-label="Credits spent in the current window"
+            aria-label={spend.provider === 'api' ? 'Dollars spent in the current window' : 'Credits spent in the current window'}
             className="mt-2.5 h-0.75 w-full overflow-hidden rounded-full bg-edge"
           >
             <div
@@ -93,6 +97,7 @@ function Masthead({ spend, count, accounts }: { spend: AccountSpend; count: numb
             />
           </div>
           {spend.over && <p className="mt-2 font-mono text-[11px] text-bad">Over the ceiling — new jobs will hold.</p>}
+          {spend.notice && <p className="mt-2 text-[11px] leading-relaxed text-bad">API spending limits are not set, so API jobs will wait.</p>}
         </div>
       )}
     </header>
@@ -222,6 +227,12 @@ function Vitals({ film }: { film: FilmRow }) {
         <>
           <Sep />
           <Stat value={film.credits} unit="credits" />
+        </>
+      )}
+      {film.usd > 0 && (
+        <>
+          <Sep />
+          <span>{usd(film.usd)}</span>
         </>
       )}
       {film.queued > 0 && (

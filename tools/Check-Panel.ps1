@@ -7,8 +7,9 @@
   page's scripts never start, so Submit and "Add these" stay disabled. It collects
   what differs between machines, so the cause can be read from one file:
 
-    Node and Higgsfield CLI versions, the CLI's workspace, the repo state, the
-    panel's .env.local keys (never values of secrets: there are none there), the age
+    Node and Higgsfield CLI versions, the CLI's workspace, which provider the switch
+    selects (CLI or API) and whether an API key is set (yes or no), the repo state,
+    the panel's .env.local key names (never their values: some are secrets), the age
     of the .next build cache, the model catalogue, who is listening on ports
     3000-3005 and whether localhost:<Port> is this panel with scripts that load,
     each project's worker log, locks and stop flags, and the machine-wide locks.
@@ -44,6 +45,31 @@ Try-Run 'node -v' { node -v }
 Try-Run 'node path' { (Get-Command node).Source }
 Try-Run 'higgsfield --version' { higgsfield --version }
 Try-Run 'higgsfield workspace status' { higgsfield workspace status }
+
+Section 'provider'
+Try-Run 'selected (.provider.json; cli when there is none)' {
+    $pf = Join-Path $Repo '.provider.json'
+    $sel = 'cli'
+    if (Test-Path $pf) {
+        try { if ((Get-Content $pf -Raw | ConvertFrom-Json).provider -ceq 'api') { $sel = 'api' } }
+        catch { $sel = 'cli (.provider.json could not be read)' }
+    }
+    $sel
+}
+# Yes or no only: the report gets passed around, so a value must never reach it.
+Try-Run 'API key present (.env.local or this shell)' {
+    $f = Join-Path $Panel '.env.local'
+    $text = @(); if (Test-Path $f) { $text = @(Get-Content $f) }
+    $missing = 0
+    foreach ($n in 'HF_API_KEY', 'HF_API_SECRET') {
+        # a value counts when something other than blanks, quotes or a comment follows the =
+        $rx = '^\s*(export\s+)?' + $n + '\s*=\s*(["''`]\s*)?[^\s"''`#]'
+        $inFile = @($text | Where-Object { $_ -match $rx }).Count -gt 0
+        $inShell = -not [string]::IsNullOrWhiteSpace([Environment]::GetEnvironmentVariable($n))
+        if (-not ($inFile -or $inShell)) { $missing++ }
+    }
+    if ($missing -eq 0) { 'yes' } else { 'no' }
+}
 
 Section 'repo'
 Say ('repo: ' + $Repo)

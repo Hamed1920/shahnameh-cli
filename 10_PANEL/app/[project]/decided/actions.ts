@@ -5,6 +5,7 @@ import { finalizeSummary, regenerateSummary } from '@/lib/approval-summary'
 import { doRequestFinalize } from '@/lib/exec/finalize'
 import { doRequestRegenerate } from '@/lib/exec/regen'
 import { formToFields } from '@/lib/form-payload'
+import { panelProvider, providerMismatch } from '@/lib/job-requests'
 import { proposeApproval } from '@/lib/propose'
 
 /**
@@ -21,12 +22,15 @@ export async function requestRegenerate(formData: FormData): Promise<{ ok: boole
   const project = String(formData.get('project') ?? '')
   const g = await gateMode(project, 'regen.spend')
   if (!g.ok) return { ok: false, error: g.error }
+  // One click spends, so a page showing the other provider's price is refused, sent on or proposed.
+  const moved = providerMismatch(formData.get('shownProvider'))
+  if (moved) return { ok: false, error: moved }
   if (g.mode === 'propose') {
     // Images added in the dialog cannot be stored with a request, so those are not routable yet.
     const fields = formToFields(formData)
     if (!fields) return { ok: false, error: 'Images added to a regeneration cannot be sent for approval yet. Remove them, or ask Hamed.' }
-    const summary = regenerateSummary({ jobId: String(formData.get('jobId') ?? ''), decisionId: String(formData.get('decisionId') ?? '') || undefined })
-    return proposeApproval(project, 'regen.spend', summary, { fields }, g.actor)
+    const summary = regenerateSummary({ jobId: String(formData.get('jobId') ?? ''), decisionId: String(formData.get('decisionId') ?? '') || undefined, provider: panelProvider() })
+    return proposeApproval(project, 'regen.spend', summary, { fields, provider: panelProvider() }, g.actor)
   }
   return doRequestRegenerate(project, formData, g.actor)
 }
@@ -44,6 +48,8 @@ export async function requestFinalize(formData: FormData): Promise<{ ok: boolean
   const again = formData.get('again') === '1'
   const g = await gateMode(project, 'regen.spend')
   if (!g.ok) return { ok: false, error: g.error }
-  if (g.mode === 'propose') return proposeApproval(project, 'regen.spend', finalizeSummary({ jobId }), { op: 'finalize', jobId, decisionId, attemptNumber, again }, g.actor)
+  const moved = providerMismatch(formData.get('shownProvider'))
+  if (moved) return { ok: false, error: moved }
+  if (g.mode === 'propose') return proposeApproval(project, 'regen.spend', finalizeSummary({ jobId, provider: panelProvider() }), { op: 'finalize', provider: panelProvider(), jobId, decisionId, attemptNumber, again }, g.actor)
   return doRequestFinalize(project, jobId, decisionId, g.actor, { attemptNumber, again })
 }

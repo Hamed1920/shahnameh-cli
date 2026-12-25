@@ -7,6 +7,7 @@ import { GenerationSettings, settingsFrom, setExtra, type GenerationConfig, type
 import { Button } from '@/components/ui/button'
 import { Field, Input, Select, Textarea } from '@/components/ui/field'
 import { Badge } from '@/components/ui/text'
+import { priceText } from '@/lib/finalize'
 import { isVideoModel } from '@/lib/models'
 import { approveBatch, discardBatch } from '../../../prompts/actions'
 import type { BatchView, CatalogEntity } from '@/lib/types'
@@ -221,15 +222,15 @@ export function GeneratePanel({
             <span className="flex items-center gap-1.5 text-muted">
               {busyStatus && <LoaderCircle aria-hidden className="size-3.5 animate-spin" />}
               {STATUS_TEXT[b.status]}
-              {b.total != null && <> · <span className="text-fg tabular-nums">{b.total} credits</span></>}
+              {b.total && <> · <span className="text-fg tabular-nums">{priceText(b.total)}</span></>}
             </span>
             {b.message && <span className="text-xs text-bad" dir="auto">{b.message}</span>}
             {notes[b.batchId] && <span className="text-xs text-muted">{notes[b.batchId]}</span>}
             <span className="ml-auto flex items-center gap-2">
               {!ended && <Button type="button" size="sm" tone="ghost" disabled={busy === b.batchId} onClick={() => act(b, 'discard')}>Discard</Button>}
-              {b.status === 'priced' && b.unpriced === 0 && ok.length > 0 && b.total != null && (
+              {b.status === 'priced' && b.unpriced === 0 && ok.length > 0 && b.total && (
                 <Button type="button" size="sm" tone="good" pending={busy === b.batchId} pendingLabel="Approving" onClick={() => act(b, 'approve')}>
-                  <Check aria-hidden className="size-3.5" /> Approve {b.total} credits
+                  <Check aria-hidden className="size-3.5" /> Approve {priceText(b.total)}
                 </Button>
               )}
               {b.status === 'priced' && b.unpriced > 0 && <span className="text-xs text-bad">Could not be priced, so it cannot be approved. Discard it and try again.</span>}

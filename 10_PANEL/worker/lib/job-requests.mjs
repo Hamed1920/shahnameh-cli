@@ -2,20 +2,23 @@ import fs from 'node:fs/promises'
 import path from 'node:path'
 import {
   CODE, P, appendJsonl, currentShotId, failedAnywhere, isShotId, loadEntities, log, readCsv, readJsonl, readText, resolveRef, restoreText,
-  spentWithin, usedShotIds, writeCsv,
+  readLedger, spentWithin, usedShotIds, writeCsv,
 } from './project.mjs'
 import { parseCsv } from './csv.mjs'
 import { checkBatch, hasDraftStage, isVideoModel, makeJob, newJobId, stageResolution } from './batch.mjs'
 import { refreshCatalog } from './models.mjs'
-import { priceStudio, studioHandlers } from './studio.mjs'
+import { priceStudio, sameProblem, studioHandlers } from './studio.mjs'
 import { FilingError, checkUploads, fileUpload, reserveEntity } from './promote.mjs'
 import { NEXT_SCENE_RX, assignScenes } from './scenes.mjs'
 import { stripCode } from './ids.mjs'
 import { planJob } from './plan.mjs'
 import { buildFinalJob } from './final-job.mjs'
-import { modelEntry } from './model-schema.mjs'
+import { modelEntry, modelProblem } from './model-schema.mjs'
 import { loadCatalog } from './models.mjs'
-import { cliReady, estimateCost, hfJson } from './hf.mjs'
+import { hfJson } from './hf.mjs'
+import { providerOf } from './provider-setting.mjs'
+import { getProvider } from './providers/index.mjs'
+import { amountOf, formatAmount, roundUsd, sameAmount, unitOf } from './money.mjs'
 import { OLD_PANEL, ownerOf, requestOwners } from './machine.mjs'
 import { PULL_FIRST, remoteChangedIndex } from './git-guard.mjs'
 
@@ -52,6 +55,10 @@ export async function generatedAnywhere(jobId, state) {
  *   received -> validated -> pricing -> priced -> queued | discarded | rejected
  * and nothing spends until Hamed approves it: pricing calls `generate cost`,
  * which is free, and only an approve appends to QUEUE.jsonl.
+ *
+ * Each request is stamped with the provider it was made for ('cli', credits; or
+ * 'api', dollars). Pricing, approval and the queued jobs follow that stamp; the
+ * panel's switch is never read here.
  *
  * Entity numbers for NEW/KIND/SLUG proposals, and scene numbers for NEXT/EPnnn
  * rows, are reserved at approval, never
@@ -101,12 +108,15 @@ export function foldBatch(events, batchId) {
     const ended = BATCH_FINAL.has(st.status)
     switch (e.event) {
       case 'validated': if (!ended) { st.validated = e; st.status = 'validated' } break
-      case 'price':
-        st.prices[e.key] = e.credits
-        if (e.credits == null && e.reason) st.priceErrors[e.key] = e.reason
+      case 'price': {
+        // Credits, or dollars for an API batch: a batch has one provider, so one unit.
+        const value = e.provider === 'api' ? e.usd ?? null : e.credits
+        st.prices[e.key] = value
+        if (value == null && e.reason) st.priceErrors[e.key] = e.reason
         else delete st.priceErrors[e.key]
         if (st.status === 'validated') st.status = 'pricing'
         break
+      }
       case 'priced': if (!ended) { st.priced = e; st.status = 'priced'; st.message = null } break
       case 'queued': st.queued = e; st.status = 'queued'; st.message = null; break
       case 'discarded': if (st.status !== 'queued') st.status = 'discarded'; break
@@ -118,6 +128,61 @@ export function foldBatch(events, batchId) {
     }
   }
   return st
+}
+
+// ---------------------------------------------------------------- providers
+
+/** The provider a record is stamped with. A value nobody knows is refused, never taken as either. */
+function providerFor(record) {
+  return providerOf(record) ?? fail(`unknown provider '${record.provider}'`)
+}
+
+/**
+ * Refuse a job sent to a provider that does not offer its model, rather than swap
+ * it. Only the API is checked here: a CLI job is checked when it is planned, as ever.
+ */
+function requireModel(provider, model) {
+  if (provider !== 'api') return
+  const why = modelProblem(loadCatalog(provider), model)
+  if (why) fail(why)
+}
+
+/** The CLI-only requests: the API has no way to fetch or list what was made on the website. */
+function cliOnly(record, what) {
+  if (providerFor(record) !== 'cli') fail(`${what} works only with the CLI: this one belongs to the Higgsfield API`)
+}
+
+/** Why the figure the approver saw does not match the batch's price, or null. */
+function approvalProblem(req, provider, priced) {
+  const api = provider === 'api'
+  if ((api ? req.expectedTotal : req.expectedTotalUsd) != null) {
+    return `this batch is priced in ${api ? 'dollars (Higgsfield API)' : 'credits (CLI)'}; reload the page and approve again`
+  }
+  const expected = api ? req.expectedTotalUsd : req.expectedTotal
+  if (expected == null || !priced) return null
+  const now = amountOf(priced)
+  if (sameAmount(now, { unit: unitOf(provider), value: Number(expected) })) return null
+  return `the price changed to ${api ? formatAmount(now) : `${priced.total} credits`} since the page was loaded; approve again`
+}
+
+/** What an approved batch is told when it cannot all run now, or undefined. */
+async function ceilingNoteFor(provider, total) {
+  const hours = Number(cfg.costWindowHours ?? 24)
+  if (provider !== 'api') {
+    const room = cfg.costCeilingCredits - (await spentWithin(hours))
+    return total != null && total > room
+      ? `${total} credits is more than the ${room} left under costCeilingCredits for the last ${hours} h; the worker holds the rest and starts them as older spend leaves the window`
+      : undefined
+  }
+  const set = (v) => Number.isFinite(v) && v > 0
+  if (!set(cfg.api?.perJobCostCeilingUsd) || !set(cfg.api?.costCeilingUsd)) {
+    return 'These jobs will wait: set the API spend limits (api.perJobCostCeilingUsd and api.costCeilingUsd in worker/config.json) before anything generates through the API'
+  }
+  const room = Math.max(0, roundUsd(cfg.api.costCeilingUsd - (await spentWithin(hours, 'api'))))
+  const usd = (value) => formatAmount({ unit: 'usd', value })
+  return total != null && total > room
+    ? `${usd(total)} is more than the ${usd(room)} left under api.costCeilingUsd for the last ${hours} h; the worker holds the rest and starts them as older spend leaves the window`
+    : undefined
 }
 
 // ---------------------------------------------------------------- handlers
@@ -161,7 +226,7 @@ async function checkSubmit(req, { entities, assets }) {
   const rows = await jobsOf(req)
   if (rows.length === 0) fail('the batch has no rows')
   if (rows.length > 200) fail('at most 200 rows in one batch')
-  return checkBatch(rows, { entities, assets, cfg, allowNew: true })
+  return checkBatch(rows, { entities, assets, cfg, allowNew: true, provider: providerFor(req) })
 }
 
 /**
@@ -236,13 +301,16 @@ const HANDLERS = {
       const why = [...new Set(Object.values(st.priceErrors))].join('; ')
       fail(`${unpriced} row(s) could not be priced${why ? ` (${why})` : ''}; discard the batch, fix them and submit again`)
     }
-    if (req.expectedTotal != null && st.priced && Math.abs(Number(st.priced.total) - Number(req.expectedTotal)) > 0.5) {
-      fail(`the price changed to ${st.priced.total} credits since the page was loaded; approve again`)
-    }
-    if (dry) { await log(`DRY-RUN would approve ${req.batchId} (${st.priced?.total} credits)`); return }
-
     const submit = (await readJsonl(P.jobRequests)).find((r) => r.type === 'batch.submit' && r.batchId === req.batchId)
     if (!submit) fail('the submission for this batch is missing')
+    // The provider it was priced on, whatever the switch said when Approve was clicked.
+    const provider = providerFor(submit)
+    const moved = approvalProblem(req, provider, st.priced)
+    if (moved) fail(moved)
+    if (dry) {
+      await log(`DRY-RUN would approve ${req.batchId} (${provider === 'api' ? formatAmount(amountOf(st.priced)) : `${st.priced?.total} credits`})`)
+      return
+    }
 
     // New entity and scene numbers are handed out below: never on top of another
     // machine's unpulled index (git-guard.mjs). A plain Error, so the approve is
@@ -265,7 +333,7 @@ const HANDLERS = {
     // not counted as clashes: the same proposal gets the same number back.
     const mine = eRows.filter((e) => String(e.description).includes(`Reserved by ${req.batchId}`))
     const others = eRows.filter((e) => !mine.includes(e))
-    const { ok, bad } = await checkBatch(await jobsOf(submit), { entities: others, assets, cfg, allowNew: true })
+    const { ok, bad } = await checkBatch(await jobsOf(submit), { entities: others, assets, cfg, allowNew: true, provider })
     const jobIdFor = new Map((st.validated?.jobs ?? []).filter((j) => j.ok).map((j) => [j.key, j.jobId]))
     if (ok.some((r) => !jobIdFor.has(r.key))) fail('a row changed since validation; submit the batch again')
     const brokeSince = bad.filter(([, , key]) => jobIdFor.has(key))
@@ -314,16 +382,16 @@ const HANDLERS = {
         jobIds[r.key] = jobId
         if (present.has(jobId)) continue // a crash between the append and the state write: already queued
         const targetId = sceneFor.get(r.key) ?? idFor.get(r.targetId) ?? r.targetId
-        await appendJsonl(P.queue, makeJob(r, { jobId, enqueuedBy: 'panel:batch', batchId: req.batchId, targetId }))
+        await appendJsonl(P.queue, makeJob(r, { jobId, enqueuedBy: 'panel:batch', batchId: req.batchId, targetId, provider }))
         queued++
       }
-      const total = st.priced?.total ?? null
-      const hours = Number(cfg.costWindowHours ?? 24)
-      const room = cfg.costCeilingCredits - (await spentWithin(hours))
-      const ceilingNote = total != null && total > room
-        ? `${total} credits is more than the ${room} left under costCeilingCredits for the last ${hours} h; the worker holds the rest and starts them as older spend leaves the window`
-        : undefined
-      await emit({ batchId: req.batchId, reqId: req.id, event: 'queued', jobIds, assigned, total, ...(ceilingNote && { ceilingNote }) })
+      const total = (provider === 'api' ? st.priced?.totalUsd : st.priced?.total) ?? null
+      const ceilingNote = await ceilingNoteFor(provider, total)
+      await emit({
+        batchId: req.batchId, reqId: req.id, event: 'queued', jobIds, assigned,
+        ...(provider === 'api' ? { total: null, totalUsd: total, provider } : { total }),
+        ...(ceilingNote && { ceilingNote }),
+      })
       await log(`BATCH ${req.batchId} approved: ${queued} job(s) queued${assigned.length ? `, reserved ${assigned.map((a) => a.id).join(', ')}` : ''}`)
     } catch (e) {
       await restoreText(P.entities, entitiesText).catch((r) => log(`ROLLBACK entities failed: ${r.message}`))
@@ -365,10 +433,12 @@ const HANDLERS = {
     if (!src) fail(`job ${req.jobId} is not in the queue file`)
     if (!(await generatedAnywhere(req.jobId, state))) fail(`job ${req.jobId} has not generated yet`)
 
+    const provider = providerFor(req)
     const model = String(req.model || src.model)
+    requireModel(provider, model)
     let stage = req.stage === 'draft' || req.stage === 'final' ? req.stage : (src.stage ?? null)
     // A model with no resolution steps renders once; an image model has no stage at all.
-    if (!isVideoModel(model) || !hasDraftStage(model)) stage = null
+    if (!isVideoModel(model, provider) || !hasDraftStage(model, provider)) stage = null
     else if (!stage) stage = 'draft'
     const variant = String(req.variant || src.variant || 'V01').toUpperCase()
     if (!/^V\d{2}$/.test(variant)) fail(`look '${variant}' is not V01, V02, ...`)
@@ -387,15 +457,15 @@ const HANDLERS = {
     }
     const params = { ...(src.params ?? {}) }
     // Going from draft to final (or back) moves the resolution with it, unless the request sets one.
-    if (isVideoModel(model) && (stage !== (src.stage ?? null) || model !== src.model)) {
-      const r = stageResolution(model, stage, cfg)
+    if (isVideoModel(model, provider) && (stage !== (src.stage ?? null) || model !== src.model)) {
+      const r = stageResolution(model, stage, cfg, provider)
       if (r) params.resolution = r
       else delete params.resolution
     }
     if (req.params && typeof req.params === 'object') {
       for (const [k, v] of Object.entries(req.params)) if (v !== undefined && v !== null && v !== '') params[k] = v
     }
-    if (isVideoModel(model)) {
+    if (isVideoModel(model, provider)) {
       if (typeof req.sound === 'boolean') params.generate_audio = req.sound
     } else {
       delete params.generate_audio; delete params.duration; delete params.resolution
@@ -441,6 +511,7 @@ const HANDLERS = {
     if (variant !== String(src.variant || 'V01').toUpperCase()) changed.push(`look ${variant}`)
     await appendJsonl(P.queue, {
       jobId,
+      provider,
       parentJobId: src.jobId,
       attempt: (src.attempt ?? 1) + 1,
       stage,
@@ -476,6 +547,8 @@ const HANDLERS = {
     const sidecar = (await findSidecar(req.jobId)) ?? sidecarFromQueue(src)
     const why = finalizeProblem({ src, sidecar })
     if (why) fail(why.charAt(0).toUpperCase() + why.slice(1))
+    const provider = providerFor(req)
+    requireModel(provider, sidecar.model)
     // Every send is priced and spends: a second one while an earlier 1080p of this draft is still waiting or
     // generating must have been confirmed as "another" (`again`), never come from a double click.
     const have = await finalsOf(queue, req.jobId, (id) => generatedAnywhere(id, state))
@@ -483,8 +556,8 @@ const HANDLERS = {
     if (dry) { await log(`DRY-RUN would send draft ${req.jobId} to 1080p`); return }
 
     const jobId = newJobId()
-    const finalRes = stageResolution(sidecar.model, 'final', cfg)
-    const entry = modelEntry(loadCatalog(), sidecar.model)
+    const finalRes = stageResolution(sidecar.model, 'final', cfg, provider)
+    const entry = modelEntry(loadCatalog(provider), sidecar.model)
     const { record, convert, reuse } = buildFinalJob({
       jobId, decision: {}, sidecar, refs: sidecar.refs ?? [], entry, cfg, params: { ...(sidecar.params ?? {}) }, finalRes,
       target: await currentShotId(sidecar.target), enqueuedBy: 'panel:finalize',
@@ -492,7 +565,7 @@ const HANDLERS = {
       // The first may finish the exact draft; once any final of it has, or exists, the rest are new generations.
       noConvert: have.made > 0,
     })
-    await appendJsonl(P.queue, record)
+    await appendJsonl(P.queue, { ...record, provider })
     await emit({ batchId: null, reqId: req.id, event: 'queued', jobIds: { [req.jobId]: jobId }, assigned: [], total: null })
     await log(`FINALIZE ${req.jobId} -> ${jobId} (1080p v${have.made + 1}${req.attemptNumber ? `, from attempt ${req.attemptNumber}` : ''}) at ${finalRes ?? 'its own resolution'}${convert ? ' by finishing the draft itself (no new generation)' : reuse ? " as a new generation with the draft's exact prompt" : ''}`)
   },
@@ -503,21 +576,38 @@ const HANDLERS = {
    * judge; chained to it through parentJobId so its history reads through. Priced
    * before it is created, like every job (worker.mjs). Once per failure: a second
    * Retry, from here or another machine's panel after a sync, is refused.
+   * Refused too while the API submission is still on record: a retry is a new job
+   * id, so a new Idempotency-Key, and could buy the same thing twice.
    */
   async 'job.retry'(req, { state, dry }) {
     const queue = await readJsonl(P.queue)
     const src = queue.find((q) => q.jobId === req.jobId)
     if (!src) fail(`job ${req.jobId} is not in the queue file`)
-    if (!(await failedAnywhere(state)).has(req.jobId)) fail(`job ${req.jobId} did not fail, so there is nothing to retry`)
+    const failures = await failedAnywhere(state)
+    if (!failures.has(req.jobId)) fail(`job ${req.jobId} did not fail, so there is nothing to retry`)
+    const sentBy = providerOf(src)
+    if (sentBy && await getProvider(sentBy).pending(req.jobId)) {
+      fail(`job ${req.jobId} may already have been bought: its Higgsfield API submission record is kept (queue/api/${req.jobId}.json). Check the Higgsfield console; to run it again anyway, delete that file and press Retry`)
+    }
+    // The record stays on the computer that sent it, so another one cannot see whether it is still there.
+    if (ownerOf(src) !== 'mine' && String(failures.get(req.jobId)).startsWith('DO NOT RETRY BLINDLY')) {
+      fail(`job ${req.jobId} may already have been bought: check the Higgsfield console, and retry it on the computer that sent it`)
+    }
     const again = queue.find((q) => q.retryOf === req.jobId)
     if (again) fail(`job ${req.jobId} was already retried as ${again.jobId}`)
+    // An adoption only fetches what already exists, so it stays where that was made.
+    const provider = providerFor(src.adoptHfJobId ? src : req)
+    if (!src.adoptHfJobId) requireModel(provider, src.model)
     if (dry) { await log(`DRY-RUN would retry ${req.jobId}`); return }
 
     const jobId = newJobId()
     const { machine: _m, enqueuedAt: _e, enqueuedBy: _b, ...rest } = src
+    // A draft can only be finished by the provider that made it; elsewhere it is a new generation.
+    if (provider !== providerOf(src)) delete rest.draftJobId
     await appendJsonl(P.queue, {
       ...rest,
       jobId,
+      provider,
       parentJobId: src.jobId,
       retryOf: src.jobId,
       attempt: src.attempt ?? 1,
@@ -540,11 +630,12 @@ const HANDLERS = {
     const queue = await readJsonl(P.queue)
     const src = queue.find((q) => q.jobId === req.jobId)
     if (!src) fail(`job ${req.jobId} is not in the queue file`)
+    cliOnly(src, 'Bringing in a take')
     if (!(await failedAnywhere(state)).has(req.jobId)) fail(`job ${req.jobId} did not fail; its take is already here`)
     const hfJobId = String(req.hfJobId ?? '').trim()
     if (!/^[0-9a-f-]{16,}$/i.test(hfJobId)) fail(`'${hfJobId}' is not a Higgsfield job id`)
     if (queue.some((q) => q.adoptHfJobId === hfJobId)) fail(`Higgsfield job ${hfJobId} is already being brought in`)
-    const { rows } = await readCsv(P.ledger)
+    const { rows } = await readLedger()
     if (rows.some((r) => r.hf_job_id === hfJobId)) fail(`Higgsfield job ${hfJobId} is already in the ledger`)
     const got = await hfJson(['generate', 'get', hfJobId], { timeoutMs: 60_000 })
     if (got.code !== 0) fail(`Higgsfield does not know job ${hfJobId}: ${(got.stderr || got.stdout).trim().slice(0, 200)}`)
@@ -554,7 +645,7 @@ const HANDLERS = {
     const jobId = newJobId()
     const { machine: _m, enqueuedAt: _e, enqueuedBy: _b, ...rest } = src
     await appendJsonl(P.queue, {
-      ...rest, jobId, parentJobId: src.jobId, adoptHfJobId: hfJobId,
+      ...rest, jobId, provider: 'cli', parentJobId: src.jobId, adoptHfJobId: hfJobId,
       target: await currentShotId(src.target), enqueuedAt: new Date().toISOString(), enqueuedBy: 'panel:adopt',
     })
     await emit({ batchId: null, reqId: req.id, event: 'queued', jobIds: { [req.jobId]: jobId }, assigned: [], total: null })
@@ -573,10 +664,11 @@ const HANDLERS = {
    * job finished, and when the ledger or the queue already has it.
    */
   async 'job.import'(req, { dry }) {
+    cliOnly(req, 'Importing generations')
     const items = Array.isArray(req.items) ? req.items : []
     if (items.length === 0) fail('nothing to import')
     const queue = await readJsonl(P.queue)
-    const { rows } = await readCsv(P.ledger)
+    const { rows } = await readLedger()
     const seen = new Set([...queue.map((q) => q.adoptHfJobId), ...rows.map((r) => r.hf_job_id)].filter(Boolean))
     const made = []
     for (const it of items) {
@@ -593,7 +685,7 @@ const HANDLERS = {
       const hp = hf.params ?? {}
       const prompt = String(hp.prompt ?? '')
       made.push({
-        jobId: newJobId(), parentJobId: null, attempt: 1,
+        jobId: newJobId(), provider: 'cli', parentJobId: null, attempt: 1,
         stage: hp.draft ? 'draft' : 'final',
         target: it.target, variant: it.variant ?? 'V01', model: hf.job_type,
         prompt, basePrompt: prompt, sentPrompt: prompt,
@@ -642,7 +734,10 @@ const HANDLERS = {
     if (!job) fail(`job ${req.jobId} is not in the queue file`)
     if ((state.processedJobs ?? []).includes(req.jobId)) fail(`job ${req.jobId} has already run or been settled; nothing to cancel`)
     if (isRunning(req.jobId)) fail(`job ${req.jobId} is generating now; it cannot be cancelled`)
-    const { rows } = await readCsv(P.ledger)
+    // An API submission is on record before it is sent: it may already be bought.
+    const provider = providerOf(job)
+    if (provider && await getProvider(provider).pending(req.jobId)) fail(`job ${req.jobId} was already sent to the Higgsfield API (a submission record is kept for it); it cannot be cancelled`)
+    const { rows } = await readLedger()
     if (rows.some((r) => r.job_id === req.jobId)) fail(`job ${req.jobId} was already sent to Higgsfield (ledger)`)
     if (dry) { await log(`DRY-RUN would cancel ${req.jobId}`); return }
     state.processedJobs.push(req.jobId)
@@ -773,7 +868,7 @@ export function priceStudioTries(state, { exclusive } = {}) {
 
 // Batches being priced right now, so a pass and the watcher never price one twice.
 const inFlight = new Set()
-// The CLI problem each waiting batch was last told about: said once per batch, not
+// The provider problem each waiting batch was last told about: said once per batch, not
 // once for the whole worker (which left every batch after the first with no reason).
 const cliWarned = new Map()
 
@@ -783,7 +878,8 @@ async function batchNow(batchId) {
 }
 
 /**
- * Price every validated batch with `generate cost`, one job at a time, with
+ * Price every validated batch with its provider's estimate (`generate cost`, or
+ * the API's /estimate), one job at a time, with
  * no lock held: a cost call takes seconds and a batch can have dozens. Only
  * the registry read for planning runs under `exclusive`.
  */
@@ -794,6 +890,9 @@ export async function priceBatches(state, { dry = false, exclusive = (fn) => fn(
   if (submits.length === 0) return 0
   const events = await readJsonl(P.jobRequestResults)
   let priced = 0
+  // A provider found not ready is not asked again this pass: a bad answer is never cached and
+  // can take half a minute, which every batch behind it, on either provider, would wait out.
+  const down = new Map()
 
   for (const submit of submits) {
     if (!['validated', 'pricing'].includes(foldBatch(events, submit.batchId).status)) continue
@@ -803,43 +902,54 @@ export async function priceBatches(state, { dry = false, exclusive = (fn) => fn(
       // Read again now that this batch is ours: the other pass may have just priced it.
       const st = await batchNow(submit.batchId)
       if (st.status !== 'validated' && st.status !== 'pricing') continue
-      const ready = await cliReady()
+      const name = providerOf(submit)
+      if (!name) continue // refused at submit; nothing to price it with
+      const provider = getProvider(name)
+      const api = name === 'api'
+      const ready = down.get(name) ?? await provider.ready()
       if (!ready.ok) {
-        if (cliWarned.get(submit.batchId) !== ready.reason) {
+        down.set(name, ready)
+        if (cliWarned.get(submit.batchId) !== sameProblem(ready.reason)) {
           await emit({ batchId: submit.batchId, reqId: submit.id, event: 'error', reason: `${ready.reason}; the batch is priced once that is fixed` })
           await log(`HOLD pricing ${submit.batchId}: ${ready.reason}`)
-          cliWarned.set(submit.batchId, ready.reason)
+          cliWarned.set(submit.batchId, sameProblem(ready.reason))
         }
         continue
       }
       cliWarned.delete(submit.batchId)
       const okKeys = new Set((st.validated?.jobs ?? []).filter((j) => j.ok).map((j) => j.key))
       const rows = await jobsOf(submit)
-      const { ok } = await exclusive(async () => checkBatch(rows, { ...(await registries()), cfg, allowNew: true }))
+      const { ok } = await exclusive(async () => checkBatch(rows, { ...(await registries()), cfg, allowNew: true, provider: name }))
       let total = 0
       let unpriced = 0
       for (const row of ok) {
         if (!okKeys.has(row.key)) continue
-        let credits = st.prices[row.key]
-        if (credits === undefined) {
-          const job = makeJob(row, { jobId: 'price', enqueuedBy: 'price' })
+        let price = st.prices[row.key]
+        if (price === undefined) {
+          const job = makeJob(row, { jobId: 'price', enqueuedBy: 'price', provider: name })
           const plan = await exclusive(async () => { const { entities, assets } = await registries(); return planJob(job, entities, assets, { cfg, priceOnly: true }) })
           let reason = null
-          if (plan.skip) { credits = null; reason = plan.skip } else {
-            const cost = await estimateCost(plan.model, plan.params)
-            credits = cost.credits
+          if (plan.skip) { price = null; reason = plan.skip } else {
+            const cost = await provider.estimate(plan.model, plan.params, { entry: plan.entry })
+            price = cost.amount?.value ?? null
             reason = cost.error
           }
-          await emit({ batchId: submit.batchId, event: 'price', key: row.key, credits, ...(credits == null && { reason }) })
-          await log(`COST ${submit.batchId}/${row.key} ${row.model} = ${credits ?? `unknown (${reason})`}${credits != null ? ' credits' : ''}`)
+          await emit({
+            batchId: submit.batchId, event: 'price', key: row.key,
+            ...(api ? { credits: null, usd: price, provider: name } : { credits: price }),
+            ...(price == null && { reason }),
+          })
+          const shown = price == null ? `unknown (${reason})` : api ? formatAmount({ unit: 'usd', value: price }) : `${price} credits`
+          await log(`COST ${submit.batchId}/${row.key} ${row.model} = ${shown}`)
         }
-        if (credits == null) unpriced++
-        else total += credits
+        if (price == null) unpriced++
+        else total += price
       }
       // Discarded while its rows were being priced: it stays discarded.
       if (BATCH_FINAL.has((await batchNow(submit.batchId)).status)) continue
-      await emit({ batchId: submit.batchId, event: 'priced', total, unpriced })
-      await log(`BATCH ${submit.batchId} priced: ${total} credits${unpriced ? ` (+${unpriced} unpriced)` : ''}${dry ? ' [dry-run: waiting for approval as usual]' : ''}`)
+      if (api) total = roundUsd(total)
+      await emit({ batchId: submit.batchId, event: 'priced', ...(api ? { total: null, totalUsd: total, provider: name } : { total }), unpriced })
+      await log(`BATCH ${submit.batchId} priced: ${api ? formatAmount({ unit: 'usd', value: total }) : `${total} credits`}${unpriced ? ` (+${unpriced} unpriced)` : ''}${dry ? ' [dry-run: waiting for approval as usual]' : ''}`)
       priced++
     } catch (e) {
       await log(`ERROR pricing ${submit.batchId}: ${e.message}`)

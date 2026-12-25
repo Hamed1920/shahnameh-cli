@@ -3,6 +3,7 @@
 import { useEffect, useState } from 'react'
 import { Coins, RotateCcw } from 'lucide-react'
 import { requestRegenerate } from '@/app/[project]/decided/actions'
+import { useShownProvider } from '@/components/catalog-sync'
 import { useProject } from '@/components/project-context'
 import { useToast } from '@/components/toast'
 import { GenerationSettings, setExtra, settingsFrom, type GenerationConfig, type GenerationSettingsValue } from '@/components/generation-settings'
@@ -14,6 +15,9 @@ import { Field } from '@/components/ui/field'
 import { Modal } from '@/components/ui/modal'
 import { Badge } from '@/components/ui/text'
 import { isVideoModel } from '@/lib/batch-rules'
+import { estimateText } from '@/lib/finalize'
+import { modelProblemOf } from '@/lib/models'
+import type { Amount } from '@/lib/money'
 import { plainReason } from '@/lib/plain'
 import type { CatalogEntity, RegenerateSource, RegenerationView } from '@/lib/types'
 
@@ -33,7 +37,7 @@ const startSettings = (source: RegenerateSource | null, cfg: RegenerateConfig) =
  * price is on the button while the settings that decide it are unchanged.
  */
 export function RegenerateButton({
-  jobId, decisionId, credits, source, catalog, cfg, regenerations, prices, from, open: openProp, onOpenChange, hideTrigger = false, title,
+  jobId, decisionId, cost, source, catalog, cfg, regenerations, prices, from, open: openProp, onOpenChange, hideTrigger = false, title,
 }: {
   jobId: string
   decisionId: string
@@ -45,15 +49,17 @@ export function RegenerateButton({
   /** Open it from elsewhere and show no button of its own. */
   hideTrigger?: boolean
   title?: string
-  credits: number | null
+  /** What it would cost through the provider switched on now. */
+  cost: Amount | null
   source: RegenerateSource | null
   catalog: CatalogEntity[]
   cfg: RegenerateConfig
   regenerations: RegenerationView[]
   /** Last real price per priceKey, so the quality toggle can price both sides. */
-  prices?: Record<string, number>
+  prices?: Record<string, Amount>
 }) {
   const project = useProject()
+  const shown = useShownProvider()
   const toaster = useToast()
   const [innerOpen, setInnerOpen] = useState(false)
   const open = openProp ?? innerOpen
@@ -72,6 +78,8 @@ export function RegenerateButton({
   const sameRef = sameRefFor(catalog)
 
   const video = isVideoModel(model)
+  // The API offers fewer models. A take made with one it lacks needs another model, or the CLI.
+  const needsCli = shown === 'api' ? modelProblemOf(model) : null
   const wasSilent = String(source?.params.generate_audio) === 'false'
   const priceStillValid = source
     && model === source.model
@@ -96,6 +104,7 @@ export function RegenerateButton({
     fd.set('project', project.slug)
     fd.set('jobId', jobId)
     fd.set('decisionId', decisionId)
+    fd.set('shownProvider', shown)
     if (from) fd.set('from', from)
     fd.set('prompt', prompt)
     edits.serialize(fd, true)
@@ -153,15 +162,15 @@ export function RegenerateButton({
         clip={false}
         footer={
           <>
-            {edits.stale.length > 0 || !prompt.trim() ? (
+            {edits.stale.length > 0 || !prompt.trim() || needsCli ? (
               // Regenerate is off: say why, where the price would be.
               <span className="mr-auto self-center text-xs text-bad">
-                {edits.stale.length > 0 ? 'Fix the references that no longer resolve first.' : 'Write a prompt first.'}
+                {edits.stale.length > 0 ? 'Fix the references that no longer resolve first.' : !prompt.trim() ? 'Write a prompt first.' : needsCli}
               </span>
             ) : (
               <span className="mr-auto flex items-center gap-1.5 self-center text-xs text-faint">
                 <Coins aria-hidden className="size-3.5" />
-                {priceStillValid && credits != null ? `≈ ${credits} credits` : 'priced by the worker before it runs'}
+                {estimateText(priceStillValid ? cost : null)}
               </span>
             )}
             <Button type="button" tone="ghost" onClick={() => setOpen(false)}>Cancel</Button>
@@ -170,7 +179,7 @@ export function RegenerateButton({
               tone="accent"
               pending={busy}
               pendingLabel="Sending"
-              disabled={!prompt.trim() || edits.stale.length > 0}
+              disabled={!prompt.trim() || edits.stale.length > 0 || Boolean(needsCli)}
               title={edits.stale.length > 0 ? 'Fix the references that no longer resolve first' : undefined}
               onClick={send}
             >

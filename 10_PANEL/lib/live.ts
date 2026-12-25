@@ -1,7 +1,8 @@
 import { createHash } from 'node:crypto'
 import fs from 'node:fs/promises'
 import path from 'node:path'
-import type { Project } from './projects'
+import { providerFile } from '../worker/lib/provider-setting.mjs'
+import { projectsDir, type Project } from './projects'
 import { STATE_FILE_RX } from './worker-state'
 
 /**
@@ -106,6 +107,6 @@ async function staging({ P }: Project): Promise<string[]> {
 
 /** One project's fingerprint. Each tab polls the project it has open. */
 export async function getProjectVersion(pr: Project): Promise<string> {
-  const parts = await Promise.all([...files(pr).map(stamp), workerState(pr), workerLock(pr), staging(pr).then((s) => s.join(','))])
+  const parts = await Promise.all([...files(pr).map(stamp), workerState(pr), workerLock(pr), stamp(providerFile(projectsDir())), staging(pr).then((s) => s.join(','))])
   return createHash('sha1').update(parts.join('\n')).digest('hex').slice(0, 16)
 }

@@ -37,6 +37,8 @@ export interface RawSidecar {
   params?: Record<string, unknown> | null;
   createdAt?: string | null;
   costCredits?: number | null;
+  /** A take made through the API is paid in dollars and has no credit figure. */
+  costUsd?: number | null;
   candidates?: { file: string; take: string }[];
   studio?: unknown;
 }
@@ -83,6 +85,8 @@ export interface MappedOutput {
   resolution: string | null;
   durationSeconds: number | null;
   costCredits: number | null;
+  /** Dollars, for an API take. Not stored in the database: read from the files each time. */
+  costUsd: number | null;
   operationType: OperationType;
   /** The person who made it (see creatorOf), else the system name the job was queued under. */
   createdBy: string | null;
@@ -167,6 +171,7 @@ export function mapOutputs(
         resolution: str(params.resolution),
         durationSeconds: num(params.duration),
         costCredits: num(s.costCredits),
+        costUsd: num(s.costUsd),
         operationType: operationType({
           parentJobId,
           parentStage: stageOfJob(parentJobId),

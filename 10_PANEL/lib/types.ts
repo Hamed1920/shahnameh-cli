@@ -1,3 +1,5 @@
+import type { Amount, Provider } from './money.ts'
+
 /** discarded: out of Review and kept in 09_OUTPUT/_discarded -- nothing filed or generated, no note. */
 export type Verdict = 'accepted' | 'denied' | 'discarded'
 
@@ -58,6 +60,9 @@ export interface StagingSidecar {
   refs: string[]
   createdAt: string
   costCredits: number | null
+  /** How it was generated. Absent = the CLI. An API take has costUsd and no costCredits. */
+  provider?: Provider
+  costUsd?: number | null
   candidates: { file: string; take: string; resultUrl: string }[]
 }
 
@@ -261,6 +266,8 @@ export interface QueueItem {
    * numbered only when a result is picked.
    */
   studio?: { sessionId: string; genId: string; proposal?: { kind: string; name: string; description?: string } }
+  /** Who it generates through; absent = the CLI. */
+  provider?: Provider
   /** Runs ahead of batch work: someone is waiting on it in an open dialog. */
   priority?: boolean
   /** A 1080p of a draft: which version of it (1, 2...) and, when sent from Review, which attempt it came from. */
@@ -335,7 +342,9 @@ export interface AttemptEntry {
   finals: FinalOf[]
   /** A draft that generated: it can be sent to 1080p from here, as often as wanted, whatever was decided about it. */
   canFinalize: boolean
-  finalizeCredits: number | null
+  finalizeCost: Amount | null
+  /** What this attempt was made with. */
+  provider: Provider
 }
 
 /** Everything the review page shows about a candidate beyond the file itself. */
@@ -362,8 +371,8 @@ export interface ReviewContext {
   canFinalize: boolean
   /** Every 1080p of every attempt of this plan, the take on screen included. */
   finals: { number: number; jobId: string | null; state: FinalOf['state']; version: number }[]
-  /** Credit estimates, null when there is nothing to go on. */
-  cost: { regenerate: number | null; final: number | null; /** One more try as a cheap draft: what Deny costs on a final. */ draft: number | null }
+  /** What the next generation would cost through the provider switched on now; null when there is nothing to go on. */
+  cost: { regenerate: Amount | null; final: Amount | null; /** One more try as a cheap draft: what Deny costs on a final. */ draft: Amount | null }
 }
 
 export interface ReviewItem {
@@ -569,6 +578,8 @@ export interface BatchJobInput {
 
 interface JobRequestBase {
   id: string
+  /** Stamped by the panel; the worker follows it. Absent = the CLI. */
+  provider?: Provider
   ts: string
   reviewer: string
 }
@@ -589,7 +600,7 @@ export type JobRequest =
        */
       uploads?: ReviewUpload[]
     })
-  | (JobRequestBase & { type: 'batch.approve'; batchId: string; expectedTotal: number | null })
+  | (JobRequestBase & { type: 'batch.approve'; batchId: string; expectedTotal: number | null; /** For a batch priced in dollars. */ expectedTotalUsd?: number | null })
   | (JobRequestBase & { type: 'batch.discard'; batchId: string })
   | (JobRequestBase & {
       type: 'regenerate'
@@ -637,7 +648,7 @@ export type JobRequest =
       params: Record<string, string | number | boolean>
       count: number
     })
-  | (JobRequestBase & { type: 'studio.approve'; sessionId: string; genId: string; expectedTotal: number | null })
+  | (JobRequestBase & { type: 'studio.approve'; sessionId: string; genId: string; expectedTotal: number | null; expectedTotalUsd?: number | null })
   | (JobRequestBase & {
       type: 'studio.pick'
       sessionId: string
@@ -657,14 +668,14 @@ export type JobRequestType = JobRequest['type']
 export type JobRequestEvent = { batchId?: string | null; reqId?: string; ts: string } & (
   | { event: 'validated'; jobs: { key: string; ok: boolean; reason?: string; target: string; jobId: string }[]; newEntities: { key: string; kind: string; slug: string }[] }
   | { event: 'rejected'; reason: string }
-  | { event: 'price'; key: string; credits: number | null; reason?: string | null }
-  | { event: 'priced'; total: number; unpriced: number }
-  | { event: 'queued'; jobIds: Record<string, string>; assigned: { key: string; proposal: string; id: string; shortId: string }[]; total: number | null; ceilingNote?: string }
+  | { event: 'price'; key: string; credits: number | null; reason?: string | null; provider?: Provider; usd?: number | null }
+  | { event: 'priced'; total: number | null; unpriced: number; provider?: Provider; totalUsd?: number | null }
+  | { event: 'queued'; jobIds: Record<string, string>; assigned: { key: string; proposal: string; id: string; shortId: string }[]; total: number | null; ceilingNote?: string; provider?: Provider; totalUsd?: number | null }
   | { event: 'discarded' }
   | { event: 'error'; reason: string; sessionId?: string; genId?: string }
   | { event: 'models'; count: number; usable: number }
   | { event: 'studio.received'; sessionId: string; genId: string }
-  | { event: 'studio.priced'; sessionId: string; genId: string; credits: number | null; count: number; total: number | null; reason?: string | null }
+  | { event: 'studio.priced'; sessionId: string; genId: string; credits: number | null; count: number; total: number | null; reason?: string | null; provider?: Provider; usd?: number | null; totalUsd?: number | null }
   | { event: 'studio.error'; sessionId: string; genId: string; reason: string }
   | { event: 'studio.queued'; sessionId: string; genId: string; jobIds: string[]; total: number | null }
   | { event: 'studio.picked'; sessionId: string; hfJobId: string; take: string; token: string; entity: string }
@@ -683,7 +694,7 @@ export interface BatchJobView {
   stage: 'draft' | 'final' | null
   ok: boolean
   reason: string | null
-  credits: number | null
+  cost: Amount | null
   /** Why the worker could not price this row, when it could not. */
   priceReason: string | null
   prompt: string
@@ -696,7 +707,9 @@ export interface BatchView {
   submittedAt: string
   status: BatchStatus
   jobs: BatchJobView[]
-  total: number | null
+  /** What it was submitted for, and so priced in: the switch flipping later changes neither. */
+  provider: Provider
+  total: Amount | null
   unpriced: number
   /** The last error or refusal, if any. */
   message: string | null
@@ -811,6 +824,8 @@ export interface EpisodeScene {
   takes: number
   /** Credits every generation against this shot has cost, from the ledger. */
   credits: number
+  /** Dollars, for the ones made through the API. Never added to the credits. */
+  usd: number
   /** The episode it has been asked to move to and the worker has not moved it to yet. */
   movingTo: string | null
   /** Every output this shot has, oldest first. */
@@ -855,6 +870,7 @@ export interface EpisodeBoard {
     planned: number
   }
   credits: number
+  usd: number
 }
 
 /** A shot taken out of an episode, sitting in 09_OUTPUT/_archive until it is put back. */

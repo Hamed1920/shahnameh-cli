@@ -1,3 +1,4 @@
+import { amountOf, type Amount, type Provider } from './money.ts'
 import type { StudioProposal } from './types.ts'
 
 /**
@@ -31,8 +32,11 @@ export interface StudioTry {
   params: Record<string, string | number | boolean>
   count: number
   status: TryStatus
-  credits: number | null
-  total: number | null
+  /** What the try was asked through: the switch flipping later does not change it. */
+  provider: Provider
+  /** Per result, and for all of them, in the provider's unit. */
+  cost: Amount | null
+  total: Amount | null
   reason: string | null
   jobIds: string[]
   /** Why a queued try has not started: the worker's hold reason. */
@@ -130,13 +134,16 @@ export function foldStudio(
         : jobIds.some((id) => input.generating.includes(id)) ? 'generating' : 'queued'
     } else if (error) status = error.reason === 'replaced by a later edit' ? 'replaced' : 'error'
     else if (priced) status = 'priced'
+    const provider: Provider = r.provider === 'api' ? 'api' : 'cli'
+    const cost = priced ? amountOf({ provider, usd: priced.usd, credits: priced.credits }) : null
+    const total = priced ? amountOf({ provider, totalUsd: priced.totalUsd, total: priced.total }) : null
 
     // Why, when there is something to say: a refusal; a price that came back unknown;
     // a failed generation; or, while still pricing, the worker's retryable error
     // (the CLI not signed in, say), which does not end the try.
     const waiting = [...own].reverse().find((e) => e.event === 'error')
     const reason = (error?.reason as string | undefined)
-      ?? (priced && priced.total == null ? (priced.reason as string | undefined) : undefined)
+      ?? (priced && total == null ? (priced.reason as string | undefined) : undefined)
       ?? (status === 'failed' ? failed.map((j) => input.failedJobs?.[j]?.reason).find(Boolean) : undefined)
       ?? (status === 'pricing' ? (waiting?.reason as string | undefined) : undefined)
       ?? null
@@ -147,8 +154,9 @@ export function foldStudio(
       model: String(r.model ?? ''), prompt: String(r.prompt ?? ''), refs: (r.refs as string[]) ?? [],
       params: (r.params as StudioTry['params']) ?? {}, count: Number(r.count ?? 1),
       status,
-      credits: (priced?.credits as number | null | undefined) ?? null,
-      total: (priced?.total as number | null | undefined) ?? null,
+      provider,
+      cost,
+      total,
       reason,
       jobIds, held, results,
     }

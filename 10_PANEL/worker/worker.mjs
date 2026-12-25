@@ -3,7 +3,8 @@
  * Film Making for Dummies generation worker. One per project.
  *
  * Single writer for asset files and the CSV registries. Does six things:
- *   1. drains QUEUE.jsonl  -> higgsfield generate -> download to _staging
+ *   1. drains QUEUE.jsonl  -> generate (the CLI or the API, as the job is
+ *      stamped: lib/providers) -> download to _staging
  *   2. acts on REVIEW_LOG.jsonl verdicts -> promote or reject
  *   3. builds revision jobs from denials, with approved learnings applied
  *   4. applies References-page requests from INDEX_OPS.jsonl, every few seconds
@@ -21,30 +22,33 @@
  */
 import fs from 'node:fs/promises'
 import path from 'node:path'
-import { fileURLToPath } from 'node:url'
 import {
-  GENERATE_LOCK, GENERATE_SLOTS_DIR, P, PROJECT, ROOT, appendJsonl, currentShotId, loadEntities, log, processedAnywhere, readCsv, readJsonl, rel,
-  readState, resolveRef, shotFolder, spentWithin, stateStartProblem, writeCsv, writeState,
+  GENERATE_LOCK, GENERATE_SLOTS_DIR, P, PROJECT, ROOT, appendJsonl, currentShotId, ledgerFiles, loadEntities, log, processedAnywhere, readCsv, readJsonl, readLedger, readText, rel,
+  readState, replaceFile, resolveRef, shotFolder, spentWithin, stateStartProblem, writeCsv, writeState,
 } from './lib/project.mjs'
+import { toCsv } from './lib/csv.mjs'
+import { LEDGER_COLUMNS, ledgerRow, parseLedger } from './lib/spend.mjs'
+import { formatAmount, roundUsd } from './lib/money.mjs'
+import { providerOf, refreshApiKey } from './lib/provider-setting.mjs'
+import { getProvider } from './lib/providers/index.mjs'
+import { loadConfig } from './lib/config.mjs'
 import { acquireFileLock, holdsLock, lockIsStale, readLock, releaseFileLock } from './lib/locks.mjs'
 import { MACHINE, OLD_PANEL, ownerOf } from './lib/machine.mjs'
-import { cliProblem, cliReady, estimateCost, extractJobId, extractResultUrls, hfJson, paramsToArgs } from './lib/hf.mjs'
 import { FilingError, checkUploads, discard, fileUpload, promote, reject, reopen } from './lib/promote.mjs'
 import { runIndexOps } from './lib/index-ops.mjs'
 import { planJob } from './lib/plan.mjs'
 import { looksLikeWholePrompt } from './lib/note-shape.mjs'
 import { hasDraftStage, isVideoModel, newJobId, stageResolution } from './lib/batch.mjs'
-import { modelEntry, soundOf } from './lib/model-schema.mjs'
+import { modelEntry, modelProblem, soundOf } from './lib/model-schema.mjs'
 import { buildFinalJob, shouldQueueFinal } from './lib/final-job.mjs'
 import { ensureFreshCatalog, loadCatalog } from './lib/models.mjs'
 import { configure as configureRequests, configureRunning, priceBatches, priceStudioTries, runJobRequests } from './lib/job-requests.mjs'
 
-const HERE = path.dirname(fileURLToPath(import.meta.url))
 const argv = process.argv.slice(2)
 const ONCE = argv.includes('--once')
 const DRY = argv.includes('--dry-run')
 
-const cfg = JSON.parse(await fs.readFile(path.join(HERE, 'config.json'), 'utf8'))
+const cfg = loadConfig()
 configureRequests(cfg)
 configureRunning((jobId) => inFlight.has(jobId))
 
@@ -53,6 +57,8 @@ const LEDGER_HEADER = [
   'engine', 'state', 'ingested', 'source_file', 'parent_job_id', 'hf_job_id', 'attempt', 'cost',
   // Which machine spent it, on its own Higgsfield account: the ceiling counts only its own rows.
   'machine',
+  // Which account paid, and the dollars when it was the API (lib/spend.mjs).
+  ...LEDGER_COLUMNS,
 ]
 
 // ---------------------------------------------------------------- helpers
@@ -120,11 +126,24 @@ async function exitGone() {
   process.exit(0)
 }
 
+/**
+ * Add one row to JOB_LEDGER.csv without touching the others. Old rows are never
+ * rewritten or padded when the header grows: the file is union-merged, and a
+ * changed row would come back from the other machine as a second one.
+ */
 async function ledgerAppend(entry) {
-  const { header, rows } = await readCsv(P.ledger)
-  const h = header.length ? [...new Set([...header, ...LEDGER_HEADER])] : LEDGER_HEADER
-  rows.push(entry)
-  await writeCsv(P.ledger, rows, h)
+  const text = await readText(P.ledger)
+  const { header } = parseLedger(text)
+  if (!header.length) return writeCsv(P.ledger, [entry], LEDGER_HEADER)
+  const h = [...new Set([...header, ...LEDGER_HEADER])]
+  const [headerLine, row] = toCsv([entry], h).split('\r\n')
+  const lines = text.split('\n')
+  const eol = lines[0].endsWith('\r') ? '\r\n' : '\n'
+  if (parseLedger(lines[0]).header.length < h.length) lines[0] = headerLine + eol.slice(0, -1)
+  const kept = lines.join('\n')
+  const tmp = `${P.ledger}.tmp`
+  await fs.writeFile(tmp, `${kept}${kept.endsWith('\n') ? '' : eol}${row}${eol}`, 'utf8')
+  await replaceFile(tmp, P.ledger)
 }
 
 async function download(url, dest) {
@@ -135,27 +154,29 @@ async function download(url, dest) {
   return buf.length
 }
 
+/** A few tries, each with a time limit: one bad moment must not cost a paid take. */
+async function downloadPatiently(url, dest) {
+  for (let left = 2; ; left--) {
+    try {
+      const res = await fetch(url, { signal: AbortSignal.timeout(10 * 60_000) })
+      if (!res.ok) throw new Error(`download ${res.status} ${res.statusText}`)
+      const buf = Buffer.from(await res.arrayBuffer())
+      if (!buf.length) throw new Error('the file came back empty')
+      await fs.writeFile(dest, buf)
+      return buf.length
+    } catch (e) {
+      if (!left) throw e
+      await new Promise((r) => setTimeout(r, 1000))
+    }
+  }
+}
+
 function extFromUrl(url, fallback = '.png') {
   const m = String(url).split('?')[0].match(/\.(png|jpe?g|webp|gif|mp4|mov|webm)$/i)
   return m ? m[0].toLowerCase() : fallback
 }
 
-const ledgerType = (model) => (isVideoModel(model) ? 'generate.video' : 'generate.image')
-
-/** "25m", "90s", "1h" -> milliseconds; null when unreadable. */
-function durationMs(text) {
-  const m = String(text ?? '').trim().match(/^(\d+(?:\.\d+)?)\s*(ms|s|m|h)?$/i)
-  if (!m) return null
-  const unit = { ms: 1, s: 1000, m: 60_000, h: 3_600_000 }[(m[2] ?? 's').toLowerCase()]
-  return Number(m[1]) * unit
-}
-
-/**
- * How long the worker lets `generate create --wait` run before killing it. Longer
- * than the CLI's own --wait-timeout, so the CLI reports its timeout (with the job id)
- * rather than being killed first and leaving a job that may still be charged unrecorded.
- */
-const GENERATE_KILL_MS = (durationMs(cfg.waitTimeout) ?? 25 * 60_000) + 5 * 60_000
+const ledgerType = (model, provider) => (isVideoModel(model, provider) ? 'generate.video' : 'generate.image')
 
 /**
  * Why a job ended without a take, kept in state.failedJobs so the Queue page, the
@@ -165,34 +186,24 @@ function recordFailure(state, jobId, reason) {
   state.failedJobs = { ...(state.failedJobs ?? {}), [jobId]: { reason, at: new Date().toISOString() } }
 }
 
-/**
- * A create that errored can still have reached Higgsfield: a 503 or a dropped
- * response after the job was accepted leaves a job made and charged that the
- * worker never heard about (2026-09-28, EP014 SC014). Look for it: the same
- * model, the exact prompt sent, created since the attempt began, and in no
- * ledger row yet. Returns the Higgsfield job, or null. Throws when it could not
- * look: that is not "nothing landed" (2026-10-16, EP015 SC011, a session that
- * expired mid-create hid a finished take), so the caller looks again later.
- */
-async function findLanded(model, prompt, sinceMs) {
-  const list = await hfJson(['generate', 'list'], { timeoutMs: 60_000 })
-  if (list.code !== 0) throw new Error(cliProblem(list.stderr || list.stdout))
-  const raw = list.json
-  const items = Array.isArray(raw) ? raw : (raw?.items ?? raw?.jobs ?? raw?.data ?? [])
-  const { rows } = await readCsv(P.ledger)
-  const known = new Set(rows.map((r) => r.hf_job_id).filter(Boolean))
-  const want = String(prompt ?? '').trim()
-  return items.find((j) => j?.id && !known.has(j.id) && j.job_type === model
-    && Date.parse(j.created_at) >= sinceMs - 15_000
-    && String(j.params?.prompt ?? '').trim() === want) ?? null
-}
+/** Every Higgsfield job id the ledger already has, read now. */
+const knownJobIds = async () => new Set((await readLedger()).rows.map((r) => r.hf_job_id).filter(Boolean))
 
-/** A Higgsfield job the worker did not create itself this time (adopted): its result, waiting if it is still running. */
-async function fetchLanded(hfJobId) {
-  const got = await hfJson(['generate', 'get', hfJobId], { timeoutMs: 60_000 })
-  const status = String(got.json?.status ?? '').toLowerCase()
-  if (got.code !== 0 || ['completed', 'failed', 'nsfw', 'canceled', 'cancelled'].includes(status)) return got
-  return hfJson(['generate', 'wait', hfJobId, '--timeout', cfg.waitTimeout, '--interval', cfg.waitInterval], { timeoutMs: GENERATE_KILL_MS })
+/**
+ * Did a create that errored land anyway (providers' findLanded)? Checked against
+ * the ledger again once found: another generation may have written its row while
+ * the list was being fetched. That one is not ours, so look again for the next
+ * match; each round knows one id more, so it ends. Throws when it could not look.
+ */
+async function lookLanded(provider, { model, prompt, since }) {
+  const seen = []
+  for (;;) {
+    const knownIds = new Set([...(await knownJobIds()), ...seen])
+    const found = await provider.findLanded({ model, prompt, sinceMs: since, knownIds })
+    if (!found || knownIds.has(found.id)) return null
+    if (!(await knownJobIds()).has(found.id)) return found
+    seen.push(found.id)
+  }
 }
 
 /** Queue a failed job's landed Higgsfield job as an adoption (retryOf: Retry is refused for it). */
@@ -202,6 +213,7 @@ async function adoptLanded(job, landed) {
   const adoptId = newJobId()
   await appendJsonl(P.queue, {
     ...rest, jobId: adoptId, parentJobId: job.jobId, retryOf: job.jobId, adoptHfJobId: landed.id,
+    provider: providerOf(job),
     enqueuedAt: new Date().toISOString(), enqueuedBy: 'worker:landed',
   })
   await log(`LANDED ${job.jobId}: the CLI reported an error, but Higgsfield made ${landed.id}; adopting it as ${adoptId}`)
@@ -217,11 +229,13 @@ async function recheckLanded(state) {
   const checks = Object.entries(state.landedChecks ?? {})
   if (DRY || checks.length === 0 || Date.now() - landedCheckedAt < 60_000) return
   landedCheckedAt = Date.now()
-  if (!(await cliReady()).ok) return
+  // Only CLI jobs are ever listed here: the API resolves a lost answer by replaying its key.
+  const cli = getProvider('cli')
+  if (!(await cli.ready()).ok) return
   for (const [jobId, { model, prompt, since }] of checks) {
     let landed = null
     if (Date.now() - since < 24 * 3_600_000) {
-      try { landed = await findLanded(model, prompt, since) } catch { return } // still cannot look
+      try { landed = await lookLanded(cli, { model, prompt, since }) } catch { return } // still cannot look
       const job = (await readJsonl(P.queue)).find((q) => q.jobId === jobId)
       if (landed && job) await adoptLanded(job, landed)
       else await log(`LANDED? ${jobId}: Higgsfield has no job for it; it stays failed`)
@@ -235,23 +249,28 @@ async function recheckLanded(state) {
 // ---------------------------------------------------------------- generate
 
 // Accumulated across a dry run so we can report one total before any spend.
-const dryTotal = { jobs: 0, credits: 0, unpriced: 0 }
+const dryTotal = { jobs: 0, credits: 0, usd: 0, apiJobs: 0, unpriced: 0 }
 
 const COST_WINDOW_HOURS = Number(cfg.costWindowHours ?? 24)
 // A held job is looked at again after this long, not every pass: each look
 // plans and prices it, and the loop runs every few seconds.
 const HOLD_RECHECK_MS = 60_000
+// Higgsfield keeps a finished file for seven days; an API job is given up on after this.
+const API_GIVE_UP_MS = 8 * 24 * 3600_000
 const heldUntil = new Map()
 
 /**
  * Record why a job is not generating, in state.held, so the panel can say so
  * instead of showing it as simply queued. Logged once per reason, not per pass.
  */
-async function hold(state, jobId, reason, credits = null) {
-  heldUntil.set(jobId, Date.now() + HOLD_RECHECK_MS)
+async function hold(state, jobId, reason, amount = null, recheckMs = HOLD_RECHECK_MS) {
+  heldUntil.set(jobId, Date.now() + recheckMs)
   const prev = state.held?.[jobId]
   if (prev?.reason === reason) return
-  state.held = { ...(state.held ?? {}), [jobId]: { reason, credits, since: prev?.since ?? new Date().toISOString() } }
+  const priced = amount?.unit === 'usd'
+    ? { credits: null, usd: amount.value, provider: 'api' }
+    : { credits: amount?.value ?? null }
+  state.held = { ...(state.held ?? {}), [jobId]: { reason, ...priced, since: prev?.since ?? new Date().toISOString() } }
   await log(`HOLD ${jobId}: ${reason}`)
   await writeState(state)
 }
@@ -266,48 +285,98 @@ function unhold(state, jobId) {
 /**
  * Several generations at once, machine-wide: up to cfg.maxConcurrentGenerations
  * (the account's parallel limit; Higgsfield's Ultra plan runs 8), shared by every
- * project's worker on this machine, since they all spend from one account.
+ * project's worker on this machine, since they all spend from one account. The
+ * API is another account with its own limit (cfg.api.maxConcurrentGenerations),
+ * so it has its own slots and neither can fill the other's.
  *
  * Each running generation holds one slot file in GENERATE_SLOTS_DIR, and its note
- * says what it will cost. The spend ceiling counts those reservations as spent:
- * ledger rows are only written when a generation ends, so without them several
- * jobs started together could each see the same remaining room. GENERATE_LOCK is
- * now held only for the moment of checking the ceiling and taking a slot, so the
- * check and the reservation are one step across every project's worker.
+ * says what it will cost, in its provider's unit. The spend ceiling counts those
+ * reservations as spent: ledger rows are only written when a generation ends, so
+ * without them several jobs started together could each see the same remaining
+ * room. GENERATE_LOCK is now held only for the moment of checking the ceiling and
+ * taking a slot, so the check and the reservation are one step across every
+ * project's worker.
  */
-const MAX_PARALLEL = Math.max(1, Number(cfg.maxConcurrentGenerations ?? 8))
+const SLOTS = {
+  cli: { prefix: 'slot', max: Math.max(1, Number(cfg.maxConcurrentGenerations ?? 8)) },
+  api: { prefix: 'api-slot', max: Math.max(1, Number(cfg.api?.maxConcurrentGenerations ?? 4)) },
+}
 let holdingGenerateLock = false
-let waitingForSlot = false
+/** Providers whose slots were all taken last time, so the wait is logged once. */
+const waitingForSlot = new Set()
 async function releaseGenerateLock() {
   if (!holdingGenerateLock) return
   holdingGenerateLock = false
   await releaseFileLock(GENERATE_LOCK)
 }
 
-/** This worker's generations in flight: jobId -> { promise, since }. */
+/** This worker's generations in flight: jobId -> { promise, since, provider }. */
 const inFlight = new Map()
 /** Slot files this worker holds, released on the way out whatever happens. */
 const heldSlots = new Set()
 
-const slotFile = (i) => path.join(GENERATE_SLOTS_DIR, `slot-${i}.lock`)
+const slotFile = (provider, i) => path.join(GENERATE_SLOTS_DIR, `${SLOTS[provider].prefix}-${i}.lock`)
 
-/** Credits reserved by every live slot on this machine: generations started and not yet in a ledger. */
-async function reservedCredits() {
+/** What every live slot of this provider reserves: generations started and not yet in a ledger. */
+async function reservedBySlots(provider) {
   let total = 0
-  for (let i = 1; i <= MAX_PARALLEL; i++) {
-    const lock = await readLock(slotFile(i))
+  for (let i = 1; i <= SLOTS[provider].max; i++) {
+    const lock = await readLock(slotFile(provider, i))
     if (!lock || lockIsStale(lock)) continue
-    const credits = Number(lock.text.split('\n')[0].trim().split(/\s+/)[3])
-    if (Number.isFinite(credits)) total += credits
+    const amount = Number(lock.text.split('\n')[0].trim().split(/\s+/)[3])
+    if (Number.isFinite(amount)) total += amount
   }
   return total
 }
 
-/** Take a free slot for this job. Returns the slot file, or null when all are taken. */
-async function takeSlot(jobId, credits) {
-  for (let i = 1; i <= MAX_PARALLEL; i++) {
-    const file = slotFile(i)
-    if (await acquireFileLock(file, { note: `${PROJECT.slug} ${jobId} ${credits ?? 0}` })) {
+/**
+ * Dollars of jobs the API may already have taken that no slot is holding (held as
+ * unsure or blocked, or left by a crash): not in a ledger yet, and still to be paid.
+ * Every project's, like the ceiling: each one's quotes are in this machine's state
+ * file there, and count only while the submission record is still on disk.
+ */
+async function reservedUnfinished(state) {
+  const running = new Set(inFlight.keys())
+  // Another worker's generation in flight is already counted by its slot.
+  for (let i = 1; i <= SLOTS.api.max; i++) {
+    const lock = await readLock(slotFile('api', i))
+    if (!lock || lockIsStale(lock)) continue
+    const [slug, jobId] = lock.text.split('\n')[0].trim().split(/\s+/).slice(1, 3)
+    running.add(slug === PROJECT.slug ? jobId : `${slug}/${jobId}`)
+  }
+  let total = 0
+  for (const ledger of ledgerFiles()) {
+    const root = path.resolve(ledger, '..', '..', '..')
+    const own = root === path.resolve(ROOT)
+    const queueDir = path.join(root, '00_PROJECT', 'queue')
+    const left = (await fs.readdir(path.join(queueDir, 'api')).catch(() => []))
+      .filter((n) => n.endsWith('.json') && n !== 'uploads.json').map((n) => n.slice(0, -5))
+    if (!left.length) continue
+    let other = state
+    if (!own) {
+      try { other = JSON.parse(await readText(path.join(queueDir, path.basename(P.state)))) } catch { other = null }
+    }
+    for (const jobId of left) {
+      if (running.has(own ? jobId : `${path.basename(root)}/${jobId}`) || other?.processedJobs?.includes(jobId)) continue
+      const usd = other?.quoted?.[jobId]
+      // Sent, and what it costs is not known: nothing more is bought until it is.
+      if (typeof usd !== 'number' || !Number.isFinite(usd)) return Infinity
+      total += usd
+    }
+  }
+  return total
+}
+
+/**
+ * Take a free slot for this job. Returns the slot file, or null when all are taken.
+ * The lock is re-entrant for this process, so the slots it already holds are passed
+ * over here: otherwise every job would "take" slot 1 and only one would be reserved.
+ */
+async function takeSlot(provider, jobId, amount) {
+  for (let i = 1; i <= SLOTS[provider].max; i++) {
+    const file = slotFile(provider, i)
+    if (heldSlots.has(file)) continue
+    if (await acquireFileLock(file, { note: `${PROJECT.slug} ${jobId} ${amount ?? 0}` })) {
       heldSlots.add(file)
       return file
     }
@@ -316,8 +385,9 @@ async function takeSlot(jobId, credits) {
 }
 
 async function releaseSlot(file) {
-  heldSlots.delete(file)
+  // Forgotten only once the file is gone, so takeSlot never takes it half released.
   await releaseFileLock(file)
+  heldSlots.delete(file)
 }
 
 async function releaseAllSlots() {
@@ -346,24 +416,24 @@ function ledgerAppendQueued(entry) {
   return run
 }
 
-/** Higgsfield refused because this account is already at its parallel limit: nothing was made. */
-const AT_LIMIT_RX = /concurren|too many (?:requests|jobs|generations|tasks)|rate.?limit|\b429\b|parallel/i
-
 /**
  * Has this job already been sent to Higgsfield, by any worker on this machine?
  * A live slot naming it (running now), or a ledger row of this machine's for it
- * (finished). A job id is sent once: a retry, a regenerate or an adoption is a new
- * job id. Asked under GENERATE_LOCK, so two workers cannot both answer no.
+ * (finished), whichever way it was sent. A job id is sent once: a retry, a
+ * regenerate or an adoption is a new job id. Asked under GENERATE_LOCK, so two
+ * workers cannot both answer no.
  */
 async function alreadySent(jobId) {
-  for (let i = 1; i <= MAX_PARALLEL; i++) {
-    const lock = await readLock(slotFile(i))
-    if (!lock || lockIsStale(lock)) continue
-    if (lock.text.split('\n')[0].trim().split(/\s+/)[2] === jobId) return `slot ${i} (pid ${lock.pid}) is generating it`
+  for (const provider of Object.keys(SLOTS)) {
+    for (let i = 1; i <= SLOTS[provider].max; i++) {
+      const lock = await readLock(slotFile(provider, i))
+      if (!lock || lockIsStale(lock)) continue
+      if (lock.text.split('\n')[0].trim().split(/\s+/)[2] === jobId) return { running: true, why: `${provider === 'api' ? 'API ' : ''}slot ${i} (pid ${lock.pid}) is generating it` }
+    }
   }
-  const { rows } = await readCsv(P.ledger)
+  const { rows } = await readLedger()
   const row = rows.find((r) => r.job_id === jobId && (!r.machine || r.machine === MACHINE))
-  return row ? `the ledger already has it (${row.state}, Higgsfield ${row.hf_job_id || 'no id'})` : null
+  return row ? { running: false, state: row.state, why: `the ledger already has it (${row.state}, Higgsfield ${row.hf_job_id || 'no id'})` } : null
 }
 
 /** This machine has asked to cancel this job (job.cancel) and the request is not settled yet. */
@@ -394,36 +464,83 @@ async function drainQueue(state) {
     done.add(job.jobId)
     await log(`SKIP ${job.jobId}: ${OLD_PANEL}`)
   }
+  // A provider this worker does not know is refused, never guessed: a guess spends from an account nobody chose.
+  for (const job of all.filter((q) => !done.has(q.jobId) && ownerOf(q) === 'mine' && !providerOf(q))) {
+    if (DRY) { await log(`SKIP ${job.jobId}: unknown provider '${job.provider}'`); continue }
+    recordFailure(state, job.jobId, `unknown provider '${job.provider}': this worker knows 'cli' and 'api'. Nothing was generated.`)
+    state.processedJobs.push(job.jobId)
+    done.add(job.jobId)
+    await log(`SKIP ${job.jobId}: unknown provider '${job.provider}'; nothing was generated`)
+  }
   await recheckLanded(state)
   // Only this machine's jobs: another machine generates its own, on its own account.
-  const queue = all.filter((q) => ownerOf(q) === 'mine')
+  const queue = all.filter((q) => ownerOf(q) === 'mine' && providerOf(q))
   // Holds for jobs that are no longer pending (processed, or gone) are stale.
   for (const id of Object.keys(state.held ?? {})) if (done.has(id) || !queue.some((q) => q.jobId === id)) unhold(state, id)
+  for (const id of Object.keys(state.quoted ?? {})) if (done.has(id)) delete state.quoted[id]
+  for (const id of Object.keys(state.sent ?? {})) if (done.has(id)) delete state.sent[id]
   // Reference-studio tries go first: Hamed is waiting on them in an open dialog.
   // They pass the same price, lock and ceiling checks as everything else.
   // Held jobs waiting out their recheck are left out BEFORE the per-run cap, so a
   // run of held jobs (over the per-job ceiling, say) never starves the ones behind.
   const waiting = queue.filter((q) => !done.has(q.jobId) && !inFlight.has(q.jobId) && (DRY || (heldUntil.get(q.jobId) ?? 0) <= Date.now()))
-  const pending = [...waiting.filter((q) => q.priority), ...waiting.filter((q) => !q.priority)].slice(0, cfg.maxJobsPerRun)
+  // A job with a durable submission record was already sent: it goes first, and is
+  // watched rather than bought, so no ceiling applies to it.
+  const records = new Map()
+  // One record that cannot be looked up holds its own job, never the whole pass.
+  const unchecked = new Set()
+  for (const q of waiting) {
+    try {
+      const record = await getProvider(providerOf(q)).pending(q.jobId)
+      if (record) records.set(q.jobId, record)
+    } catch (e) {
+      unchecked.add(q.jobId)
+      if (DRY) await log(`SKIP ${q.jobId}: ${e.message}`)
+      else await hold(state, q.jobId, `its submission record could not be checked, so it is not sent: ${e.message}`)
+    }
+  }
+  // The cap is per provider: jobs one of them is holding never crowd out the other's.
+  const taken = {}
+  const pending = [
+    ...waiting.filter((q) => records.has(q.jobId)),
+    ...waiting.filter((q) => !records.has(q.jobId) && q.priority),
+    ...waiting.filter((q) => !records.has(q.jobId) && !q.priority),
+  ].filter((q) => !unchecked.has(q.jobId)).filter((q) => (taken[providerOf(q)] = (taken[providerOf(q)] ?? 0) + 1) <= cfg.maxJobsPerRun)
   if (pending.length === 0) return 0
 
+  // One provider being down holds its own jobs only.
+  const down = new Set()
   if (!DRY) {
-    const ready = await cliReady()
-    if (!ready.ok) {
-      for (const job of pending) await hold(state, job.jobId, ready.reason)
-      return 0
+    for (const name of new Set(pending.map(providerOf))) {
+      if (name === 'api') refreshApiKey()
+      const ready = await getProvider(name).ready()
+      if (ready.ok) continue
+      down.add(name)
+      for (const job of pending.filter((q) => providerOf(q) === name)) await hold(state, job.jobId, ready.reason)
     }
   }
 
   let count = 0
+  const full = new Set()
+  // Providers whose price service failed in this pass: no more of their jobs are priced until the next.
+  const noPrice = new Set()
 
   for (const job of pending) {
+    const name = providerOf(job)
+    const provider = getProvider(name)
+    if (down.has(name)) continue
     await releaseGenerateLock()
     // A stop lets what is in flight finish (main loop), but starts nothing new.
     if (await stopRequested()) break
     if (!DRY && await lockLost()) break
     if (!DRY && (heldUntil.get(job.jobId) ?? 0) > Date.now()) continue
-    if (!DRY && inFlight.size >= MAX_PARALLEL) break
+    if (!DRY && (full.has(name) || [...inFlight.values()].filter((f) => f.provider === name).length >= SLOTS[name].max)) continue
+
+    const record = records.get(job.jobId) ?? null
+    if (record?.state === 'damaged') {
+      await hold(state, job.jobId, `the submission record queue/api/${job.jobId}.json is damaged, so it is not known whether this job was bought: check the Higgsfield console, then delete the file to run it`)
+      continue
+    }
 
     // Read the registries per job, under the registry lock: index requests are
     // applied while earlier jobs generate, so a copy from the start of the run
@@ -433,37 +550,68 @@ async function drainQueue(state) {
       return planJob(job, entities, assets, { cfg, dry: DRY })
     })
     if (plan.skip) {
+      // Already sent to the API: dropping it would lose a take that may be paid for.
+      if (record) {
+        await hold(state, job.jobId, `this job was already sent to the API, but it cannot be filed as things stand: ${plan.skip}`)
+        continue
+      }
       await log(`SKIP ${job.jobId}: ${plan.skip}`)
       state.processedJobs.push(job.jobId)
       continue
     }
+    // A resumed job is what was sent then, whatever a rule or a reference has changed since.
+    if (record && state.sent?.[job.jobId]) Object.assign(plan, state.sent[job.jobId])
     const { targetId, refPaths, model, params, entry } = plan
     // Sound as the model took it (generate_audio, or Kling's sound on|off); undefined for images.
-    const sound = isVideoModel(model) ? soundOf(entry, params) : undefined
+    const sound = isVideoModel(model, name) ? soundOf(entry, params) : undefined
 
-    const priced = await estimateCost(model, params)
+    // What it was quoted at when it was sent is what it costs; today's price only if that is not known.
+    const quoted = record ? state.quoted?.[job.jobId] : undefined
+    // Asking again for every job behind a failed price would hold up the other provider's.
+    if (!DRY && !record && !job.adoptHfJobId && noPrice.has(name)) continue
+    const priced = quoted === undefined
+      ? await provider.estimate(model, params, { entry })
+      : { amount: { unit: provider.unit, value: quoted }, error: null }
     // An imported job (job.import) carries what the account was really charged; that, not today's price, is its ledger row.
-    const credits = Number.isFinite(job.importedCost) ? job.importedCost : priced.credits
+    const amount = name === 'cli' && Number.isFinite(job.importedCost) ? { unit: 'credits', value: job.importedCost } : priced.amount
+    const value = amount?.value ?? null
     const priceError = priced.error
-    await log(`COST ${job.jobId} ${model} = ${credits ?? `unknown (${priceError})`}${credits != null ? ' credits' : ''}`)
+    // The service, not this job (down, too slow, over its limit). The CLI is priced as it always was.
+    if (name === 'api' && value == null && /HTTP 5\d\d|could not reach|did not answer|at its limit/.test(priceError ?? '')) noPrice.add(name)
+    await log(`COST ${job.jobId} ${model} = ${amount == null ? `unknown (${priceError})` : name === 'api' ? formatAmount(amount) : `${value} credits`}`)
     // A job Higgsfield already made and charged for (findLanded, job.adopt): only fetched,
     // so nothing is spent here and no ceiling applies. The price is for the ledger row.
     const adopting = job.adoptHfJobId ?? null
+    // Bought already, or about to be bought? Only the second is checked against money.
+    const paid = Boolean(adopting || record)
+
+    const limits = name === 'api'
+      ? { perJob: cfg.api?.perJobCostCeilingUsd, window: cfg.api?.costCeilingUsd }
+      : { perJob: cfg.perJobCostCeilingCredits, window: cfg.costCeilingCredits }
+    if (name === 'api' && !paid && !DRY && ![limits.perJob, limits.window].every((n) => typeof n === 'number' && Number.isFinite(n) && n > 0)) {
+      await hold(state, job.jobId, 'set the API spend limits (api.perJobCostCeilingUsd and api.costCeilingUsd in worker/config.json) before anything generates through the API', amount)
+      continue
+    }
 
     // Never spend without a price: an unpriced job would pass both ceilings unchecked.
-    if (credits == null && !DRY && !adopting) {
+    if (value == null && !DRY && !paid) {
       await hold(state, job.jobId, `could not be priced, so it will not generate: ${priceError}`)
       continue
     }
-    if (credits != null && credits > cfg.perJobCostCeilingCredits && !adopting) {
-      await hold(state, job.jobId, `${credits} credits is more than perJobCostCeilingCredits ${cfg.perJobCostCeilingCredits}`, credits)
+    // A dry run also prices with the API limits unset: nothing to compare with then.
+    if (value != null && limits.perJob != null && value > limits.perJob && !paid) {
+      await hold(state, job.jobId, name === 'api'
+        ? `${formatAmount(amount)} is more than api.perJobCostCeilingUsd ${formatAmount({ unit: 'usd', value: limits.perJob })}`
+        : `${value} credits is more than perJobCostCeilingCredits ${limits.perJob}`, amount)
       continue
     }
 
     if (DRY) {
       dryTotal.jobs++
-      if (credits != null) dryTotal.credits += credits
-      else dryTotal.unpriced++
+      if (name === 'api') dryTotal.apiJobs++
+      if (value == null) dryTotal.unpriced++
+      else if (name === 'api') dryTotal.usd = roundUsd(dryTotal.usd + value)
+      else dryTotal.credits += value
       await log(`DRY-RUN would generate ${job.jobId} -> ${targetId} ${job.variant} (${model}) refs=${refPaths.length}${sound !== undefined ? ` sound=${sound}` : ''}`)
       continue
     }
@@ -472,18 +620,33 @@ async function drainQueue(state) {
     // two projects' workers must not both reserve the same remaining room.
     if (!(await acquireFileLock(GENERATE_LOCK, { note: PROJECT.slug }))) break // another worker is reserving; next pass
     holdingGenerateLock = true
-    const recent = (await spentWithin(COST_WINDOW_HOURS)) + (await reservedCredits())
-    if (credits != null && recent + credits > cfg.costCeilingCredits && !adopting) {
-      await releaseGenerateLock()
-      await hold(state, job.jobId, `${credits} credits would pass costCeilingCredits ${cfg.costCeilingCredits} for the last ${COST_WINDOW_HOURS} h (${recent} spent or running across all projects); it runs once older spend leaves the window`, credits)
-      continue
+    if (value != null && !paid) {
+      // Slots first, then what no slot holds, ledgers last: a generation ending in between is counted twice for a
+      // moment, never missed.
+      const bySlots = await reservedBySlots(name)
+      const unfinished = name === 'api' ? await reservedUnfinished(state) : 0
+      const used = bySlots + unfinished + (await spentWithin(COST_WINDOW_HOURS, name))
+      if (used === Infinity) {
+        await releaseGenerateLock()
+        await hold(state, job.jobId, 'an earlier API job is still unfinished and what it costs is not known, so nothing more is bought through the API until its own worker has picked it up again', amount)
+        continue
+      }
+      const recent = name === 'api' ? roundUsd(used) : used
+      if ((name === 'api' ? roundUsd(recent + value) : recent + value) > limits.window) {
+        await releaseGenerateLock()
+        await hold(state, job.jobId, name === 'api'
+          ? `${formatAmount(amount)} would pass api.costCeilingUsd ${formatAmount({ unit: 'usd', value: limits.window })} for the last ${COST_WINDOW_HOURS} h (${formatAmount({ unit: 'usd', value: recent })} spent or running across all projects); it runs once older spend leaves the window`
+          : `${value} credits would pass costCeilingCredits ${limits.window} for the last ${COST_WINDOW_HOURS} h (${recent} spent or running across all projects); it runs once older spend leaves the window`, amount)
+        continue
+      }
     }
     // Never send one job twice, whatever another worker or an old state file says.
     // Cancelled (job.cancel) while this pass was pricing it: settled already, start nothing.
     if (state.processedJobs.includes(job.jobId)) { await releaseGenerateLock(); continue }
     // A cancel waiting in the request log wins too: a pass drains the queue before
-    // it reads new requests, and the request is settled by the next one.
-    if (await cancelPending(job.jobId)) {
+    // it reads new requests, and the request is settled by the next one. Not for a
+    // job already sent: that one cannot be cancelled.
+    if (!record && await cancelPending(job.jobId)) {
       await releaseGenerateLock()
       await log(`HOLD ${job.jobId}: a cancel is waiting for it; not starting it`)
       continue
@@ -491,29 +654,46 @@ async function drainQueue(state) {
     const sent = adopting ? null : await alreadySent(job.jobId)
     if (sent) {
       await releaseGenerateLock()
-      await log(`SKIP ${job.jobId}: already sent to Higgsfield, ${sent}; not generating it again`)
+      // Another live worker has this API job in hand: its record is all that is left if that
+      // worker dies, so nothing is settled here. The next look finds its ledger row, or resumes it.
+      if (sent.running && name === 'api') {
+        await hold(state, job.jobId, 'another worker on this computer is already generating this job')
+        continue
+      }
+      await log(`SKIP ${job.jobId}: already sent to Higgsfield, ${sent.why}; not generating it again`)
       state.processedJobs.push(job.jobId)
+      // Booked as perhaps bought, then a crash before that was noted: the record stays for a
+      // person, and Retry refuses it.
+      if (record && sent.state === 'TIMED_OUT') {
+        recordFailure(state, job.jobId, 'this job may already have been bought: check the Higgsfield console')
+        await writeState(state)
+      } else if (record) {
+        // The ledger has it, so a submission record left by a crash has done its work.
+        await writeState(state)
+        await provider.settle(job.jobId)
+      }
       continue
     }
-    const slot = await takeSlot(job.jobId, adopting ? 0 : credits)
+    const slot = await takeSlot(name, job.jobId, adopting ? 0 : value)
     await releaseGenerateLock()
     if (!slot) {
-      if (!waitingForSlot) await log(`WAIT all ${MAX_PARALLEL} generation slots on this machine are in use; ${job.jobId} starts when one frees`)
-      waitingForSlot = true
-      break
+      if (!waitingForSlot.has(name)) await log(`WAIT all ${SLOTS[name].max} ${name === 'api' ? 'API ' : ''}generation slots on this machine are in use; ${job.jobId} starts when one frees`)
+      waitingForSlot.add(name)
+      full.add(name)
+      continue
     }
-    waitingForSlot = false
+    waitingForSlot.delete(name)
     unhold(state, job.jobId)
 
     const since = new Date().toISOString()
-    const promise = runGeneration(state, job, plan, { credits, sound, adopting })
+    const promise = runGeneration(state, job, plan, { provider, amount, sound, adopting, record })
       .catch((e) => log(`ERROR generating ${job.jobId}: ${e.stack ?? e.message}`))
       .finally(async () => {
         inFlight.delete(job.jobId)
         await releaseSlot(slot)
         await writeNow()
       })
-    inFlight.set(job.jobId, { promise, since })
+    inFlight.set(job.jobId, { promise, since, provider: name })
     await writeNow()
     count++
   }
@@ -525,91 +705,135 @@ async function drainQueue(state) {
  * the take, the sidecar and the ledger row. Runs alongside others; everything
  * it writes is per job, except the ledger and state, which take turns.
  */
-async function runGeneration(state, job, plan, { credits, sound, adopting }) {
-  const { shot, entity, targetId, prompt, model, params, sentRefs, hfDraft } = plan
-  const args = [
-    'generate', 'create', model,
-    ...paramsToArgs(params),
-    '--wait', '--wait-timeout', cfg.waitTimeout, '--wait-interval', cfg.waitInterval,
-  ]
+async function runGeneration(state, job, plan, { provider, amount, sound, adopting, record }) {
+  const { shot, entity, targetId, prompt, model, params, entry, sentRefs, hfDraft } = plan
+  const api = provider.name === 'api'
   await log(adopting
     ? `ADOPT ${job.jobId} ${targetId}: Higgsfield job ${adopting}, already made and charged; fetching it`
     : `GENERATE ${job.jobId} ${targetId} ${job.variant} model=${model}${sound !== undefined ? ` sound=${sound}` : ''} (${inFlight.size + 1} running)`)
+  // The price and the text it is sent with, kept until its ledger row is written: a resume
+  // after a crash books that price and files that text. With no submission record nothing
+  // has been bought, so what an earlier held attempt left here is replaced.
+  if (api && !adopting && amount && (!record || state.quoted?.[job.jobId] === undefined)) {
+    state.quoted = { ...(state.quoted ?? {}), [job.jobId]: amount.value }
+    if (!record) state.sent = { ...(state.sent ?? {}), [job.jobId]: { model, prompt, params, sentRefs, hfDraft: Boolean(hfDraft) } }
+    await writeState(state)
+  }
   const startedAt = Date.now()
-  const res = adopting ? await fetchLanded(adopting) : await hfJson(args, { timeoutMs: GENERATE_KILL_MS })
+  const res = adopting
+    ? await provider.fetchById(adopting, { cfg })
+    : await provider.create({ jobId: job.jobId, model, params, entry, cfg })
+
+  // Refused for load, or something a person has to fix, or not known whether it
+  // was taken on: not a failure. It stays queued, and no ledger row is written.
+  if (res.outcome === 'at_limit') {
+    await log(api ? `LIMIT ${job.jobId}: ${res.reason}` : `LIMIT ${job.jobId}: Higgsfield is at this account's parallel limit; it goes again shortly`)
+    await hold(state, job.jobId, res.reason, null, res.retryAfterMs ?? HOLD_RECHECK_MS)
+    return
+  }
+  if (res.outcome === 'blocked' || res.outcome === 'unsure') {
+    await hold(state, job.jobId, res.reason)
+    return
+  }
+
+  // Taken on by the API and not finished, or not answered for: it may well be finished there
+  // (this computer slept, say). Its record stays and the next look asks about the same request.
+  const sentAt = Date.parse(record?.createdAt ?? '') || startedAt
+  const tooOld = Date.now() - sentAt > API_GIVE_UP_MS
+  if (api && !adopting && res.outcome === 'timed_out' && res.id) {
+    if (!tooOld) {
+      await hold(state, job.jobId, /^Higgsfield does not know/.test(res.reason ?? '') ? res.reason : `still at Higgsfield; it is checked again shortly and is not bought again: ${res.reason}`)
+      return
+    }
+    // Nothing comes back after this long. Booked as perhaps charged, and the record stays so Retry asks first.
+    res.reason = `given up after 8 days without a result (request ${res.id}); it may have been charged, so check the Higgsfield console: ${res.reason}`
+    res.keepRecord = true
+  }
 
   // One ledger row per job that reached Higgsfield, whatever came of it: the
   // spend ceiling reads the ledger, and a charge missing from it is room that
   // is not really there (lib/spend.mjs says which states count).
-  const ledgerRow = (ledgerState, hfJobId) => ledgerAppendQueued({
-    job_id: job.jobId, content_hash: '', author: job.enqueuedBy, type: ledgerType(model),
+  const writeLedger = (ledgerState, hfJobId) => ledgerAppendQueued({
+    job_id: job.jobId, content_hash: '', author: job.enqueuedBy, type: ledgerType(model, provider.name),
     target: job.target ?? '', resolved_target: targetId, variant: job.variant ?? '', engine: 'higgsfield',
     state: ledgerState, ingested: job.originalAt ?? new Date().toISOString(), source_file: 'queue',
     parent_job_id: job.parentJobId ?? '', hf_job_id: hfJobId ?? '', attempt: String(job.attempt ?? 1),
-    cost: String(credits ?? ''), machine: MACHINE,
+    machine: MACHINE, ...ledgerRow(provider.name, amount),
   })
-
-  if (res.code !== 0) {
-    const said = `${res.stderr ?? ''} ${res.stdout ?? ''}`
-    // At the account's parallel limit: Higgsfield made nothing. Not a failure: wait and try again.
-    if (!adopting && !extractJobId(res.json) && AT_LIMIT_RX.test(said)) {
-      await log(`LIMIT ${job.jobId}: Higgsfield is at this account's parallel limit; it goes again shortly`)
-      await hold(state, job.jobId, 'Higgsfield is running as many generations as this account allows; it starts when one finishes')
-      return
-    }
-    const timedOut = /\[worker\] timed out|timed out waiting|wait(?:ing)? timeout (?:reached|exceeded)|deadline exceeded/i.test(res.stderr)
-    const reason = timedOut
-      ? `Higgsfield did not finish within ${cfg.waitTimeout}; it may still complete and be charged`
-      : cliProblem(res.stderr || res.stdout)
-    await log(`FAIL ${job.jobId}: exit ${res.code} ${res.stderr.trim().slice(0, 400)}`)
-    await ledgerRow(timedOut ? 'TIMED_OUT' : 'FAILED', extractJobId(res.json))
-    recordFailure(state, job.jobId, reason)
+  // The job is over and in the ledger: its submission record has done its work.
+  // Not one that may have been bought all the same (keepRecord): that is kept for a person, and Retry refuses it.
+  const done = async () => {
     state.processedJobs.push(job.jobId)
+    if (state.quoted) delete state.quoted[job.jobId]
+    if (state.sent) delete state.sent[job.jobId]
+    await writeState(state)
+    if (!res.keepRecord) await provider.settle(job.jobId)
+  }
+
+  if (res.outcome === 'failed' || res.outcome === 'timed_out') {
+    await log(api ? `FAIL ${job.jobId}: ${res.reason}` : `FAIL ${job.jobId}: exit ${res.exitCode} ${res.stderr.trim().slice(0, 400)}`)
+    // May have been charged: booked in a state the spend ceiling counts.
+    await writeLedger(res.outcome === 'timed_out' || res.keepRecord ? 'TIMED_OUT' : 'FAILED', res.id)
+    recordFailure(state, job.jobId, res.reason)
+    await done()
     // Did it land anyway? Then it is adopted as the next job instead of being lost
     // (and Retry is refused for it: retryOf). Never for an adoption that failed.
-    if (!adopting && !extractJobId(res.json)) {
+    if (!adopting && !res.id) {
       try {
-        const landed = await findLanded(model, prompt, startedAt)
+        const landed = await lookLanded(provider, { model, prompt, since: startedAt })
         if (landed) await adoptLanded(job, landed)
       } catch (e) {
         // Could not look (signed out, say): look again once the CLI works (recheckLanded).
         state.landedChecks = { ...(state.landedChecks ?? {}), [job.jobId]: { model, prompt, since: startedAt } }
         await log(`LANDED? ${job.jobId}: could not check whether Higgsfield made it anyway (${e.message}); checking again once the CLI answers`)
+        await writeState(state)
       }
     }
-    await writeState(state)
     return
   }
 
-  const hfJobId = extractJobId(res.json) ?? `local_${Date.now().toString(36)}`
-  const urls = extractResultUrls(res.json)
-  if (urls.length === 0) {
+  const hfJobId = res.id
+  if (res.outcome === 'no_result') {
     // Do not guess. Keep the raw response so the schema can be pinned down.
     const dir = path.join(P.staging, hfJobId)
     await fs.mkdir(dir, { recursive: true })
-    await fs.writeFile(path.join(dir, 'raw-response.json'),
-      JSON.stringify(res.json ?? res.stdout, null, 2))
-    const status = [res.json].flat().map((j) => j?.status).filter(Boolean).join(', ')
-    await log(`WARN ${job.jobId}: no result URLs found${status ? ` (status ${status})` : ''}. Raw response saved to ${dir}/raw-response.json`)
-    await ledgerRow('NO_RESULT', hfJobId)
-    recordFailure(state, job.jobId, `Higgsfield returned no file${status ? ` (status: ${status})` : ''}`)
-    state.processedJobs.push(job.jobId)
-    await writeState(state)
+    await fs.writeFile(path.join(dir, 'raw-response.json'), JSON.stringify(res.raw, null, 2))
+    await log(`WARN ${job.jobId}: no result URLs found${res.status ? ` (status ${res.status})` : ''}. Raw response saved to ${dir}/raw-response.json`)
+    await writeLedger('NO_RESULT', hfJobId)
+    recordFailure(state, job.jobId, res.reason)
+    await done()
     return
   }
 
+  const urls = res.urls
   const dir = path.join(P.staging, hfJobId)
   await fs.mkdir(dir, { recursive: true })
   const candidates = []
+  let lost = null
   for (let i = 0; i < urls.length; i++) {
     const take = 'T' + String(i + 1).padStart(2, '0')
     const file = `${take}${extFromUrl(urls[i])}`
     try {
-      const bytes = await download(urls[i], path.join(dir, file))
+      const bytes = await (api ? downloadPatiently : download)(urls[i], path.join(dir, file))
       candidates.push({ file, take, resultUrl: urls[i] })
       await log(`DOWNLOADED ${hfJobId}/${file} (${bytes} bytes)`)
     } catch (e) {
+      lost = e.message
       await log(`WARN download failed for ${urls[i]}: ${e.message}`)
+    }
+  }
+  // Paid for, but not in hand. The API keeps the file for seven days and the record names the
+  // request, so it is fetched again rather than written off. After that it is gone.
+  if (api && !adopting && lost) {
+    if (!tooOld) {
+      await hold(state, job.jobId, `made and paid for, but its file could not be downloaded (${lost}); it is fetched again shortly and is not bought again`)
+      return
+    }
+    if (candidates.length === 0) {
+      await writeLedger('NO_RESULT', hfJobId)
+      recordFailure(state, job.jobId, `Higgsfield made it, but its file could not be downloaded in the week it is kept (${lost})`)
+      await done()
+      return
     }
   }
 
@@ -624,6 +848,7 @@ async function runGeneration(state, job, plan, { credits, sound, adopting }) {
     jobId: job.jobId,
     parentJobId: job.parentJobId ?? null,
     hfJobId,
+    provider: provider.name,
     attempt: job.attempt ?? 1,
     stage: job.stage ?? null,
     label: job.label ?? null,
@@ -652,18 +877,19 @@ async function runGeneration(state, job, plan, { credits, sound, adopting }) {
     ...(job.finalVersion && { finalVersion: job.finalVersion }),
     ...(job.fromAttempt && { fromAttempt: job.fromAttempt }),
     createdAt: new Date().toISOString(),
-    costCredits: credits ?? null,
+    costCredits: api ? null : amount?.value ?? null,
+    ...(api && { costUsd: amount?.value ?? null }),
     candidates,
-    rawResponse: res.json ?? null,
+    rawResponse: res.raw ?? null,
   }, null, 2))
 
-  await ledgerRow('GENERATED', hfJobId)
+  await writeLedger('GENERATED', hfJobId)
 
-  if (credits != null) state.spentCredits += credits
-  state.processedJobs.push(job.jobId)
+  if (amount && api) state.spentUsd = roundUsd((state.spentUsd ?? 0) + amount.value)
+  else if (amount) state.spentCredits += amount.value
   // Persist after EVERY job. A kill between jobs would otherwise lose the
   // record of work already paid for, and the next run would buy it again.
-  await writeState(state)
+  await done()
 }
 
 // ---------------------------------------------------------------- verdicts
@@ -777,6 +1003,15 @@ async function runDecisions(state) {
       let refs = sidecar?.refs ?? []
       let uploadTokens = {}
       try {
+        // A revision or a final is bought with the decision's provider. Refused here,
+        // before anything is filed or moved, when that provider cannot make it.
+        const followUp = sidecar && ((d.verdict === 'accepted' && sidecar.stage === 'draft' && shouldQueueFinal(d)) || (d.verdict === 'denied' && d.requeue))
+        if (followUp) {
+          const problem = !providerOf(d)
+            ? `unknown provider '${d.provider}'`
+            : providerOf(d) === 'api' ? modelProblem(loadCatalog('api'), sidecar.model) : null
+          if (problem) throw new FilingError(problem)
+        }
         const tokens = await fileDecisionUploads(d, uploads)
         uploadTokens = tokens
         if (Array.isArray(d.refs)) {
@@ -883,7 +1118,7 @@ async function archiveDraft(decision) {
  */
 function paramsFor(decision, sidecar) {
   const params = { ...(sidecar.params ?? {}) }
-  if (isVideoModel(sidecar.model) && typeof decision.sound === 'boolean') params.generate_audio = decision.sound
+  if (isVideoModel(sidecar.model, providerOf(decision)) && typeof decision.sound === 'boolean') params.generate_audio = decision.sound
   return params
 }
 
@@ -894,7 +1129,8 @@ function paramsFor(decision, sidecar) {
  */
 async function enqueueFinal(decision, sidecar, refs) {
   const jobId = newJobId()
-  const finalRes = stageResolution(sidecar.model, 'final', cfg)
+  const provider = providerOf(decision)
+  const finalRes = stageResolution(sidecar.model, 'final', cfg, provider)
   const params = paramsFor(decision, sidecar)
 
   // The approved draft is what was approved, so its final sends the very same text and images:
@@ -904,13 +1140,13 @@ async function enqueueFinal(decision, sidecar, refs) {
   // Finish the draft itself instead of generating again unless the references, an upload or the sound
   // changed, or the reviewer unticked "Finish this exact draft" (finishesDraft). A note typed on
   // accepting is a remark kept in the review log: it neither blocks the finish nor reaches the final.
-  const entry = modelEntry(loadCatalog(), sidecar.model)
+  const entry = modelEntry(loadCatalog(provider), sidecar.model)
   // Accepting a draft that already has a 1080p (sent from Review) makes another one: a new generation, version n+1.
   const made = (await readJsonl(P.queue)).filter((q) => q.parentJobId === sidecar.jobId && q.stage === 'final').length
   const { record, convert, reuse } = buildFinalJob({
     jobId, decision, sidecar, refs, entry, cfg, params, finalRes,
     target: await currentShotId(sidecar.target), enqueuedBy: 'worker:final',
-    version: made + 1, noConvert: made > 0,
+    version: made + 1, noConvert: made > 0, provider,
   })
   await appendJsonl(P.queue, record)
   await log(`FINAL QUEUED ${sidecar.jobId} -> ${jobId} at ${finalRes ?? 'its own resolution'}${convert ? ' by finishing the approved draft itself (no new generation)' : reuse ? " as a new generation with the approved draft's exact prompt" : ''}${'generate_audio' in params ? ` sound=${params.generate_audio}` : ''}`)
@@ -950,9 +1186,10 @@ async function enqueueRevision(decision, sidecar, entities, refs, uploadTokens =
   // the reviewer chose: Modify runs the same 1080p again with the changes, Deny falls back to a cheap
   // draft, as for any rejected take. A decision that does not say (an older panel) keeps the stage it was.
   let stage = sidecar.stage ?? null
-  if (sidecar.stage === 'final' && decision.regenStage === 'draft' && hasDraftStage(sidecar.model)) stage = 'draft'
+  const provider = providerOf(decision)
+  if (sidecar.stage === 'final' && decision.regenStage === 'draft' && hasDraftStage(sidecar.model, provider)) stage = 'draft'
   const params = paramsFor(decision, sidecar)
-  const resolution = stage ? stageResolution(sidecar.model, stage, cfg) : null
+  const resolution = stage ? stageResolution(sidecar.model, stage, cfg, provider) : null
   if (resolution) params.resolution = resolution
 
   await appendJsonl(P.queue, {
@@ -960,6 +1197,7 @@ async function enqueueRevision(decision, sidecar, entities, refs, uploadTokens =
     parentJobId: sidecar.jobId,
     attempt,
     stage,
+    provider,
     target: await currentShotId(sidecar.target),
     variant: sidecar.variant,
     model: sidecar.model,
@@ -1011,6 +1249,7 @@ async function applyIndexOps() {
  * without it, so a long batch never stalls decisions or index requests.
  */
 async function applyJobRequests() {
+  refreshApiKey() // pricing asks the API too
   const n = await exclusive(() => runJobRequests(state, { dry: DRY }))
   if (n) await writeState(state)
   await priceBatches(state, { dry: DRY, exclusive })
@@ -1049,10 +1288,13 @@ async function pass() {
 
   // One total, so the spend can be reported and approved before anything runs.
   if (DRY && dryTotal.jobs > 0) {
+    const dollars = (n) => (typeof n === 'number' && n > 0 ? formatAmount({ unit: 'usd', value: n }) : 'not set')
     await log(
       `DRY-RUN TOTAL: ${dryTotal.jobs} job(s), ${dryTotal.credits} credits`
+      + (dryTotal.apiJobs ? ` + ${formatAmount({ unit: 'usd', value: dryTotal.usd })}` : '')
       + (dryTotal.unpriced ? ` (+${dryTotal.unpriced} could not be priced)` : '')
-      + ` | ceilings: ${cfg.perJobCostCeilingCredits}/job, ${cfg.costCeilingCredits} per ${COST_WINDOW_HOURS} h`,
+      + ` | ceilings: ${cfg.perJobCostCeilingCredits}/job, ${cfg.costCeilingCredits} per ${COST_WINDOW_HOURS} h`
+      + (dryTotal.apiJobs ? ` | API: ${dollars(cfg.api?.perJobCostCeilingUsd)}/job, ${dollars(cfg.api?.costCeilingUsd)} per ${COST_WINDOW_HOURS} h` : ''),
     )
   }
   return generated + decided + managed + requested
@@ -1064,6 +1306,11 @@ async function main() {
   const stub = process.env.SHM_HIGGSFIELD_JS
   if (stub && !(await fs.access(stub).then(() => true, () => false))) {
     console.error(`SHM_HIGGSFIELD_JS is set to ${stub}, which does not exist. Refusing to start rather than fall back to the real Higgsfield CLI.`)
+    process.exit(1)
+  }
+  // The fake API is for sandboxes: beside the real CLI it would file fake takes into a real project.
+  if (process.env.SHM_HIGGSFIELD_API_BASE && !stub) {
+    console.error('SHM_HIGGSFIELD_API_BASE is set without SHM_HIGGSFIELD_JS: that is half a sandbox. Refusing to start.')
     process.exit(1)
   }
   const replay = await stateStartProblem()

@@ -11,6 +11,8 @@ import { Disclosure } from '@/components/ui/disclosure'
 import { Modal } from '@/components/ui/modal'
 import { Table, Td, Th, Thead, Tr } from '@/components/ui/table'
 import { Badge, SectionHeading } from '@/components/ui/text'
+import { priceText } from '@/lib/finalize'
+import { formatAmount } from '@/lib/money'
 import { plainReason } from '@/lib/plain'
 import type { BatchStatus, BatchView, WorkerStatus } from '@/lib/types'
 
@@ -82,6 +84,7 @@ export function Batches({ batches, worker }: { batches: BatchView[]; worker: Wor
                   <span className="font-display text-2xl leading-none text-fg" dir="auto">{b.name}</span>
                   <span className="font-mono text-xs text-muted">{b.batchId}</span>
                   <Badge tone={s.tone}>{s.busy && <LoaderCircle aria-hidden className="mr-1 size-3 animate-spin" />}{s.text}</Badge>
+                  {b.provider === 'api' && <Badge>API</Badge>}
                   <span suppressHydrationWarning className="ml-auto font-mono text-[11px] text-faint tabular-nums">{when(b.submittedAt)}</span>
                 </div>
 
@@ -91,7 +94,7 @@ export function Batches({ batches, worker }: { batches: BatchView[]; worker: Wor
                       <Th>Prompt</Th>
                       <Th>For</Th>
                       <Th>Model</Th>
-                      <Th className="text-right">Credits</Th>
+                      <Th className="text-right">{b.provider === 'api' ? 'Cost' : 'Credits'}</Th>
                     </tr>
                   </Thead>
                   <tbody>
@@ -113,7 +116,7 @@ export function Batches({ batches, worker }: { batches: BatchView[]; worker: Wor
                         </Td>
                         <Td className="font-mono text-xs text-muted">{j.model}{j.stage ? ` · ${j.stage}` : ''}</Td>
                         <Td className="text-right font-mono text-xs text-fg tabular-nums">
-                          {!j.ok ? '' : j.credits == null ? (b.status === 'validated' || b.status === 'pricing' ? '…' : '?') : j.credits}
+                          {!j.ok ? '' : !j.cost ? (b.status === 'validated' || b.status === 'pricing' ? '…' : '?') : j.cost.unit === 'credits' ? j.cost.value : formatAmount(j.cost)}
                         </Td>
                       </Tr>
                     ))}
@@ -144,7 +147,7 @@ export function Batches({ batches, worker }: { batches: BatchView[]; worker: Wor
                     <Coins aria-hidden strokeWidth={1.75} className="size-3.5 text-fg/70" />
                     {okJobs.length} job{okJobs.length === 1 ? '' : 's'}
                     {badJobs.length > 0 && <>, {badJobs.length} skipped</>}
-                    {b.total != null && <> · <span className="text-fg tabular-nums">{b.total} credits</span></>}
+                    {b.total && <> · <span className="text-fg tabular-nums">{priceText(b.total)}</span></>}
                     {b.unpriced > 0 && <> (+{b.unpriced} unpriced)</>}
                   </span>
                   {note[b.batchId] && <span className="text-xs text-muted">{note[b.batchId]}</span>}
@@ -163,7 +166,7 @@ export function Batches({ batches, worker }: { batches: BatchView[]; worker: Wor
                     )}
                     {b.status === 'priced' && b.unpriced === 0 && (
                       <Button type="button" size="sm" tone="good" pending={busy === b.batchId} pendingLabel="Approving" onClick={() => act(b, () => approveBatch(project.slug, b.batchId, b.total))}>
-                        <Check aria-hidden className="size-3.5" /> Approve{b.total != null ? ` · ${b.total} credits` : ''}
+                        <Check aria-hidden className="size-3.5" /> Approve{b.total ? ` · ${priceText(b.total)}` : ''}
                       </Button>
                     )}
                   </span>

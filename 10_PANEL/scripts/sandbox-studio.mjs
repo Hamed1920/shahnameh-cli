@@ -4,6 +4,7 @@
 //   node scripts/sandbox-studio.mjs <sandbox project folder> <stub log file>
 import fs from 'node:fs'
 import path from 'node:path'
+import { MACHINE } from '../worker/lib/machine.mjs'
 
 const [ROOT, STUB_LOG] = process.argv.slice(2)
 if (!ROOT || !STUB_LOG) { console.error('Usage: node scripts/sandbox-studio.mjs <project folder> <stub log>'); process.exit(2) }
@@ -12,7 +13,7 @@ const P = {
   req: path.join(ROOT, '00_PROJECT/review/JOB_REQUESTS.jsonl'),
   res: path.join(ROOT, '00_PROJECT/queue/JOB_REQUEST_RESULTS.jsonl'),
   queue: path.join(ROOT, '00_PROJECT/queue/QUEUE.jsonl'),
-  state: path.join(ROOT, '00_PROJECT/queue/state.json'),
+  state: path.join(ROOT, `00_PROJECT/queue/state.${MACHINE}.json`),
   entities: path.join(ROOT, '00_PROJECT/registry/ENTITIES.csv'),
   manifest: path.join(ROOT, '00_PROJECT/registry/ASSET_MANIFEST.csv'),
   filings: path.join(ROOT, '00_PROJECT/queue/FILINGS.jsonl'),
@@ -23,7 +24,7 @@ const P = {
   catalog: path.join(path.dirname(ROOT), '.model-catalog.json'),
 }
 const jsonl = (f) => (fs.existsSync(f) ? fs.readFileSync(f, 'utf8').trim().split('\n').filter(Boolean).map((l) => JSON.parse(l)) : [])
-const append = (f, o) => fs.appendFileSync(f, JSON.stringify(o) + '\n')
+const append = (f, o) => fs.appendFileSync(f, JSON.stringify({ ...o, machine: MACHINE }) + '\n') // only this machine's worker acts on it
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
 const state = () => JSON.parse(fs.readFileSync(P.state, 'utf8'))
 let n = 0
@@ -44,6 +45,7 @@ const LOOK = csvRows(P.entities).find((r) => r.short_id === 'CHR-001')?.canonica
 if (!LOOK) { console.error('FAIL: CHR-001 has no look'); process.exit(1) }
 const REF = `@CHR-001/${LOOK}`
 const RUN = Date.now().toString(36).toUpperCase().slice(-4)
+const GEN = 'g' + RUN.toLowerCase() // new each run: the worker knows a try by this id for good
 
 // ------------------------------------------------ 0. the worker fetched the (stub) model list
 const cat = await until(() => fs.existsSync(P.catalog) && JSON.parse(fs.readFileSync(P.catalog, 'utf8')), 'sandbox model catalogue')
@@ -87,11 +89,13 @@ append(P.req, {
   jobs: [{ key: 'u', label: 'U1', target: 'CHR-001', variant: null, model: 'nano_banana_pro', refs: [REF, 'upload:u1'], params: { aspect_ratio: '1:1' }, prompt: 'Zahhak with the new picture' }],
 })
 await until(() => jsonl(P.res).find((e) => e.batchId === B2 && e.event === 'validated'), 'upload batch validated')
-const filed = jsonl(P.filings).find((f) => f.requestId === R2 && f.uploadId === 'u1')
-ok(filed?.token?.startsWith('@CHR-001/V'), `the file was filed at validation as ${filed?.token}`)
+const uploadFiling = () => jsonl(P.filings).find((f) => f.requestId === R2 && f.uploadId === 'u1')
+ok(!uploadFiling(), 'nothing is filed or numbered before approval')
 const p2 = await until(() => jsonl(P.res).find((e) => e.batchId === B2 && e.event === 'priced'), 'upload batch priced')
 append(P.req, { id: id(), ts: new Date().toISOString(), reviewer: 'test', type: 'batch.approve', batchId: B2, expectedTotal: p2.total })
 const uJob = (await until(() => jsonl(P.res).find((e) => e.batchId === B2 && e.event === 'queued'), 'upload batch queued')).jobIds.u
+const filed = uploadFiling()
+ok(filed?.token?.startsWith('@CHR-001/V'), `the file was filed at approval as ${filed?.token}`)
 ok(JSON.stringify(jsonl(P.queue).find((q) => q.jobId === uJob).refs) === JSON.stringify([REF, filed.token]), 'the queued job names the filed look, not upload:u1')
 
 // ------------------------------------------------ 3. the reference studio
@@ -106,16 +110,16 @@ const price = (genId, extra = {}) => {
   append(P.req, r)
   return r
 }
-const pr1 = price('gaaa1')
-const pr2 = price('gaaa2')
+const pr1 = price(GEN + 1)
+const pr2 = price(GEN + 2)
 await until(() => jsonl(P.res).find((e) => e.reqId === pr1.id && e.event === 'studio.error' && /replaced/.test(e.reason)), 'an edited-away try is not priced')
 const priced = await until(() => jsonl(P.res).find((e) => e.reqId === pr2.id && e.event === 'studio.priced'), 'studio priced')
 ok(priced.total === priced.credits * 3, `priced ${priced.credits} x 3 = ${priced.total}`)
 ok(csvRows(P.entities).filter((r) => r.kind === 'CHR').length === before, 'no number is reserved while trying')
 // 3b. a stale total is refused, the right one runs, ahead of anything else
-append(P.req, { id: id(), ts: new Date().toISOString(), reviewer: 'test', type: 'studio.approve', sessionId: S, genId: 'gaaa2', expectedTotal: priced.total + 5 })
+append(P.req, { id: id(), ts: new Date().toISOString(), reviewer: 'test', type: 'studio.approve', sessionId: S, genId: GEN + 2, expectedTotal: priced.total + 5 })
 await until(() => jsonl(P.res).find((e) => e.event === 'rejected' && /price is/.test(e.reason ?? '')), 'stale studio total refused')
-append(P.req, { id: id(), ts: new Date().toISOString(), reviewer: 'test', type: 'studio.approve', sessionId: S, genId: 'gaaa2', expectedTotal: priced.total })
+append(P.req, { id: id(), ts: new Date().toISOString(), reviewer: 'test', type: 'studio.approve', sessionId: S, genId: GEN + 2, expectedTotal: priced.total })
 const q = await until(() => jsonl(P.res).find((e) => e.sessionId === S && e.event === 'studio.queued'), 'studio queued')
 ok(q.jobIds.length === 3 && jsonl(P.queue).filter((j) => q.jobIds.includes(j.jobId)).every((j) => j.priority && j.target === null && j.studio.proposal.name === NAME), 'three priority jobs, no target, the proposal carried')
 await until(() => q.jobIds.every((j) => state().processedJobs.includes(j)), 'studio tries generated')
@@ -124,7 +128,7 @@ ok(create.filter((x) => x === '--image-references').length === 2, 'the index loo
 const staged = fs.readdirSync(P.staging).map((d) => ({ d, s: JSON.parse(fs.readFileSync(path.join(P.staging, d, 'job.json'), 'utf8')) })).filter((x) => x.s.studio?.sessionId === S)
 ok(staged.length === 3, 'three results in staging, tagged with the session')
 // 3c. a try that uses an earlier result as its reference prices fine
-const pr3 = price('gaaa3', { refs: [`staged:${staged[0].d}/T01`], count: 1 })
+const pr3 = price(GEN + 3, { refs: [`staged:${staged[0].d}/T01`], count: 1 })
 await until(() => jsonl(P.res).find((e) => e.reqId === pr3.id && e.event === 'studio.priced'), 'a staged: reference resolves')
 // 3d. pick one as the new entity: numbered now
 const pick = (hf, fileAs) => { const r = { id: id(), ts: new Date().toISOString(), reviewer: 'test', type: 'studio.pick', sessionId: S, hfJobId: hf, take: 'T01', fileAs, role: 'HERO', descriptor: 'studio pick' }; append(P.req, r); return r }

@@ -1,6 +1,7 @@
 import { P, findEntity, isShotId, log, readJsonl, resolveRef } from './project.mjs'
-import { NEW_TARGET_RX } from './batch.mjs'
+import { NEW_TARGET_RX, defaultImageModel } from './batch.mjs'
 import { loadCatalog } from './models.mjs'
+import { providerOf } from './provider-setting.mjs'
 import { hasHiggsfieldDrafts, mapParams, maxRefs, modelEntry, modelProblem } from './model-schema.mjs'
 import { MENTION_RX, buildPrompt } from './prompt.mjs'
 import { NEXT_SCENE_RX } from './scenes.mjs'
@@ -37,6 +38,9 @@ export async function applicableLearnings(entity) {
  * the model and parameters, not on the target.
  */
 export async function planJob(job, entities, assets, { cfg, dry = false, priceOnly = false } = {}) {
+  // The job's own stamp decides which catalogue it is held to, never the panel's switch.
+  const provider = providerOf(job)
+  if (!provider) return { skip: `unknown provider '${job.provider}'` }
   // A shot target is valid but is not an entity; it renders into the episode.
   // A reference-studio try for something not in the index yet has no target:
   // its number is allocated only when a result is picked (worker/lib/studio.mjs).
@@ -65,8 +69,8 @@ export async function planJob(job, entities, assets, { cfg, dry = false, priceOn
     refInfo.push({ path: r.path, entity: r.entity, variant: r.variant, label: r.label ?? null })
   }
 
-  const model = job.model || cfg.defaultImageModel
-  const catalog = loadCatalog()
+  const model = job.model || defaultImageModel(cfg, provider)
+  const catalog = loadCatalog(provider)
   const modelWhy = modelProblem(catalog, model)
   if (modelWhy) return { skip: modelWhy }
   const entry = modelEntry(catalog, model)
@@ -132,5 +136,5 @@ export async function planJob(job, entities, assets, { cfg, dry = false, priceOn
   }
   const params = { prompt, ...mapped.params }
   const sentRefs = [...(job.refs ?? []), ...extra.map((x) => x.token).filter(Boolean)]
-  return { shot, entity, targetId, refPaths, audioPaths, prompt, model, params, entry, sentRefs, hfDraft }
+  return { shot, entity, targetId, refPaths, audioPaths, prompt, model, params, entry, sentRefs, hfDraft, provider }
 }

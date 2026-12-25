@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
-import { finalizeProblem } from './finalize.ts'
+import { addAmounts, apiLimitsNotice, estimateText, finalizeProblem, foldPrices, newGenerationNote, priceText, providerConfig, recordProvider, totalsText } from './finalize.ts'
 
 test('only a draft with its record and no final can be sent to 1080p', () => {
   assert.equal(finalizeProblem({ stage: 'draft', hasSidecar: true }), null)
@@ -26,4 +26,64 @@ test('versions: labels, summary, and the confirm wording', () => {
   assert.equal(finalsSummary([{ version: 1, state: 'done' }, { version: 2, state: 'generating' }]), '1080p v1 done, v2 generating')
   assert.equal(makeAnotherLabel(6, 1), 'Make another 1080p of attempt 6 (1 already made)')
   assert.equal(makeAnotherLabel(6, 0), 'Send attempt 6 to 1080p')
+})
+
+const usd = (value: number) => ({ unit: 'usd' as const, value })
+const cr = (value: number) => ({ unit: 'credits' as const, value })
+
+test('a price reads in its own unit, and a mixed total shows both', () => {
+  assert.equal(priceText(cr(1200)), '1200 credits')
+  assert.equal(priceText(usd(0.094)), '$0.094')
+  assert.equal(estimateText(cr(45)), '≈ 45 credits')
+  assert.equal(estimateText(null), 'priced by the worker before it runs')
+  assert.equal(totalsText({ credits: 4065, usd: 0 }, (n) => String(n), false), '4065')
+  assert.equal(totalsText({ credits: 4065, usd: 12.4 }), '4,065 credits + $12.40')
+  assert.equal(totalsText({ credits: 37.5, usd: 1 }, (n) => String(n), false), '37.5 credits + $1.00')
+  assert.equal(totalsText({ credits: 0, usd: 3 }), '$3.00')
+  assert.deepEqual(addAmounts(cr(1), cr(2)), cr(3))
+  assert.equal(addAmounts(cr(1), usd(2)), null)
+})
+
+test('a draft can only be finished when both it and the 1080p go through the CLI', () => {
+  assert.equal(newGenerationNote('cli', 'cli'), null)
+  assert.match(newGenerationNote('api', 'cli') ?? '', /new generation and may differ/)
+  assert.match(newGenerationNote('cli', 'api') ?? '', /draft was made through the Higgsfield API/)
+  assert.equal(recordProvider({}), 'cli')
+  assert.equal(recordProvider({ provider: 'api' }), 'api')
+})
+
+test('a credit price is never offered as a dollar estimate, or the reverse', () => {
+  const rows = [
+    { at: '2', key: 'm|480p', amount: cr(40) },
+    { at: '3', key: 'm|480p', amount: usd(0.5) },
+    { at: '1', key: 'm|480p', amount: cr(30) },
+  ]
+  assert.deepEqual(foldPrices(rows, 'cli').get('m|480p'), cr(40))
+  assert.deepEqual(foldPrices(rows, 'api').get('m|480p'), usd(0.5))
+  assert.equal(foldPrices(rows.filter((r) => r.amount.unit === 'credits'), 'api').size, 0)
+})
+
+test('the CLI settings are the file as it is; the API has its own models', () => {
+  const cfg = { pinnedModels: ['a'], defaultImageModel: 'nano_banana_pro', aspectRatios: ['16:9'], api: { pinnedModels: ['seedance_2_5'], defaultImageModel: 'grok_image_2_0' } }
+  assert.equal(providerConfig(cfg, 'cli'), cfg)
+  const api = providerConfig(cfg, 'api')
+  assert.deepEqual([api.pinnedModels, api.defaultImageModel, api.defaultVideoModel], [['seedance_2_5'], 'grok_image_2_0', 'seedance_2_5'])
+  assert.deepEqual(api.aspectRatios, ['16:9'])
+})
+
+test('missing or nonsense API limits are said; two positive numbers are not', () => {
+  for (const api of [undefined, {}, { perJobCostCeilingUsd: 5, costCeilingUsd: null }, { perJobCostCeilingUsd: 0, costCeilingUsd: 10 }, { perJobCostCeilingUsd: '5', costCeilingUsd: 10 }]) {
+    assert.match(apiLimitsNotice({ api }) ?? '', /No dollar limits are set/)
+  }
+  assert.equal(apiLimitsNotice({ api: { perJobCostCeilingUsd: 5, costCeilingUsd: 50 } }), null)
+})
+
+test('a retry says when it will not run the way it did', async () => {
+  const { retryNote, batchPricedTitle } = await import('./finalize.ts')
+  assert.equal(retryNote('cli', 'cli'), null)
+  assert.match(retryNote('cli', 'api')!, /API.*dollars/)
+  assert.match(retryNote('api', 'cli')!, /CLI.*credits/)
+  assert.match(retryNote('cli', 'api', 'x is not available through the Higgsfield API; switch to CLI for this model')!, /switch to CLI/)
+  assert.equal(batchPricedTitle({ unit: 'credits', value: 1 }), 'Batch priced: 1 credits')
+  assert.equal(batchPricedTitle({ unit: 'usd', value: 4 }), 'Batch priced: $4.00')
 })

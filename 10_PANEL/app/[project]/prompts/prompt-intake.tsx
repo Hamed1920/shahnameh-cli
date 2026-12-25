@@ -44,6 +44,7 @@ import type { BatchDefaults, CatalogEntity } from '@/lib/types'
 export interface IntakeConfig extends RowConfig {
   /** The reference studio's model unless another is chosen (worker/config.json defaultImageModel). */
   defaultImageModel: string
+  apiNotice?: string | null
   aspectRatios: string[]
   videoDurations: number[]
   /** What a draft and a final render at; shown on the quality toggle. */
@@ -802,7 +803,7 @@ export function PromptIntake({ catalog, cfg, knownShots, recentRefs, episodes }:
           open
           onClose={() => setStudio(null)}
           catalog={catalog}
-          cfg={{ pinned: cfg.pinned, aspectRatios: cfg.aspectRatios, defaultImageModel: cfg.defaultImageModel }}
+          cfg={{ pinned: cfg.pinned, aspectRatios: cfg.aspectRatios, defaultImageModel: cfg.defaultImageModel, apiNotice: cfg.apiNotice }}
           target={studio.target}
           initialPrompt={studio.prompt}
           initialRefs={studio.refs}

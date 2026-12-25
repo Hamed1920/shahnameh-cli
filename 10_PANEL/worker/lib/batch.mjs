@@ -12,16 +12,26 @@ import { isVideo, mapParams, modelEntry, modelProblem } from './model-schema.mjs
  * nothing is reworded.
  */
 
-/** From the model catalogue (MODEL_CATALOG.json); the old name rule only for a model it does not list. */
-export const isVideoModel = (m) => isVideo(loadCatalog(), m)
+/**
+ * From the provider's catalogue; a model it does not list may still be in the other one (a job made
+ * on one and sent on to the other), and the old name rule is the last resort.
+ */
+export function isVideoModel(m, provider = 'cli') {
+  const own = loadCatalog(provider)
+  if (modelEntry(own, m)) return isVideo(own, m)
+  return isVideo(loadCatalog(provider === 'api' ? 'cli' : 'api'), m)
+}
+
+/** The model a row with none gets. The API has its own defaults: it offers fewer models. */
+export const defaultImageModel = (cfg, provider = 'cli') => (provider === 'api' ? cfg.api?.defaultImageModel : cfg.defaultImageModel)
 
 /**
  * The resolution a video stage renders at for this model: the config's draft or
  * final resolution when the model offers it, else its lowest or highest. Null
  * for a model with no resolution steps (Kling 3.0, Veo), which has no draft stage.
  */
-export function stageResolution(model, stage, cfg) {
-  const e = modelEntry(loadCatalog(), model)
+export function stageResolution(model, stage, cfg, provider = 'cli') {
+  const e = modelEntry(loadCatalog(provider), model)
   if (!e) return stage === 'final' ? cfg.videoFinalResolution : cfg.videoDraftResolution
   if (!e.stages || !stage) return null
   const want = stage === 'final' ? cfg.videoFinalResolution : cfg.videoDraftResolution
@@ -29,9 +39,9 @@ export function stageResolution(model, stage, cfg) {
 }
 
 /** Does this video model have a cheap draft to render first? Without a catalogue, assume so, as before. */
-export function hasDraftStage(model) {
-  const e = modelEntry(loadCatalog(), model)
-  return e ? Boolean(e.stages) : isVideoModel(model)
+export function hasDraftStage(model, provider = 'cli') {
+  const e = modelEntry(loadCatalog(provider), model)
+  return e ? Boolean(e.stages) : isVideoModel(model, provider)
 }
 
 /** Mirrors the NEW/ target grammar in Ingest-Jobs.ps1 (line 179). */
@@ -49,10 +59,10 @@ export function newJobId() {
  * which is why nothing had audio. The value is normalised to a real boolean so
  * a legacy "false" string still reads as off.
  */
-export function applyVideoDefaults(params, { model, stage, cfg }) {
-  if (!isVideoModel(model)) return params
+export function applyVideoDefaults(params, { model, stage, cfg, provider = 'cli' }) {
+  if (!isVideoModel(model, provider)) return params
   if (stage === 'draft' && !params.resolution) {
-    const r = stageResolution(model, 'draft', cfg)
+    const r = stageResolution(model, 'draft', cfg, provider)
     if (r) params.resolution = r
   }
   if (!params.duration) params.duration = cfg.videoDuration
@@ -64,13 +74,13 @@ export function applyVideoDefaults(params, { model, stage, cfg }) {
 }
 
 /** Fill defaults the way enqueue-batch always has. Pure; does not touch the registries. */
-export function normalizeRow(raw, cfg) {
-  const model = raw.model || cfg.defaultImageModel
-  const isVideo = isVideoModel(model)
+export function normalizeRow(raw, cfg, provider = 'cli') {
+  const model = raw.model || defaultImageModel(cfg, provider) || ''
+  const isVideo = isVideoModel(model, provider)
   // A model with no resolution steps has no draft: it renders once, as the final.
-  const staged = isVideo && hasDraftStage(model)
+  const staged = isVideo && hasDraftStage(model, provider)
   const stage = staged ? (raw.stage ?? 'draft') : null
-  const params = applyVideoDefaults({ ...(raw.params ?? {}) }, { model, stage, cfg })
+  const params = applyVideoDefaults({ ...(raw.params ?? {}) }, { model, stage, cfg, provider })
   return {
     key: raw.key ?? null,
     label: raw.label ?? null,
@@ -93,7 +103,7 @@ export function normalizeRow(raw, cfg) {
  * allowNew=false (the CLI script) a NEW/ target is rejected, as before: only
  * the worker may reserve a number, at batch approval.
  */
-export async function checkBatch(rows, { entities, assets, cfg, allowNew = false }) {
+export async function checkBatch(rows, { entities, assets, cfg, allowNew = false, provider = 'cli' }) {
   const ok = []
   const bad = []
   const newEntities = []
@@ -103,10 +113,10 @@ export async function checkBatch(rows, { entities, assets, cfg, allowNew = false
   for (const [i, raw] of rows.entries()) {
     const at = raw?.label ? `"${raw.label}"` : raw?.key ? raw.key : `#${i + 1}`
     if (!raw || typeof raw !== 'object') { bad.push([at, 'not an object', raw?.key ?? null]); continue }
-    const row = normalizeRow(raw, cfg)
+    const row = normalizeRow(raw, cfg, provider)
     if (!row.target) { bad.push([at, 'missing target', raw?.key ?? null]); continue }
     if (!row.prompt) { bad.push([at, 'missing prompt', raw?.key ?? null]); continue }
-    const modelWhy = modelProblem(loadCatalog(), row.model)
+    const modelWhy = modelProblem(loadCatalog(provider), row.model)
     if (modelWhy) { bad.push([at, modelWhy, raw?.key ?? null]); continue }
 
     let targetId
@@ -148,7 +158,7 @@ export async function checkBatch(rows, { entities, assets, cfg, allowNew = false
     if (refErr) { bad.push([at, refErr, raw?.key ?? null]); continue }
 
     // What the model itself takes: how many references, and in what form.
-    const fit = mapParams(modelEntry(loadCatalog(), row.model), { refs: row.refs, params: row.params, stage: row.stage, cfg })
+    const fit = mapParams(modelEntry(loadCatalog(provider), row.model), { refs: row.refs, params: row.params, stage: row.stage, cfg })
     if (fit.errors.length) { bad.push([at, fit.errors.join('; '), raw?.key ?? null]); continue }
 
     // Deduplicate within the batch: the same target+variant+prompt twice is
@@ -164,9 +174,10 @@ export async function checkBatch(rows, { entities, assets, cfg, allowNew = false
 }
 
 /** The QUEUE.jsonl record for an accepted row. `targetId` overrides the row's (a NEW/ proposal once reserved). */
-export function makeJob(row, { jobId, enqueuedBy, batchId = null, targetId = row.targetId }) {
+export function makeJob(row, { jobId, enqueuedBy, batchId = null, targetId = row.targetId, provider = 'cli' }) {
   return {
     jobId,
+    provider,
     parentJobId: null,
     attempt: 1,
     stage: row.stage,

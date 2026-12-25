@@ -1,5 +1,6 @@
 import type { Actor } from '@/lib/actor-core'
 import { whoStamp } from '@/lib/actor'
+import { carriedTotals, type ApprovedTotal } from '@/lib/approval-summary'
 import { appendJobRequest, newRequestId } from '@/lib/job-requests'
 import { requireProject } from '@/lib/projects'
 import { revalidateProject } from '@/lib/revalidate'
@@ -10,7 +11,7 @@ import { getBatches } from '@/lib/store'
  * no 'use server'), so nothing can call it without going through a guarded wrapper:
  * prompts/actions.ts approveBatch for someone who may, the approvals inbox for what was proposed.
  */
-export type ApproveBatchPayload = { batchId: string; expectedTotal: number | null }
+export type ApproveBatchPayload = { batchId: string } & ApprovedTotal
 
 type Result = { ok: boolean; error?: string }
 
@@ -31,7 +32,7 @@ export async function doApproveBatch(project: string, payload: ApproveBatchPaylo
   const { pr } = found
   await appendJobRequest(pr, {
     id: newRequestId(), ts: new Date().toISOString(), ...whoStamp(actor), type: 'batch.approve', batchId: payload.batchId,
-    expectedTotal: payload.expectedTotal == null ? null : Number(payload.expectedTotal),
+    ...carriedTotals(payload),
   })
   revalidateProject(pr.slug)
   return { ok: true }

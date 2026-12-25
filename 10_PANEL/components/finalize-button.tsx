@@ -3,16 +3,19 @@
 import { useState } from 'react'
 import { ArrowRight, Coins, Sparkles, X } from 'lucide-react'
 import { requestFinalize } from '@/app/[project]/decided/actions'
+import { useShownProvider } from '@/components/catalog-sync'
 import { useProject } from '@/components/project-context'
 import { useToast } from '@/components/toast'
 import { Button } from '@/components/ui/button'
 import { Badge } from '@/components/ui/text'
-import { finalLabel, makeAnotherLabel } from '@/lib/finalize'
+import { addAmounts, estimateText, finalLabel, makeAnotherLabel, newGenerationNote, priceText } from '@/lib/finalize'
+import type { Amount, Provider } from '@/lib/money'
 import type { FinalOf } from '@/lib/types'
 
 /** Ask the worker to send a draft to 1080p; the toast says whether it was queued or is waiting for approval. */
 function useSendFinal(jobId: string, decisionId: string, resolution: string, made: number, attemptNumber: number | null, onSent?: (f: FinalOf) => void) {
   const project = useProject()
+  const shown = useShownProvider()
   const toaster = useToast()
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState<string | null>(null)
@@ -23,6 +26,8 @@ function useSendFinal(jobId: string, decisionId: string, resolution: string, mad
     fd.set('project', project.slug)
     fd.set('jobId', jobId)
     fd.set('decisionId', decisionId)
+    // Refused if the switch moved since this page showed its price (lib/job-requests.ts).
+    fd.set('shownProvider', shown)
     if (attemptNumber) fd.set('attemptNumber', String(attemptNumber))
     // Pressing a button that says "another" is the confirmation the worker asks for when one is still on its way.
     if (made > 0) fd.set('again', '1')
@@ -36,22 +41,24 @@ function useSendFinal(jobId: string, decisionId: string, resolution: string, mad
   return { busy, error, send }
 }
 
-const priceText = (credits: number | null) => (credits != null ? `≈ ${credits} credits` : 'priced by the worker before it runs')
-
 /**
  * Send an earlier draft take to 1080p (Decided page). One click is the approval, as with Regenerate: the
  * worker prices it and holds it under the spend ceiling. The draft is finished as itself where the model
- * allows, else generated again from its exact prompt and images.
+ * allows, else generated again from its exact prompt and images. Through the API, or from a draft made
+ * there, it is always a new generation, and says so.
  */
-export function FinalizeButton({ jobId, decisionId, credits, made = 0, resolution = '1080p' }: {
+export function FinalizeButton({ jobId, decisionId, cost, made = 0, resolution = '1080p', draft = 'cli' }: {
   jobId: string
   decisionId: string
-  credits: number | null
+  cost: Amount | null
+  /** What the draft was made with. */
+  draft?: Provider
   /** 1080p versions of this draft that exist already. */
   made?: number
   resolution?: string
 }) {
   const [sent, setSent] = useState(false)
+  const note = newGenerationNote(useShownProvider(), draft)
   const { busy, error, send } = useSendFinal(jobId, decisionId, resolution, made, null, () => setSent(true))
   return (
     <div className="flex flex-wrap items-center gap-2.5">
@@ -61,16 +68,17 @@ export function FinalizeButton({ jobId, decisionId, credits, made = 0, resolutio
       {!sent && (
         <span className="flex items-center gap-1.5 text-xs text-faint">
           <Coins aria-hidden className="size-3.5" />
-          {priceText(credits)}
+          {estimateText(cost)}
         </span>
       )}
+      {!sent && note && <p className="basis-full text-xs leading-relaxed text-faint">{note}</p>}
       {error && <span className="text-xs text-bad" dir="auto">{error}</span>}
     </div>
   )
 }
 
 /** The attempt chosen for 1080p on Review, until it is confirmed or dropped. */
-export interface FinalPick { number: number; jobId: string; decisionId: string; credits: number | null; /** 1080p versions of this attempt that exist already. */ made: number }
+export interface FinalPick { number: number; jobId: string; decisionId: string; cost: Amount | null; /** What the draft was made with. */ draft: Provider; /** 1080p versions of this attempt that exist already. */ made: number }
 
 /**
  * "Attempt 6 selected -> will be generated at 1080p": the unmistakable statement of what Confirm does,
@@ -83,18 +91,20 @@ export function FinalPickBanner({ pick, resolution = '1080p', onCancel, onSent, 
   onSent: (jobId: string, f: FinalOf) => void
   compact?: boolean
 }) {
+  const note = newGenerationNote(useShownProvider(), pick.draft)
   const { busy, error, send } = useSendFinal(pick.jobId, pick.decisionId, resolution, pick.made, pick.number, (f) => onSent(pick.jobId, f))
   return (
     <div className="space-y-2 rounded-lg border border-accent/50 bg-accent/[0.08] px-3.5 py-2.5 text-[13px]" role="status">
       <p className="flex flex-wrap items-center gap-2 text-fg">
         <Badge tone="accent">attempt {pick.number} selected</Badge>
         <ArrowRight aria-hidden className="size-3.5 text-muted" />
-        <span>will be generated at {resolution} v{pick.made + 1} · {priceText(pick.credits)}</span>
+        <span>will be generated at {resolution} v{pick.made + 1} · {estimateText(pick.cost)}</span>
       </p>
+      {note && <p className="text-xs leading-relaxed text-muted">{note}</p>}
       {!compact && (
         <div className="flex flex-wrap items-center gap-2">
           <Button type="button" size="sm" tone="accent" pending={busy} pendingLabel="Sending" onClick={send}>
-            <Sparkles aria-hidden className="size-3.5" /> Confirm: {makeAnotherLabel(pick.number, pick.made, resolution)} {pick.credits != null ? `· ~${pick.credits} credits` : ''}
+            <Sparkles aria-hidden className="size-3.5" /> Confirm: {makeAnotherLabel(pick.number, pick.made, resolution)} {pick.cost ? `· ~${priceText(pick.cost)}` : ''}
           </Button>
           <Button type="button" size="sm" tone="ghost" onClick={onCancel}>
             <X aria-hidden className="size-3.5" /> Cancel
@@ -122,9 +132,11 @@ export function FinalBadge({ final, resolution = '1080p' }: { final: FinalOf; re
  * (Accept makes it the 1080p), another attempt selected but not yet sent, another attempt sent. When Accept
  * would ALSO generate this attempt, it says so with the total.
  */
-export function FinalTarget({ thisNumber, thisCredits, thisMade = 0, queuesThis, pick, other, resolution = '1080p', onCancel, onSent }: {
+export function FinalTarget({ thisNumber, thisCost, thisDraft = 'cli', thisMade = 0, queuesThis, pick, other, resolution = '1080p', onCancel, onSent }: {
   thisNumber: number
-  thisCredits: number | null
+  thisCost: Amount | null
+  /** What this attempt's draft was made with. */
+  thisDraft?: Provider
   /** 1080p versions of this attempt that exist already. */
   thisMade?: number
   /** Accepting this attempt will generate its own 1080p (the finish tick is on). */
@@ -137,16 +149,18 @@ export function FinalTarget({ thisNumber, thisCredits, thisMade = 0, queuesThis,
   onCancel: () => void
   onSent: (jobId: string, f: FinalOf) => void
 }) {
+  const next = useShownProvider()
+  const note = newGenerationNote(next, pick?.draft ?? thisDraft)
   const { busy, error, send } = useSendFinal(pick?.jobId ?? '', pick?.decisionId ?? '', resolution, pick?.made ?? 0, pick?.number ?? null, (f) => pick && onSent(pick.jobId, f))
   const otherNumber = other?.number ?? pick?.number ?? null
-  const otherCredits = pick?.credits ?? thisCredits
-  const total = otherCredits != null && thisCredits != null ? otherCredits + thisCredits : null
+  const total = addAmounts(pick?.cost ?? thisCost, thisCost)
   return (
     <div className="space-y-2 rounded-lg border border-accent/50 bg-accent/[0.08] px-3.5 py-2.5 text-[13px] leading-relaxed text-fg" role="status">
       <p className="eyebrow text-accent">{resolution} target</p>
       {pick ? (
         <>
-          <p><strong>NOT SENT YET.</strong> Attempt {pick.number} will be sent to {resolution} (v{pick.made + 1}{pick.made > 0 ? `, ${pick.made} already made` : ''}) only after you press Confirm ({priceText(pick.credits)}).{queuesThis ? '' : ` Accepting attempt ${thisNumber} queues no ${resolution}.`}</p>
+          <p><strong>NOT SENT YET.</strong> Attempt {pick.number} will be sent to {resolution} (v{pick.made + 1}{pick.made > 0 ? `, ${pick.made} already made` : ''}) only after you press Confirm ({estimateText(pick.cost)}).{queuesThis ? '' : ` Accepting attempt ${thisNumber} queues no ${resolution}.`}</p>
+          {note && <p className="text-xs text-muted">{note}</p>}
           <div className="flex flex-wrap items-center gap-2">
             <Button type="button" size="sm" tone="accent" pending={busy} pendingLabel="Sending" onClick={send}>
               <Sparkles aria-hidden className="size-3.5" /> Confirm: {makeAnotherLabel(pick.number, pick.made, resolution)}
@@ -160,7 +174,7 @@ export function FinalTarget({ thisNumber, thisCredits, thisMade = 0, queuesThis,
           {queuesThis ? '' : `Only this attempt is generated at ${resolution}.`}
         </p>
       ) : (
-        <p>Accepting makes attempt {thisNumber} the {resolution} ({priceText(thisCredits)}). Nothing else is generated.</p>
+        <p>Accepting makes attempt {thisNumber} the {resolution} ({estimateText(thisCost)}). Nothing else is generated.{note ? ` ${note}` : ''}</p>
       )}
       {thisMade > 0 && queuesThis && (
         <p className="rounded border border-bad/40 bg-bad/10 px-2.5 py-1.5 text-bad">
@@ -169,7 +183,7 @@ export function FinalTarget({ thisNumber, thisCredits, thisMade = 0, queuesThis,
       )}
       {otherNumber !== null && queuesThis && (
         <p className="rounded border border-bad/40 bg-bad/10 px-2.5 py-1.5 text-bad">
-          Warning: 2 generations at {resolution}, {total != null ? `~${total} credits` : 'two prices'}: attempt {otherNumber} and attempt {thisNumber}. Untick the finish box to send only attempt {otherNumber}.
+          Warning: 2 generations at {resolution}, {total ? `~${priceText(total)}` : 'two prices'}: attempt {otherNumber} and attempt {thisNumber}. Untick the finish box to send only attempt {otherNumber}.
         </p>
       )}
       {error && <p className="text-xs text-bad" dir="auto">{error}</p>}

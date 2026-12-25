@@ -7,11 +7,14 @@ import { SIDEBAR_COOKIE } from '@/components/nav-items'
 import { ProjectProvider } from '@/components/project-context'
 import { Sidebar } from '@/components/sidebar'
 import { authEnabled } from '@/lib/actor-core'
+import { can } from '@/lib/access/can'
 import { getActivity, jobLabel } from '@/lib/activity'
 import { freshCatalog } from '@/lib/catalog'
+import { panelProvider } from '@/lib/job-requests'
 import { getProjectVersion } from '@/lib/live'
 import { getProject, publicInfo } from '@/lib/projects'
 import { isBlocks } from '@/lib/structure'
+import { apiKeyPresent } from '@/worker/lib/provider-setting.mjs'
 import { getGeneratingJobIds, getLearnings, getPending, getQueue, getWaitingJobs, getWorkerState, getWorkerStatus } from '@/lib/store'
 
 export async function generateMetadata({ params }: LayoutProps<'/[project]'>): Promise<Metadata> {
@@ -44,9 +47,15 @@ export default async function ProjectLayout({ children, params }: LayoutProps<'/
     )
   }
 
+  // Before anything reads a model: which provider this machine generates through, and its catalogue.
+  const provider = panelProvider()
+  const catalog = freshCatalog()
+
   // Login on only: the name beside Sign out. Off: null, and the sidebar shows no sign-out.
   let signedInAs: string | null = null
   let showApprovals = false
+  // Login off is the single local owner, who may flip the switch.
+  let canSwitchProvider = true
   let unreadNotes = 0
   if (authEnabled()) {
     const actor = await (await import('@/lib/auth/session')).sessionActor()
@@ -55,6 +64,7 @@ export default async function ProjectLayout({ children, params }: LayoutProps<'/
     if (actor?.role === 'director' || actor?.role === 'supervisor') redirect(`/review-room/${pr.slug}`)
     // The approvals inbox is the owner's.
     showApprovals = actor?.role === 'owner'
+    canSwitchProvider = can(actor?.role ?? '', 'workers.control') === 'allow'
     // A blocks project: the director's and supervisor's notes waiting for production (and the owner).
     if (isBlocks(pr) && actor && (actor.role === 'owner' || actor.role === 'production')) {
       unreadNotes = await (await import('@/lib/pd-store')).unreadTotal(pr.slug, actor.id)
@@ -78,7 +88,7 @@ export default async function ProjectLayout({ children, params }: LayoutProps<'/
 
   return (
     <ProjectProvider project={publicInfo(pr)}>
-      <CatalogSync catalog={freshCatalog()}>
+      <CatalogSync provider={provider} catalog={catalog}>
         <LiveRefresh project={pr.slug} initialVersion={version}>
           <Sidebar
             defaultCollapsed={collapsed}
@@ -93,6 +103,10 @@ export default async function ProjectLayout({ children, params }: LayoutProps<'/
             generating={generating}
             signedInAs={signedInAs}
             showApprovals={showApprovals}
+            provider={provider}
+            canSwitchProvider={canSwitchProvider}
+            // Only whether there is one: nothing of the key itself goes to the browser.
+            apiKeySet={apiKeyPresent()}
             held={waiting.filter((q) => heldIds.has(q.jobId)).length}
           />
           {/* A size container, so a page's sticky bar can bleed to its full width (StickyHeader). */}

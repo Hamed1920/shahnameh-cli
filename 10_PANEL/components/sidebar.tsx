@@ -2,33 +2,42 @@
 
 import { useEffect, useState } from 'react'
 import Link from 'next/link'
-import { usePathname } from 'next/navigation'
+import { usePathname, useRouter } from 'next/navigation'
 import { AnimatePresence, motion } from 'motion/react'
 import { PanelLeftClose, PanelLeftOpen } from 'lucide-react'
 import { ArrowLeftRight, Bell, ClipboardCheck, Coins, History, LogOut, Users } from 'lucide-react'
 import { ActivitySheet, useActivity } from '@/components/activity'
 import { SIDEBAR_COOKIE, SIDEBAR_RAIL, SIDEBAR_WIDTH, navFor, navHref } from '@/components/nav-items'
 import { useProject } from '@/components/project-context'
+import { ProviderSwitch } from '@/components/provider-switch'
 import { EASE, SPRING } from '@/components/ui/motion-tokens'
 import type { Account } from '@/lib/account'
 import type { ActivityItem } from '@/lib/activity'
+import { formatAmount, type Provider } from '@/lib/money'
 import type { WorkerStatus } from '@/lib/types'
 import { NOT_STARTING_MS, TONE_DOT, describeWorker } from '@/lib/worker-words'
 import { cn } from '@/lib/cn'
 
 /**
- * The Higgsfield account this machine is signed into and its credits, asked of the panel's own route
- * (lib/account.ts keeps the answer for a moment, so every tab shares one CLI call). Asked again when
- * the tab is looked at again and every minute: credits go down while a generation runs.
+ * What this machine spends from, asked of the panel's own route (lib/account.ts keeps the answer for
+ * a moment, so every tab shares one call). Asked again when the tab is looked at again and every
+ * minute: the figures move while a generation runs. An answer for the other provider is not shown;
+ * it means the switch was flipped elsewhere, so the page is drawn again to match.
  */
-function useAccount(slug: string, pathname: string): Account | null {
+function useAccount(slug: string, pathname: string, provider: Provider): Account | null {
   const [account, setAccount] = useState<Account | null>(null)
+  const router = useRouter()
   useEffect(() => {
     let live = true
+    let redrawn = false
     const load = () => {
       fetch(`/${slug}/api/account`, { cache: 'no-store' })
         .then((r) => (r.ok ? r.json() : null))
-        .then((j: Account | null) => { if (live && j) setAccount(j) })
+        .then((j: Account | null) => {
+          if (!live || !j) return
+          setAccount(j)
+          if (j.provider !== provider && !redrawn) { redrawn = true; router.refresh() }
+        })
         .catch(() => {})
     }
     load()
@@ -40,11 +49,30 @@ function useAccount(slug: string, pathname: string): Account | null {
       window.removeEventListener('focus', load)
     }
     // A page change asks again too: it is cheap, and it is when someone has just spent something.
-  }, [slug, pathname])
-  return account
+  }, [slug, pathname, provider, router])
+  return account?.provider === provider ? account : null
 }
 
 const credits = (n: number) => n.toLocaleString('en-US')
+
+const NO_LIMITS = 'No dollar limit is set, so nothing generates through the API yet. Set both limits under "api" in worker/config.json.'
+
+/** The account in words: its two lines in the sidebar, and the sentence for a pointer resting on it. */
+function accountLines(a: Account | null): { name: string; detail: string; title: string; bad: boolean; warn: boolean } {
+  if (!a) return { name: 'Higgsfield', detail: 'checking…', title: 'Checking the account', bad: false, warn: false }
+  if (!a.ok) {
+    return { name: a.provider === 'api' ? 'Higgsfield API' : 'Higgsfield', detail: a.reason, title: a.reason, bad: true, warn: false }
+  }
+  if (a.provider === 'api') {
+    const spent = `${formatAmount({ unit: 'usd', value: a.spentUsd })} in ${a.hours} h`
+    return a.limits.set
+      ? { name: a.label, detail: spent, title: `${a.label}: ${spent}`, bad: false, warn: false }
+      : { name: a.label, detail: 'set a spend limit first', title: `${a.label}: ${spent}. ${NO_LIMITS}`, bad: false, warn: true }
+  }
+  const balance = a.credits !== null ? `${credits(a.credits)} credits` : 'credits unknown'
+  const detail = `${balance}${a.plan ? ` · ${a.plan}` : ''}`
+  return { name: a.email, detail, title: `${a.email}${a.plan ? ` · ${a.plan} plan` : ''}`, bad: false, warn: false }
+}
 
 /** Counts that are information, not something waiting on Hamed: drawn quietly. */
 const QUIET = new Set<string>(['/queue'])
@@ -77,6 +105,9 @@ export function Sidebar({
   held = 0,
   signedInAs = null,
   showApprovals = false,
+  provider,
+  canSwitchProvider = false,
+  apiKeySet = false,
 }: {
   defaultCollapsed: boolean
   /** Badge per nav path, e.g. jobs waiting on the Queue. Zero shows nothing. */
@@ -93,6 +124,11 @@ export function Sidebar({
   signedInAs?: string | null
   /** Login on and the owner is looking: a link to the approvals inbox. */
   showApprovals?: boolean
+  /** How this machine generates: the CLI's credits or the API's dollars. */
+  provider: Provider
+  /** May this person flip it? Others are only told which is in use. */
+  canSwitchProvider?: boolean
+  apiKeySet?: boolean
 }) {
   // A worker still "starting" a minute after this page first saw it is not starting.
   const settling = !status.running && !status.autostartOff && !status.paused && !status.stopRequested
@@ -109,7 +145,8 @@ export function Sidebar({
   const project = useProject()
   const home = navHref(project.slug, '')
   const { unread, markRead } = useActivity(project.slug, activity, pathname)
-  const account = useAccount(project.slug, pathname)
+  const account = useAccount(project.slug, pathname, provider)
+  const lines = accountLines(account)
   const [sheet, setSheet] = useState(false)
   const openActivity = () => { setSheet(true); markRead() }
 
@@ -273,65 +310,52 @@ export function Sidebar({
       </nav>
 
       <div className="mt-auto p-2 pb-3">
-        {/* Whose credits these are: the account this machine generates on, and what it has left. */}
-        {account && (
-          <div
-            onMouseEnter={() => setHovered('account')}
-            onMouseLeave={() => setHovered(null)}
-            className="relative mb-1 flex h-12 items-center gap-3 overflow-hidden rounded-md px-3"
-            title={account.ok ? `${account.email}${account.plan ? ` · ${account.plan} plan` : ''}` : account.reason}
-          >
-            <Coins aria-hidden strokeWidth={1.75} className={cn('size-5 shrink-0', account.ok ? 'text-muted' : 'text-bad')} />
-            <AnimatePresence initial={false}>
-              {!collapsed && (
-                <motion.span {...fade} className="min-w-0 leading-tight">
-                  {account.ok ? (
-                    <>
-                      <span className="block truncate text-[12.5px] text-fg">{account.email}</span>
-                      <span className="block truncate font-mono text-[11px] text-muted tabular-nums">
-                        {account.credits !== null ? `${credits(account.credits)} credits` : 'credits unknown'}
-                        {account.plan ? ` · ${account.plan}` : ''}
-                      </span>
-                    </>
-                  ) : (
-                    <>
-                      <span className="block text-[12.5px] text-bad">Higgsfield</span>
-                      <span className="block truncate text-[11px] text-bad/80">{account.reason}</span>
-                    </>
-                  )}
-                </motion.span>
-              )}
-            </AnimatePresence>
-            <AnimatePresence>
-              {collapsed && hovered === 'account' && (
-                <motion.span
-                  role="tooltip"
-                  initial={{ opacity: 0, x: -4, y: '-50%' }}
-                  animate={{ opacity: 1, x: 0, y: '-50%' }}
-                  exit={{ opacity: 0, x: -4, y: '-50%' }}
-                  transition={{ duration: 0.14, ease: EASE }}
+        {/* How this machine generates, above what that spends from. */}
+        <ProviderSwitch provider={provider} canSwitch={canSwitchProvider} keySet={apiKeySet} collapsed={collapsed} />
+        {/* Whose money this is: the CLI's account and credits left, or the API key and dollars spent.
+            Always this tall, so nothing moves while it is asked for or when the mode changes. */}
+        <div
+          onMouseEnter={() => setHovered('account')}
+          onMouseLeave={() => setHovered(null)}
+          className="relative mb-1 flex h-12 items-center gap-3 overflow-hidden rounded-md px-3"
+          title={lines.title}
+        >
+          <Coins aria-hidden strokeWidth={1.75} className={cn('size-5 shrink-0', lines.bad ? 'text-bad' : 'text-muted')} />
+          <AnimatePresence initial={false}>
+            {!collapsed && (
+              <motion.span {...fade} className="min-w-0 leading-tight">
+                <span className={cn('block truncate text-[12.5px]', lines.bad ? 'text-bad' : 'text-fg')}>{lines.name}</span>
+                <span
                   className={cn(
-                    'pointer-events-none absolute top-1/2 left-full z-50 ml-3',
-                    'rounded-md border border-edge-strong bg-raise px-2.5 py-1.5',
-                    'text-xs whitespace-nowrap text-fg',
+                    'block truncate text-[11px] tabular-nums',
+                    lines.bad ? 'text-bad/80' : cn('font-mono', lines.warn ? 'text-bad' : 'text-muted'),
                   )}
                 >
-                  {account.ok ? (
-                    <>
-                      {account.email}
-                      <span className="block font-mono text-muted">
-                        {account.credits !== null ? `${credits(account.credits)} credits` : 'credits unknown'}
-                        {account.plan ? ` · ${account.plan}` : ''}
-                      </span>
-                    </>
-                  ) : (
-                    account.reason
-                  )}
-                </motion.span>
-              )}
-            </AnimatePresence>
-          </div>
-        )}
+                  {lines.detail}
+                </span>
+              </motion.span>
+            )}
+          </AnimatePresence>
+          <AnimatePresence>
+            {collapsed && hovered === 'account' && (
+              <motion.span
+                role="tooltip"
+                initial={{ opacity: 0, x: -4, y: '-50%' }}
+                animate={{ opacity: 1, x: 0, y: '-50%' }}
+                exit={{ opacity: 0, x: -4, y: '-50%' }}
+                transition={{ duration: 0.14, ease: EASE }}
+                className={cn(
+                  'pointer-events-none absolute top-1/2 left-full z-50 ml-3',
+                  'rounded-md border border-edge-strong bg-raise px-2.5 py-1.5',
+                  'text-xs whitespace-nowrap text-fg',
+                )}
+              >
+                {lines.name}
+                <span className="block font-mono text-muted">{lines.detail}</span>
+              </motion.span>
+            )}
+          </AnimatePresence>
+        </div>
         {/* What the worker did with what was sent, and what it could not do (components/activity.tsx). */}
         <button
           type="button"

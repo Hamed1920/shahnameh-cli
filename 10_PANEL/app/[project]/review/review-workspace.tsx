@@ -14,6 +14,7 @@ import { MenuNote } from '@/components/item-menu'
 import { StickyHeader } from '@/components/ui/text'
 import { cn } from '@/lib/cn'
 import { episodeLabel, episodesIn, shortEpisode, NO_EPISODE_LABEL } from '@/lib/episodes'
+import type { Amount } from '@/lib/money'
 import type { CatalogEntity, ReviewItem } from '@/lib/types'
 import { Kbd, ReviewStage, isTyping, type QueuedDecision } from './review-stage'
 
@@ -44,7 +45,7 @@ export function ReviewWorkspace({ items, catalog, episodeTitles, regenCfg, price
   catalog: CatalogEntity[]
   /** For the "Continue from here" panel on an earlier attempt. */
   regenCfg: RegenerateConfig
-  prices: Record<string, number>
+  prices: Record<string, Amount>
   /** EP001 -> "Zahhak Entry", from the episode folders on disk. */
   episodeTitles: Record<string, string>
 }) {

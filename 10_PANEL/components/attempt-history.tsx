@@ -10,6 +10,7 @@ import { makeAnotherLabel } from '@/lib/finalize'
 import { Badge } from '@/components/ui/text'
 import { TakeMedia } from '@/components/take-media'
 import { cn } from '@/lib/cn'
+import type { Amount } from '@/lib/money'
 import type { AttemptEntry, CatalogEntity, FinalOf } from '@/lib/types'
 
 // A fixed locale: with the default, the server (Node's locale) and the browser could
@@ -131,7 +132,7 @@ export function AttemptHistory({
   catalog: CatalogEntity[]
   /** What the "Continue from here" panel offers. */
   cfg: RegenerateConfig
-  prices: Record<string, number>
+  prices: Record<string, Amount>
   /** An attempt's own 1080p, including one just requested from this page. */
   finalsFor: (e: AttemptEntry) => FinalOf[]
   /** The attempt selected for 1080p, if any. */
@@ -290,7 +291,7 @@ export function AttemptHistory({
           title={continuing.failed ? 'Continue from the failed job' : `Continue from attempt ${continuing.number}`}
           jobId={continuing.jobId}
           decisionId={continuing.decisionId}
-          credits={null}
+          cost={null}
           source={continuing.source}
           catalog={catalog}
           cfg={cfg}

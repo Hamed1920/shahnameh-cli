@@ -5,6 +5,7 @@ import path from 'node:path'
 import { revalidatePath } from 'next/cache'
 import { gate, whoStamp } from '@/lib/actor'
 import { authEnabled } from '@/lib/actor-core'
+import { panelProvider } from '@/lib/job-requests'
 import { requireProject, type Project } from '@/lib/projects'
 import { isBlocks } from '@/lib/structure'
 import { MACHINE } from '@/worker/lib/machine.mjs'
@@ -55,6 +56,7 @@ async function requestFolder(pr: Project, actor: Actor, number: number, title: s
     episode,
     title: title.slice(0, 60),
     machine: MACHINE,
+    provider: panelProvider(),
   }
   try {
     await fs.mkdir(path.dirname(pr.P.indexOps), { recursive: true })

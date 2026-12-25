@@ -62,6 +62,9 @@ export function finishesDraft({ decision, sidecar, refs, entry, cfg }) {
 /** A required param in this list can be filled from a job; any other makes the model unusable here. */
 const FILLABLE_REQUIRED = new Set(['prompt', 'aspect_ratio', 'image_references', 'start_image', 'mode'])
 
+/** Refused rather than dropped when a model cannot take them. */
+const REFERENCE_PARAMS = new Set(['image_references', 'start_image', 'end_image', 'audio_references', 'video_references'])
+
 const REF_MODES = ['omni_reference', 'reference-to-video']
 const T2V_MODES = ['t2v', 'text-to-video']
 
@@ -70,6 +73,11 @@ const resNumber = (v) => {
   if (!m) return NaN
   return m[2]?.toLowerCase() === 'k' ? Number(m[1]) * 1000 : Number(m[1])
 }
+
+/** The largest listed resolution that is not bigger than the one asked for, or undefined. */
+const highestNotAbove = (values, asked) => values
+  .filter((v) => resNumber(v) <= resNumber(asked))
+  .sort((a, b) => resNumber(b) - resNumber(a))[0]
 
 /**
  * Duration limits Higgsfield only states in a rule's CEL (`params.duration >= 2`) or its message
@@ -277,7 +285,12 @@ export function modelProblem(catalog, model) {
   if (!model) return 'no model'
   if (!catalog?.models) return null // no catalogue yet: the CLI's own price check is the gate
   const e = modelEntry(catalog, model)
-  if (!e) return `${model} is not a Higgsfield model (refresh the model list if it is new)`
+  if (!e) {
+    // The API has only some of the CLI's models, and no list to refresh. Never swapped for another.
+    return catalog.provider === 'api'
+      ? `${model} is not available through the Higgsfield API; switch to CLI for this model`
+      : `${model} is not a Higgsfield model (refresh the model list if it is new)`
+  }
   if (!e.usable) return `${e.display_name} (${model}) cannot be used from a prompt: ${e.why}`
   return null
 }
@@ -331,7 +344,10 @@ export function mapParams(entry, { refs = [], audio = [], params = {}, stage = n
     const p = byName.get(k)
     if (!p || INTERNAL_PARAMS.has(k)) { warnings.push(`${entry.job_type} has no ${k}; dropped`); continue }
     if (p.enum && !p.enum.map(String).includes(String(v))) {
-      const fallback = p.default ?? p.enum[0]
+      // The API tops out lower than the CLI (no 4k on Seedance 2.5), and it charges per resolution: asking
+      // for more than it has gets the most it has, not its default. The CLI keeps its own rule.
+      const below = entry.api ? highestNotAbove(p.enum, v) : undefined
+      const fallback = below ?? p.default ?? p.enum[0]
       warnings.push(`${entry.job_type} takes ${k} ${p.enum.join(' / ')}, not ${v}; using ${fallback}`)
       out[k] = fallback
       continue
@@ -391,6 +407,12 @@ export function mapParams(entry, { refs = [], audio = [], params = {}, stage = n
     if (byName.has('audio_references')) out.audio_references = [...audio]
     else warnings.push(`${entry.job_type} takes no audio references; ${audio.length} recording${audio.length === 1 ? '' : 's'} not sent`)
   }
+  // The API's own limits on recordings, refused here rather than after the files are uploaded.
+  if (entry.api && out.audio_references) {
+    const max = entry.api.limits?.audio_references
+    if (audio.length > max) errors.push(`${entry.display_name} takes at most ${max} recordings through the API; ${audio.length} attached`)
+    if (entry.api.audioNeedsVisual && !refs.length) errors.push(`${entry.display_name} takes a recording through the API only beside a reference image`)
+  }
   if (entry.refs && refs.length < entry.refs.min) {
     errors.push(`${entry.display_name} needs at least ${entry.refs.min} reference image${entry.refs.min === 1 ? '' : 's'}`)
   }
@@ -405,6 +427,18 @@ export function mapParams(entry, { refs = [], audio = [], params = {}, stage = n
       out.mode = refs.length || out.audio_references?.length ? refMode : t2vMode
     } else if (out.mode === undefined && mode.required) {
       out.mode = mode.default ?? mode.enum[0]
+    }
+  }
+
+  // Each API endpoint takes its own list (no output_format beside references): what it would not be
+  // sent is dropped here, out loud, so the record never claims it was asked for.
+  if (entry.api) {
+    const withRefs = Boolean(refs.length || out.audio_references?.length)
+    const listed = entry.api.endpoints?.[withRefs ? 'refs' : 'text']?.params
+    for (const k of listed ? Object.keys(out) : []) {
+      if (REFERENCE_PARAMS.has(k) || listed.includes(k) || listed.includes(entry.api.fields?.[k])) continue
+      warnings.push(`${entry.job_type} takes no ${k} ${withRefs ? 'with' : 'without'} reference files through the API; dropped`)
+      delete out[k]
     }
   }
 

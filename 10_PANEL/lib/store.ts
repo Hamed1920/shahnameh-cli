@@ -7,6 +7,10 @@ import { gatherAttempts, type GatheredAttempt } from './attempts'
 import { lockIsStale, readLock } from '../worker/lib/locks.mjs'
 import { STATE_FILE_RX, mergeStates } from './worker-state'
 import { listProjects, type Project } from './projects'
+import { foldPrices, recordProvider } from './finalize'
+import { amountOf, type Amount, type Provider } from './money'
+import { parseLedger } from '../worker/lib/spend.mjs'
+import { panelProvider } from './job-requests'
 import { parseCsv } from './csv'
 import { foldReopened } from './review-fold'
 import { autostartBlockedReason, stopFlagKind, workersPaused } from './worker-guard'
@@ -436,28 +440,31 @@ export async function getWorkerConfig(): Promise<Record<string, unknown>> {
 /** Defined in batch-rules so the browser can price a quality without reading the disk. */
 export { priceKey }
 
+/** The provider this machine's switch is on: what the next click generates through. */
+export { panelProvider }
+
 /**
  * Last real price per priceKey, from the generated jobs in every project's
  * ledger. Prices belong to the Higgsfield account, not to a project, so a new
- * project shows estimates from its first batch.
+ * project shows estimates from its first batch. One table per provider, so a
+ * credit price is never offered as a dollar estimate or the reverse; without an
+ * argument it is the one an estimate for the next click needs.
  */
-export async function getPriceTable(): Promise<Map<string, number>> {
-  const prices = new Map<string, number>()
-  const rows: { at: string; key: string; cost: number }[] = []
+export async function getPriceTable(provider: Provider = panelProvider()): Promise<Map<string, Amount>> {
+  const rows: { at: string; key: string; amount: Amount }[] = []
   for (const project of await listProjects()) {
     const [queue, ledgerText] = await Promise.all([readJsonl<QueueJob>(project.P.queue), readText(project.P.ledger)])
     const jobs = new Map(queue.map((j) => [j.jobId, j]))
-    for (const row of parseCsv(ledgerText) as unknown as Record<string, string>[]) {
-      const cost = parseFloat(row.cost)
+    for (const row of parseLedger(ledgerText).rows) {
+      const amount = amountOf(row)
       const job = jobs.get(row.job_id)
-      if (row.state === 'GENERATED' && Number.isFinite(cost) && job) {
-        rows.push({ at: String(row.ingested ?? ''), key: priceKey(job.model, job.params), cost })
+      if (row.state === 'GENERATED' && amount && job) {
+        rows.push({ at: String(row.ingested ?? ''), key: priceKey(job.model, job.params), amount })
       }
     }
   }
-  // Oldest first, so the latest price for a key wins whichever project paid it.
-  for (const r of rows.sort((a, b) => a.at.localeCompare(b.at))) prices.set(r.key, r.cost)
-  return prices
+  // The latest price for a key wins whichever project paid it.
+  return foldPrices(rows, provider)
 }
 
 export async function getReviewContexts(
@@ -481,6 +488,7 @@ export async function getReviewContexts(
     getWorkerConfig(),
     getShotMoves(pr),
   ])
+  const provider = panelProvider()
   const failed = (state?.failedDecisions ?? {}) as Record<string, string>
   // Where each draft's own 1080p stands: a job made by Accept or by Send to 1080p, or the request still waiting for the worker.
   const processedJobs = new Set((state?.processedJobs ?? []) as string[])
@@ -552,7 +560,8 @@ export async function getReviewContexts(
         finals: finalsOf(u.jobId),
         // The queue record is enough: the worker falls back to it when the staging record is gone.
         canFinalize: !u.failed && job?.stage === 'draft',
-        finalizeCredits: job ? (prices.get(priceKey(job.model, { ...job.params, resolution: cfg.videoFinalResolution })) ?? null) : null,
+        finalizeCost: job ? (prices.get(priceKey(job.model, { ...job.params, resolution: cfg.videoFinalResolution })) ?? null) : null,
+        provider: recordProvider(job as { provider?: string } | undefined),
       }
     }
 
@@ -608,7 +617,8 @@ export async function getReviewContexts(
       finals: [...history, { number: attemptNumber, finals: finalsOf(s.jobId) }, ...later]
         .flatMap((e) => e.finals.map((f) => ({ number: e.number, jobId: f.jobId, state: f.state, version: f.version }))),
       cost: {
-        regenerate: s.costCredits ?? prices.get(priceKey(s.model, s.params)) ?? null,
+        // What the take cost is only an estimate for the next one while the switch is on the same provider.
+        regenerate: (recordProvider(s) === provider ? amountOf(s) : null) ?? prices.get(priceKey(s.model, s.params)) ?? null,
         final: s.stage === 'draft' ? (prices.get(priceKey(s.model, finalParams)) ?? null) : null,
         draft: s.stage === 'final' ? (prices.get(priceKey(s.model, draftParams)) ?? null) : null,
       },
@@ -785,9 +795,12 @@ export async function getBatches(pr: Project): Promise<BatchView[]> {
     let status: BatchStatus = 'received'
     let message: string | null = null
     let ceilingNote: string | null = null
-    let total: number | null = null
+    // The submission's own provider prices it and runs it, whatever the switch says now.
+    const provider = recordProvider(req)
+    const totalOf = (e: { total?: number | null; totalUsd?: number | null }) => amountOf({ provider, total: e.total, totalUsd: e.totalUsd })
+    let total: Amount | null = null
     let unpriced = 0
-    const prices = new Map<string, number | null>()
+    const prices = new Map<string, Amount | null>()
     const priceErrors = new Map<string, string>()
     const verdicts = new Map<string, { ok: boolean; reason?: string; target: string; jobId: string }>()
     const assigned = new Map<string, string>()
@@ -807,17 +820,17 @@ export async function getBatches(pr: Project): Promise<BatchView[]> {
           validatedNew = e.newEntities
           break
         case 'price':
-          prices.set(e.key, e.credits)
-          if (e.credits == null && e.reason) priceErrors.set(e.key, e.reason)
+          prices.set(e.key, amountOf({ provider, usd: e.usd, credits: e.credits }))
+          if (!prices.get(e.key) && e.reason) priceErrors.set(e.key, e.reason)
           else priceErrors.delete(e.key)
           if (status === 'validated') status = 'pricing'
           break
         case 'priced':
           if (ended()) break
-          status = 'priced'; total = e.total; unpriced = e.unpriced; message = null
+          status = 'priced'; total = totalOf(e); unpriced = e.unpriced; message = null
           break
         case 'queued':
-          status = 'queued'; total = e.total ?? total; ceilingNote = e.ceilingNote ?? null; message = null
+          status = 'queued'; total = totalOf(e) ?? total; ceilingNote = e.ceilingNote ?? null; message = null
           for (const a of e.assigned) {
             assigned.set(a.proposal, a.id)
             if (a.key) assignedByKey.set(a.key, a.id)
@@ -841,6 +854,7 @@ export async function getBatches(pr: Project): Promise<BatchView[]> {
       name: req.name,
       submittedAt: req.ts,
       status,
+      provider,
       total,
       unpriced,
       message,
@@ -857,10 +871,10 @@ export async function getBatches(pr: Project): Promise<BatchView[]> {
           assignedId: assignedByKey.get(j.key) ?? assigned.get(j.target) ?? null,
           jobId: v?.jobId || null,
           model,
-          stage: j.stage ?? (isVideoModel(model) && hasDraft(model) ? req.defaults?.stage ?? 'draft' : null),
+          stage: j.stage ?? (isVideoModel(model, provider) && hasDraft(model, provider) ? req.defaults?.stage ?? 'draft' : null),
           ok: v ? v.ok : true,
           reason: v?.reason ?? null,
-          credits: prices.get(j.key) ?? null,
+          cost: prices.get(j.key) ?? null,
           priceReason: priceErrors.get(j.key) ?? null,
           prompt: j.prompt,
         }
@@ -922,7 +936,7 @@ export async function getPromptLibrary(pr: Project): Promise<PromptLibraryItem[]
   const held = (state?.held ?? {}) as Record<string, { reason: string }>
   const generating = await getGeneratingJobIds(pr, processed)
   const ledger = new Map<string, string>()
-  for (const row of parseCsv(ledgerText) as unknown as Record<string, string>[]) ledger.set(row.job_id, row.state)
+  for (const row of parseLedger(ledgerText).rows) ledger.set(row.job_id, row.state)
   const verdict = new Map<string, ReviewDecision['verdict']>()
   for (const d of decisions) if (!failedDecisions[d.id]) verdict.set(d.jobId, d.verdict)
 
@@ -1087,7 +1101,7 @@ export async function getWorkerStatus(pr: Project): Promise<WorkerStatus> {
   const startedMs = lock.startedMs
 
   const dir = path.join(process.cwd(), 'worker')
-  const libs = await fs.readdir(path.join(dir, 'lib')).catch(() => [] as string[])
+  const libs = await fs.readdir(path.join(dir, 'lib'), { recursive: true }).catch(() => [] as string[])
   const files = ['worker.mjs', 'config.json', ...libs.map((f) => path.join('lib', f))]
   const times = await Promise.all(files.map((f) => fs.stat(path.join(dir, f)).then((s) => s.mtimeMs, () => 0)))
   // A second of slack: an editor can touch a file in the same moment the worker starts.
@@ -1145,7 +1159,7 @@ export async function getStudioSession(pr: Project, sessionId: string): Promise<
     } catch { return null /* not a job folder */ }
   }))).filter((s): s is Staged => s !== null)
   const ledgerHf: Record<string, { hfJobId: string; state: string }> = {}
-  for (const row of parseCsv(ledgerText) as unknown as Record<string, string>[]) {
+  for (const row of parseLedger(ledgerText).rows) {
     if (queue.some((q) => q.jobId === row.job_id && q.studio?.sessionId === sessionId)) ledgerHf[row.job_id] = { hfJobId: row.hf_job_id, state: row.state }
   }
   const session = foldStudio(sessionId, {

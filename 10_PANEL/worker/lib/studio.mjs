@@ -6,7 +6,9 @@ import {
 import { FOLDER_FOR, FilingError, entitySlug, fileUploadInto, reject } from './promote.mjs'
 import { transaction } from './tx.mjs'
 import { planJob } from './plan.mjs'
-import { cliReady, estimateCost } from './hf.mjs'
+import { providerOf } from './provider-setting.mjs'
+import { getProvider } from './providers/index.mjs'
+import { formatAmount, roundUsd, sameAmount } from './money.mjs'
 import { requestOwners } from './machine.mjs'
 import { newJobId } from './batch.mjs'
 import { loadCatalog } from './models.mjs'
@@ -21,6 +23,9 @@ import { modelKind, modelProblem } from './model-schema.mjs'
  *   studio.approve  the priced Generate button, clicked: queues the try, ahead of batch work.
  *   studio.pick     file one result: a new look of the entity, or the new entity it is for.
  *   studio.close    the rest of the session's results go to _rejected.
+ *
+ * A try belongs to the provider its studio.price request is stamped with: it is
+ * priced there (CLI credits, or API dollars) and its jobs run there.
  *
  * Spend control is the same as anywhere else: every try is priced before it
  * can be approved, the approve is refused if the price moved, and the queued
@@ -38,6 +43,9 @@ const ROLES = ['HERO', 'TURNAROUND', 'PLATE', 'DETAIL', 'BOARD']
 const ASCII = /^[\x20-\x7E]*$/
 export const MAX_STUDIO_COUNT = 4
 
+/** A studio price or queue total in the event's own fields: credits as ever, dollars beside them for the API. */
+const totalFields = (provider, total) => (provider === 'api' ? { total: null, totalUsd: total, provider } : { total })
+
 /** The handlers, given job-requests.mjs's own fail/emit/cfg so a refusal reads like any other. */
 export function studioHandlers({ fail, emit, getCfg }) {
   const session = (req) => {
@@ -50,9 +58,11 @@ export function studioHandlers({ fail, emit, getCfg }) {
     async 'studio.price'(req) {
       const sessionId = session(req)
       if (!GEN_RX.test(String(req.genId ?? ''))) fail('bad try id')
-      const why = modelProblem(loadCatalog(), req.model)
+      const provider = providerOf(req)
+      if (!provider) fail(`unknown provider '${req.provider}'`)
+      const why = modelProblem(loadCatalog(provider), req.model)
       if (why) fail(why)
-      if (modelKind(loadCatalog(), req.model) !== 'image') fail(`${req.model} does not make images`)
+      if (modelKind(loadCatalog(provider), req.model) !== 'image') fail(`${req.model} does not make images`)
       if (!String(req.prompt ?? '').trim()) fail('the prompt is empty')
       const count = Number(req.count)
       if (!Number.isInteger(count) || count < 1 || count > MAX_STUDIO_COUNT) fail(`1 to ${MAX_STUDIO_COUNT} results per try`)
@@ -68,14 +78,27 @@ export function studioHandlers({ fail, emit, getCfg }) {
       const events = await readJsonl(P.jobRequestResults)
       const priced = events.find((e) => e.event === 'studio.priced' && e.reqId === priceReq.id)
       if (!priced) fail('that try is not priced yet')
-      if (priced.total == null) fail('that try could not be priced, so it cannot run')
-      if (req.expectedTotal != null && Math.abs(Number(priced.total) - Number(req.expectedTotal)) > 0.5) {
-        fail(`the price is ${priced.total} credits now, not ${req.expectedTotal}; press Generate again`)
+      // The price request's provider, whatever the switch said when Generate was clicked.
+      const provider = providerOf(priceReq)
+      if (!provider) fail(`unknown provider '${priceReq.provider}'`)
+      const api = provider === 'api'
+      const total = (api ? priced.totalUsd : priced.total) ?? null
+      if (total == null) fail('that try could not be priced, so it cannot run')
+      if ((api ? req.expectedTotal : req.expectedTotalUsd) != null) {
+        fail(`that try is priced in ${api ? 'dollars (Higgsfield API)' : 'credits (CLI)'}; press Generate again`)
       }
+      const expected = api ? req.expectedTotalUsd : req.expectedTotal
+      const unit = api ? 'usd' : 'credits'
+      if (expected != null && !sameAmount({ unit, value: Number(total) }, { unit, value: Number(expected) })) {
+        fail(api
+          ? `the price is ${formatAmount({ unit, value: Number(total) })} now, not ${formatAmount({ unit, value: Number(expected) })}; press Generate again`
+          : `the price is ${total} credits now, not ${expected}; press Generate again`)
+      }
+      const shown = api ? formatAmount({ unit, value: Number(total) }) : `${total} credits`
       if (events.some((e) => e.event === 'studio.closed' && e.sessionId === sessionId)) fail('the session is closed')
       const queue = await readJsonl(P.queue)
       if (queue.some((q) => q.studio?.genId === req.genId)) return // an approve retried after a crash
-      if (dry) { await log(`DRY-RUN would queue studio try ${req.genId} (${priced.total} credits)`); return }
+      if (dry) { await log(`DRY-RUN would queue studio try ${req.genId} (${shown})`); return }
 
       const entity = priceReq.target?.entity ? findEntity(await loadEntities(), priceReq.target.entity) : null
       const jobIds = []
@@ -84,6 +107,7 @@ export function studioHandlers({ fail, emit, getCfg }) {
         jobIds.push(jobId)
         await appendJsonl(P.queue, {
           jobId,
+          provider,
           parentJobId: null,
           attempt: 1,
           stage: null,
@@ -102,8 +126,8 @@ export function studioHandlers({ fail, emit, getCfg }) {
           enqueuedBy: 'panel:studio',
         })
       }
-      await emit({ batchId: null, reqId: req.id, sessionId, genId: req.genId, event: 'studio.queued', jobIds, total: priced.total })
-      await log(`STUDIO ${sessionId} try ${req.genId} queued: ${jobIds.join(', ')} (${priced.total} credits)`)
+      await emit({ batchId: null, reqId: req.id, sessionId, genId: req.genId, event: 'studio.queued', jobIds, ...totalFields(provider, total) })
+      await log(`STUDIO ${sessionId} try ${req.genId} queued: ${jobIds.join(', ')} (${shown})`)
     },
 
     async 'studio.pick'(req, { dry }) {
@@ -232,8 +256,15 @@ async function checkTarget(req, fail) {
   }
 }
 
+/**
+ * A provider problem without its correlation id, which differs on every answer:
+ * compared whole, one outage would be said again on every pass, into a log that
+ * is committed and synced between machines.
+ */
+export const sameProblem = (reason) => String(reason).replace(/ \(correlation id [^)]*\)/g, '')
+
 const inFlight = new Set()
-// The CLI problem each waiting try was last told about, so it is said once, not every few seconds.
+// The provider problem each waiting try was last told about, so it is said once, not every few seconds.
 const cliWarned = new Map()
 
 /**
@@ -254,27 +285,34 @@ export async function priceStudio(state, { emit, cfg, exclusive = (fn) => fn() }
   const newest = new Map()
   for (const r of reqs) newest.set(r.sessionId, r.id)
   let n = 0
+  // A provider that is not ready holds only its own tries: the other's are still priced.
+  const unready = new Set()
   for (const req of reqs) {
     if (settled.has(req.id) || !received.has(req.id) || inFlight.has(req.id)) continue
     if (newest.get(req.sessionId) !== req.id) {
       await emit({ batchId: null, reqId: req.id, sessionId: req.sessionId, genId: req.genId, event: 'studio.error', reason: 'replaced by a later edit' })
       continue
     }
-    const ready = await cliReady()
+    const name = providerOf(req)
+    if (!name || unready.has(name)) continue
+    const provider = getProvider(name)
+    const ready = await provider.ready()
     if (!ready.ok) {
       // Not studio.error: that would settle the try, and it must be priced once the CLI works.
       // A plain `error` carrying the session is shown in the studio while it waits (lib/studio.ts).
-      if (cliWarned.get(req.id) !== ready.reason) {
+      if (cliWarned.get(req.id) !== sameProblem(ready.reason)) {
         await emit({ batchId: null, reqId: req.id, sessionId: req.sessionId, genId: req.genId, event: 'error', reason: `${ready.reason}; the try is priced once that is fixed` })
         await log(`HOLD studio pricing: ${ready.reason}`)
-        cliWarned.set(req.id, ready.reason)
+        cliWarned.set(req.id, sameProblem(ready.reason))
       }
-      return n
+      // Said once, on the first waiting try; the rest of this provider's wait for the next pass.
+      unready.add(name)
+      continue
     }
     cliWarned.delete(req.id)
     inFlight.add(req.id)
     try {
-      const job = { jobId: 'studio-price', target: req.target?.entity ?? null, model: req.model, prompt: req.prompt, params: req.params ?? {}, refs: req.refs ?? [], stage: null, studio: { sessionId: req.sessionId, proposal: req.proposal } }
+      const job = { jobId: 'studio-price', provider: name, target: req.target?.entity ?? null, model: req.model, prompt: req.prompt, params: req.params ?? {}, refs: req.refs ?? [], stage: null, studio: { sessionId: req.sessionId, proposal: req.proposal } }
       const plan = await exclusive(async () => {
         const [entities, { rows: assets }] = await Promise.all([loadEntities(), readCsv(P.manifest)])
         return planJob(job, entities, assets, { cfg, priceOnly: true })
@@ -283,13 +321,17 @@ export async function priceStudio(state, { emit, cfg, exclusive = (fn) => fn() }
         await emit({ batchId: null, reqId: req.id, sessionId: req.sessionId, genId: req.genId, event: 'studio.error', reason: plan.skip })
         continue
       }
-      const { credits, error } = await estimateCost(plan.model, plan.params)
+      const { amount, error } = await provider.estimate(plan.model, plan.params, { entry: plan.entry })
+      const each = amount?.value ?? null
+      const api = name === 'api'
+      const total = each == null ? null : api ? roundUsd(each * req.count) : each * req.count
       await emit({
         batchId: null, reqId: req.id, sessionId: req.sessionId, genId: req.genId, event: 'studio.priced',
-        credits, count: req.count, total: credits == null ? null : credits * req.count,
-        ...(credits == null && { reason: error }),
+        credits: api ? null : each, ...(api && { usd: each }), count: req.count, ...totalFields(name, total),
+        ...(each == null && { reason: error }),
       })
-      await log(`COST studio ${req.sessionId}/${req.genId} ${req.model} = ${credits ?? `unknown (${error})`} x ${req.count}`)
+      const shown = each == null ? `unknown (${error})` : api ? formatAmount(amount) : each
+      await log(`COST studio ${req.sessionId}/${req.genId} ${req.model} = ${shown} x ${req.count}`)
       n++
     } catch (e) {
       await emit({ batchId: null, reqId: req.id, sessionId: req.sessionId, genId: req.genId, event: 'studio.error', reason: `pricing failed: ${e.message}` })

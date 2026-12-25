@@ -139,3 +139,10 @@ test('creatorOf names the person, not the system part that queued the job', () =
   assert.equal(isSystemName('worker:final'), true);
   assert.equal(isSystemName('Test Agent'), false);
 });
+
+test('an API take carries its dollar cost and no credits', () => {
+  const o = mapOutputs(jobs, [{ jobId: 'J1', hfJobId: 'hfa', costCredits: null, costUsd: 1.25, candidates: [{ file: 'T01.mp4', take: 'T01' }] }], []);
+  assert.equal(o[0].costUsd, 1.25);
+  assert.equal(o[0].costCredits, null);
+  assert.equal(mapOutputs(jobs, sidecars, [])[0].costUsd, null);
+});

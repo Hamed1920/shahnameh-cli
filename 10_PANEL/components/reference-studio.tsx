@@ -17,6 +17,7 @@ import { Modal } from '@/components/ui/modal'
 import { EASE } from '@/components/ui/motion-tokens'
 import { Badge } from '@/components/ui/text'
 import { cn } from '@/lib/cn'
+import { formatAmount, type Amount } from '@/lib/money'
 import { plainReason } from '@/lib/plain'
 import { KINDS, KIND_LABEL, UPLOAD_ACCEPT, UPLOAD_ROLES, entitySlug, isAscii } from '@/lib/indexing'
 import { aspectRatiosFor, modelLabel, refLimit } from '@/lib/models'
@@ -28,6 +29,8 @@ export interface StudioConfig {
   pinned: string[]
   aspectRatios: string[]
   defaultImageModel: string
+  /** Set when the API's dollar limits are missing: a try sent through it would wait. */
+  apiNotice?: string | null
 }
 
 /** What the studio makes a picture of: an entity in the index, or a new thing. */
@@ -238,7 +241,7 @@ export function ReferenceStudio({
   const priceLabel = !current
     ? inputProblem ?? 'Pricing...'
     : current.status === 'priced'
-      ? current.total != null ? `Generate ${current.count} · ${current.total} cr` : 'Could not be priced'
+      ? current.total ? `Generate ${current.count} · ${shortPrice(current.total)}` : 'Could not be priced'
       : current.status === 'error' ? current.reason ?? 'Cannot run'
         : current.status === 'pricing' ? 'Pricing...' : 'Generate'
 
@@ -362,7 +365,7 @@ export function ReferenceStudio({
               type="button"
               tone="accent"
               className="w-full"
-              disabled={!current || current.status !== 'priced' || current.total == null}
+              disabled={!current || current.status !== 'priced' || !current.total}
               pending={busy === 'approve'}
               pendingLabel="Starting"
               onClick={generate}
@@ -370,6 +373,7 @@ export function ReferenceStudio({
               <Sparkles aria-hidden className="size-4" /> {priceLabel}
             </Button>
             {error && <p className="text-xs text-bad">{error}</p>}
+            {cfg.apiNotice && <p className="text-xs leading-relaxed text-muted">{cfg.apiNotice}</p>}
             {workerNote && <p className="text-xs text-bad">{workerNote}</p>}
             {current && current.status !== 'error' && current.reason && (
               // Why pricing is waiting (the CLI not signed in) or came back unknown.
@@ -468,11 +472,15 @@ export function ReferenceStudio({
   )
 }
 
+/** Credits as this dialog has always shortened them; dollars in full. */
+const shortPrice = (a: Amount) => (a.unit === 'credits' ? `${a.value} cr` : formatAmount(a))
+
 function TryHeader({ t, onReuse }: { t: StudioTry; onReuse: () => void }) {
   return (
     <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
       <span className="text-[12.5px] text-fg">{modelLabel(t.model)}</span>
-      <span className="font-mono text-[11px] text-faint">{t.total != null ? `${t.total} cr` : ''}</span>
+      <span className="font-mono text-[11px] text-faint">{t.total ? shortPrice(t.total) : ''}</span>
+      {t.provider === 'api' && <Badge>API</Badge>}
       <span className="min-w-0 flex-1 truncate text-xs text-muted" dir="auto" title={t.prompt}>{t.prompt}</span>
       <button type="button" onClick={onReuse} className="focus-ring inline-flex cursor-pointer items-center gap-1 text-[11.5px] text-faint hover:text-fg">
         <RotateCcw aria-hidden className="size-3" /> Reuse this prompt

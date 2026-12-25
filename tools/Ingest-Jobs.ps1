@@ -48,8 +48,26 @@ $entities = @(Import-Csv -LiteralPath $P.Entities)
 $manifest = @(Import-Csv -LiteralPath $P.Manifest)
 $hashNow  = Get-ShmStateHash -Entities $entities
 
+$LEDGER_HEADER_LINE = '^"?job_id"?,'
+$LEDGER_FIX = 'Put the longest header line (it ends in provider,cost_usd) on the first line, delete the other header lines and any repeated rows'
+
+function Stop-ForLedger ([string]$why, [string]$fix) {
+    Write-Output "REFUSED: $($P.Ledger) $why."
+    Write-Output "Rewriting it now would lose what API jobs cost. $fix,"
+    Write-Output "then run this again. Nothing was written."
+    exit 1
+}
+
+# Import-Csv takes line 1 as the header, whatever it is (git's union merge can leave the header
+# below some rows), so this is checked before the file is read at all.
 $ledger = @()
-if (Test-Path -LiteralPath $P.Ledger) { $ledger = @(Import-Csv -LiteralPath $P.Ledger) }
+if (Test-Path -LiteralPath $P.Ledger) {
+    $first = @(Get-Content -LiteralPath $P.Ledger -Encoding UTF8 -TotalCount 1)
+    if ($first.Count -gt 0 -and $first[0] -notmatch $LEDGER_HEADER_LINE) {
+        Stop-ForLedger 'does not start with its header line' $LEDGER_FIX
+    }
+    $ledger = @(Import-Csv -LiteralPath $P.Ledger)
+}
 
 # ---------------------------------------------------------------- gather sources
 
@@ -314,6 +332,38 @@ if (Test-ShmLiveLock -LockPath (Join-Path $P.Queue 'worker.lock')) {
     Write-Output "REFUSED: this project's worker is running, and it rewrites the same registries."
     Write-Output "Stop it first (Queue page -> Stop all workers), then run this again. Nothing was written."
     exit 1
+}
+
+# Rewriting the ledger keeps only the columns its first line names. After git has merged two
+# machines' copies there can be a second header, a header below some rows, or rows wider than the
+# header, and the API's provider and cost_usd (dollars) would be lost. Checked before anything is
+# written.
+if ($ledgerAdd.Count -gt 0 -and (Test-Path -LiteralPath $P.Ledger)) {
+    $headers = @(Get-Content -LiteralPath $P.Ledger -Encoding UTF8 | Where-Object { $_ -match $LEDGER_HEADER_LINE })
+    $why = $null
+    if ($headers.Count -gt 1) {
+        $why = 'has more than one header line'
+        $fix = $LEDGER_FIX
+    } elseif ($headers.Count -eq 1) {
+        $columns = @($headers[0] -split ',' | ForEach-Object { $_.Trim().Trim('"') })
+        if ($columns -notcontains 'provider' -or $columns -notcontains 'cost_usd') {
+            Add-Type -AssemblyName Microsoft.VisualBasic
+            $csv = New-Object Microsoft.VisualBasic.FileIO.TextFieldParser($P.Ledger, [System.Text.Encoding]::UTF8)
+            try {
+                $csv.SetDelimiters(',')
+                while (-not $csv.EndOfData) {
+                    if ($csv.ReadFields().Count -gt $columns.Count) {
+                        $why = 'has rows wider than its header, which lacks provider or cost_usd'
+                        $fix = 'Edit the header line so that it ends in machine,provider,cost_usd'
+                        break
+                    }
+                }
+            } finally {
+                $csv.Close()
+            }
+        }
+    }
+    if ($why) { Stop-ForLedger $why $fix }
 }
 
 foreach ($dir in @($P.Sync, $P.Receipts, $P.Processed)) {

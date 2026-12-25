@@ -1,6 +1,6 @@
 import fs from 'node:fs'
 import path from 'node:path'
-import { projectsDir } from './projects'
+import { projectsDir } from './projects.ts'
 
 /**
  * Whether this machine may start workers at all. Read by the supervisor before
@@ -18,6 +18,19 @@ export function autostartBlockedReason(): string | null {
   // The panel chooses each worker's project itself; a SHM_ROOT left over from the
   // one-project days would send every worker to the same folder.
   if (process.env.SHM_ROOT) return 'SHM_ROOT is set for the panel; unset it (the panel sets it per worker) or use SHM_PROJECTS'
+  return null
+}
+
+/**
+ * The same care for the API, which spends dollars: why the panel must not call it
+ * from here, or null. A sandbox (a copy, or the stub CLI) only ever talks to the
+ * fake API, never the real one. The provider itself refuses a base address that
+ * is not on this computer (worker/lib/providers/api.mjs).
+ */
+export function apiBlockedReason(env: Record<string, string | undefined> = process.env): string | null {
+  if ((env.SHM_PROJECTS || env.SHM_HIGGSFIELD_JS) && !String(env.SHM_HIGGSFIELD_API_BASE ?? '').trim()) {
+    return 'this is a sandbox: set SHM_HIGGSFIELD_API_BASE to the fake API to use the API here'
+  }
   return null
 }
 

@@ -2,7 +2,9 @@
 /**
  * Queue many generation jobs at once from a JSON file.
  *
- *   node worker/enqueue-batch.mjs --project <slug> <batch.json> [--dry-run]
+ *   node worker/enqueue-batch.mjs --project <slug> <batch.json> [--dry-run] [--provider cli|api]
+ *
+ * --provider says where the whole file generates; default cli, whatever the panel's switch says.
  *
  * The batch file is a JSON array. Only `target` and `prompt` are required:
  *
@@ -24,20 +26,32 @@
  */
 import fs from 'node:fs/promises'
 import path from 'node:path'
-import { fileURLToPath } from 'node:url'
 import { P, appendJsonl, loadEntities, readCsv } from './lib/project.mjs'
+import { loadConfig } from './lib/config.mjs'
 import { checkBatch, makeJob, newJobId } from './lib/batch.mjs'
+import { PROVIDERS } from './lib/provider-setting.mjs'
 
-const HERE = path.dirname(fileURLToPath(import.meta.url))
-const cfg = JSON.parse(await fs.readFile(path.join(HERE, 'config.json'), 'utf8'))
+const cfg = loadConfig()
 
 const args = process.argv.slice(2)
 const DRY = args.includes('--dry-run')
-// The value after --project is the project's folder name, not the batch file.
-const file = args.find((a, i) => !a.startsWith('--') && args[i - 1] !== '--project')
+// The value after --project or --provider is not the batch file.
+const file = args.find((a, i) => !a.startsWith('--') && !['--project', '--provider'].includes(args[i - 1]))
+// This chooses which account pays, so another spelling is never read as "cli".
+const odd = args.find((a) => /^-+provider/i.test(a) && a !== '--provider')
+if (odd) {
+  console.error(`Write --provider ${PROVIDERS.join(' or --provider ')}, not '${odd}'.`)
+  process.exit(2)
+}
+const at = args.indexOf('--provider')
+const provider = at < 0 ? 'cli' : args[at + 1] ?? ''
+if (!PROVIDERS.includes(provider)) {
+  console.error(`--provider must be ${PROVIDERS.join(' or ')}, not '${provider}'.`)
+  process.exit(2)
+}
 
 if (!file) {
-  console.error('Usage: node worker/enqueue-batch.mjs --project <slug> <batch.json> [--dry-run]')
+  console.error('Usage: node worker/enqueue-batch.mjs --project <slug> <batch.json> [--dry-run] [--provider cli|api]')
   process.exit(2)
 }
 
@@ -55,8 +69,8 @@ if (!Array.isArray(batch)) {
 
 const entities = await loadEntities()
 const { rows: assets } = await readCsv(P.manifest)
-const { ok: rows, bad } = await checkBatch(batch, { entities, assets, cfg, allowNew: false })
-const ok = rows.map((row) => makeJob(row, { jobId: newJobId(), enqueuedBy: process.env.USERNAME || 'batch' }))
+const { ok: rows, bad } = await checkBatch(batch, { entities, assets, cfg, allowNew: false, provider })
+const ok = rows.map((row) => makeJob(row, { jobId: newJobId(), enqueuedBy: process.env.USERNAME || 'batch', provider }))
 
 for (const [at, why] of bad) console.log(`  SKIP ${at}: ${why}`)
 if (bad.length) console.log('')

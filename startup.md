@@ -117,6 +117,34 @@ normal. You are done when you can type again.
 
 ---
 
+## Using an API key instead (optional)
+
+By default the worker uses the Higgsfield account you signed in to, and spends its **credits**.
+It can use an **API key** instead, which spends **US dollars** you have added at
+**https://console.higgsfield.ai**. You can switch back and forth.
+
+1. Get your key from the console. It has two parts: a key ID and a secret.
+2. In the `10_PANEL` folder, open the file `.env.local` with Notepad. If there is none, create it (save it with that
+   exact name, not `.env.local.txt`).
+3. Add these two lines, with your key after each `=`, and save:
+
+   ```
+   HF_API_KEY=
+   HF_API_SECRET=
+   ```
+
+   Keep the key private. Don't send it in a chat or an email.
+4. Stop the panel and the worker and start them again (Parts 5 and 2).
+5. In the panel, use the **CLI / API** switch at the bottom of the left menu. Only the owner can.
+6. Before anything can be generated through the API, two dollar limits have to be set. Ask Claude
+   Code to *"set the API spend limits"* and say the amounts. Until then, prices are shown but
+   nothing is made.
+
+The switch only affects what you do from now on. Work already waiting keeps the way it was
+started. Some models exist only with CLI; the panel says so.
+
+---
+
 ## Part 2 — Starting everything (every time)
 
 You need **two PowerShell windows**, both opened inside the `10_PANEL` folder.
@@ -399,6 +427,10 @@ them (the commands above), run `git pull` on the worker's computer, and that wor
 | **"Port 3000 is in use"** | The panel is already running in another window. Use that one, or close all PowerShell windows and start again. |
 | **"Cannot find module"** or **"next is not recognized"** | The panel's parts are missing. Do Part 1, Step 6 (`npm.cmd install` in `10_PANEL`). |
 | **Worker says `HOLD ... not authenticated`** | The Higgsfield sign-in expired. Do Part 1, Step 5 again, then restart the worker. |
+| **The CLI / API switch is greyed out** | No API key was found. Check the two lines in `10_PANEL\.env.local`, then restart the panel. |
+| **`the Higgsfield API key was not accepted`** | The key is wrong or was removed. Copy it again from the console. |
+| **A message about balance or adding funds** | Add money at console.higgsfield.ai. The job then runs. |
+| **`set the API spend limits`** | See *Using an API key instead*, step 6. Nothing was spent. |
 | **Worker says `A worker is already running`** | A worker is already open in another window. Only run one at a time. If you're sure no other worker window is open, try again. The worker clears a leftover lock by itself. |
 | **Worker is quiet for a long time** | Usually normal, because videos take minutes. The full history is in `00_PROJECT\queue\worker.log`, which you can open with Notepad. |
 | **Worker says `HOLD ... exceeds` or `would exceed costCeilingCredits`** | That's the safety limit working, and nothing was spent. Restarting won't change it. Once you've decided the spend is OK, ask Claude Code to raise the limit or reset the spent-credits counter. |

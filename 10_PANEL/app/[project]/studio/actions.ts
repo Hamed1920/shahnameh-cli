@@ -6,10 +6,11 @@ import { checkRefCount, readGenerationForm } from '@/lib/generation-form'
 import { KINDS, MAX_UPLOAD_BYTES, entitySlug, isAscii } from '@/lib/indexing'
 import { appendJobRequest, newRequestId } from '@/lib/job-requests'
 import { gate, gateMode, whoStamp } from '@/lib/actor'
-import { studioApproveSummary, studioPickSummary } from '@/lib/approval-summary'
+import { expectedTotals, studioApproveSummary, studioPickSummary } from '@/lib/approval-summary'
 import { GEN_RX, SESSION_RX, doStudioApprove, doStudioPick, run, sessionOf, type Result, type StudioApprovePayload } from '@/lib/exec/studio'
 import { formToFields } from '@/lib/form-payload'
 import { proposeApproval } from '@/lib/propose'
+import type { Amount } from '@/lib/money'
 import { freshCatalog } from '@/lib/catalog'
 import { modelKindOf } from '@/lib/models'
 import { requireProject } from '@/lib/projects'
@@ -78,10 +79,10 @@ export async function studioPrice(formData: FormData): Promise<Result> {
 }
 
 /** The priced Generate button, clicked: this is the approval. The worker refuses if the price moved. */
-export async function studioApprove(project: string, sessionId: string, genId: string, expectedTotal: number | null): Promise<Result> {
+export async function studioApprove(project: string, sessionId: string, genId: string, expected: Amount | null): Promise<Result> {
   const g = await gateMode(project, 'studio.spend')
   if (!g.ok) return { ok: false, error: g.error }
-  const payload: StudioApprovePayload = { sessionId, genId, expectedTotal }
+  const payload: StudioApprovePayload = { sessionId, genId, ...expectedTotals(expected) }
   if (g.mode === 'propose') {
     if (!SESSION_RX.test(sessionId) || !GEN_RX.test(genId)) return { ok: false, error: 'Bad try.' }
     return proposeApproval(project, 'studio.spend', studioApproveSummary(payload), { op: 'approve', ...payload }, g.actor)

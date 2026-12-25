@@ -1,7 +1,8 @@
 import { getDecidedEntries } from '@/lib/decided'
 import { compareReviewOrder } from '@/lib/play-through'
 import { requireProject } from '@/lib/projects'
-import { getCatalog, getEpisodes, getPending, getPriceTable, getReferenceFor, getReviewContexts, getWorkerConfig, referenceResolver } from '@/lib/store'
+import { providerConfig } from '@/lib/finalize'
+import { getCatalog, getEpisodes, getPending, getPriceTable, getReferenceFor, getReviewContexts, getWorkerConfig, panelProvider, referenceResolver } from '@/lib/store'
 import type { RegenerateConfig } from '@/components/regenerate-button'
 import type { ReviewItem } from '@/lib/types'
 import { ReviewWorkspace } from './review-workspace'
@@ -24,7 +25,7 @@ export default async function ReviewPage({ params }: PageProps<'/[project]/revie
   // What the "Continue from here" panel needs: the models and settings it offers, and what each costs.
   const [workerCfg, priceTable] = await Promise.all([getWorkerConfig(), getPriceTable()])
   const regenCfg: RegenerateConfig = {
-    pinned: (workerCfg.pinnedModels as string[] | undefined) ?? [],
+    pinned: (providerConfig(workerCfg, panelProvider()).pinnedModels as string[] | undefined) ?? [],
     aspectRatios: (workerCfg.aspectRatios as string[]) ?? ['16:9', '9:16', '1:1'],
     videoDurations: (workerCfg.videoDurations as number[]) ?? [5, 10, 15],
     videoDraftResolution: String(workerCfg.videoDraftResolution ?? '480p'),

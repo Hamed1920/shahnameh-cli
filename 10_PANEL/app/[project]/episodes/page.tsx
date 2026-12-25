@@ -6,6 +6,7 @@ import { inPromptOrder, shotStops } from '@/lib/play-through'
 import { Reveal } from '@/components/ui/reveal'
 import { PageHeader, SectionHeading } from '@/components/ui/text'
 import { shortEpisode } from '@/lib/episodes'
+import { totalsText } from '@/lib/finalize'
 import { getEpisodeBoard } from '@/lib/episode-board'
 import { requireProject } from '@/lib/projects'
 import { getEpisodes } from '@/lib/store'
@@ -52,7 +53,7 @@ function EpisodeTile({ ep, project }: { ep: EpisodeBoard; project: string }) {
           {[
             { label: 'Shots', value: ep.counts.scenes },
             { label: 'In flight', value: ep.counts.working + ep.counts.review },
-            { label: 'Credits', value: ep.credits > 0 ? credits(ep.credits) : '—' },
+            { label: ep.usd > 0 ? 'Spent' : 'Credits', value: ep.credits > 0 || ep.usd > 0 ? totalsText(ep, credits, false) : '—' },
           ].map((s) => (
             <div key={s.label}>
               <dt className="text-[10.5px] tracking-wide text-faint uppercase">{s.label}</dt>
@@ -95,8 +96,9 @@ export default async function EpisodesPage({ params }: PageProps<'/[project]/epi
       filed: n.filed + e.counts.accepted - e.counts.drafts,
       working: n.working + e.counts.working + e.counts.review,
       credits: n.credits + e.credits,
+      usd: n.usd + e.usd,
     }),
-    { scenes: 0, filed: 0, working: 0, credits: 0 },
+    { scenes: 0, filed: 0, working: 0, credits: 0, usd: 0 },
   )
 
   const stats = [
@@ -107,7 +109,7 @@ export default async function EpisodesPage({ params }: PageProps<'/[project]/epi
     // Every generation the ledger has ever charged against a shot of an
     // episode. Not the film's lifetime spend: a reference image or a test that
     // never became a shot is not part of any episode.
-    { label: 'Credits spent', value: credits(total.credits) },
+    { label: total.usd > 0 ? 'Spent' : 'Credits spent', value: totalsText(total, credits, false) },
   ]
 
   return (
