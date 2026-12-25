@@ -24,8 +24,8 @@
   "useHiggsfieldDrafts": true,
   "api": {
     "_comment": "Used only by records stamped provider 'api' (the Higgsfield API key in .env.local, billed in US dollars). A null ceiling means NOTHING generates through the API: jobs price, then wait. Set both, in dollars, to allow it. costWindowHours above applies to both.",
-    "perJobCostCeilingUsd": null,
-    "costCeilingUsd": null,
+    "perJobCostCeilingUsd": 100,
+    "costCeilingUsd": 2000,
     "maxConcurrentGenerations": 4,
     "waitTimeout": "60m",
     "defaultVideoModel": "seedance_2_5",
