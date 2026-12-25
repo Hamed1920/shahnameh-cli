@@ -148,7 +148,8 @@
     "J-20261215-4NV",
     "J-20261215-DZB",
     "J-20261215-2ZH",
-    "J-20261215-5NI"
+    "J-20261215-5NI",
+    "J-20261218-0HX"
   ],
   "processedDecisions": [
     "rev_mtljtubxafk9",
@@ -293,8 +294,8 @@
     "rev_reopen_sc003_mxoqdzyb3",
     "rev_reopen_sc003_mxoqdzyb4"
   ],
-  "spentCredits": 17130,
-  "updatedAt": "2026-12-15T13:43:29.560Z",
+  "spentCredits": 17370,
+  "updatedAt": "2026-12-18T09:51:12.347Z",
   "failedDecisions": {},
   "processedOps": [
     "op_mu18d6axozqm",
@@ -398,7 +399,8 @@
     "jr_mxoqrzbuwqfz",
     "jr_mxoqt4gws7jd",
     "jr_mxoqv799yxz8",
-    "jr_mxor05acmzvr"
+    "jr_mxor05acmzvr",
+    "jr_mxst3m7vw9k4"
   ],
   "held": {},
   "failedJobs": {

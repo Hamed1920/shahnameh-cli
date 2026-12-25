@@ -1,0 +1,134 @@
+{
+  "jobId": "J-20261218-0HX",
+  "parentJobId": "J-20261206-P09",
+  "hfJobId": "0d54a3c7-6c8f-4d65-9554-1d4eeddbd1c3",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 05",
+  "target": "SHM-EP018-SC005-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP018/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 05 | THE SEARCH SPREADS\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\nCHARACTER REFERENCES\n{{ZAHHAK_GUARD}}  {{CITY_PASSERBY}}\nLOCATION REFERENCES\n{{LOC_CITY_LANES}}  {{LOC_HOUSE_1}}\nSTART BLOCK\nCONTINUITY AND BLOCKING\nMasked guards emerge from a staging exit into the lane, then spread out. For the first-house material keep the narrow straight exterior doorway closed. No family member appears here. Everyone visible wears the assigned rigid handmade mask.\nLIGHT\nCool lane light grazes the exit and the walls. The space behind the staging door remains dim.\nCAMERA RHYTHM\nCamera at shoulder height near the moving guards, with a short belt-height insert. Movement stops when the boots stop.\nSHOT 05-01 | 0–5s\nDeployment. A staging door opens onto the lane. Cut to a belt fastening and a device check, then back to boots clearing the threshold.\nSHOT 05-02 | 5–10s\nTeams divide. Passersby give way as the team branches; hold from behind when the lead guard stops at the narrow first doorway.\nSHOT 05-03 | 10–15s\nRequests. A short device check at the first door, then a separate later insert from a different wall angle as a guard requests instructions. No entry before authorization.\nSOUND\nFastenings, boots, footsteps fading along two lanes, device contact. No dialogue, narration or music.\nEND STATE\nA request is sent; guards remain outside.\nEND BLOCK\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Palace Guards (GRP-005 V01); match it wherever Palace Guards appears.\n<<<image_2>>> is Rescued Survivors (GRP-010 V01); match it wherever Rescued Survivors appears.\n<<<image_3>>> is Family One House (LOC-045 V01); match it wherever Family One House appears.\n<<<image_4>>> is City Streets (LOC-050 V02); match it wherever City Streets appears.\n<<<image_5>>> is City Streets (LOC-050 V01); match it wherever City Streets appears.\n<<<image_6>>> is City Head Communicator (PRP-028 V01); match it wherever City Head Communicator appears.",
+  "basePrompt": "PLAN 05 | THE SEARCH SPREADS\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\nCHARACTER REFERENCES\n{{ZAHHAK_GUARD}}  {{CITY_PASSERBY}}\nLOCATION REFERENCES\n{{LOC_CITY_LANES}}  {{LOC_HOUSE_1}}\nSTART BLOCK\nCONTINUITY AND BLOCKING\nMasked guards emerge from a staging exit into the lane, then spread out. For the first-house material keep the narrow straight exterior doorway closed. No family member appears here. Everyone visible wears the assigned rigid handmade mask.\nLIGHT\nCool lane light grazes the exit and the walls. The space behind the staging door remains dim.\nCAMERA RHYTHM\nCamera at shoulder height near the moving guards, with a short belt-height insert. Movement stops when the boots stop.\nSHOT 05-01 | 0–5s\nDeployment. A staging door opens onto the lane. Cut to a belt fastening and a device check, then back to boots clearing the threshold.\nSHOT 05-02 | 5–10s\nTeams divide. Passersby give way as the team branches; hold from behind when the lead guard stops at the narrow first doorway.\nSHOT 05-03 | 10–15s\nRequests. A short device check at the first door, then a separate later insert from a different wall angle as a guard requests instructions. No entry before authorization.\nSOUND\nFastenings, boots, footsteps fading along two lanes, device contact. No dialogue, narration or music.\nEND STATE\nA request is sent; guards remain outside.\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "1080p"
+  },
+  "refs": [
+    "@GRP-005/V01",
+    "@GRP-010/V01",
+    "@LOC-045/V01",
+    "@LOC-050/V02",
+    "@LOC-050/V01",
+    "@PRP-028/V01"
+  ],
+  "sentRefs": [
+    "@GRP-005/V01",
+    "@GRP-010/V01",
+    "@LOC-045/V01",
+    "@LOC-050/V02",
+    "@LOC-050/V01",
+    "@PRP-028/V01"
+  ],
+  "convertedFrom": "2150f6ce-8de0-4e20-b7bb-48b19bad6942",
+  "finalVersion": 1,
+  "fromAttempt": 3,
+  "createdAt": "2026-12-18T09:51:12.303Z",
+  "costCredits": 240,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261218_095007_0d54a3c7-6c8f-4d65-9554-1d4eeddbd1c3.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-18T09:50:07.866884Z",
+      "display_name": "Seedance 2.5",
+      "id": "0d54a3c7-6c8f-4d65-9554-1d4eeddbd1c3",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": false,
+        "draft_job_id": "2150f6ce-8de0-4e20-b7bb-48b19bad6942",
+        "duration": 15,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 1080,
+        "medias": [
+          {
+            "data": {
+              "id": "1c2db5ad-f0e4-4137-85d8-02e9da2971ef",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/1c2db5ad-f0e4-4137-85d8-02e9da2971ef.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "ef58fb40-b8d9-468d-ab39-32ec017cca56",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/ef58fb40-b8d9-468d-ab39-32ec017cca56.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "fe460b11-8520-495d-af18-14aadb3e4ec2",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/fe460b11-8520-495d-af18-14aadb3e4ec2.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "c22f7cc8-d4f3-4d24-b4b6-9cf3267f7ba5",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/c22f7cc8-d4f3-4d24-b4b6-9cf3267f7ba5.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "c01f3971-3a66-4f51-8caa-e36db104e3c6",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/c01f3971-3a66-4f51-8caa-e36db104e3c6.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "f7b19e40-5c39-4a98-a43a-1ff5c9422d3e",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/f7b19e40-5c39-4a98-a43a-1ff5c9422d3e.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "PLAN 05 | THE SEARCH SPREADS\n15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\nCHARACTER REFERENCES\n{{ZAHHAK_GUARD}}  {{CITY_PASSERBY}}\nLOCATION REFERENCES\n{{LOC_CITY_LANES}}  {{LOC_HOUSE_1}}\nSTART BLOCK\nCONTINUITY AND BLOCKING\nMasked guards emerge from a staging exit into the lane, then spread out. For the first-house material keep the narrow straight exterior doorway closed. No family member appears here. Everyone visible wears the assigned rigid handmade mask.\nLIGHT\nCool lane light grazes the exit and the walls. The space behind the staging door remains dim.\nCAMERA RHYTHM\nCamera at shoulder height near the moving guards, with a short belt-height insert. Movement stops when the boots stop.\nSHOT 05-01 | 0–5s\nDeployment. A staging door opens onto the lane. Cut to a belt fastening and a device check, then back to boots clearing the threshold.\nSHOT 05-02 | 5–10s\nTeams divide. Passersby give way as the team branches; hold from behind when the lead guard stops at the narrow first doorway.\nSHOT 05-03 | 10–15s\nRequests. A short device check at the first door, then a separate later insert from a different wall angle as a guard requests instructions. No entry before authorization.\nSOUND\nFastenings, boots, footsteps fading along two lanes, device contact. No dialogue, narration or music.\nEND STATE\nA request is sent; guards remain outside.\nEND BLOCK\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Palace Guards (GRP-005 V01); match it wherever Palace Guards appears.\n<<<image_2>>> is Rescued Survivors (GRP-010 V01); match it wherever Rescued Survivors appears.\n<<<image_3>>> is Family One House (LOC-045 V01); match it wherever Family One House appears.\n<<<image_4>>> is City Streets (LOC-050 V02); match it wherever City Streets appears.\n<<<image_5>>> is City Streets (LOC-050 V01); match it wherever City Streets appears.\n<<<image_6>>> is City Head Communicator (PRP-028 V01); match it wherever City Head Communicator appears.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "1080p",
+        "seed": 1994652122,
+        "speedramp": "auto",
+        "width": 1920
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261218_095007_0d54a3c7-6c8f-4d65-9554-1d4eeddbd1c3.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261218_095007_0d54a3c7-6c8f-4d65-9554-1d4eeddbd1c3_thumbnail.webp"
+    }
+  ]
+}
