@@ -1,6 +1,6 @@
 {
  "_comment": "Written by the worker from `higgsfield model list` / `model get` (worker/lib/models.mjs). Do not edit by hand; refresh from the Prompts page or restart a worker once it is a day old.",
- "fetchedAt": "2026-12-26T13:47:29.130Z",
+ "fetchedAt": "2026-12-27T19:03:54.594Z",
  "models": {
   "3d_jutsu_angles": {
    "job_type": "3d_jutsu_angles",
@@ -3587,6 +3587,12 @@
      "required": false
     },
     {
+     "name": "audio_speakers",
+     "type": "array",
+     "default": null,
+     "required": false
+    },
+    {
      "name": "bitrate_mode",
      "type": "string",
      "default": "high",
@@ -3621,6 +3627,17 @@
      "required": false
     },
     {
+     "name": "render_model",
+     "type": "string|null",
+     "default": null,
+     "required": false,
+     "enum": [
+      "happy_wan",
+      "happy_wan_prime",
+      "seedance_2_6"
+     ]
+    },
+    {
      "name": "resolution",
      "type": "string",
      "default": "1080p",
@@ -3642,8 +3659,13 @@
     "size(params.image_references) == 0 || (size(params.image_references) == 2 && size(params.character_images) == 0 && params.location_image == null)",
     "!(params.video == null) || size(params.image_references) == 2 || size(params.character_images) >= 1",
     "params.video == null || (size(params.character_images) == 0 && params.location_image == null && size(params.image_references) == 0 && size(params.audio_references) == 1)",
-    "params.video == null || params.video.type_ == \"video_input\"",
-    "size(params.audio_references) >= 1"
+    "params.video == null || !has(params.video.type_) || params.video.type_ == \"video_input\"",
+    "size(params.audio_references) >= 1",
+    "size(params.audio_speakers) == 0 ? size(params.character_images) <= 2 : size(params.audio_speakers) == size(params.audio_references) && (size(params.character_images) > 2 || (size(params.character_images) == 2 && !(params.render_model == null)))",
+    "!(params.render_model == null) || size(params.character_images) <= 2",
+    "params.render_model == null || (params.video == null) == (params.render_model != \"seedance_2_6\")",
+    "params.render_model != \"seedance_2_6\" || params.resolution != \"480p\"",
+    "size(params.character_images) > 2 || size(params.audio_references) <= 6"
    ],
    "ruleDetails": [
     {
@@ -3652,19 +3674,39 @@
     },
     {
      "cel": "!(params.video == null) || size(params.image_references) == 2 || size(params.character_images) >= 1",
-     "message": "one or two character_images, or a video, are required"
+     "message": "character_images, or a video, are required"
     },
     {
      "cel": "params.video == null || (size(params.character_images) == 0 && params.location_image == null && size(params.image_references) == 0 && size(params.audio_references) == 1)",
      "message": "a video takes exactly one audio_references item and no character_images, location_image or image_references"
     },
     {
-     "cel": "params.video == null || params.video.type_ == \"video_input\"",
+     "cel": "params.video == null || !has(params.video.type_) || params.video.type_ == \"video_input\"",
      "message": "video must be an uploaded video: a media_upload id"
     },
     {
      "cel": "size(params.audio_references) >= 1",
-     "message": "one to six audio_references are required"
+     "message": "at least one audio_references item is required"
+    },
+    {
+     "cel": "size(params.audio_speakers) == 0 ? size(params.character_images) <= 2 : size(params.audio_speakers) == size(params.audio_references) && (size(params.character_images) > 2 || (size(params.character_images) == 2 && !(params.render_model == null)))",
+     "message": "audio_speakers has one number for every audio reference: required with three character_images or more, optional with two and render_model, not taken otherwise"
+    },
+    {
+     "cel": "!(params.render_model == null) || size(params.character_images) <= 2",
+     "message": "three character_images or more need a render_model"
+    },
+    {
+     "cel": "params.render_model == null || (params.video == null) == (params.render_model != \"seedance_2_6\")",
+     "message": "a video goes with render_model seedance_2_6, and character_images with happy_wan or happy_wan_prime"
+    },
+    {
+     "cel": "params.render_model != \"seedance_2_6\" || params.resolution != \"480p\"",
+     "message": "render_model seedance_2_6 renders in 720p or 1080p"
+    },
+    {
+     "cel": "size(params.character_images) > 2 || size(params.audio_references) <= 6",
+     "message": "one or two characters take at most six audio_references"
     }
    ],
    "refs": {
