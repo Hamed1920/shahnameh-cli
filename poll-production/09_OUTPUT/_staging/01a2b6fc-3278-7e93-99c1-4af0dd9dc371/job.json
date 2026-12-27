@@ -1,0 +1,61 @@
+{
+  "jobId": "J-20261227-GYJ",
+  "parentJobId": null,
+  "hfJobId": "01a2b6fc-3278-7e93-99c1-4af0dd9dc371",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 06",
+  "target": "PP-EP001-SC008-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP001/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 06 | A MESSAGE SHE CANNOT ANSWER\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCES\nThe agent's twelve-year-old daughter — <<<image_1>>>\nThe agent, in her courier look, helmet off — <<<image_2>>>\n\nLOCATION REFERENCES\nThe daughter's desk at night — <<<image_3>>>\nThe upper-floor landing — <<<image_4>>>\nThe street at night — <<<image_5>>>\n\nPROP REFERENCES\nThe open notebook — <<<image_6>>>\nCardigan on the back of the empty chair — <<<image_7>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nDaughter's room: the desk runs across the frame with the dark window behind it. The girl sits at the right end of the desk, facing left. At the left end, facing her, is an empty chair with a cardigan on its back. Her open notebook is in front of her and her phone is in her right hand.\nUpper-floor landing: the agent stands with her back against the left wall, beside a closed apartment door, facing the stairs on the right. The helmet hangs from her left hand, her right hand is free.\nThe reference images give identity, wardrobe, place and objects only. Do not show their labels, captions, panels or layout sheets.\n\nLIGHTING\nNight in all three places. The daughter's room is lit by one small desk lamp. The upper-floor landing is unlit, with weak street light from a window at its far end. Outside, the sky is black and only two windows of the building glow, side by side on the same middle floor, on the right half of the facade.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Two temperatures: brown-amber in the daughter's room, neutral and almost colorless on the landing and the street. In every picture one small light is the accent and most of the frame is dark. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Exposure and color follow this section, not the reference images.\n\nCAMERA RHYTHM\n4 shots, 3 hard cuts. Quiet. The camera is locked in every shot. It shows a hand, an empty chair, half a face, and never underlines what they mean.\n\nSHOT 06-01 | 00–02s | SENT\nREFS: <<<image_1>>>, <<<image_3>>>, <<<image_6>>>\nInsert, close on the girl's right hand above the open notebook. Her thumb sends the message, the screen facing her, not us. She lays the phone face down on the page. Camera locked. Cut as the phone touches the paper.\nLIGHT: Warm lamp light on the hand and the notebook, darkness around them. When the phone goes face down, its light goes out.\n\nSHOT 06-01A | 02–05s | THE EMPTY CHAIR\nREFS: <<<image_1>>>, <<<image_3>>>, <<<image_7>>>, <<<image_6>>>\nMedium side view at desk height, level and balanced, close enough that the chair and the girl nearly touch the left and right edges, the dark window filling the upper half: the empty chair with the cardigan on frame left, the girl on frame right, the lamp between them. She looks across the desk at the chair. She does not move. Camera locked. Cut while she is still looking.\nLIGHT: The lamp throws one pool between the girl and the chair. The chair stands at the edge of it, half in the dark. The window is black.\n\nSHOT 06-02 | 05–11s | HALF A SMILE\nREFS: <<<image_2>>>, <<<image_4>>>\nClose-up on the landing in three-quarter view, camera locked. The agent raises a phone from her pocket with her right hand. Its light reaches only the lower half of her face. She reads and smiles for one breath. Her thumb stays above the screen and does not type. The smile closes like a door. She turns the phone off, her face falls into darkness and she turns her head toward the stairs. Cut hard as she turns.\nLIGHT: The phone is the only light on her, dim and neutral, eyes barely readable. When it goes off, only a grey outline from the far window remains.\n\nSHOT 06-03 | 11–15s | THE ORDER\nREFS: <<<image_5>>>\nHard cut on radio static. The building from across the street, frontal and level, the facade filling the frame from top to bottom. No people. The two lit windows are side by side on the right half of the facade. The voice is heard over this picture. Camera locked. Hold to the end.\nLIGHT: The facade is almost black. The two windows are the only warm points.\n\nEND STATE AND EDIT\nThe daughter has no answer. The agent is on the landing, facing the stairs, phone off, helmet in her left hand. End on the two lit windows.\n\nSOUND\nA message being sent, a quiet room, one phone vibration, cloth. Then loud radio static cuts in on the last shot, stops for the voice, and cuts out. NO MUSIC. NO DIALOGUE EXCEPT ONE LINE, in SHOT 06-03: an unseen old man, calm and low, over a radio, in Turkish: {Önce aileler.}\n\nEND BLOCK",
+  "basePrompt": "PLAN 06 | A MESSAGE SHE CANNOT ANSWER\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCES\nThe agent's twelve-year-old daughter — @CHR-005/V01\nThe agent, in her courier look, helmet off — @CHR-002/V01\n\nLOCATION REFERENCES\nThe daughter's desk at night — @LOC-013/V01\nThe upper-floor landing — @LOC-006/V01\nThe street at night — @LOC-001/V01\n\nPROP REFERENCES\nThe open notebook — @PRP-004/V01\nCardigan on the back of the empty chair — @COS-001/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nDaughter's room: the desk runs across the frame with the dark window behind it. The girl sits at the right end of the desk, facing left. At the left end, facing her, is an empty chair with a cardigan on its back. Her open notebook is in front of her and her phone is in her right hand.\nUpper-floor landing: the agent stands with her back against the left wall, beside a closed apartment door, facing the stairs on the right. The helmet hangs from her left hand, her right hand is free.\nThe reference images give identity, wardrobe, place and objects only. Do not show their labels, captions, panels or layout sheets.\n\nLIGHTING\nNight in all three places. The daughter's room is lit by one small desk lamp. The upper-floor landing is unlit, with weak street light from a window at its far end. Outside, the sky is black and only two windows of the building glow, side by side on the same middle floor, on the right half of the facade.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Two temperatures: brown-amber in the daughter's room, neutral and almost colorless on the landing and the street. In every picture one small light is the accent and most of the frame is dark. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Exposure and color follow this section, not the reference images.\n\nCAMERA RHYTHM\n4 shots, 3 hard cuts. Quiet. The camera is locked in every shot. It shows a hand, an empty chair, half a face, and never underlines what they mean.\n\nSHOT 06-01 | 00–02s | SENT\nREFS: @CHR-005/V01, @LOC-013/V01, @PRP-004/V01\nInsert, close on the girl's right hand above the open notebook. Her thumb sends the message, the screen facing her, not us. She lays the phone face down on the page. Camera locked. Cut as the phone touches the paper.\nLIGHT: Warm lamp light on the hand and the notebook, darkness around them. When the phone goes face down, its light goes out.\n\nSHOT 06-01A | 02–05s | THE EMPTY CHAIR\nREFS: @CHR-005/V01, @LOC-013/V01, @COS-001/V01, @PRP-004/V01\nMedium side view at desk height, level and balanced, close enough that the chair and the girl nearly touch the left and right edges, the dark window filling the upper half: the empty chair with the cardigan on frame left, the girl on frame right, the lamp between them. She looks across the desk at the chair. She does not move. Camera locked. Cut while she is still looking.\nLIGHT: The lamp throws one pool between the girl and the chair. The chair stands at the edge of it, half in the dark. The window is black.\n\nSHOT 06-02 | 05–11s | HALF A SMILE\nREFS: @CHR-002/V01, @LOC-006/V01\nClose-up on the landing in three-quarter view, camera locked. The agent raises a phone from her pocket with her right hand. Its light reaches only the lower half of her face. She reads and smiles for one breath. Her thumb stays above the screen and does not type. The smile closes like a door. She turns the phone off, her face falls into darkness and she turns her head toward the stairs. Cut hard as she turns.\nLIGHT: The phone is the only light on her, dim and neutral, eyes barely readable. When it goes off, only a grey outline from the far window remains.\n\nSHOT 06-03 | 11–15s | THE ORDER\nREFS: @LOC-001/V01\nHard cut on radio static. The building from across the street, frontal and level, the facade filling the frame from top to bottom. No people. The two lit windows are side by side on the right half of the facade. The voice is heard over this picture. Camera locked. Hold to the end.\nLIGHT: The facade is almost black. The two windows are the only warm points.\n\nEND STATE AND EDIT\nThe daughter has no answer. The agent is on the landing, facing the stairs, phone off, helmet in her left hand. End on the two lit windows.\n\nSOUND\nA message being sent, a quiet room, one phone vibration, cloth. Then loud radio static cuts in on the last shot, stops for the voice, and cuts out. NO MUSIC. NO DIALOGUE EXCEPT ONE LINE, in SHOT 06-03: an unseen old man, calm and low, over a radio, in Turkish: {Önce aileler.}\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-005/V01",
+    "@CHR-002/V01",
+    "@LOC-013/V01",
+    "@LOC-006/V01",
+    "@LOC-001/V01",
+    "@PRP-004/V01",
+    "@COS-001/V01"
+  ],
+  "sentRefs": [
+    "@CHR-005/V01",
+    "@CHR-002/V01",
+    "@LOC-013/V01",
+    "@LOC-006/V01",
+    "@LOC-001/V01",
+    "@PRP-004/V01",
+    "@COS-001/V01"
+  ],
+  "createdAt": "2026-12-27T10:16:03.323Z",
+  "costCredits": null,
+  "costUsd": 1.7655,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2b6fc-3278-7e93-99c1-4af0dd9dc371/3dd2038f-b011-4bbc-b77d-d661b7913ccc.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2b6fc-3278-7e93-99c1-4af0dd9dc371",
+    "status_url": "https://api.higgsfield.ai/requests/01a2b6fc-3278-7e93-99c1-4af0dd9dc371/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2b6fc-3278-7e93-99c1-4af0dd9dc371/cancel",
+    "expires_at": "2027-01-03T10:15:55.358053+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2b6fc-3278-7e93-99c1-4af0dd9dc371/3dd2038f-b011-4bbc-b77d-d661b7913ccc.mp4"
+    }
+  }
+}

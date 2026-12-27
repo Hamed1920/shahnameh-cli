@@ -1,0 +1,49 @@
+{
+  "jobId": "J-20261227-CSB",
+  "parentJobId": null,
+  "hfJobId": "01a2b734-a765-7d18-8588-1e4bba60593d",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 01A",
+  "target": "PP-EP001-SC003-SH0020",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP001/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 01A | THE VAN DOOR SLIDES BACK\nDURATION 5 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nVEHICLE REFERENCES\nThe dark van — <<<image_1>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe dark van is a minivan with a sliding side door on rails. The door is not hinged. It never swings outward and never moves toward the front of the van. It slides straight BACKWARD along the side of the van, from the front wheel toward the rear wheel, and stops beside the rear window. The van stands parallel to the curb, its nose pointing to frame right, its rear to frame left.\nThe reference images give identity, wardrobe, architecture, materials and color only. Build every place as a real three-dimensional space and film it from the angle described in each shot. Never use a reference image as a flat backdrop and never repeat its framing. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nLate night after rain, black sky, one street lamp behind the van, wet asphalt.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Neutral, almost colorless night grade: no blue wash, no teal. Light falls from above and drops quickly into black, eyes mostly in shadow. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Exposure and color follow this section, not the reference images.\n\nCAMERA RHYTHM\n2 shots, 1 hard cut. Fast and controlled. The camera is locked. Every cut lands on a loud physical sound.\n\nSHOT 01A-01 | 00–02s | THE WHEEL\nREFS: <<<image_1>>>\nGround-level close-up, camera on the asphalt, looking along the road. The front wheel of the dark van drops into a puddle right in front of the lens. Water jumps at us. The wheel stops dead. Cut as the wheel stops.\nLIGHT: Backlit by one street lamp, so that the water flashes for an instant and the wheel stays nearly black.\n\nSHOT 01A-02 | 02–05s | THE DOOR\nREFS: <<<image_1>>>\nSide view from the pavement, square to the closed sliding door, the front seat window at the right edge of frame, the rear side window at the left edge. With one violent pull from inside, the door unlocks and slides from frame right to frame left, backward along its rail over the rear side of the van, and hits its stop. The opening is at the front of the rail, close to the front seat. Inside there is only black. Hold on the black opening until the end.\nLIGHT: The lamp runs along the edge of the moving door as one line. Inside the van no light at all.\n\nEND STATE AND EDIT\nThe van stands still, its side door open toward the rear. Nobody has stepped out. End on the black opening.\n\nSOUND\nA heavy tire hitting water, brakes, a sliding van door running along its rail and slamming into its stop. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 01A | THE VAN DOOR SLIDES BACK\nDURATION 5 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nVEHICLE REFERENCES\nThe dark van — @VEH-002/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe dark van is a minivan with a sliding side door on rails. The door is not hinged. It never swings outward and never moves toward the front of the van. It slides straight BACKWARD along the side of the van, from the front wheel toward the rear wheel, and stops beside the rear window. The van stands parallel to the curb, its nose pointing to frame right, its rear to frame left.\nThe reference images give identity, wardrobe, architecture, materials and color only. Build every place as a real three-dimensional space and film it from the angle described in each shot. Never use a reference image as a flat backdrop and never repeat its framing. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nLate night after rain, black sky, one street lamp behind the van, wet asphalt.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Neutral, almost colorless night grade: no blue wash, no teal. Light falls from above and drops quickly into black, eyes mostly in shadow. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Exposure and color follow this section, not the reference images.\n\nCAMERA RHYTHM\n2 shots, 1 hard cut. Fast and controlled. The camera is locked. Every cut lands on a loud physical sound.\n\nSHOT 01A-01 | 00–02s | THE WHEEL\nREFS: @VEH-002/V01\nGround-level close-up, camera on the asphalt, looking along the road. The front wheel of the dark van drops into a puddle right in front of the lens. Water jumps at us. The wheel stops dead. Cut as the wheel stops.\nLIGHT: Backlit by one street lamp, so that the water flashes for an instant and the wheel stays nearly black.\n\nSHOT 01A-02 | 02–05s | THE DOOR\nREFS: @VEH-002/V01\nSide view from the pavement, square to the closed sliding door, the front seat window at the right edge of frame, the rear side window at the left edge. With one violent pull from inside, the door unlocks and slides from frame right to frame left, backward along its rail over the rear side of the van, and hits its stop. The opening is at the front of the rail, close to the front seat. Inside there is only black. Hold on the black opening until the end.\nLIGHT: The lamp runs along the edge of the moving door as one line. Inside the van no light at all.\n\nEND STATE AND EDIT\nThe van stands still, its side door open toward the rear. Nobody has stepped out. End on the black opening.\n\nSOUND\nA heavy tire hitting water, brakes, a sliding van door running along its rail and slamming into its stop. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 5,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@VEH-002/V01"
+  ],
+  "sentRefs": [
+    "@VEH-002/V01"
+  ],
+  "createdAt": "2026-12-27T11:16:27.530Z",
+  "costCredits": null,
+  "costUsd": 0.5885,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2b734-a765-7d18-8588-1e4bba60593d/b793e341-01ce-4884-af14-b7ffd2b722d5.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2b734-a765-7d18-8588-1e4bba60593d",
+    "status_url": "https://api.higgsfield.ai/requests/01a2b734-a765-7d18-8588-1e4bba60593d/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2b734-a765-7d18-8588-1e4bba60593d/cancel",
+    "expires_at": "2027-01-03T11:16:20.861454+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2b734-a765-7d18-8588-1e4bba60593d/b793e341-01ce-4884-af14-b7ffd2b722d5.mp4"
+    }
+  }
+}

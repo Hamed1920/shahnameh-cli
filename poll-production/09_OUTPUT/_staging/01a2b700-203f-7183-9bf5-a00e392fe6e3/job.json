@@ -1,0 +1,73 @@
+{
+  "jobId": "J-20261227-8JI",
+  "parentJobId": null,
+  "hfJobId": "01a2b700-203f-7183-9bf5-a00e392fe6e3",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 13",
+  "target": "PP-EP001-SC014-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP001/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 13 | AFTER THE NIGHT\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCES\nThe lead analyst; only hands and forearms — <<<image_1>>>\nThe second analyst; only hands and forearms — <<<image_2>>>\nThe agent's twelve-year-old daughter — <<<image_3>>>\nThe agent, in her dawn look — <<<image_4>>>\nThe eight-year-old girl — <<<image_5>>>\nThe eight-year-old girl's mother — <<<image_6>>>\n\nLOCATION REFERENCES\nThe control center at dawn — <<<image_7>>>\nThe daughter's desk, now in grey dawn light — <<<image_8>>>\nThe street at dawn — <<<image_9>>>\n\nPROP REFERENCES\nCardigan on the back of the empty chair — <<<image_13>>>\nThe open notebook — <<<image_10>>>\n\nVEHICLE REFERENCES\nThe ambulance, outside — <<<image_11>>>\nThe ambulance, inside, seen through its open rear doors — <<<image_12>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nControl center: the second analyst's hand is on frame left, the lead analyst's hand on frame right, a closed paper file between them on the desk.\nDaughter's room: the desk runs across the frame, window behind it. The girl sits at the right end, asleep, her head on the open notebook, facing left. The empty chair with a cardigan is at the left end. Her phone lies dark beside her right hand.\nStreet: the eight-year-old sits on the rear step of the ambulance, facing camera. Her mother sits beside her on frame right, an arm around her. The agent stands in front of them on frame left, her back to camera, hands empty.\nThe reference images give identity, wardrobe, place and objects only. Do not show their labels, captions, panels or layout sheets.\n\nLIGHTING\nFirst light of dawn. The control center is still lit by monitors. The daughter's room has a small desk lamp that is losing against grey daylight from the window behind the desk. On the street, low sunlight comes from behind the ambulance.\nIn shot 13-01: Normal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Night is still in this room: dim, neutral, monitor light only. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nIn shots 13-02 and 13-03: Very wide-angle lens kept physically close, straight lines stay straight, deep focus. Dawn light from behind the people, soft bounced light on the near side. Natural color, true blacks, detail held in highlights and shadows, fine film grain. No glow filter, no stylized grade.\nExposure stays fixed inside each shot. Exposure and color follow this section, not the reference images.\n\nCAMERA RHYTHM\n3 shots, 2 hard cuts. Slow and plain. The first two shots are locked. In the third the camera moves only because the agent walks.\n\nSHOT 13-01 | 00–04s | TEA\nREFS: <<<image_1>>>, <<<image_2>>>, <<<image_7>>>\nStraight down from above the desk. A hand from frame left puts a small glass of tea on a saucer in front of a hand from frame right. The right hand turns the glass once, leaves it, and opens the next file. Camera locked. Cut as the file opens.\nLIGHT: Monitor light from above the frame edge on the two hands, the glass is the small bright accent.\n\nSHOT 13-02 | 04–07s | STILL NO ANSWER\nREFS: <<<image_3>>>, <<<image_8>>>, <<<image_13>>>, <<<image_10>>>\nMedium side view at desk height, camera locked, the window filling the upper half of the frame. The empty chair is close to us on frame left, the sleeping girl beyond it on frame right. Only her back moves with her breathing. The phone stays dark. Cut on the end of one breath.\nLIGHT: Camera close to the chair, the girl smaller beyond it, both readable. Soft grey dawn from the window behind the desk, the lamp now weaker than the window.\n\nSHOT 13-03 | 07–15s | THE SMILE\nREFS: <<<image_4>>>, <<<image_5>>>, <<<image_6>>>, <<<image_9>>>, <<<image_11>>>, <<<image_12>>>\nAt the eight-year-old's eye level, three steps from the ambulance. The agent bends down and strokes the girl's head with her right hand. The girl looks up at her and smiles a little. The agent straightens, turns around and walks toward camera. The camera moves backward at exactly her pace and keeps her the same size in frame. She stops close to the lens on frame left and takes a phone from her right pocket. The camera stops with her. Behind her, the girl and the mother stay where they are. Hold as her thumb touches the screen.\nLIGHT: Low sun behind the ambulance rims the hair of all three. Faces are filled only by soft bounced light. As the agent comes close, the rim stays on her and the street opens wide behind her.\n\nEND STATE AND EDIT\nThe girl and her mother are safe on the rear step of the ambulance. The agent stands close to camera with the phone in her right hand and the message not yet sent. End as her thumb touches the screen.\n\nSOUND\nGlass on a saucer, paper, slow breathing, birds, footsteps on a quiet street. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 13 | AFTER THE NIGHT\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCES\nThe lead analyst; only hands and forearms — @CHR-006/V01\nThe second analyst; only hands and forearms — @CHR-007/V01\nThe agent's twelve-year-old daughter — @CHR-005/V01\nThe agent, in her dawn look — @CHR-002/V03\nThe eight-year-old girl — @CHR-003/V01\nThe eight-year-old girl's mother — @CHR-004/V01\n\nLOCATION REFERENCES\nThe control center at dawn — @LOC-016/V02\nThe daughter's desk, now in grey dawn light — @LOC-013/V01\nThe street at dawn — @LOC-001/V03\n\nPROP REFERENCES\nCardigan on the back of the empty chair — @COS-001/V01\nThe open notebook — @PRP-004/V01\n\nVEHICLE REFERENCES\nThe ambulance, outside — @VEH-004/V01\nThe ambulance, inside, seen through its open rear doors — @VEH-004/V02\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nControl center: the second analyst's hand is on frame left, the lead analyst's hand on frame right, a closed paper file between them on the desk.\nDaughter's room: the desk runs across the frame, window behind it. The girl sits at the right end, asleep, her head on the open notebook, facing left. The empty chair with a cardigan is at the left end. Her phone lies dark beside her right hand.\nStreet: the eight-year-old sits on the rear step of the ambulance, facing camera. Her mother sits beside her on frame right, an arm around her. The agent stands in front of them on frame left, her back to camera, hands empty.\nThe reference images give identity, wardrobe, place and objects only. Do not show their labels, captions, panels or layout sheets.\n\nLIGHTING\nFirst light of dawn. The control center is still lit by monitors. The daughter's room has a small desk lamp that is losing against grey daylight from the window behind the desk. On the street, low sunlight comes from behind the ambulance.\nIn shot 13-01: Normal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Night is still in this room: dim, neutral, monitor light only. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nIn shots 13-02 and 13-03: Very wide-angle lens kept physically close, straight lines stay straight, deep focus. Dawn light from behind the people, soft bounced light on the near side. Natural color, true blacks, detail held in highlights and shadows, fine film grain. No glow filter, no stylized grade.\nExposure stays fixed inside each shot. Exposure and color follow this section, not the reference images.\n\nCAMERA RHYTHM\n3 shots, 2 hard cuts. Slow and plain. The first two shots are locked. In the third the camera moves only because the agent walks.\n\nSHOT 13-01 | 00–04s | TEA\nREFS: @CHR-006/V01, @CHR-007/V01, @LOC-016/V02\nStraight down from above the desk. A hand from frame left puts a small glass of tea on a saucer in front of a hand from frame right. The right hand turns the glass once, leaves it, and opens the next file. Camera locked. Cut as the file opens.\nLIGHT: Monitor light from above the frame edge on the two hands, the glass is the small bright accent.\n\nSHOT 13-02 | 04–07s | STILL NO ANSWER\nREFS: @CHR-005/V01, @LOC-013/V01, @COS-001/V01, @PRP-004/V01\nMedium side view at desk height, camera locked, the window filling the upper half of the frame. The empty chair is close to us on frame left, the sleeping girl beyond it on frame right. Only her back moves with her breathing. The phone stays dark. Cut on the end of one breath.\nLIGHT: Camera close to the chair, the girl smaller beyond it, both readable. Soft grey dawn from the window behind the desk, the lamp now weaker than the window.\n\nSHOT 13-03 | 07–15s | THE SMILE\nREFS: @CHR-002/V03, @CHR-003/V01, @CHR-004/V01, @LOC-001/V03, @VEH-004/V01, @VEH-004/V02\nAt the eight-year-old's eye level, three steps from the ambulance. The agent bends down and strokes the girl's head with her right hand. The girl looks up at her and smiles a little. The agent straightens, turns around and walks toward camera. The camera moves backward at exactly her pace and keeps her the same size in frame. She stops close to the lens on frame left and takes a phone from her right pocket. The camera stops with her. Behind her, the girl and the mother stay where they are. Hold as her thumb touches the screen.\nLIGHT: Low sun behind the ambulance rims the hair of all three. Faces are filled only by soft bounced light. As the agent comes close, the rim stays on her and the street opens wide behind her.\n\nEND STATE AND EDIT\nThe girl and her mother are safe on the rear step of the ambulance. The agent stands close to camera with the phone in her right hand and the message not yet sent. End as her thumb touches the screen.\n\nSOUND\nGlass on a saucer, paper, slow breathing, birds, footsteps on a quiet street. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-006/V01",
+    "@CHR-007/V01",
+    "@CHR-005/V01",
+    "@CHR-002/V03",
+    "@CHR-003/V01",
+    "@CHR-004/V01",
+    "@LOC-016/V02",
+    "@LOC-013/V01",
+    "@LOC-001/V03",
+    "@PRP-004/V01",
+    "@VEH-004/V01",
+    "@VEH-004/V02",
+    "@COS-001/V01"
+  ],
+  "sentRefs": [
+    "@CHR-006/V01",
+    "@CHR-007/V01",
+    "@CHR-005/V01",
+    "@CHR-002/V03",
+    "@CHR-003/V01",
+    "@CHR-004/V01",
+    "@LOC-016/V02",
+    "@LOC-013/V01",
+    "@LOC-001/V03",
+    "@PRP-004/V01",
+    "@VEH-004/V01",
+    "@VEH-004/V02",
+    "@COS-001/V01"
+  ],
+  "createdAt": "2026-12-27T10:20:53.630Z",
+  "costCredits": null,
+  "costUsd": 1.7655,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2b700-203f-7183-9bf5-a00e392fe6e3/8710f231-9ab4-46af-946e-87525da15778.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2b700-203f-7183-9bf5-a00e392fe6e3",
+    "status_url": "https://api.higgsfield.ai/requests/01a2b700-203f-7183-9bf5-a00e392fe6e3/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2b700-203f-7183-9bf5-a00e392fe6e3/cancel",
+    "expires_at": "2027-01-03T10:20:45.512821+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2b700-203f-7183-9bf5-a00e392fe6e3/8710f231-9ab4-46af-946e-87525da15778.mp4"
+    }
+  }
+}

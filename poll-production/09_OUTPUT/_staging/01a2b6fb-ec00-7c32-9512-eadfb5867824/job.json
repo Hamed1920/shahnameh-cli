@@ -1,0 +1,67 @@
+{
+  "jobId": "J-20261227-J1M",
+  "parentJobId": null,
+  "hfJobId": "01a2b6fb-ec00-7c32-9512-eadfb5867824",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 05",
+  "target": "PP-EP001-SC007-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP001/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 05 | THE SAME MAN, FOUR CITIES\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCES\nThe lead analyst — <<<image_1>>>\nThe second analyst — <<<image_2>>>\nThe main suspect — <<<image_3>>>\nArchive photograph of the main suspect, Berlin — <<<image_4>>>\nArchive photograph of the main suspect, Moscow — <<<image_5>>>\nArchive photograph of the main suspect, London — <<<image_6>>>\nArchive photograph of the main suspect, Brussels — <<<image_7>>>\n\nLOCATION REFERENCES\nThe control center at night — <<<image_8>>>\nThe building, in the street footage and the thermal view — <<<image_9>>>\n\nVEHICLE REFERENCES\nThe dark van — <<<image_10>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe lead analyst and the second analyst sit side by side at one desk, facing the main monitor. The lead analyst is on frame left, right hand on the keyboard. The second analyst is on frame right, leaning in, both hands on the desk. The monitor stands between them in the center of frame. Seen from behind, their shoulders crowd the picture.\nThe reference images give identity, wardrobe, place and objects only. Do not show their labels, captions, panels or layout sheets.\n\nLIGHTING\nNight. The control center is lit by its screens. Light from the main monitor falls on the front of both faces. The rows of desks behind them stay dark.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Cold, neutral, almost colorless grade. The monitor is the only key light and the only accent. Sixty percent black, thirty percent cool grey midtones on faces and desk edges. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Exposure and color follow this section, not the reference images.\n\nCAMERA RHYTHM\n7 shots, 6 hard cuts. Accelerating. Each cut comes sooner than the last, each push-in is short, fast and stops hard. The last shot does not move at all.\n\nSHOT 05-01 | 00–03s | FREEZE\nREFS: <<<image_1>>>, <<<image_2>>>, <<<image_3>>>, <<<image_8>>>, <<<image_9>>>, <<<image_10>>>\nFrom behind and between their shoulders. Street camera footage plays inside the monitor bezel: the main suspect walks from the dark van toward the building. The camera rushes forward between them to the screen. At 02s the lead analyst's finger hits one key, the footage freezes on the main suspect's face, and the camera stops hard on it. Cut as the camera stops.\nLIGHT: The two backs are black shapes. The screen is bright but readable.\n\nSHOT 05-02 | 03–05s | BERLIN\nREFS: <<<image_4>>>\nThe Berlin archive photograph fills the whole frame, one still picture of the man. A fast push-in to his eyes that stops hard. Hard cut.\nLIGHT: Flat archive picture, neutral and slightly faded.\n\nSHOT 05-03 | 05–07s | MOSCOW\nREFS: <<<image_5>>>\nThe Moscow archive photograph fills the whole frame, the same man, his eyes at the same height in frame. The same fast push-in to his eyes. Hard cut.\nLIGHT: The same density and grade as the picture before it.\n\nSHOT 05-04 | 07–08s | LONDON\nREFS: <<<image_6>>>\nThe London archive photograph, already close on the same man's eyes. No movement. Hard cut.\nLIGHT: The same density and grade, closer and darker.\n\nSHOT 05-05 | 08–09s | BRUSSELS\nREFS: <<<image_7>>>\nThe Brussels archive photograph, even closer on the same eyes. No movement. Hard cut.\nLIGHT: The same density and grade, darkest at the edges.\n\nSHOT 05-05A | 09–11s | THEY KNOW\nREFS: <<<image_1>>>, <<<image_2>>>, <<<image_8>>>\nReverse angle from beside the monitor, medium close-up in three-quarter view, both faces in one crowded frame, the lead analyst nearer. The faces overlap slightly and fill the frame from forehead to collar. His eyes stop moving. The second analyst turns her head and looks at him. Nobody speaks. Cut on her look, before anyone reacts.\nLIGHT: The monitor lights the front planes of both faces. Half of the second analyst's face stays dark until she turns.\n\nSHOT 05-06 | 11–15s | THE SMALL SHAPE\nREFS: <<<image_9>>>\nA grey thermal-camera view of the building fills the frame. On the middle floor, the right apartment holds several large warm shapes around a table. The left apartment, wall to wall with it, holds one adult shape and one very small shape close together. The view holds dead still. Nobody points at the small shape. Hold to the end.\nLIGHT: Grey tones only, no color palette. The small shape is the brightest point.\n\nEND STATE AND EDIT\nThe two analysts have stopped working and nobody has spoken. End on the still thermal view with the very small shape visible.\n\nSOUND\nOne loud key hit. A hard camera-shutter click on each photograph, faster and faster. On the thermal view every sound stops except a low hum. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 05 | THE SAME MAN, FOUR CITIES\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCES\nThe lead analyst — @CHR-006/V01\nThe second analyst — @CHR-007/V01\nThe main suspect — @CHR-012/V05\nArchive photograph of the main suspect, Berlin — @CHR-012/V01\nArchive photograph of the main suspect, Moscow — @CHR-012/V02\nArchive photograph of the main suspect, London — @CHR-012/V03\nArchive photograph of the main suspect, Brussels — @CHR-012/V04\n\nLOCATION REFERENCES\nThe control center at night — @LOC-016/V01\nThe building, in the street footage and the thermal view — @LOC-001/V01\n\nVEHICLE REFERENCES\nThe dark van — @VEH-002/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe lead analyst and the second analyst sit side by side at one desk, facing the main monitor. The lead analyst is on frame left, right hand on the keyboard. The second analyst is on frame right, leaning in, both hands on the desk. The monitor stands between them in the center of frame. Seen from behind, their shoulders crowd the picture.\nThe reference images give identity, wardrobe, place and objects only. Do not show their labels, captions, panels or layout sheets.\n\nLIGHTING\nNight. The control center is lit by its screens. Light from the main monitor falls on the front of both faces. The rows of desks behind them stay dark.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Cold, neutral, almost colorless grade. The monitor is the only key light and the only accent. Sixty percent black, thirty percent cool grey midtones on faces and desk edges. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Exposure and color follow this section, not the reference images.\n\nCAMERA RHYTHM\n7 shots, 6 hard cuts. Accelerating. Each cut comes sooner than the last, each push-in is short, fast and stops hard. The last shot does not move at all.\n\nSHOT 05-01 | 00–03s | FREEZE\nREFS: @CHR-006/V01, @CHR-007/V01, @CHR-012/V05, @LOC-016/V01, @LOC-001/V01, @VEH-002/V01\nFrom behind and between their shoulders. Street camera footage plays inside the monitor bezel: the main suspect walks from the dark van toward the building. The camera rushes forward between them to the screen. At 02s the lead analyst's finger hits one key, the footage freezes on the main suspect's face, and the camera stops hard on it. Cut as the camera stops.\nLIGHT: The two backs are black shapes. The screen is bright but readable.\n\nSHOT 05-02 | 03–05s | BERLIN\nREFS: @CHR-012/V01\nThe Berlin archive photograph fills the whole frame, one still picture of the man. A fast push-in to his eyes that stops hard. Hard cut.\nLIGHT: Flat archive picture, neutral and slightly faded.\n\nSHOT 05-03 | 05–07s | MOSCOW\nREFS: @CHR-012/V02\nThe Moscow archive photograph fills the whole frame, the same man, his eyes at the same height in frame. The same fast push-in to his eyes. Hard cut.\nLIGHT: The same density and grade as the picture before it.\n\nSHOT 05-04 | 07–08s | LONDON\nREFS: @CHR-012/V03\nThe London archive photograph, already close on the same man's eyes. No movement. Hard cut.\nLIGHT: The same density and grade, closer and darker.\n\nSHOT 05-05 | 08–09s | BRUSSELS\nREFS: @CHR-012/V04\nThe Brussels archive photograph, even closer on the same eyes. No movement. Hard cut.\nLIGHT: The same density and grade, darkest at the edges.\n\nSHOT 05-05A | 09–11s | THEY KNOW\nREFS: @CHR-006/V01, @CHR-007/V01, @LOC-016/V01\nReverse angle from beside the monitor, medium close-up in three-quarter view, both faces in one crowded frame, the lead analyst nearer. The faces overlap slightly and fill the frame from forehead to collar. His eyes stop moving. The second analyst turns her head and looks at him. Nobody speaks. Cut on her look, before anyone reacts.\nLIGHT: The monitor lights the front planes of both faces. Half of the second analyst's face stays dark until she turns.\n\nSHOT 05-06 | 11–15s | THE SMALL SHAPE\nREFS: @LOC-001/V01\nA grey thermal-camera view of the building fills the frame. On the middle floor, the right apartment holds several large warm shapes around a table. The left apartment, wall to wall with it, holds one adult shape and one very small shape close together. The view holds dead still. Nobody points at the small shape. Hold to the end.\nLIGHT: Grey tones only, no color palette. The small shape is the brightest point.\n\nEND STATE AND EDIT\nThe two analysts have stopped working and nobody has spoken. End on the still thermal view with the very small shape visible.\n\nSOUND\nOne loud key hit. A hard camera-shutter click on each photograph, faster and faster. On the thermal view every sound stops except a low hum. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-006/V01",
+    "@CHR-007/V01",
+    "@CHR-012/V05",
+    "@CHR-012/V01",
+    "@CHR-012/V02",
+    "@CHR-012/V03",
+    "@CHR-012/V04",
+    "@LOC-016/V01",
+    "@LOC-001/V01",
+    "@VEH-002/V01"
+  ],
+  "sentRefs": [
+    "@CHR-006/V01",
+    "@CHR-007/V01",
+    "@CHR-012/V05",
+    "@CHR-012/V01",
+    "@CHR-012/V02",
+    "@CHR-012/V03",
+    "@CHR-012/V04",
+    "@LOC-016/V01",
+    "@LOC-001/V01",
+    "@VEH-002/V01"
+  ],
+  "createdAt": "2026-12-27T10:14:39.366Z",
+  "costCredits": null,
+  "costUsd": 1.7655,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2b6fb-ec00-7c32-9512-eadfb5867824/9841251b-6c14-4fd2-a474-650492c051dc.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2b6fb-ec00-7c32-9512-eadfb5867824",
+    "status_url": "https://api.higgsfield.ai/requests/01a2b6fb-ec00-7c32-9512-eadfb5867824/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2b6fb-ec00-7c32-9512-eadfb5867824/cancel",
+    "expires_at": "2027-01-03T10:14:29.150342+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2b6fb-ec00-7c32-9512-eadfb5867824/9841251b-6c14-4fd2-a474-650492c051dc.mp4"
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "jobId": "J-20261227-VG0",
+  "parentJobId": null,
+  "hfJobId": "01a2b701-bd10-7c63-8672-8501684dcc68",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 14",
+  "target": "PP-EP001-SC015-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP001/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 14 | THE LAST RAY\nDURATION 30 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCES\nThe agent's twelve-year-old daughter — <<<image_1>>>\nThe eight-year-old girl — <<<image_2>>>\nThe eight-year-old girl's mother — <<<image_3>>>\nThe shopkeeper — <<<image_4>>>\nThe bread carrier — <<<image_5>>>\nThe group of schoolchildren — <<<image_6>>>\n\nLOCATION REFERENCES\nThe daughter's desk in the morning — <<<image_7>>>\nThe eight-year-old girl's living room in the morning — <<<image_8>>>\nThe eight-year-old girl's desk in the morning — <<<image_9>>>\nThe grocery shop — <<<image_10>>>\nThe street in the morning — <<<image_11>>>\n\nPROP REFERENCES\nCardigan on the back of the empty chair — <<<image_18>>>\nThe open notebook — <<<image_12>>>\nThe unfinished sun drawing, one ray missing — <<<image_13>>>\nThe yellow pencils: the broken one lies on the desk, the new intact one is in the cup — <<<image_14>>>\nThe same sun drawing, finished — <<<image_15>>>\n\nVEHICLE REFERENCES\nThe bread van — <<<image_16>>>\nThe black sedan, outside — <<<image_17>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nDaughter's room: she sleeps at the right end of the desk, head on her notebook, facing left, the phone beside her right hand. The empty chair is at the left end, the window behind the desk.\nEight-year-old's room: the room has two tall windows side by side, and the desk is under the left one. The drawing lies flat on it with a broken pencil beside it. A cup of pencils stands on the right end of the desk, the lamp on the small side table at its left is off. The mother stands at the right window. The girl stands in the middle of the room, facing the windows.\nStreet: the grocery shop, at the foot of the apartment building, is on frame left with its metal shutter down. The bread van is parked beside it, rear doors open, the bread carrier behind it with a crate of bread. The black sedan is parked on the far side of the street, frame center.\nThe reference images give identity, wardrobe, place and objects only. Do not show their labels, captions, panels or layout sheets.\n\nLIGHTING\nClear morning. Sunlight enters both rooms through their windows and falls on the desks. In the street it is the same clear morning in every shot: the sun comes from behind the buildings and shines on the wet ground.\nVery wide-angle lens kept physically close, straight lines stay straight, deep focus. Sun from behind or from the side, never flat from the front. In the rooms a warm natural grade, soft shadow, sunlight as the accent. In the street plain, honest daylight with slightly lower color. Natural color, true blacks, detail held in highlights and shadows, fine film grain. No glow filter, no stylized grade.\nExposure stays fixed inside each shot. Exposure and color follow this section, not the reference images.\n\nCAMERA RHYTHM\n8 shots, 7 hard cuts. Two speeds. For twenty-one seconds the block is calm. Then the shutter slams up and the street comes at us in short hard cuts, everyday and full of life. The last shot goes still again.\n\nSHOT 14-01 | 00–05s | THE ANSWER\nREFS: <<<image_1>>>, <<<image_7>>>, <<<image_18>>>, <<<image_12>>>\nMedium close side view at desk height, camera locked, the bright window above the desk. The phone lights up and vibrates against the wood. The daughter lifts her head, takes it with her right hand and reads it, the screen turned away from us. She smiles, puts it down and closes the notebook with her palm. Cut on the notebook closing.\nLIGHT: Morning sun from the window behind the desk, on the edge of her hair and across the notebook. Face in soft shadow with full detail.\n\nSHOT 14-02 | 05–12s | THE WINDOW OPENS\nREFS: <<<image_2>>>, <<<image_3>>>, <<<image_8>>>, <<<image_9>>>, <<<image_13>>>, <<<image_14>>>\nThe camera follows the eight-year-old from behind at her height as she walks toward the windows. On frame right the mother pulls the right window open and wind lifts the curtain toward us. The left window, above the desk, stays closed. The girl sits down at the desk facing it. The camera stops behind her shoulder. Cut as she reaches for the pencil cup.\nLIGHT: Straight into the light: the windows are bright but keep detail, the curtain glows, the girl is a small backlit figure until she sits in the sun.\n\nSHOT 14-03 | 12–18s | FINISHED\nREFS: <<<image_2>>>, <<<image_9>>>, <<<image_13>>>, <<<image_15>>>, <<<image_14>>>\nExtreme close-up straight down from above the desk, camera locked. The sun fills the frame. The girl's right hand enters from the bottom with a new yellow pencil, goes to the empty gap at the upper right of the sun and draws the missing ray to its end. She lifts the pencil out of frame. Direct sunlight slides across the paper until it covers the whole drawing. Cut when the light has covered the sun.\nLIGHT: Sun rakes across the paper from the window side. When it covers the drawing, the yellow is warm and clean, not burned out.\n\nSHOT 14-03A | 18–21s | SHE LOOKS AT IT\nREFS: <<<image_2>>>, <<<image_9>>>\nClose-up of the girl in three-quarter view at her eye level, camera locked. She looks down at the paper. She is calm. Nobody moves. Cut hard on the noise of the shutter.\nLIGHT: Window light on one side of her face, the other side in soft shadow, light bouncing up from the paper.\n\nSHOT 14-04 | 21–23s | THE SHUTTER\nREFS: <<<image_4>>>, <<<image_10>>>\nLow and close on the metal shutter of the grocery shop. It flies up with a crash and the shopkeeper's legs and apron are behind it. Hard cut.\nLIGHT: Hard morning light on the lower half of the shutter, the shop behind it still dark.\n\nSHOT 14-04A | 23–25s | BREAD\nREFS: <<<image_5>>>, <<<image_16>>>, <<<image_10>>>\nThe camera travels sideways beside the crate of bread at the bread carrier's walking speed, from the white van to the shop door. The bread fills the lower half of frame. He is smiling at someone out of frame. Cut at the shop door.\nLIGHT: Backlight on the bread and on the edge of his face, the street readable behind him.\n\nSHOT 14-04B | 25–27s | LATE FOR SCHOOL\nREFS: <<<image_6>>>, <<<image_11>>>\nAt a child's height on the pavement. Four schoolchildren run straight at the camera and past it on both sides, backpacks jumping. The camera whips around after them and stops on the street. Cut as the camera stops.\nLIGHT: Low sun behind the running children, long shadows toward the camera.\n\nSHOT 14-04C | 27–30s | NOBODY LOOKS\nREFS: <<<image_11>>>, <<<image_17>>>, <<<image_6>>>\nMedium-wide from the pavement, camera locked. The black sedan pulls out from the far side of the street and leaves on frame right, behind the running children. Nobody turns to look. It is gone. Hold on the empty parking place.\nLIGHT: Even open shade on the pavement, sun on the far side where the car was.\n\nEND STATE AND EDIT\nThe sun on the drawing is finished. The daughter has read her answer. The black sedan has left and the street goes on without noticing. End on the empty parking place.\n\nSOUND\nOne phone vibration on wood, a notebook closing, a window latch, curtain in the wind, pencil on paper, close and loud. Then a crashing shutter, bread crate, children shouting without words, running feet, traffic. A car driving away under all of it. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 14 | THE LAST RAY\nDURATION 30 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCES\nThe agent's twelve-year-old daughter — @CHR-005/V01\nThe eight-year-old girl — @CHR-003/V01\nThe eight-year-old girl's mother — @CHR-004/V01\nThe shopkeeper — @CHR-021/V01\nThe bread carrier — @CHR-022/V01\nThe group of schoolchildren — @GRP-001/V01\n\nLOCATION REFERENCES\nThe daughter's desk in the morning — @LOC-013/V02\nThe eight-year-old girl's living room in the morning — @LOC-008/V04\nThe eight-year-old girl's desk in the morning — @LOC-009/V02\nThe grocery shop — @LOC-017/V01\nThe street in the morning — @LOC-001/V04\n\nPROP REFERENCES\nCardigan on the back of the empty chair — @COS-001/V01\nThe open notebook — @PRP-004/V01\nThe unfinished sun drawing, one ray missing — @PRP-002/V01\nThe yellow pencils: the broken one lies on the desk, the new intact one is in the cup — @PRP-003/V01\nThe same sun drawing, finished — @PRP-002/V02\n\nVEHICLE REFERENCES\nThe bread van — @VEH-005/V01\nThe black sedan, outside — @VEH-001/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nDaughter's room: she sleeps at the right end of the desk, head on her notebook, facing left, the phone beside her right hand. The empty chair is at the left end, the window behind the desk.\nEight-year-old's room: the room has two tall windows side by side, and the desk is under the left one. The drawing lies flat on it with a broken pencil beside it. A cup of pencils stands on the right end of the desk, the lamp on the small side table at its left is off. The mother stands at the right window. The girl stands in the middle of the room, facing the windows.\nStreet: the grocery shop, at the foot of the apartment building, is on frame left with its metal shutter down. The bread van is parked beside it, rear doors open, the bread carrier behind it with a crate of bread. The black sedan is parked on the far side of the street, frame center.\nThe reference images give identity, wardrobe, place and objects only. Do not show their labels, captions, panels or layout sheets.\n\nLIGHTING\nClear morning. Sunlight enters both rooms through their windows and falls on the desks. In the street it is the same clear morning in every shot: the sun comes from behind the buildings and shines on the wet ground.\nVery wide-angle lens kept physically close, straight lines stay straight, deep focus. Sun from behind or from the side, never flat from the front. In the rooms a warm natural grade, soft shadow, sunlight as the accent. In the street plain, honest daylight with slightly lower color. Natural color, true blacks, detail held in highlights and shadows, fine film grain. No glow filter, no stylized grade.\nExposure stays fixed inside each shot. Exposure and color follow this section, not the reference images.\n\nCAMERA RHYTHM\n8 shots, 7 hard cuts. Two speeds. For twenty-one seconds the block is calm. Then the shutter slams up and the street comes at us in short hard cuts, everyday and full of life. The last shot goes still again.\n\nSHOT 14-01 | 00–05s | THE ANSWER\nREFS: @CHR-005/V01, @LOC-013/V02, @COS-001/V01, @PRP-004/V01\nMedium close side view at desk height, camera locked, the bright window above the desk. The phone lights up and vibrates against the wood. The daughter lifts her head, takes it with her right hand and reads it, the screen turned away from us. She smiles, puts it down and closes the notebook with her palm. Cut on the notebook closing.\nLIGHT: Morning sun from the window behind the desk, on the edge of her hair and across the notebook. Face in soft shadow with full detail.\n\nSHOT 14-02 | 05–12s | THE WINDOW OPENS\nREFS: @CHR-003/V01, @CHR-004/V01, @LOC-008/V04, @LOC-009/V02, @PRP-002/V01, @PRP-003/V01\nThe camera follows the eight-year-old from behind at her height as she walks toward the windows. On frame right the mother pulls the right window open and wind lifts the curtain toward us. The left window, above the desk, stays closed. The girl sits down at the desk facing it. The camera stops behind her shoulder. Cut as she reaches for the pencil cup.\nLIGHT: Straight into the light: the windows are bright but keep detail, the curtain glows, the girl is a small backlit figure until she sits in the sun.\n\nSHOT 14-03 | 12–18s | FINISHED\nREFS: @CHR-003/V01, @LOC-009/V02, @PRP-002/V01, @PRP-002/V02, @PRP-003/V01\nExtreme close-up straight down from above the desk, camera locked. The sun fills the frame. The girl's right hand enters from the bottom with a new yellow pencil, goes to the empty gap at the upper right of the sun and draws the missing ray to its end. She lifts the pencil out of frame. Direct sunlight slides across the paper until it covers the whole drawing. Cut when the light has covered the sun.\nLIGHT: Sun rakes across the paper from the window side. When it covers the drawing, the yellow is warm and clean, not burned out.\n\nSHOT 14-03A | 18–21s | SHE LOOKS AT IT\nREFS: @CHR-003/V01, @LOC-009/V02\nClose-up of the girl in three-quarter view at her eye level, camera locked. She looks down at the paper. She is calm. Nobody moves. Cut hard on the noise of the shutter.\nLIGHT: Window light on one side of her face, the other side in soft shadow, light bouncing up from the paper.\n\nSHOT 14-04 | 21–23s | THE SHUTTER\nREFS: @CHR-021/V01, @LOC-017/V01\nLow and close on the metal shutter of the grocery shop. It flies up with a crash and the shopkeeper's legs and apron are behind it. Hard cut.\nLIGHT: Hard morning light on the lower half of the shutter, the shop behind it still dark.\n\nSHOT 14-04A | 23–25s | BREAD\nREFS: @CHR-022/V01, @VEH-005/V01, @LOC-017/V01\nThe camera travels sideways beside the crate of bread at the bread carrier's walking speed, from the white van to the shop door. The bread fills the lower half of frame. He is smiling at someone out of frame. Cut at the shop door.\nLIGHT: Backlight on the bread and on the edge of his face, the street readable behind him.\n\nSHOT 14-04B | 25–27s | LATE FOR SCHOOL\nREFS: @GRP-001/V01, @LOC-001/V04\nAt a child's height on the pavement. Four schoolchildren run straight at the camera and past it on both sides, backpacks jumping. The camera whips around after them and stops on the street. Cut as the camera stops.\nLIGHT: Low sun behind the running children, long shadows toward the camera.\n\nSHOT 14-04C | 27–30s | NOBODY LOOKS\nREFS: @LOC-001/V04, @VEH-001/V01, @GRP-001/V01\nMedium-wide from the pavement, camera locked. The black sedan pulls out from the far side of the street and leaves on frame right, behind the running children. Nobody turns to look. It is gone. Hold on the empty parking place.\nLIGHT: Even open shade on the pavement, sun on the far side where the car was.\n\nEND STATE AND EDIT\nThe sun on the drawing is finished. The daughter has read her answer. The black sedan has left and the street goes on without noticing. End on the empty parking place.\n\nSOUND\nOne phone vibration on wood, a notebook closing, a window latch, curtain in the wind, pencil on paper, close and loud. Then a crashing shutter, bread crate, children shouting without words, running feet, traffic. A car driving away under all of it. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 30,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-005/V01",
+    "@CHR-003/V01",
+    "@CHR-004/V01",
+    "@CHR-021/V01",
+    "@CHR-022/V01",
+    "@GRP-001/V01",
+    "@LOC-013/V02",
+    "@LOC-008/V04",
+    "@LOC-009/V02",
+    "@LOC-017/V01",
+    "@LOC-001/V04",
+    "@PRP-004/V01",
+    "@PRP-002/V01",
+    "@PRP-003/V01",
+    "@PRP-002/V02",
+    "@VEH-005/V01",
+    "@VEH-001/V01",
+    "@COS-001/V01"
+  ],
+  "sentRefs": [
+    "@CHR-005/V01",
+    "@CHR-003/V01",
+    "@CHR-004/V01",
+    "@CHR-021/V01",
+    "@CHR-022/V01",
+    "@GRP-001/V01",
+    "@LOC-013/V02",
+    "@LOC-008/V04",
+    "@LOC-009/V02",
+    "@LOC-017/V01",
+    "@LOC-001/V04",
+    "@PRP-004/V01",
+    "@PRP-002/V01",
+    "@PRP-003/V01",
+    "@PRP-002/V02",
+    "@VEH-005/V01",
+    "@VEH-001/V01",
+    "@COS-001/V01"
+  ],
+  "createdAt": "2026-12-27T10:32:53.223Z",
+  "costCredits": null,
+  "costUsd": 3.531,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2b701-bd10-7c63-8672-8501684dcc68/a16c9563-bceb-4e10-99d6-3158d3d94e96.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2b701-bd10-7c63-8672-8501684dcc68",
+    "status_url": "https://api.higgsfield.ai/requests/01a2b701-bd10-7c63-8672-8501684dcc68/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2b701-bd10-7c63-8672-8501684dcc68/cancel",
+    "expires_at": "2027-01-03T10:32:50.699771+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2b701-bd10-7c63-8672-8501684dcc68/a16c9563-bceb-4e10-99d6-3158d3d94e96.mp4"
+    }
+  }
+}

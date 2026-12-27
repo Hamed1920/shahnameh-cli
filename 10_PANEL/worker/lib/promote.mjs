@@ -448,21 +448,27 @@ export async function reject(decision) {
  * never queues.
  */
 /**
- * Put a discarded take back on Review (a 'reopened' decision): the reviewer
- * changed their mind. Only a discarded take: an accepted one is filed and a
- * denied one was regenerated. Its job.json never left _staging; only the file
- * comes back. The discard stays in the review log -- that is what happened --
- * and the reopen after it is what reads it forward.
+ * Put a discarded or denied take back on Review (a 'reopened' decision): the
+ * reviewer wants to keep looking at it, or download it. Not an accepted one:
+ * that is filed. Its job.json never left _staging; only the file comes back,
+ * from _discarded or from _rejected. A denied take's regeneration, if one was
+ * queued, stands; the take is only visible again. The discard or denial stays in
+ * the review log -- that is what happened -- and the reopen after it is what
+ * reads it forward. _rejected/index.jsonl (the learning signal) is untouched.
  */
 export async function reopen(decision) {
   const dest = path.join(ROOT, decision.candidate)
-  const src = path.join(P.discarded, decision.hfJobId ?? '', path.basename(dest))
-  try {
-    await fs.access(src)
-  } catch {
+  const name = path.basename(dest)
+  // A discarded take waits in _discarded, a denied one in _rejected. Either comes back.
+  let src = null
+  for (const dir of [P.discarded, P.rejected]) {
+    const candidate = path.join(dir, decision.hfJobId ?? '', name)
+    try { await fs.access(candidate); src = candidate; break } catch { /* not here */ }
+  }
+  if (!src) {
     // Applied once already (the same reopen sent twice): nothing to move.
     try { await fs.access(dest); return rel(dest) } catch { /* not back either */ }
-    throw new FilingError(`${decision.candidate} is not in 09_OUTPUT/_discarded, so there is nothing to put back`)
+    throw new FilingError(`${decision.candidate} is not in 09_OUTPUT/_discarded or _rejected, so there is nothing to put back`)
   }
   await fs.mkdir(path.dirname(dest), { recursive: true })
   await fs.copyFile(src, dest)

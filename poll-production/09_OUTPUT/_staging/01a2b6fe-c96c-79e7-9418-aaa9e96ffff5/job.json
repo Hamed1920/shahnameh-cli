@@ -1,0 +1,67 @@
+{
+  "jobId": "J-20261227-DF6",
+  "parentJobId": null,
+  "hfJobId": "01a2b6fe-c96c-79e7-9418-aaa9e96ffff5",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 09",
+  "target": "PP-EP001-SC011-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP001/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 09 | SMOKE AT THE DOOR\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCES\nThe door guard — <<<image_1>>>\nField officer A, in his field look — <<<image_2>>>\nField officer B, in his field look — <<<image_3>>>\nThe eight-year-old girl — <<<image_4>>>\nThe eight-year-old girl's mother — <<<image_5>>>\n\nLOCATION REFERENCES\nThe middle-floor corridor with two doors facing each other — <<<image_6>>>\nThe eight-year-old girl's living room at night, looking from the window toward the front door — <<<image_7>>>\nThe eight-year-old girl's front door, seen from inside — <<<image_8>>>\nThe basement with the electrical panel — <<<image_9>>>\n\nPROP REFERENCES\nPink shoes on the floor beside the left door — <<<image_10>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nCorridor, seen from the stairwell at its near end: left door closed with the pink shoes beside it, right door closed, a plain wall at the far end. The guard stands with his back to the right door, facing left. The two men are in the dark stairwell, on both sides of the camera, not yet in frame.\nGirl's living room: the girl is standing by the desk at the window. On the opposite side of the room an open doorway leads into a short hallway with the apartment door at its end. The mother stands beside that doorway.\nThe reference images give identity, wardrobe, place and objects only. Do not show their labels, captions, panels or layout sheets.\n\nLIGHTING\nNight. The corridor has one weak ceiling lamp. The girl's living room is lit by its table lamps, and the hallway behind it by a ceiling lamp. The basement has one ceiling lamp and a grey electrical cabinet on the wall, its door open.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Neutral corridor and basement, brown-amber home. Smoke catches the ceiling light and becomes the brightest surface, then the frame ends in full black. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Exposure and color follow this section, not the reference images.\n\nCAMERA RHYTHM\n4 shots, 3 hard cuts. Stillness, a sudden blow, then speed. The violent moment is shown plainly, in one wide locked shot, and is over in less than a second. After it the camera moves with the mother and child, and the block ends in black.\n\nSHOT 09-01 | 00–04s | THE GUARD IS GONE\nREFS: <<<image_1>>>, <<<image_2>>>, <<<image_3>>>, <<<image_6>>>, <<<image_10>>>\nPlain wide shot from the stairwell, camera locked, slightly off the center line of the corridor. The two doors stand near the left and right edges, the ceiling lamp at the top of frame, the floor in the bottom third. For two seconds nothing happens. The guard shifts his weight. At 02s field officer A and field officer B step in from both sides of the camera with their backs to us, take him by the arms and pull him toward us and out of frame, clumsy and fast, in less than a second. The corridor is empty. White smoke comes along the floor from the far end and covers the shoes. Cut when the smoke covers the shoes.\nLIGHT: One pool from the ceiling lamp, the guard under it with his eyes in shadow, both doors at the edges of the light. When he is gone, the smoke fills the empty pool.\n\nSHOT 09-02 | 04–06s | SHE HEARS IT\nREFS: <<<image_4>>>, <<<image_5>>>, <<<image_7>>>\nMedium shot at the girl's eye level, camera at the window side, looking into the room, moving behind her at exactly her speed as she walks away from the desk. A dull thud. She stops and the camera stops in the same instant, with no drift. Her head turns toward the apartment door in the background. Cut as her head stops turning.\nLIGHT: Warm table lamps from the side. The hallway behind her is darker than the room.\n\nSHOT 09-03 | 06–11s | THE WHITE WALL\nREFS: <<<image_4>>>, <<<image_5>>>, <<<image_8>>>, <<<image_6>>>\nThe camera follows the mother and the girl from behind, at the girl's height, fast down the short hallway toward the door. The mother is on frame left, the girl on frame right, hand in hand. The mother pulls the door open with her left hand. The doorway is one solid wall of white smoke. They stop dead and the camera stops with them. The girl moves behind her mother's arm. Hold. Cut out of the stillness.\nLIGHT: The hallway lamp makes the smoke glow white and flat. Against it the mother and the girl are nearly silhouettes.\n\nSHOT 09-04 | 11–15s | THE CABLE\nREFS: <<<image_9>>>\nExtreme close-up in the basement. Two gloved hands, their owner unseen, swing a pair of large long-handled cable cutters in from frame right around a thick black cable. A fast push-in to the blades. At 13s they shut. The lamp dies and the frame is completely black. Hold black to the end.\nLIGHT: One light from above on the blades and the cable. After the cut there is no light at all, not even a screen or a crack under a door.\n\nEND STATE AND EDIT\nThe guard is gone, the mother and the girl stand hand in hand at their open door in front of the smoke, the electricity is off. End on full black.\n\nSOUND\nA quiet corridor hum. A short scuffle of shoes and cloth, no shouting. The hiss of smoke. A dull thud heard through a wall. Running steps, a door handle. One huge metal snap, then absolute silence on black. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 09 | SMOKE AT THE DOOR\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCES\nThe door guard — @CHR-014/V01\nField officer A, in his field look — @CHR-009/V02\nField officer B, in his field look — @CHR-010/V02\nThe eight-year-old girl — @CHR-003/V01\nThe eight-year-old girl's mother — @CHR-004/V01\n\nLOCATION REFERENCES\nThe middle-floor corridor with two doors facing each other — @LOC-005/V01\nThe eight-year-old girl's living room at night, looking from the window toward the front door — @LOC-008/V05\nThe eight-year-old girl's front door, seen from inside — @LOC-011/V01\nThe basement with the electrical panel — @LOC-015/V01\n\nPROP REFERENCES\nPink shoes on the floor beside the left door — @PRP-001/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nCorridor, seen from the stairwell at its near end: left door closed with the pink shoes beside it, right door closed, a plain wall at the far end. The guard stands with his back to the right door, facing left. The two men are in the dark stairwell, on both sides of the camera, not yet in frame.\nGirl's living room: the girl is standing by the desk at the window. On the opposite side of the room an open doorway leads into a short hallway with the apartment door at its end. The mother stands beside that doorway.\nThe reference images give identity, wardrobe, place and objects only. Do not show their labels, captions, panels or layout sheets.\n\nLIGHTING\nNight. The corridor has one weak ceiling lamp. The girl's living room is lit by its table lamps, and the hallway behind it by a ceiling lamp. The basement has one ceiling lamp and a grey electrical cabinet on the wall, its door open.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Neutral corridor and basement, brown-amber home. Smoke catches the ceiling light and becomes the brightest surface, then the frame ends in full black. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Exposure and color follow this section, not the reference images.\n\nCAMERA RHYTHM\n4 shots, 3 hard cuts. Stillness, a sudden blow, then speed. The violent moment is shown plainly, in one wide locked shot, and is over in less than a second. After it the camera moves with the mother and child, and the block ends in black.\n\nSHOT 09-01 | 00–04s | THE GUARD IS GONE\nREFS: @CHR-014/V01, @CHR-009/V02, @CHR-010/V02, @LOC-005/V01, @PRP-001/V01\nPlain wide shot from the stairwell, camera locked, slightly off the center line of the corridor. The two doors stand near the left and right edges, the ceiling lamp at the top of frame, the floor in the bottom third. For two seconds nothing happens. The guard shifts his weight. At 02s field officer A and field officer B step in from both sides of the camera with their backs to us, take him by the arms and pull him toward us and out of frame, clumsy and fast, in less than a second. The corridor is empty. White smoke comes along the floor from the far end and covers the shoes. Cut when the smoke covers the shoes.\nLIGHT: One pool from the ceiling lamp, the guard under it with his eyes in shadow, both doors at the edges of the light. When he is gone, the smoke fills the empty pool.\n\nSHOT 09-02 | 04–06s | SHE HEARS IT\nREFS: @CHR-003/V01, @CHR-004/V01, @LOC-008/V05\nMedium shot at the girl's eye level, camera at the window side, looking into the room, moving behind her at exactly her speed as she walks away from the desk. A dull thud. She stops and the camera stops in the same instant, with no drift. Her head turns toward the apartment door in the background. Cut as her head stops turning.\nLIGHT: Warm table lamps from the side. The hallway behind her is darker than the room.\n\nSHOT 09-03 | 06–11s | THE WHITE WALL\nREFS: @CHR-003/V01, @CHR-004/V01, @LOC-011/V01, @LOC-005/V01\nThe camera follows the mother and the girl from behind, at the girl's height, fast down the short hallway toward the door. The mother is on frame left, the girl on frame right, hand in hand. The mother pulls the door open with her left hand. The doorway is one solid wall of white smoke. They stop dead and the camera stops with them. The girl moves behind her mother's arm. Hold. Cut out of the stillness.\nLIGHT: The hallway lamp makes the smoke glow white and flat. Against it the mother and the girl are nearly silhouettes.\n\nSHOT 09-04 | 11–15s | THE CABLE\nREFS: @LOC-015/V01\nExtreme close-up in the basement. Two gloved hands, their owner unseen, swing a pair of large long-handled cable cutters in from frame right around a thick black cable. A fast push-in to the blades. At 13s they shut. The lamp dies and the frame is completely black. Hold black to the end.\nLIGHT: One light from above on the blades and the cable. After the cut there is no light at all, not even a screen or a crack under a door.\n\nEND STATE AND EDIT\nThe guard is gone, the mother and the girl stand hand in hand at their open door in front of the smoke, the electricity is off. End on full black.\n\nSOUND\nA quiet corridor hum. A short scuffle of shoes and cloth, no shouting. The hiss of smoke. A dull thud heard through a wall. Running steps, a door handle. One huge metal snap, then absolute silence on black. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-014/V01",
+    "@CHR-009/V02",
+    "@CHR-010/V02",
+    "@CHR-003/V01",
+    "@CHR-004/V01",
+    "@LOC-005/V01",
+    "@LOC-008/V05",
+    "@LOC-011/V01",
+    "@LOC-015/V01",
+    "@PRP-001/V01"
+  ],
+  "sentRefs": [
+    "@CHR-014/V01",
+    "@CHR-009/V02",
+    "@CHR-010/V02",
+    "@CHR-003/V01",
+    "@CHR-004/V01",
+    "@LOC-005/V01",
+    "@LOC-008/V05",
+    "@LOC-011/V01",
+    "@LOC-015/V01",
+    "@PRP-001/V01"
+  ],
+  "createdAt": "2026-12-27T10:17:45.412Z",
+  "costCredits": null,
+  "costUsd": 1.7655,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2b6fe-c96c-79e7-9418-aaa9e96ffff5/0e2189e4-f284-4a52-8aea-107e6f17327b.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2b6fe-c96c-79e7-9418-aaa9e96ffff5",
+    "status_url": "https://api.higgsfield.ai/requests/01a2b6fe-c96c-79e7-9418-aaa9e96ffff5/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2b6fe-c96c-79e7-9418-aaa9e96ffff5/cancel",
+    "expires_at": "2027-01-03T10:17:35.491602+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2b6fe-c96c-79e7-9418-aaa9e96ffff5/0e2189e4-f284-4a52-8aea-107e6f17327b.mp4"
+    }
+  }
+}

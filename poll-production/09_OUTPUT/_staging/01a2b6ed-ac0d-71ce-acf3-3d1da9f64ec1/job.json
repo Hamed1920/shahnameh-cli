@@ -1,0 +1,55 @@
+{
+  "jobId": "J-20261227-8XB",
+  "parentJobId": null,
+  "hfJobId": "01a2b6ed-ac0d-71ce-acf3-3d1da9f64ec1",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN R1",
+  "target": "PP-EP001-SC001-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP001/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN R1 | THE WATCHER, THREE TIMES\nDURATION 30 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCES\nThe old man, seen only from behind — <<<image_1>>>\n\nLOCATION REFERENCES\nThe building across the street at night — <<<image_2>>>\nThe same building at dawn — <<<image_3>>>\n\nVEHICLE REFERENCES\nInside the parked car — <<<image_4>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe old man sits in the back seat on frame left, his back to the camera in three-quarter, his head turned slightly right toward the window. His face is hidden. His hands are below frame and he holds nothing. The dark car roof closes the top of the frame. The window fills the right half of frame. Through it, across the street, stands the building: the lamp-lit entrance at ground level, and two lit windows side by side on the same middle floor, on the right half of the facade.\nThe reference images give identity, wardrobe, place and objects only. Do not show their labels, captions, panels or layout sheets.\n\nLIGHTING\nInside the parked car it is dark. The only light comes from outside, through the side window on frame right, and draws a thin edge along the old man's right ear and shoulder. The seat, the roof and the lower left of frame stay black.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Camera level. The night keeps the cool undertone of the location, but almost drained of color: no blue wash, no teal, no moonlight. In the two night shots most of the frame is black, the rest is dim neutral midtones on the glass, and the only accent is the warm glow of the two windows, then the red pulse. In the dawn shot the lens and frame stay the same and only the light changes: natural color, a low warm sun as the accent. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Exposure and color follow this section, not the reference images.\n\nCAMERA RHYTHM\n3 shots, 2 hard cuts. Dead still. One tripod position on the back seat behind his left shoulder, eye level. The camera, his position and the position of the building in frame are identical in all three shots. No pan, no push, no focus change. The stillness is the point.\n\nSHOT R1-01 | 00–10s | NIGHT\nREFS: <<<image_1>>>, <<<image_4>>>, <<<image_2>>>\nMedium shot from behind his shoulder. Raindrops slide down the glass. The two windows glow on the building. He does not move except for slow breathing. Hard cut on a raindrop reaching the bottom of the glass.\nLIGHT: The street light draws a thin rim on his ear and shoulder. The rest of him is a black shape, darker than the street.\n\nSHOT R1-02 | 10–20s | THE LIGHTS GO OUT\nREFS: <<<image_1>>>, <<<image_4>>>, <<<image_2>>>\nSame tripod position and frame, still night. At 12s the building goes dark in one blow, every window at once. A weak red light starts pulsing behind the glass of the entrance door. His shoulders stop rising for one breath. He does not turn. Cut two seconds after he freezes.\nLIGHT: When the windows die, the accent moves to the weak red pulse in the doorway. His outline almost disappears.\n\nSHOT R1-03 | 20–30s | DAWN\nREFS: <<<image_1>>>, <<<image_4>>>, <<<image_3>>>\nSame tripod position and frame, now dawn. The rain has stopped and dry marks remain on the glass. Low sunlight comes from frame right, moves over the building and reaches the edge of his hair and right shoulder. The left one of the two middle-floor windows catches the sun. He sits exactly as before. Hold to the end.\nLIGHT: Low sun from frame right gives his hair and shoulder a warm edge. The interior stays in soft shadow, his face stays hidden.\n\nEND STATE AND EDIT\nThe old man is in the same position as at the start, still looking at the building. This block is cut apart in the edit into three separate shots, so the frame must match exactly in all three.\n\nSOUND\nShot 1: light rain on the roof. Shot 2: a heavy electrical thud, then rain and a distant fire alarm. Shot 3: no rain, a few birds. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN R1 | THE WATCHER, THREE TIMES\nDURATION 30 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCES\nThe old man, seen only from behind — @CHR-001/V01\n\nLOCATION REFERENCES\nThe building across the street at night — @LOC-001/V01\nThe same building at dawn — @LOC-001/V03\n\nVEHICLE REFERENCES\nInside the parked car — @VEH-001/V03\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe old man sits in the back seat on frame left, his back to the camera in three-quarter, his head turned slightly right toward the window. His face is hidden. His hands are below frame and he holds nothing. The dark car roof closes the top of the frame. The window fills the right half of frame. Through it, across the street, stands the building: the lamp-lit entrance at ground level, and two lit windows side by side on the same middle floor, on the right half of the facade.\nThe reference images give identity, wardrobe, place and objects only. Do not show their labels, captions, panels or layout sheets.\n\nLIGHTING\nInside the parked car it is dark. The only light comes from outside, through the side window on frame right, and draws a thin edge along the old man's right ear and shoulder. The seat, the roof and the lower left of frame stay black.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Camera level. The night keeps the cool undertone of the location, but almost drained of color: no blue wash, no teal, no moonlight. In the two night shots most of the frame is black, the rest is dim neutral midtones on the glass, and the only accent is the warm glow of the two windows, then the red pulse. In the dawn shot the lens and frame stay the same and only the light changes: natural color, a low warm sun as the accent. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Exposure and color follow this section, not the reference images.\n\nCAMERA RHYTHM\n3 shots, 2 hard cuts. Dead still. One tripod position on the back seat behind his left shoulder, eye level. The camera, his position and the position of the building in frame are identical in all three shots. No pan, no push, no focus change. The stillness is the point.\n\nSHOT R1-01 | 00–10s | NIGHT\nREFS: @CHR-001/V01, @VEH-001/V03, @LOC-001/V01\nMedium shot from behind his shoulder. Raindrops slide down the glass. The two windows glow on the building. He does not move except for slow breathing. Hard cut on a raindrop reaching the bottom of the glass.\nLIGHT: The street light draws a thin rim on his ear and shoulder. The rest of him is a black shape, darker than the street.\n\nSHOT R1-02 | 10–20s | THE LIGHTS GO OUT\nREFS: @CHR-001/V01, @VEH-001/V03, @LOC-001/V01\nSame tripod position and frame, still night. At 12s the building goes dark in one blow, every window at once. A weak red light starts pulsing behind the glass of the entrance door. His shoulders stop rising for one breath. He does not turn. Cut two seconds after he freezes.\nLIGHT: When the windows die, the accent moves to the weak red pulse in the doorway. His outline almost disappears.\n\nSHOT R1-03 | 20–30s | DAWN\nREFS: @CHR-001/V01, @VEH-001/V03, @LOC-001/V03\nSame tripod position and frame, now dawn. The rain has stopped and dry marks remain on the glass. Low sunlight comes from frame right, moves over the building and reaches the edge of his hair and right shoulder. The left one of the two middle-floor windows catches the sun. He sits exactly as before. Hold to the end.\nLIGHT: Low sun from frame right gives his hair and shoulder a warm edge. The interior stays in soft shadow, his face stays hidden.\n\nEND STATE AND EDIT\nThe old man is in the same position as at the start, still looking at the building. This block is cut apart in the edit into three separate shots, so the frame must match exactly in all three.\n\nSOUND\nShot 1: light rain on the roof. Shot 2: a heavy electrical thud, then rain and a distant fire alarm. Shot 3: no rain, a few birds. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 30,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-001/V01",
+    "@LOC-001/V01",
+    "@LOC-001/V03",
+    "@VEH-001/V03"
+  ],
+  "sentRefs": [
+    "@CHR-001/V01",
+    "@LOC-001/V01",
+    "@LOC-001/V03",
+    "@VEH-001/V03"
+  ],
+  "createdAt": "2026-12-27T09:59:28.864Z",
+  "costCredits": null,
+  "costUsd": 3.531,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2b6ed-ac0d-71ce-acf3-3d1da9f64ec1/9745a6c5-b14b-44ae-bd94-3c0b25fff5e2.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2b6ed-ac0d-71ce-acf3-3d1da9f64ec1",
+    "status_url": "https://api.higgsfield.ai/requests/01a2b6ed-ac0d-71ce-acf3-3d1da9f64ec1/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2b6ed-ac0d-71ce-acf3-3d1da9f64ec1/cancel",
+    "expires_at": "2027-01-03T09:59:19.754389+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2b6ed-ac0d-71ce-acf3-3d1da9f64ec1/9745a6c5-b14b-44ae-bd94-3c0b25fff5e2.mp4"
+    }
+  }
+}

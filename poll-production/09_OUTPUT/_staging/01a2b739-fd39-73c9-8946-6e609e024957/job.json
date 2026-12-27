@@ -1,0 +1,61 @@
+{
+  "jobId": "J-20261227-RQD",
+  "parentJobId": null,
+  "hfJobId": "01a2b739-fd39-73c9-8946-6e609e024957",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 11A",
+  "target": "PP-EP001-SC012-SH0020",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP001/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 11A | EVIDENCE\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCES\nField officer B, charcoal field jacket — <<<image_1>>>\nThe door guard — <<<image_2>>>\nThe second suspect — <<<image_3>>>\nField officer A, navy field jacket — <<<image_4>>>\nThe main suspect, tan jacket — <<<image_5>>>\n\nLOCATION REFERENCES\nThe suspects' apartment — <<<image_6>>>\n\nPROP REFERENCES\nThe black bag — <<<image_7>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nAfter the arrest. Field officer B documents everything with a small digital camera, calm and thorough, one picture after the other. This block is only about the photographing. The three men kneel upright on the floor, hands cuffed behind their backs, conscious, breathing, unhurt. Field officer A stands behind them. The open black bag and the papers are on the dark wooden table.\nThe flash: every picture is one short flash, less than a tenth of a second. It shows skin, cloth and paper clearly and keeps all detail. The picture never becomes white and never burns out. Between flashes the room is dark but readable.\nThe reference images give identity, wardrobe, architecture, materials and color only. Build every place as a real three-dimensional space and film it from the angle described in each shot. Never use a reference image as a flat backdrop and never repeat its framing. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nNight, no electricity. Weak street light through the curtained window, thin smoke in the air. The camera flash is the only strong light.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Neutral, almost colorless night grade: no blue wash, no teal. Light falls from above and drops quickly into black, eyes mostly in shadow. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Exposure and color follow this section, not the reference images.\n\nCAMERA RHYTHM\n7 shots, 6 hard cuts. A steady, dry rhythm: raise, flash, next. Every cut comes just after a flash. The camera is locked and close.\n\nSHOT 11A-01 | 00–02s | THE CAMERA\nREFS: <<<image_1>>>\nExtreme close-up. Field officer B lifts the small camera to his face. We see the lens, his finger on the button and one eye beside it. The little charging lamp glows red. Flash.\nLIGHT: Dark, one red point, then the flash for an instant.\n\nSHOT 11A-02 | 02–04s | THE BAG\nREFS: <<<image_7>>>, <<<image_6>>>\nStraight down on the open black bag on the table, bundles in plain wrapping inside. A gloved hand lays a small measuring scale without readable numbers beside it and withdraws. Flash.\nLIGHT: The flash prints the folds of the bag and a hard shadow on the wood.\n\nSHOT 11A-03 | 04–06s | THE PAPERS\nREFS: <<<image_1>>>\nClose, low over the table. Gloved fingers spread several closed passports and folded papers side by side, straighten the last one, and withdraw. Nothing is readable. Flash.\nLIGHT: Paper bright for an instant, dust and smoke visible above it.\n\nSHOT 11A-04 | 06–08s | THE GUARD\nREFS: <<<image_2>>>\nClose-up of the kneeling door guard, frontal, slightly from above. He breathes through his nose and looks at the floor. Flash. He squeezes his eyes shut.\nLIGHT: Hard flash from the camera position, his shadow on the wall behind.\n\nSHOT 11A-05 | 08–10s | THE YOUNG ONE\nREFS: <<<image_3>>>, <<<image_4>>>\nClose-up of the second suspect. He turns his face away. Field officer A's hand on his shoulder, he slowly turns back. Flash. A bead of sweat, a trembling lip.\nLIGHT: The same flash, the same distance.\n\nSHOT 11A-06 | 10–13s | THE MAN FROM FIVE CITIES\nREFS: <<<image_5>>>\nClose-up of the main suspect, the tightest of the three. He lifts his head by himself and looks straight into the lens. Flash. He does not blink. One second of silence. A second flash. The same look.\nLIGHT: Between the flashes only the outline of his face. In the flash every line of his skin.\n\nSHOT 11A-07 | 13–15s | ON THE LITTLE SCREEN\nREFS: <<<image_1>>>, <<<image_5>>>\nOver field officer B's thumb: the small back screen of the camera shows the picture just taken, the face of the main suspect. His thumb rests beside it. The screen switches off. Dark.\nLIGHT: The small screen is the only light on his fingers, then nothing.\n\nEND STATE AND EDIT\nEverything has been photographed. The three men are still kneeling, conscious. End on the dark screen.\n\nSOUND\nThree men breathing. A flash charging with a thin whine, a shutter, again and again, in a slow regular rhythm. Paper, cloth. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 11A | EVIDENCE\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCES\nField officer B, charcoal field jacket — @CHR-010/V02\nThe door guard — @CHR-014/V01\nThe second suspect — @CHR-013/V01\nField officer A, navy field jacket — @CHR-009/V02\nThe main suspect, tan jacket — @CHR-012/V05\n\nLOCATION REFERENCES\nThe suspects' apartment — @LOC-014/V01\n\nPROP REFERENCES\nThe black bag — @PRP-007/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nAfter the arrest. Field officer B documents everything with a small digital camera, calm and thorough, one picture after the other. This block is only about the photographing. The three men kneel upright on the floor, hands cuffed behind their backs, conscious, breathing, unhurt. Field officer A stands behind them. The open black bag and the papers are on the dark wooden table.\nThe flash: every picture is one short flash, less than a tenth of a second. It shows skin, cloth and paper clearly and keeps all detail. The picture never becomes white and never burns out. Between flashes the room is dark but readable.\nThe reference images give identity, wardrobe, architecture, materials and color only. Build every place as a real three-dimensional space and film it from the angle described in each shot. Never use a reference image as a flat backdrop and never repeat its framing. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nNight, no electricity. Weak street light through the curtained window, thin smoke in the air. The camera flash is the only strong light.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Neutral, almost colorless night grade: no blue wash, no teal. Light falls from above and drops quickly into black, eyes mostly in shadow. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Exposure and color follow this section, not the reference images.\n\nCAMERA RHYTHM\n7 shots, 6 hard cuts. A steady, dry rhythm: raise, flash, next. Every cut comes just after a flash. The camera is locked and close.\n\nSHOT 11A-01 | 00–02s | THE CAMERA\nREFS: @CHR-010/V02\nExtreme close-up. Field officer B lifts the small camera to his face. We see the lens, his finger on the button and one eye beside it. The little charging lamp glows red. Flash.\nLIGHT: Dark, one red point, then the flash for an instant.\n\nSHOT 11A-02 | 02–04s | THE BAG\nREFS: @PRP-007/V01, @LOC-014/V01\nStraight down on the open black bag on the table, bundles in plain wrapping inside. A gloved hand lays a small measuring scale without readable numbers beside it and withdraws. Flash.\nLIGHT: The flash prints the folds of the bag and a hard shadow on the wood.\n\nSHOT 11A-03 | 04–06s | THE PAPERS\nREFS: @CHR-010/V02\nClose, low over the table. Gloved fingers spread several closed passports and folded papers side by side, straighten the last one, and withdraw. Nothing is readable. Flash.\nLIGHT: Paper bright for an instant, dust and smoke visible above it.\n\nSHOT 11A-04 | 06–08s | THE GUARD\nREFS: @CHR-014/V01\nClose-up of the kneeling door guard, frontal, slightly from above. He breathes through his nose and looks at the floor. Flash. He squeezes his eyes shut.\nLIGHT: Hard flash from the camera position, his shadow on the wall behind.\n\nSHOT 11A-05 | 08–10s | THE YOUNG ONE\nREFS: @CHR-013/V01, @CHR-009/V02\nClose-up of the second suspect. He turns his face away. Field officer A's hand on his shoulder, he slowly turns back. Flash. A bead of sweat, a trembling lip.\nLIGHT: The same flash, the same distance.\n\nSHOT 11A-06 | 10–13s | THE MAN FROM FIVE CITIES\nREFS: @CHR-012/V05\nClose-up of the main suspect, the tightest of the three. He lifts his head by himself and looks straight into the lens. Flash. He does not blink. One second of silence. A second flash. The same look.\nLIGHT: Between the flashes only the outline of his face. In the flash every line of his skin.\n\nSHOT 11A-07 | 13–15s | ON THE LITTLE SCREEN\nREFS: @CHR-010/V02, @CHR-012/V05\nOver field officer B's thumb: the small back screen of the camera shows the picture just taken, the face of the main suspect. His thumb rests beside it. The screen switches off. Dark.\nLIGHT: The small screen is the only light on his fingers, then nothing.\n\nEND STATE AND EDIT\nEverything has been photographed. The three men are still kneeling, conscious. End on the dark screen.\n\nSOUND\nThree men breathing. A flash charging with a thin whine, a shutter, again and again, in a slow regular rhythm. Paper, cloth. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-010/V02",
+    "@CHR-014/V01",
+    "@CHR-013/V01",
+    "@CHR-009/V02",
+    "@CHR-012/V05",
+    "@LOC-014/V01",
+    "@PRP-007/V01"
+  ],
+  "sentRefs": [
+    "@CHR-010/V02",
+    "@CHR-014/V01",
+    "@CHR-013/V01",
+    "@CHR-009/V02",
+    "@CHR-012/V05",
+    "@LOC-014/V01",
+    "@PRP-007/V01"
+  ],
+  "createdAt": "2026-12-27T11:22:49.876Z",
+  "costCredits": null,
+  "costUsd": 1.7655,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2b739-fd39-73c9-8946-6e609e024957/e219129c-e6ce-4a36-a518-7deaee000b95.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2b739-fd39-73c9-8946-6e609e024957",
+    "status_url": "https://api.higgsfield.ai/requests/01a2b739-fd39-73c9-8946-6e609e024957/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2b739-fd39-73c9-8946-6e609e024957/cancel",
+    "expires_at": "2027-01-03T11:22:42.017613+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2b739-fd39-73c9-8946-6e609e024957/e219129c-e6ce-4a36-a518-7deaee000b95.mp4"
+    }
+  }
+}

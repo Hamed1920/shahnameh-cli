@@ -1,0 +1,67 @@
+{
+  "jobId": "J-20261227-GR1",
+  "parentJobId": null,
+  "hfJobId": "01a2b6ff-a04c-7c2d-bcd2-3df4f0a0af95",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 11",
+  "target": "PP-EP001-SC012-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP001/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 11 | THE NOISE STOPS\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCES\nThe main suspect — <<<image_1>>>\nThe second suspect — <<<image_2>>>\nThe door guard — <<<image_3>>>\nField officer A, in his field look — <<<image_4>>>\nField officer B, in his field look — <<<image_5>>>\n\nLOCATION REFERENCES\nThe eight-year-old girl's desk at night — <<<image_6>>>\nThe suspects' apartment — <<<image_7>>>\n\nPROP REFERENCES\nThe unfinished sun drawing, one ray missing — <<<image_8>>>\nThe yellow pencil: the broken one only — <<<image_9>>>\nThe black bag — <<<image_10>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nGirl's room: nobody is present. The drawing lies on the desk with the broken yellow pencil resting on it.\nSuspects' apartment: the dining table stands on frame left in front of the curtained window, a dark sofa on frame right. On the open floor in the center three men kneel upright in a row, hands cuffed behind their backs: second suspect left, main suspect center, door guard right. They are conscious, heads low, chests moving. Field officer A stands still behind the door guard. Field officer B stands at the table with a small camera. The bag is open on the table, papers beside it.\nThe reference images give identity, wardrobe, place and objects only. Do not show their labels, captions, panels or layout sheets.\n\nLIGHTING\nNight, no electricity in either room. Weak street light comes through the windows only. The girl's room is dark, with the paper as the brightest thing in frame. In the suspects' apartment, smoke hangs in the window light and the corners stay black.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Neutral, almost colorless grade. Sixty percent black, thirty percent grey midtones, the accent is the paper in the first shot and the camera flash in the second. No other light. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Exposure and color follow this section, not the reference images.\n\nCAMERA RHYTHM\n2 shots, 1 hard cut. Silence after the blow. The first shot is locked. The second is one slow, steady movement from above that does not stop for anyone and judges everyone the same.\n\nSHOT 11-01 | 00–05s | THE PENCIL\nREFS: <<<image_6>>>, <<<image_8>>>, <<<image_9>>>\nExtreme close-up at desk height, the window behind, camera locked. One heavy impact somewhere in the building. The pencil jumps, rolls a few centimeters across the paper toward frame right, and stops in the gap where the last ray is missing. After that nothing moves. Cut one second after the pencil stops.\nLIGHT: Weak window light from behind the paper. The paper is grey-white, the room around it black.\n\nSHOT 11-02 | 05–15s | FROM ABOVE\nREFS: <<<image_1>>>, <<<image_2>>>, <<<image_3>>>, <<<image_4>>>, <<<image_5>>>, <<<image_7>>>, <<<image_10>>>\nStraight down from just under the ceiling, the camera moves slowly from the sofa side to the table side, frame right to frame left of the room. Thin smoke passes under the lens. First the door guard and field officer A, then the main suspect directly below us. At 10s a camera flash goes off and the main suspect lifts his face toward the light, straight up at us, then lowers it. The camera does not wait for him. It passes the second suspect and ends above the table: the open black bag, the papers, field officer B's hands with the small camera. Hold.\nLIGHT: Window light comes from the table side and dies before it reaches the corners. The men are lit only on heads and shoulders. The flash is the one moment when everything is visible.\n\nEND STATE AND EDIT\nThe three men are still kneeling, conscious and breathing. The bag and the papers are on the table. The broken pencil lies in the gap of the drawing. End above the table.\n\nSOUND\nOne heavy thud, then nothing. Three men breathing hard. One camera flash with its thin whine. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 11 | THE NOISE STOPS\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCES\nThe main suspect — @CHR-012/V05\nThe second suspect — @CHR-013/V01\nThe door guard — @CHR-014/V01\nField officer A, in his field look — @CHR-009/V02\nField officer B, in his field look — @CHR-010/V02\n\nLOCATION REFERENCES\nThe eight-year-old girl's desk at night — @LOC-009/V01\nThe suspects' apartment — @LOC-014/V01\n\nPROP REFERENCES\nThe unfinished sun drawing, one ray missing — @PRP-002/V01\nThe yellow pencil: the broken one only — @PRP-003/V01\nThe black bag — @PRP-007/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nGirl's room: nobody is present. The drawing lies on the desk with the broken yellow pencil resting on it.\nSuspects' apartment: the dining table stands on frame left in front of the curtained window, a dark sofa on frame right. On the open floor in the center three men kneel upright in a row, hands cuffed behind their backs: second suspect left, main suspect center, door guard right. They are conscious, heads low, chests moving. Field officer A stands still behind the door guard. Field officer B stands at the table with a small camera. The bag is open on the table, papers beside it.\nThe reference images give identity, wardrobe, place and objects only. Do not show their labels, captions, panels or layout sheets.\n\nLIGHTING\nNight, no electricity in either room. Weak street light comes through the windows only. The girl's room is dark, with the paper as the brightest thing in frame. In the suspects' apartment, smoke hangs in the window light and the corners stay black.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Neutral, almost colorless grade. Sixty percent black, thirty percent grey midtones, the accent is the paper in the first shot and the camera flash in the second. No other light. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Exposure and color follow this section, not the reference images.\n\nCAMERA RHYTHM\n2 shots, 1 hard cut. Silence after the blow. The first shot is locked. The second is one slow, steady movement from above that does not stop for anyone and judges everyone the same.\n\nSHOT 11-01 | 00–05s | THE PENCIL\nREFS: @LOC-009/V01, @PRP-002/V01, @PRP-003/V01\nExtreme close-up at desk height, the window behind, camera locked. One heavy impact somewhere in the building. The pencil jumps, rolls a few centimeters across the paper toward frame right, and stops in the gap where the last ray is missing. After that nothing moves. Cut one second after the pencil stops.\nLIGHT: Weak window light from behind the paper. The paper is grey-white, the room around it black.\n\nSHOT 11-02 | 05–15s | FROM ABOVE\nREFS: @CHR-012/V05, @CHR-013/V01, @CHR-014/V01, @CHR-009/V02, @CHR-010/V02, @LOC-014/V01, @PRP-007/V01\nStraight down from just under the ceiling, the camera moves slowly from the sofa side to the table side, frame right to frame left of the room. Thin smoke passes under the lens. First the door guard and field officer A, then the main suspect directly below us. At 10s a camera flash goes off and the main suspect lifts his face toward the light, straight up at us, then lowers it. The camera does not wait for him. It passes the second suspect and ends above the table: the open black bag, the papers, field officer B's hands with the small camera. Hold.\nLIGHT: Window light comes from the table side and dies before it reaches the corners. The men are lit only on heads and shoulders. The flash is the one moment when everything is visible.\n\nEND STATE AND EDIT\nThe three men are still kneeling, conscious and breathing. The bag and the papers are on the table. The broken pencil lies in the gap of the drawing. End above the table.\n\nSOUND\nOne heavy thud, then nothing. Three men breathing hard. One camera flash with its thin whine. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-012/V05",
+    "@CHR-013/V01",
+    "@CHR-014/V01",
+    "@CHR-009/V02",
+    "@CHR-010/V02",
+    "@LOC-009/V01",
+    "@LOC-014/V01",
+    "@PRP-002/V01",
+    "@PRP-003/V01",
+    "@PRP-007/V01"
+  ],
+  "sentRefs": [
+    "@CHR-012/V05",
+    "@CHR-013/V01",
+    "@CHR-014/V01",
+    "@CHR-009/V02",
+    "@CHR-010/V02",
+    "@LOC-009/V01",
+    "@LOC-014/V01",
+    "@PRP-002/V01",
+    "@PRP-003/V01",
+    "@PRP-007/V01"
+  ],
+  "createdAt": "2026-12-27T10:18:19.448Z",
+  "costCredits": null,
+  "costUsd": 1.7655,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2b6ff-a04c-7c2d-bcd2-3df4f0a0af95/2ca4c392-c9f9-483f-831f-b27208863e0e.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2b6ff-a04c-7c2d-bcd2-3df4f0a0af95",
+    "status_url": "https://api.higgsfield.ai/requests/01a2b6ff-a04c-7c2d-bcd2-3df4f0a0af95/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2b6ff-a04c-7c2d-bcd2-3df4f0a0af95/cancel",
+    "expires_at": "2027-01-03T10:18:09.375386+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2b6ff-a04c-7c2d-bcd2-3df4f0a0af95/2ca4c392-c9f9-483f-831f-b27208863e0e.mp4"
+    }
+  }
+}

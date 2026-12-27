@@ -1,0 +1,89 @@
+{
+  "jobId": "J-20261227-6SN",
+  "parentJobId": null,
+  "hfJobId": "01a2b6fc-dc11-77b2-a216-55c95773cfbd",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 07",
+  "target": "PP-EP001-SC009-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP001/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 07 | THE FAMILIES LEAVE IN SILENCE\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCES\nThe courier jacket that falls in shot 07-01, and the agent's hands and legs there — <<<image_1>>>\nThe same agent from shot 07-02 on — <<<image_2>>>\nThe man of the upstairs couple — <<<image_3>>>\nThe woman of the upstairs couple — <<<image_4>>>\nField officer A, in his field look — <<<image_5>>>\nField officer B, in his field look — <<<image_6>>>\nOnly the empty work clothes that fall in shot 07-03; nobody wears them — <<<image_7>>>\nOnly the empty uniform that falls in shot 07-03; nobody wears it — <<<image_8>>>\nThe man of the elderly ground-floor couple — <<<image_9>>>\nThe woman of the elderly ground-floor couple — <<<image_10>>>\nThe main suspect; only his hands — <<<image_11>>>\nThe eight-year-old girl; only her hands and pajama front — <<<image_12>>>\n\nLOCATION REFERENCES\nThe upper-floor landing — <<<image_13>>>\nThe stairwell — <<<image_14>>>\nThe street at night — <<<image_15>>>\nThe apartment building and its entrance — <<<image_16>>>\nThe suspects' apartment — <<<image_17>>>\nThe eight-year-old girl's bedroom — <<<image_18>>>\n\nPROP REFERENCES\nThe pizza box — <<<image_19>>>\nThe black bag — <<<image_20>>>\n\nVEHICLE REFERENCES\nThe garbage truck — <<<image_21>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nUpper-floor landing: the agent stands facing the closed apartment door on frame left, the stairs behind her on frame right, the pizza box in both hands. Her helmet is already on the floor under the window in the back wall. Street: the two men stand behind the truck, field officer A on the left, field officer B on the right, facing each other. They already wear their field looks. Each holds his empty work clothes in his hands.\nThe reference images give identity, wardrobe, place and objects only. Do not show their labels, captions, panels or layout sheets.\n\nLIGHTING\nNight. The upper-floor landing is dark, with light only when the apartment door opens. The street has one lamp beside the truck and a weak lamp above the building entrance. The suspects' apartment has one weak ceiling lamp. The girl's bedroom has one small bedside lamp.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Neutral, almost colorless grade on the landing, the stairs, the street and in the suspects' apartment. Only the last shot is brown-amber. One hard-edged patch of light per shot, falling from above or through a door, everything beyond it black, so that each action reads at once. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Exposure and color follow this section, not the reference images.\n\nCAMERA RHYTHM\n7 shots, 6 hard cuts. Very fast. One action per shot, cut on the sound that ends it. The camera moves only as fast as the hands and feet it follows, then stops hard. No shaking, no confusion: these people know exactly what they are doing.\n\nSHOT 07-01 | 00–02s | THE JACKET\nREFS: <<<image_1>>>, <<<image_13>>>, <<<image_19>>>\nLow close shot near the floor beside the door. The pizza box is set down fast against the door frame. The empty courier jacket drops from above into frame and lands beside the box. Hard cut on the landing.\nLIGHT: A strip of weak light from under the door shows the floor, the box and the falling jacket.\n\nSHOT 07-02 | 02–04s | A FINGER TO HER LIPS\nREFS: <<<image_2>>>, <<<image_3>>>, <<<image_4>>>, <<<image_13>>>\nMedium close shot over the agent's right shoulder. She is now in her field look and no part of the courier look is on her. Her back is close to camera on frame right. The door is already open on frame left and the couple fills it, the man in front, the woman pressed behind him. The agent puts one finger to her lips. Then her arm points right and the camera whips right with it, to the dark stairs. Cut inside the whip.\nLIGHT: Light from the open door hits the couple from behind and above and stops at the agent's edge. She is a dark shape.\n\nSHOT 07-02A | 04–06s | SLIPPERS ON MARBLE\nREFS: <<<image_3>>>, <<<image_4>>>, <<<image_14>>>\nLow on the stairs, close to the steps. The couple's feet in house slippers hurry down past the lens from the top of frame to the bottom, almost silent, one hand sliding along the rail. Cut as the last slipper leaves frame.\nLIGHT: One weak light from above on the edges of the steps. Feet cross it and vanish.\n\nSHOT 07-03 | 06–08s | THE TRUCK OPENS\nREFS: <<<image_5>>>, <<<image_6>>>, <<<image_7>>>, <<<image_8>>>, <<<image_15>>>, <<<image_21>>>\nLow behind the truck. The empty work clothes hit the wet asphalt right in front of the lens. In the same second, behind them, field officer A rips open a hidden panel in the truck's side on frame left. Field officer B is already turning toward the building. Cut as the panel hits its stop.\nLIGHT: The truck lamp lights the wet asphalt and the clothes. The two men behind are half in darkness.\n\nSHOT 07-04 | 08–11s | THE OLD COUPLE\nREFS: <<<image_5>>>, <<<image_6>>>, <<<image_9>>>, <<<image_10>>>, <<<image_16>>>\nMedium shot, the camera moving backward ahead of four people, away from the entrance, locked to their walking pace so that they stay the same size in frame. The elderly couple walks toward us side by side. Field officer A holds the man's arm on frame left, field officer B holds the woman's arm on frame right. The officers want to run, but they keep the old couple's pace. They pass the camera on frame left. Cut as they clear frame.\nLIGHT: The entrance lamp is behind and above them, so all four have a lit outline and dark faces.\n\nSHOT 07-05 | 11–13s | THE ZIPPER\nREFS: <<<image_11>>>, <<<image_17>>>, <<<image_20>>>\nStraight down from above the table. The black bag fills the frame. The main suspect's right hand rips the zipper open from left to right while the camera drops fast toward it and stops hard. Cut as the zipper reaches the end.\nLIGHT: One weak light from directly above, neutral. The bag stays almost black, the zipper is one bright line.\n\nSHOT 07-06 | 13–15s | THE BUTTON\nREFS: <<<image_12>>>, <<<image_18>>>\nStraight down, at exactly the same size, but this time the camera does not move at all. The eight-year-old girl's two hands push the last pajama button through its hole, in the center of frame where the zipper was. Her hands drop. Hold for half a second.\nLIGHT: The same height and the same size, but warm: soft lamp light from the side on the two hands.\n\nEND STATE AND EDIT\nThe upstairs couple is on the way down, the elderly couple is out of the building, the bag is open on the table, the girl's pajama is buttoned. End on the still button.\n\nSOUND\nEach shot ends on its own sound: a jacket landing, a breath held, slippers, a metal latch, a walking stick on stone, a loud zipper. Then the button, with no sound at all. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 07 | THE FAMILIES LEAVE IN SILENCE\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCES\nThe courier jacket that falls in shot 07-01, and the agent's hands and legs there — @CHR-002/V01\nThe same agent from shot 07-02 on — @CHR-002/V02\nThe man of the upstairs couple — @CHR-015/V01\nThe woman of the upstairs couple — @CHR-016/V01\nField officer A, in his field look — @CHR-009/V02\nField officer B, in his field look — @CHR-010/V02\nOnly the empty work clothes that fall in shot 07-03; nobody wears them — @CHR-009/V01\nOnly the empty uniform that falls in shot 07-03; nobody wears it — @CHR-010/V01\nThe man of the elderly ground-floor couple — @CHR-017/V01\nThe woman of the elderly ground-floor couple — @CHR-018/V01\nThe main suspect; only his hands — @CHR-012/V05\nThe eight-year-old girl; only her hands and pajama front — @CHR-003/V01\n\nLOCATION REFERENCES\nThe upper-floor landing — @LOC-006/V01\nThe stairwell — @LOC-004/V01\nThe street at night — @LOC-001/V01\nThe apartment building and its entrance — @LOC-002/V02\nThe suspects' apartment — @LOC-014/V01\nThe eight-year-old girl's bedroom — @LOC-010/V01\n\nPROP REFERENCES\nThe pizza box — @PRP-005/V01\nThe black bag — @PRP-007/V01\n\nVEHICLE REFERENCES\nThe garbage truck — @VEH-003/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nUpper-floor landing: the agent stands facing the closed apartment door on frame left, the stairs behind her on frame right, the pizza box in both hands. Her helmet is already on the floor under the window in the back wall. Street: the two men stand behind the truck, field officer A on the left, field officer B on the right, facing each other. They already wear their field looks. Each holds his empty work clothes in his hands.\nThe reference images give identity, wardrobe, place and objects only. Do not show their labels, captions, panels or layout sheets.\n\nLIGHTING\nNight. The upper-floor landing is dark, with light only when the apartment door opens. The street has one lamp beside the truck and a weak lamp above the building entrance. The suspects' apartment has one weak ceiling lamp. The girl's bedroom has one small bedside lamp.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Neutral, almost colorless grade on the landing, the stairs, the street and in the suspects' apartment. Only the last shot is brown-amber. One hard-edged patch of light per shot, falling from above or through a door, everything beyond it black, so that each action reads at once. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Exposure and color follow this section, not the reference images.\n\nCAMERA RHYTHM\n7 shots, 6 hard cuts. Very fast. One action per shot, cut on the sound that ends it. The camera moves only as fast as the hands and feet it follows, then stops hard. No shaking, no confusion: these people know exactly what they are doing.\n\nSHOT 07-01 | 00–02s | THE JACKET\nREFS: @CHR-002/V01, @LOC-006/V01, @PRP-005/V01\nLow close shot near the floor beside the door. The pizza box is set down fast against the door frame. The empty courier jacket drops from above into frame and lands beside the box. Hard cut on the landing.\nLIGHT: A strip of weak light from under the door shows the floor, the box and the falling jacket.\n\nSHOT 07-02 | 02–04s | A FINGER TO HER LIPS\nREFS: @CHR-002/V02, @CHR-015/V01, @CHR-016/V01, @LOC-006/V01\nMedium close shot over the agent's right shoulder. She is now in her field look and no part of the courier look is on her. Her back is close to camera on frame right. The door is already open on frame left and the couple fills it, the man in front, the woman pressed behind him. The agent puts one finger to her lips. Then her arm points right and the camera whips right with it, to the dark stairs. Cut inside the whip.\nLIGHT: Light from the open door hits the couple from behind and above and stops at the agent's edge. She is a dark shape.\n\nSHOT 07-02A | 04–06s | SLIPPERS ON MARBLE\nREFS: @CHR-015/V01, @CHR-016/V01, @LOC-004/V01\nLow on the stairs, close to the steps. The couple's feet in house slippers hurry down past the lens from the top of frame to the bottom, almost silent, one hand sliding along the rail. Cut as the last slipper leaves frame.\nLIGHT: One weak light from above on the edges of the steps. Feet cross it and vanish.\n\nSHOT 07-03 | 06–08s | THE TRUCK OPENS\nREFS: @CHR-009/V02, @CHR-010/V02, @CHR-009/V01, @CHR-010/V01, @LOC-001/V01, @VEH-003/V01\nLow behind the truck. The empty work clothes hit the wet asphalt right in front of the lens. In the same second, behind them, field officer A rips open a hidden panel in the truck's side on frame left. Field officer B is already turning toward the building. Cut as the panel hits its stop.\nLIGHT: The truck lamp lights the wet asphalt and the clothes. The two men behind are half in darkness.\n\nSHOT 07-04 | 08–11s | THE OLD COUPLE\nREFS: @CHR-009/V02, @CHR-010/V02, @CHR-017/V01, @CHR-018/V01, @LOC-002/V02\nMedium shot, the camera moving backward ahead of four people, away from the entrance, locked to their walking pace so that they stay the same size in frame. The elderly couple walks toward us side by side. Field officer A holds the man's arm on frame left, field officer B holds the woman's arm on frame right. The officers want to run, but they keep the old couple's pace. They pass the camera on frame left. Cut as they clear frame.\nLIGHT: The entrance lamp is behind and above them, so all four have a lit outline and dark faces.\n\nSHOT 07-05 | 11–13s | THE ZIPPER\nREFS: @CHR-012/V05, @LOC-014/V01, @PRP-007/V01\nStraight down from above the table. The black bag fills the frame. The main suspect's right hand rips the zipper open from left to right while the camera drops fast toward it and stops hard. Cut as the zipper reaches the end.\nLIGHT: One weak light from directly above, neutral. The bag stays almost black, the zipper is one bright line.\n\nSHOT 07-06 | 13–15s | THE BUTTON\nREFS: @CHR-003/V01, @LOC-010/V01\nStraight down, at exactly the same size, but this time the camera does not move at all. The eight-year-old girl's two hands push the last pajama button through its hole, in the center of frame where the zipper was. Her hands drop. Hold for half a second.\nLIGHT: The same height and the same size, but warm: soft lamp light from the side on the two hands.\n\nEND STATE AND EDIT\nThe upstairs couple is on the way down, the elderly couple is out of the building, the bag is open on the table, the girl's pajama is buttoned. End on the still button.\n\nSOUND\nEach shot ends on its own sound: a jacket landing, a breath held, slippers, a metal latch, a walking stick on stone, a loud zipper. Then the button, with no sound at all. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-002/V01",
+    "@CHR-002/V02",
+    "@CHR-015/V01",
+    "@CHR-016/V01",
+    "@CHR-009/V02",
+    "@CHR-010/V02",
+    "@CHR-009/V01",
+    "@CHR-010/V01",
+    "@CHR-017/V01",
+    "@CHR-018/V01",
+    "@CHR-012/V05",
+    "@CHR-003/V01",
+    "@LOC-006/V01",
+    "@LOC-004/V01",
+    "@LOC-001/V01",
+    "@LOC-002/V02",
+    "@LOC-014/V01",
+    "@LOC-010/V01",
+    "@PRP-005/V01",
+    "@PRP-007/V01",
+    "@VEH-003/V01"
+  ],
+  "sentRefs": [
+    "@CHR-002/V01",
+    "@CHR-002/V02",
+    "@CHR-015/V01",
+    "@CHR-016/V01",
+    "@CHR-009/V02",
+    "@CHR-010/V02",
+    "@CHR-009/V01",
+    "@CHR-010/V01",
+    "@CHR-017/V01",
+    "@CHR-018/V01",
+    "@CHR-012/V05",
+    "@CHR-003/V01",
+    "@LOC-006/V01",
+    "@LOC-004/V01",
+    "@LOC-001/V01",
+    "@LOC-002/V02",
+    "@LOC-014/V01",
+    "@LOC-010/V01",
+    "@PRP-005/V01",
+    "@PRP-007/V01",
+    "@VEH-003/V01"
+  ],
+  "createdAt": "2026-12-27T10:16:04.129Z",
+  "costCredits": null,
+  "costUsd": 1.7655,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2b6fc-dc11-77b2-a216-55c95773cfbd/139089a3-7234-49eb-b1c4-af4920bf8d8b.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2b6fc-dc11-77b2-a216-55c95773cfbd",
+    "status_url": "https://api.higgsfield.ai/requests/01a2b6fc-dc11-77b2-a216-55c95773cfbd/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2b6fc-dc11-77b2-a216-55c95773cfbd/cancel",
+    "expires_at": "2027-01-03T10:15:56.782154+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2b6fc-dc11-77b2-a216-55c95773cfbd/139089a3-7234-49eb-b1c4-af4920bf8d8b.mp4"
+    }
+  }
+}

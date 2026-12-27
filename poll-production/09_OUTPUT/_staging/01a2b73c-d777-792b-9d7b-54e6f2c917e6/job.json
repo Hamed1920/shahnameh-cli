@@ -1,0 +1,51 @@
+{
+  "jobId": "J-20261227-DOW",
+  "parentJobId": null,
+  "hfJobId": "01a2b73c-d777-792b-9d7b-54e6f2c917e6",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 13A",
+  "target": "PP-EP001-SC014-SH0020",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP001/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 13A | THE NEXT FILE\nDURATION 6 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCES\nThe second analyst; only her hand and forearm — <<<image_1>>>\nThe lead analyst; only his hand and forearm — <<<image_2>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe control center at dawn. The case is closed and the next one begins. Only the top of one dark desk is seen, from close by. The second analyst's hand has an olive sleeve, the lead analyst's hand a navy sleeve with a blue shirt cuff.\nThe file is a plain old office folder made of one folded sheet of brown cardboard, flat, as thin as a finger, with loose printed sheets inside. It is not a box and not a notebook, there is no handwriting, no squared paper and no school exercise in it.\nNo monitor, no keyboard and no phone in frame.\nThe reference images give identity, wardrobe, architecture, materials and color only. Build every place as a real three-dimensional space and film it from the angle described in each shot. Never use a reference image as a flat backdrop and never repeat its framing. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nSoft cold light from screens outside the frame. The tea is the only warm color.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Neutral, almost colorless night grade: no blue wash, no teal. Light falls from above and drops quickly into black, eyes mostly in shadow. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Exposure and color follow this section, not the reference images.\n\nCAMERA RHYTHM\n3 shots, 2 hard cuts. Quiet, close, locked.\n\nSHOT 13A-01 | 00–02s | TEA\nREFS: <<<image_1>>>, <<<image_2>>>\nClose-up at desk height. Her hand sets a small tulip-shaped glass of dark red tea on its saucer in front of his resting hand. The tea trembles and calms.\nLIGHT: Cold light from the side, the glass glows dark red.\n\nSHOT 13A-02 | 02–03s | HE LEAVES IT\nREFS: <<<image_2>>>\nClose from above. His tired fingers turn the glass a quarter turn and let go.\nLIGHT: The same cold side light, a little steam.\n\nSHOT 13A-03 | 03–06s | THE NEXT FILE\nREFS: <<<image_2>>>\nStraight down on the desk. His hand slides the flat brown cardboard folder into the center and opens its cover like a page. Inside, on top of a few typed sheets, a paper clip holds one black-and-white surveillance photograph: a street seen from far away and one unknown person from behind, among others, too small to recognize. The text on the sheets is out of focus. His hand stays on the edge of the folder. The glass of tea stands untouched at the edge of frame. Hold.\nLIGHT: The photograph takes the light and becomes the brightest surface.\n\nEND STATE AND EDIT\nThe next case is open, the tea is untouched. End on the photograph.\n\nSOUND\nA glass on a saucer, a low hum of machines, cardboard on a desk, one sheet of paper. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 13A | THE NEXT FILE\nDURATION 6 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCES\nThe second analyst; only her hand and forearm — @CHR-007/V01\nThe lead analyst; only his hand and forearm — @CHR-006/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe control center at dawn. The case is closed and the next one begins. Only the top of one dark desk is seen, from close by. The second analyst's hand has an olive sleeve, the lead analyst's hand a navy sleeve with a blue shirt cuff.\nThe file is a plain old office folder made of one folded sheet of brown cardboard, flat, as thin as a finger, with loose printed sheets inside. It is not a box and not a notebook, there is no handwriting, no squared paper and no school exercise in it.\nNo monitor, no keyboard and no phone in frame.\nThe reference images give identity, wardrobe, architecture, materials and color only. Build every place as a real three-dimensional space and film it from the angle described in each shot. Never use a reference image as a flat backdrop and never repeat its framing. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nSoft cold light from screens outside the frame. The tea is the only warm color.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Neutral, almost colorless night grade: no blue wash, no teal. Light falls from above and drops quickly into black, eyes mostly in shadow. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Exposure and color follow this section, not the reference images.\n\nCAMERA RHYTHM\n3 shots, 2 hard cuts. Quiet, close, locked.\n\nSHOT 13A-01 | 00–02s | TEA\nREFS: @CHR-007/V01, @CHR-006/V01\nClose-up at desk height. Her hand sets a small tulip-shaped glass of dark red tea on its saucer in front of his resting hand. The tea trembles and calms.\nLIGHT: Cold light from the side, the glass glows dark red.\n\nSHOT 13A-02 | 02–03s | HE LEAVES IT\nREFS: @CHR-006/V01\nClose from above. His tired fingers turn the glass a quarter turn and let go.\nLIGHT: The same cold side light, a little steam.\n\nSHOT 13A-03 | 03–06s | THE NEXT FILE\nREFS: @CHR-006/V01\nStraight down on the desk. His hand slides the flat brown cardboard folder into the center and opens its cover like a page. Inside, on top of a few typed sheets, a paper clip holds one black-and-white surveillance photograph: a street seen from far away and one unknown person from behind, among others, too small to recognize. The text on the sheets is out of focus. His hand stays on the edge of the folder. The glass of tea stands untouched at the edge of frame. Hold.\nLIGHT: The photograph takes the light and becomes the brightest surface.\n\nEND STATE AND EDIT\nThe next case is open, the tea is untouched. End on the photograph.\n\nSOUND\nA glass on a saucer, a low hum of machines, cardboard on a desk, one sheet of paper. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 6,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-007/V01",
+    "@CHR-006/V01"
+  ],
+  "sentRefs": [
+    "@CHR-007/V01",
+    "@CHR-006/V01"
+  ],
+  "createdAt": "2026-12-27T11:24:31.093Z",
+  "costCredits": null,
+  "costUsd": 0.7062,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2b73c-d777-792b-9d7b-54e6f2c917e6/c3e0530b-3d3c-41da-8084-84a8cf9ab72e.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2b73c-d777-792b-9d7b-54e6f2c917e6",
+    "status_url": "https://api.higgsfield.ai/requests/01a2b73c-d777-792b-9d7b-54e6f2c917e6/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2b73c-d777-792b-9d7b-54e6f2c917e6/cancel",
+    "expires_at": "2027-01-03T11:24:23.039680+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2b73c-d777-792b-9d7b-54e6f2c917e6/c3e0530b-3d3c-41da-8084-84a8cf9ab72e.mp4"
+    }
+  }
+}

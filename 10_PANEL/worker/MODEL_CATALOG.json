@@ -1,6 +1,6 @@
 {
  "_comment": "Written by the worker from `higgsfield model list` / `model get` (worker/lib/models.mjs). Do not edit by hand; refresh from the Prompts page or restart a worker once it is a day old.",
- "fetchedAt": "2026-12-24T10:51:44.628Z",
+ "fetchedAt": "2026-12-26T13:47:29.130Z",
  "models": {
   "3d_jutsu_angles": {
    "job_type": "3d_jutsu_angles",

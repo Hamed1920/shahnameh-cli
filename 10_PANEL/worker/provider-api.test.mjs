@@ -32,12 +32,12 @@ const entry = {
   },
 }
 
-let base, server, createApiProvider, provider
+let base, server, createApiProvider, priceFromDescription, provider
 let calls = []
 let made = new Map() // Idempotency-Key -> { body, id }
 let plan // per test: how the server behaves
 
-const fresh = () => ({ submit: [], status: [], upload: [], estimate: [], statusBody: null })
+const fresh = () => ({ submit: [], status: [], upload: [], estimate: [], statusBody: null, estimateBody: null })
 const png = path.join(TMP, 'a.png')
 const jpg = path.join(TMP, 'b.bin') // a JPEG whatever its name says
 
@@ -70,7 +70,7 @@ async function handle(req, res) {
   if (route.startsWith('estimate/')) {
     const f = forced(plan.estimate)
     if (f) return reply(res, f.status, { detail: f.detail })
-    return reply(res, 200, { usd: '0.094' })
+    return reply(res, 200, plan.estimateBody ?? { usd: '0.094' })
   }
   if (route.startsWith('requests/')) {
     if (route.includes('00000000-0000-4000-8000-000000000000')) return reply(res, plan.readyStatus ?? 404, { detail: `no ${AUTH}` })
@@ -107,7 +107,7 @@ before(async () => {
   Object.assign(env, { SHM_ROOT: ROOT, SHM_PROJECTS: TMP, SHM_HIGGSFIELD_API_BASE: base, HF_API_KEY: KEY_ID, HF_API_SECRET: SECRET })
   Object.assign(process.env, env)
   delete process.env.SHM_HIGGSFIELD_JS
-  ;({ createApiProvider } = await import('./lib/providers/api.mjs'))
+  ;({ createApiProvider, priceFromDescription } = await import('./lib/providers/api.mjs'))
 })
 after(() => {
   server.closeAllConnections()
@@ -349,6 +349,33 @@ test('estimate: same body with placeholders, nothing uploaded', async () => {
   assert.equal(bad.error, 'the Higgsfield API key was not accepted')
   noKey(bad)
   assert.match((await provider.estimate('nano_banana_pro', { prompt: 'x' }, {})).error, /switch to CLI/)
+})
+
+const LIST_WITH_VIDEO = 'Standard self-serve rates in USD per second of generated video.\n\n- Without video input: 480p: $0.1177; 720p: $0.2647; 1080p: $0.6518, 4K: $1.1052.\n- With video input: 480p: $0.1387; 720p: $0.3264; 1080p: $0.7858, 4K: $1.2309.\n\nTotal price = selected rate x output duration in seconds. Image or audio references alone use the rate without video input.'
+const LIST_TEXT_ONLY = 'Standard self-serve rates in USD per video second: 480p: $0.1177; 720p: $0.2647; 1080p: $0.6518, 4K: $1.1052. Total price = selected rate x output duration in seconds.'
+
+test('estimate: a price list in words is rate x seconds, and never a guess', async () => {
+  plan.estimateBody = { type: 'description', pricing_description: LIST_WITH_VIDEO }
+  const draft = await provider.estimate('seedance_2_5', { prompt: 'x', duration: 30, resolution: '480p', image_references: [png] }, { entry })
+  assert.equal(draft.error, null)
+  assert.deepEqual(draft.amount, { unit: 'usd', value: 3.531 })
+  const final = await provider.estimate('seedance_2_5', { prompt: 'x', duration: 15, resolution: '1080p', image_references: [png] }, { entry })
+  assert.deepEqual(final.amount, { unit: 'usd', value: 9.777 })
+  plan.estimateBody = { type: 'description', pricing_description: LIST_TEXT_ONLY }
+  assert.deepEqual((await provider.estimate('seedance_2_5', { prompt: 'x', duration: 15, resolution: '720p' }, { entry })).amount, { unit: 'usd', value: 3.9705 })
+  // No rate for the resolution, or no list at all: unpriced, never invented.
+  assert.equal((await provider.estimate('seedance_2_5', { prompt: 'x', duration: 15, resolution: '240p' }, { entry })).amount, null)
+  plan.estimateBody = { type: 'description', pricing_description: 'Contact sales.' }
+  assert.match((await provider.estimate('seedance_2_5', { prompt: 'x', duration: 15, resolution: '480p' }, { entry })).error, /dollar figure/)
+  plan.estimateBody = null
+})
+
+test('priceFromDescription: video input uses the dearer list; audio and images do not', () => {
+  assert.equal(priceFromDescription(LIST_WITH_VIDEO, { duration: 10, resolution: '1080p', video_references: ['v.mp4'] }), 7.858)
+  assert.equal(priceFromDescription(LIST_WITH_VIDEO, { duration: 10, resolution: '1080p', audio_references: ['a.wav'] }), 6.518)
+  assert.equal(priceFromDescription(LIST_WITH_VIDEO, { duration: 2, resolution: '4k' }), 2.2104)
+  assert.ok(Number.isNaN(priceFromDescription(LIST_WITH_VIDEO, { resolution: '480p' })), 'no duration')
+  assert.ok(Number.isNaN(priceFromDescription('', { duration: 5, resolution: '480p' })))
 })
 
 test('ready and account', async () => {

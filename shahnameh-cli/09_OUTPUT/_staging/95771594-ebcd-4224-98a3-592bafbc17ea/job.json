@@ -1,0 +1,133 @@
+{
+  "jobId": "J-20261227-R5H",
+  "parentJobId": null,
+  "hfJobId": "95771594-ebcd-4224-98a3-592bafbc17ea",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 07",
+  "target": "SHM-EP019-SC002-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP019/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 07 | TWO KINDS OF SPEED\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCES\nAbtin {{CHAR_ABTIN}}; Faranak {{CHAR_FARANAK}}; Fereydun — unmasked newborn {{CHAR_FEREYDUN_NEWBORN}}; Zahhak’s guards {{CHAR_ZAHHAK_GUARDS}}\n\nLOCATION REFERENCES\nOpen escape path {{LOC_OPEN_PATH}}; Enclosed escape lane {{LOC_ENCLOSED_LANE}}\n\nPROP REFERENCES\nBaby wrap / carrier {{PROP_BABY_WRAP}}\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nSeparate routes, never visible together. Faranak advances screen right, infant against chest; Abtin moves screen left, guards behind him. Same costumes; chalk dust first collects at Abtin’s left sleeve. Keep adult masks rigid; convey attention through head angle, breath and weight. Keep the newborn unmasked and naturally supported.\n\nLIGHT AND CAMERA\nEnclosed lane: low early light cuts across the walls in narrow bands. Open path: diffuse cool sky; the ground gradually brightens toward the meadow. Keep each route’s light and screen direction distinct. Natural Alexa-like exposure, fine analogue grain.\n\nSHOT 07-01 | 00–06s | PROTECT THE HEAD\n35mm close lateral handheld with Faranak alone on the narrow path. Ground dips underfoot. She shortens her stride, cups the back of the baby’s head, then picks up pace once her footing holds.\n\nSHOT 07-02 | 06–11s | A REAL WAY OUT\n28mm abreast of Abtin inside the walled lane. Boots pursue. He spots a side opening ahead and turns sharply through it with enough hope to accelerate. The guards overshoot the turn by a step.\n\nSHOT 07-03 | 11–15s | OPEN GROUND\n35mm from behind Faranak. Stone edges drop below the horizon as she emerges into open air; allow more space ahead of her. She keeps moving right without looking for him.\n\nEND STATE AND EDIT\nFaranak clears the narrowest stretch. Abtin has gained a brief lead.\n\nSOUND\nSeparated sound beds: carrier cloth and open air; hard running footfalls inside walls. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Abtin (CHR-013 V01); match it wherever Abtin appears.\n<<<image_2>>> is Faranak (CHR-029 V01); match it wherever Faranak appears.\n<<<image_3>>> is Fereydoun Newborn (CHR-031 V01); match it wherever Fereydoun Newborn appears.\n<<<image_4>>> is Palace Guards (GRP-005 V01); match it wherever Palace Guards appears.\n<<<image_5>>> is City Streets (LOC-050 V02); match it wherever City Streets appears.\n<<<image_6>>> is Dawn Plain Mountain Foot (LOC-029 V01); match it wherever Dawn Plain Mountain Foot appears.",
+  "basePrompt": "PLAN 07 | TWO KINDS OF SPEED\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCES\nAbtin {{CHAR_ABTIN}}; Faranak {{CHAR_FARANAK}}; Fereydun — unmasked newborn {{CHAR_FEREYDUN_NEWBORN}}; Zahhak’s guards {{CHAR_ZAHHAK_GUARDS}}\n\nLOCATION REFERENCES\nOpen escape path {{LOC_OPEN_PATH}}; Enclosed escape lane {{LOC_ENCLOSED_LANE}}\n\nPROP REFERENCES\nBaby wrap / carrier {{PROP_BABY_WRAP}}\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nSeparate routes, never visible together. Faranak advances screen right, infant against chest; Abtin moves screen left, guards behind him. Same costumes; chalk dust first collects at Abtin’s left sleeve. Keep adult masks rigid; convey attention through head angle, breath and weight. Keep the newborn unmasked and naturally supported.\n\nLIGHT AND CAMERA\nEnclosed lane: low early light cuts across the walls in narrow bands. Open path: diffuse cool sky; the ground gradually brightens toward the meadow. Keep each route’s light and screen direction distinct. Natural Alexa-like exposure, fine analogue grain.\n\nSHOT 07-01 | 00–06s | PROTECT THE HEAD\n35mm close lateral handheld with Faranak alone on the narrow path. Ground dips underfoot. She shortens her stride, cups the back of the baby’s head, then picks up pace once her footing holds.\n\nSHOT 07-02 | 06–11s | A REAL WAY OUT\n28mm abreast of Abtin inside the walled lane. Boots pursue. He spots a side opening ahead and turns sharply through it with enough hope to accelerate. The guards overshoot the turn by a step.\n\nSHOT 07-03 | 11–15s | OPEN GROUND\n35mm from behind Faranak. Stone edges drop below the horizon as she emerges into open air; allow more space ahead of her. She keeps moving right without looking for him.\n\nEND STATE AND EDIT\nFaranak clears the narrowest stretch. Abtin has gained a brief lead.\n\nSOUND\nSeparated sound beds: carrier cloth and open air; hard running footfalls inside walls. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-013/V01",
+    "@CHR-029/V01",
+    "@CHR-031/V01",
+    "@GRP-005/V01",
+    "@LOC-050/V02",
+    "@LOC-029/V01"
+  ],
+  "sentRefs": [
+    "@CHR-013/V01",
+    "@CHR-029/V01",
+    "@CHR-031/V01",
+    "@GRP-005/V01",
+    "@LOC-050/V02",
+    "@LOC-029/V01"
+  ],
+  "hfDraft": true,
+  "createdAt": "2026-12-27T16:20:26.876Z",
+  "costCredits": 45,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261227_161856_95771594-ebcd-4224-98a3-592bafbc17ea.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-27T16:18:56.354875Z",
+      "display_name": "Seedance 2.5",
+      "id": "95771594-ebcd-4224-98a3-592bafbc17ea",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": true,
+        "draft_job_id": null,
+        "duration": 15,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 480,
+        "medias": [
+          {
+            "data": {
+              "id": "10307de0-495c-41c2-86c0-b8319b743514",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/10307de0-495c-41c2-86c0-b8319b743514.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "309b1dbb-9ee1-4aa0-bfb3-89b861c57bff",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/309b1dbb-9ee1-4aa0-bfb3-89b861c57bff.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "79bf7cc5-5199-4a14-bc70-6bfcc49cdc0f",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/79bf7cc5-5199-4a14-bc70-6bfcc49cdc0f.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "8b2187ec-5092-44df-81aa-227fb406910f",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/8b2187ec-5092-44df-81aa-227fb406910f.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "9b484a7f-0d58-4cc3-9cfb-298e45cb8ba5",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/9b484a7f-0d58-4cc3-9cfb-298e45cb8ba5.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "94371744-c9ec-47bf-b3fe-4e9de2183f6f",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/94371744-c9ec-47bf-b3fe-4e9de2183f6f.png"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "PLAN 07 | TWO KINDS OF SPEED\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCES\nAbtin {{CHAR_ABTIN}}; Faranak {{CHAR_FARANAK}}; Fereydun — unmasked newborn {{CHAR_FEREYDUN_NEWBORN}}; Zahhak’s guards {{CHAR_ZAHHAK_GUARDS}}\n\nLOCATION REFERENCES\nOpen escape path {{LOC_OPEN_PATH}}; Enclosed escape lane {{LOC_ENCLOSED_LANE}}\n\nPROP REFERENCES\nBaby wrap / carrier {{PROP_BABY_WRAP}}\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nSeparate routes, never visible together. Faranak advances screen right, infant against chest; Abtin moves screen left, guards behind him. Same costumes; chalk dust first collects at Abtin’s left sleeve. Keep adult masks rigid; convey attention through head angle, breath and weight. Keep the newborn unmasked and naturally supported.\n\nLIGHT AND CAMERA\nEnclosed lane: low early light cuts across the walls in narrow bands. Open path: diffuse cool sky; the ground gradually brightens toward the meadow. Keep each route’s light and screen direction distinct. Natural Alexa-like exposure, fine analogue grain.\n\nSHOT 07-01 | 00–06s | PROTECT THE HEAD\n35mm close lateral handheld with Faranak alone on the narrow path. Ground dips underfoot. She shortens her stride, cups the back of the baby’s head, then picks up pace once her footing holds.\n\nSHOT 07-02 | 06–11s | A REAL WAY OUT\n28mm abreast of Abtin inside the walled lane. Boots pursue. He spots a side opening ahead and turns sharply through it with enough hope to accelerate. The guards overshoot the turn by a step.\n\nSHOT 07-03 | 11–15s | OPEN GROUND\n35mm from behind Faranak. Stone edges drop below the horizon as she emerges into open air; allow more space ahead of her. She keeps moving right without looking for him.\n\nEND STATE AND EDIT\nFaranak clears the narrowest stretch. Abtin has gained a brief lead.\n\nSOUND\nSeparated sound beds: carrier cloth and open air; hard running footfalls inside walls. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Abtin (CHR-013 V01); match it wherever Abtin appears.\n<<<image_2>>> is Faranak (CHR-029 V01); match it wherever Faranak appears.\n<<<image_3>>> is Fereydoun Newborn (CHR-031 V01); match it wherever Fereydoun Newborn appears.\n<<<image_4>>> is Palace Guards (GRP-005 V01); match it wherever Palace Guards appears.\n<<<image_5>>> is City Streets (LOC-050 V02); match it wherever City Streets appears.\n<<<image_6>>> is Dawn Plain Mountain Foot (LOC-029 V01); match it wherever Dawn Plain Mountain Foot appears.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "480p",
+        "seed": 1055690940,
+        "speedramp": "auto",
+        "width": 854
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261227_161856_95771594-ebcd-4224-98a3-592bafbc17ea.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261227_161856_95771594-ebcd-4224-98a3-592bafbc17ea_thumbnail.webp"
+    }
+  ]
+}

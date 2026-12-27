@@ -1,0 +1,133 @@
+{
+  "jobId": "J-20261227-4ZE",
+  "parentJobId": "J-20261227-R5H",
+  "hfJobId": "f09e5f98-ede4-4432-b02e-34d30c6e48c6",
+  "provider": "cli",
+  "attempt": 2,
+  "stage": "draft",
+  "label": "PLAN 07",
+  "target": "SHM-EP019-SC002-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP019/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 07 | TWO KINDS OF SPEED\r\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION | EIGHT SHOTS, SEVEN HARD CUTS\r\n\r\nCHARACTER REFERENCES\r\nAbtin {{CHAR_ABTIN}} @Abtin (look 1); Faranak {{CHAR_FARANAK}} @Faranak (look 1); Fereydun — unmasked newborn {{CHAR_FEREYDUN_NEWBORN}} @Fereydoun Newborn (look 1); Zahhak’s guards {{CHAR_ZAHHAK_GUARDS}} @Palace Guards (look 1)\r\n\r\nLOCATION REFERENCES\r\nOpen escape path {{LOC_OPEN_PATH}} @Dawn Plain Mountain Foot (look 1); Enclosed escape lane {{LOC_ENCLOSED_LANE}} @City Streets (look 2) — architecture and wall texture only, in early daylight, narrowed to one body and a half wide\r\n\r\nPROP REFERENCES\r\nBaby wrap / carrier {{PROP_BABY_WRAP}}; Abtin’s garment strap {{PROP_ABTIN_STRAP}}\r\n\r\nSTART BLOCK\r\n\r\nDRAMATIC INTENT\r\nA desperate flight for life. The newborn is the most precious thing in the world, carried like a crystal cup holding every human soul. Faranak spends her whole body to keep him alive. Abtin is one hand’s reach from capture. Everyone runs at absolute maximum effort: no jogging, no walking, no marching, no graceful running.\r\n\r\nCONTINUITY AND BLOCKING\r\nTwo separate routes, never visible together. Faranak is alone on a rough, stony open path; no guards near her. Abtin is in the walled lane with three guards hunting him. The newborn stays wrapped tight against Faranak’s chest, one hand always behind his head, the other arm locked under his body. He is never dropped, never struck and never touches the ground. Adult masks stay rigid; exhaustion shows in heaving ribs, buckling knees, hunched shoulders and torn breath. The newborn is unmasked.\r\n\r\nLIGHT AND CAMERA\r\nOpen path: diffuse cool dawn sky, muted green and earth. Lane: hard low early sun cutting the walls in narrow bands, deep shadow between them. Natural Alexa-like exposure, fine analogue grain. The camera never glides alongside a runner: no parallel tracking, no gimbal smoothness. It stands in their way, gets passed, is late, whips to catch up. Rough handheld with real footfall shake in shots 1 to 7. Shot 8 is completely locked.\r\n\r\nSHOT 07-01 | 00.0–02.5s | SHE REACHES US\r\n85mm, low handheld, planted in her path. Faranak sprints straight at the lens, bent over the child, hair and hem thrown about, stride ragged and uneven. She comes from full figure into a tight close-up until mask and baby fill the frame. She has no breath left: her chest jerks, her shoulders heave, air rasps through the mask. She does not slow down.\r\n\r\nSHOT 07-02 | 02.5–03.3s | THE STONE\r\nHard cut. 35mm at ground level. Her foot catches a half-buried rock at full speed. The ankle turns, gravel sprays at the lens.\r\n\r\nSHOT 07-03 | 03.3–05.2s | THE FALL\r\nHard cut. 24mm close, falling with her. She pitches forward, the baby heading toward the stones. In mid-air she wrenches her body round and takes the whole impact on her own knee, elbow and shoulder, both arms caged around him. She stops dead with his head cradled in her palm, a hand’s width above a sharp rock.\r\n\r\nSHOT 07-04 | 05.2–07.0s | IS HE ALIVE\r\nHard cut. 100mm extreme close-up. The baby’s still face in her shaking, dust-covered hand. One frozen beat. Then his mouth opens and he breathes. Her fingers close tighter and she heaves upward out of frame, already running.\r\n\r\nSHOT 07-05 | 07.0–08.6s | ONE ARM BEHIND\r\nHard cut. 50mm compressed, handheld, blocking the lane. Abtin hurtles at the lens, arms driving, head thrown back for air. The guards are right on his back, sprinting flat out, out of formation, shouldering each other off the walls, arms stretched to seize him. The nearest one gains with every stride.\r\n\r\nSHOT 07-06 | 08.6–09.8s | CAUGHT\r\nHard cut. 85mm tight on Abtin’s shoulder. A guard’s fingers rake the cloth, miss, then clamp on his garment strap. It snaps taut and jerks his whole body backward mid-stride. For an instant he is caught.\r\n\r\nSHOT 07-07 | 09.8–11.2s | TORN FREE\r\nHard cut. 28mm shoulder height, whip pan. Abtin slams left shoulder first into the wall in a burst of chalk dust, twists, rips the strap out of the fist and throws himself sideways through a narrow opening. The guards crash into the corner behind him and into each other, one arm still clawing through the gap.\r\n\r\nSHOT 07-08 | 11.2–15.0s | LET HER GO\r\nHard cut to stillness. 35mm, locked tripod, wide open dawn plain. Faranak bursts past the lens from behind and runs away from us, limping but fast, still folded around the baby. The camera does not follow. She grows smaller and smaller into the depth of the misty plain until she is a tiny distant figure, still moving, with nobody behind her. Let the distance bring relief.\r\n\r\nEND STATE AND EDIT\r\nFaranak and the child are far away and safe for now. Abtin is free by a few steps only, left sleeve white with chalk dust.\r\n\r\nSOUND\r\nRaw, tearing breath close to the ear, feet hitting stone. At the fall all sound drops out until the baby’s single breath. Smash into the lane: pounding boots, bodies hitting walls, cloth snapping taut. Then sudden open air: wind, her footsteps and breath fading into distance. NO MUSIC. NO DIALOGUE.\r\n\r\nEND BLOCK\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Abtin (CHR-013 V01); match it wherever Abtin appears.\n<<<image_2>>> is Faranak (CHR-029 V01); match it wherever Faranak appears.\n<<<image_3>>> is Fereydoun Newborn (CHR-031 V01); match it wherever Fereydoun Newborn appears.\n<<<image_4>>> is Palace Guards (GRP-005 V01); match it wherever Palace Guards appears.\n<<<image_5>>> is City Streets (LOC-050 V02); match it wherever City Streets appears.\n<<<image_6>>> is Dawn Plain Mountain Foot (LOC-029 V01); match it wherever Dawn Plain Mountain Foot appears.",
+  "basePrompt": "PLAN 07 | TWO KINDS OF SPEED\r\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION | EIGHT SHOTS, SEVEN HARD CUTS\r\n\r\nCHARACTER REFERENCES\r\nAbtin {{CHAR_ABTIN}} @Abtin (look 1); Faranak {{CHAR_FARANAK}} @Faranak (look 1); Fereydun — unmasked newborn {{CHAR_FEREYDUN_NEWBORN}} @Fereydoun Newborn (look 1); Zahhak’s guards {{CHAR_ZAHHAK_GUARDS}} @Palace Guards (look 1)\r\n\r\nLOCATION REFERENCES\r\nOpen escape path {{LOC_OPEN_PATH}} @Dawn Plain Mountain Foot (look 1); Enclosed escape lane {{LOC_ENCLOSED_LANE}} @City Streets (look 2) — architecture and wall texture only, in early daylight, narrowed to one body and a half wide\r\n\r\nPROP REFERENCES\r\nBaby wrap / carrier {{PROP_BABY_WRAP}}; Abtin’s garment strap {{PROP_ABTIN_STRAP}}\r\n\r\nSTART BLOCK\r\n\r\nDRAMATIC INTENT\r\nA desperate flight for life. The newborn is the most precious thing in the world, carried like a crystal cup holding every human soul. Faranak spends her whole body to keep him alive. Abtin is one hand’s reach from capture. Everyone runs at absolute maximum effort: no jogging, no walking, no marching, no graceful running.\r\n\r\nCONTINUITY AND BLOCKING\r\nTwo separate routes, never visible together. Faranak is alone on a rough, stony open path; no guards near her. Abtin is in the walled lane with three guards hunting him. The newborn stays wrapped tight against Faranak’s chest, one hand always behind his head, the other arm locked under his body. He is never dropped, never struck and never touches the ground. Adult masks stay rigid; exhaustion shows in heaving ribs, buckling knees, hunched shoulders and torn breath. The newborn is unmasked.\r\n\r\nLIGHT AND CAMERA\r\nOpen path: diffuse cool dawn sky, muted green and earth. Lane: hard low early sun cutting the walls in narrow bands, deep shadow between them. Natural Alexa-like exposure, fine analogue grain. The camera never glides alongside a runner: no parallel tracking, no gimbal smoothness. It stands in their way, gets passed, is late, whips to catch up. Rough handheld with real footfall shake in shots 1 to 7. Shot 8 is completely locked.\r\n\r\nSHOT 07-01 | 00.0–02.5s | SHE REACHES US\r\n85mm, low handheld, planted in her path. Faranak sprints straight at the lens, bent over the child, hair and hem thrown about, stride ragged and uneven. She comes from full figure into a tight close-up until mask and baby fill the frame. She has no breath left: her chest jerks, her shoulders heave, air rasps through the mask. She does not slow down.\r\n\r\nSHOT 07-02 | 02.5–03.3s | THE STONE\r\nHard cut. 35mm at ground level. Her foot catches a half-buried rock at full speed. The ankle turns, gravel sprays at the lens.\r\n\r\nSHOT 07-03 | 03.3–05.2s | THE FALL\r\nHard cut. 24mm close, falling with her. She pitches forward, the baby heading toward the stones. In mid-air she wrenches her body round and takes the whole impact on her own knee, elbow and shoulder, both arms caged around him. She stops dead with his head cradled in her palm, a hand’s width above a sharp rock.\r\n\r\nSHOT 07-04 | 05.2–07.0s | IS HE ALIVE\r\nHard cut. 100mm extreme close-up. The baby’s still face in her shaking, dust-covered hand. One frozen beat. Then his mouth opens and he breathes. Her fingers close tighter and she heaves upward out of frame, already running.\r\n\r\nSHOT 07-05 | 07.0–08.6s | ONE ARM BEHIND\r\nHard cut. 50mm compressed, handheld, blocking the lane. Abtin hurtles at the lens, arms driving, head thrown back for air. The guards are right on his back, sprinting flat out, out of formation, shouldering each other off the walls, arms stretched to seize him. The nearest one gains with every stride.\r\n\r\nSHOT 07-06 | 08.6–09.8s | CAUGHT\r\nHard cut. 85mm tight on Abtin’s shoulder. A guard’s fingers rake the cloth, miss, then clamp on his garment strap. It snaps taut and jerks his whole body backward mid-stride. For an instant he is caught.\r\n\r\nSHOT 07-07 | 09.8–11.2s | TORN FREE\r\nHard cut. 28mm shoulder height, whip pan. Abtin slams left shoulder first into the wall in a burst of chalk dust, twists, rips the strap out of the fist and throws himself sideways through a narrow opening. The guards crash into the corner behind him and into each other, one arm still clawing through the gap.\r\n\r\nSHOT 07-08 | 11.2–15.0s | LET HER GO\r\nHard cut to stillness. 35mm, locked tripod, wide open dawn plain. Faranak bursts past the lens from behind and runs away from us, limping but fast, still folded around the baby. The camera does not follow. She grows smaller and smaller into the depth of the misty plain until she is a tiny distant figure, still moving, with nobody behind her. Let the distance bring relief.\r\n\r\nEND STATE AND EDIT\r\nFaranak and the child are far away and safe for now. Abtin is free by a few steps only, left sleeve white with chalk dust.\r\n\r\nSOUND\r\nRaw, tearing breath close to the ear, feet hitting stone. At the fall all sound drops out until the baby’s single breath. Smash into the lane: pounding boots, bodies hitting walls, cloth snapping taut. Then sudden open air: wind, her footsteps and breath fading into distance. NO MUSIC. NO DIALOGUE.\r\n\r\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-013/V01",
+    "@CHR-029/V01",
+    "@CHR-031/V01",
+    "@GRP-005/V01",
+    "@LOC-050/V02",
+    "@LOC-029/V01"
+  ],
+  "sentRefs": [
+    "@CHR-013/V01",
+    "@CHR-029/V01",
+    "@CHR-031/V01",
+    "@GRP-005/V01",
+    "@LOC-050/V02",
+    "@LOC-029/V01"
+  ],
+  "hfDraft": true,
+  "createdAt": "2026-12-27T16:34:16.845Z",
+  "costCredits": 45,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261227_163234_f09e5f98-ede4-4432-b02e-34d30c6e48c6.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-27T16:32:34.434645Z",
+      "display_name": "Seedance 2.5",
+      "id": "f09e5f98-ede4-4432-b02e-34d30c6e48c6",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": true,
+        "draft_job_id": null,
+        "duration": 15,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 480,
+        "medias": [
+          {
+            "data": {
+              "id": "17363c50-0520-4f08-94f9-d0c5c3bcaa68",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/17363c50-0520-4f08-94f9-d0c5c3bcaa68.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "76a4e9bd-1f97-43fc-96a8-51d32c645382",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/76a4e9bd-1f97-43fc-96a8-51d32c645382.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "746e7598-382c-49a4-9e48-d123c2da41d5",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/746e7598-382c-49a4-9e48-d123c2da41d5.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "c105c241-062b-4116-a7d5-097f3cd1c812",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/c105c241-062b-4116-a7d5-097f3cd1c812.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "e807a4ad-b1bd-4bd4-b14e-ed95708cbbc4",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/e807a4ad-b1bd-4bd4-b14e-ed95708cbbc4.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "4a97e2a7-4fca-41c3-9e8e-0bb2510c9335",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/4a97e2a7-4fca-41c3-9e8e-0bb2510c9335.png"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "PLAN 07 | TWO KINDS OF SPEED\r\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION | EIGHT SHOTS, SEVEN HARD CUTS\r\n\r\nCHARACTER REFERENCES\r\nAbtin {{CHAR_ABTIN}} @Abtin (look 1); Faranak {{CHAR_FARANAK}} @Faranak (look 1); Fereydun — unmasked newborn {{CHAR_FEREYDUN_NEWBORN}} @Fereydoun Newborn (look 1); Zahhak’s guards {{CHAR_ZAHHAK_GUARDS}} @Palace Guards (look 1)\r\n\r\nLOCATION REFERENCES\r\nOpen escape path {{LOC_OPEN_PATH}} @Dawn Plain Mountain Foot (look 1); Enclosed escape lane {{LOC_ENCLOSED_LANE}} @City Streets (look 2) — architecture and wall texture only, in early daylight, narrowed to one body and a half wide\r\n\r\nPROP REFERENCES\r\nBaby wrap / carrier {{PROP_BABY_WRAP}}; Abtin’s garment strap {{PROP_ABTIN_STRAP}}\r\n\r\nSTART BLOCK\r\n\r\nDRAMATIC INTENT\r\nA desperate flight for life. The newborn is the most precious thing in the world, carried like a crystal cup holding every human soul. Faranak spends her whole body to keep him alive. Abtin is one hand’s reach from capture. Everyone runs at absolute maximum effort: no jogging, no walking, no marching, no graceful running.\r\n\r\nCONTINUITY AND BLOCKING\r\nTwo separate routes, never visible together. Faranak is alone on a rough, stony open path; no guards near her. Abtin is in the walled lane with three guards hunting him. The newborn stays wrapped tight against Faranak’s chest, one hand always behind his head, the other arm locked under his body. He is never dropped, never struck and never touches the ground. Adult masks stay rigid; exhaustion shows in heaving ribs, buckling knees, hunched shoulders and torn breath. The newborn is unmasked.\r\n\r\nLIGHT AND CAMERA\r\nOpen path: diffuse cool dawn sky, muted green and earth. Lane: hard low early sun cutting the walls in narrow bands, deep shadow between them. Natural Alexa-like exposure, fine analogue grain. The camera never glides alongside a runner: no parallel tracking, no gimbal smoothness. It stands in their way, gets passed, is late, whips to catch up. Rough handheld with real footfall shake in shots 1 to 7. Shot 8 is completely locked.\r\n\r\nSHOT 07-01 | 00.0–02.5s | SHE REACHES US\r\n85mm, low handheld, planted in her path. Faranak sprints straight at the lens, bent over the child, hair and hem thrown about, stride ragged and uneven. She comes from full figure into a tight close-up until mask and baby fill the frame. She has no breath left: her chest jerks, her shoulders heave, air rasps through the mask. She does not slow down.\r\n\r\nSHOT 07-02 | 02.5–03.3s | THE STONE\r\nHard cut. 35mm at ground level. Her foot catches a half-buried rock at full speed. The ankle turns, gravel sprays at the lens.\r\n\r\nSHOT 07-03 | 03.3–05.2s | THE FALL\r\nHard cut. 24mm close, falling with her. She pitches forward, the baby heading toward the stones. In mid-air she wrenches her body round and takes the whole impact on her own knee, elbow and shoulder, both arms caged around him. She stops dead with his head cradled in her palm, a hand’s width above a sharp rock.\r\n\r\nSHOT 07-04 | 05.2–07.0s | IS HE ALIVE\r\nHard cut. 100mm extreme close-up. The baby’s still face in her shaking, dust-covered hand. One frozen beat. Then his mouth opens and he breathes. Her fingers close tighter and she heaves upward out of frame, already running.\r\n\r\nSHOT 07-05 | 07.0–08.6s | ONE ARM BEHIND\r\nHard cut. 50mm compressed, handheld, blocking the lane. Abtin hurtles at the lens, arms driving, head thrown back for air. The guards are right on his back, sprinting flat out, out of formation, shouldering each other off the walls, arms stretched to seize him. The nearest one gains with every stride.\r\n\r\nSHOT 07-06 | 08.6–09.8s | CAUGHT\r\nHard cut. 85mm tight on Abtin’s shoulder. A guard’s fingers rake the cloth, miss, then clamp on his garment strap. It snaps taut and jerks his whole body backward mid-stride. For an instant he is caught.\r\n\r\nSHOT 07-07 | 09.8–11.2s | TORN FREE\r\nHard cut. 28mm shoulder height, whip pan. Abtin slams left shoulder first into the wall in a burst of chalk dust, twists, rips the strap out of the fist and throws himself sideways through a narrow opening. The guards crash into the corner behind him and into each other, one arm still clawing through the gap.\r\n\r\nSHOT 07-08 | 11.2–15.0s | LET HER GO\r\nHard cut to stillness. 35mm, locked tripod, wide open dawn plain. Faranak bursts past the lens from behind and runs away from us, limping but fast, still folded around the baby. The camera does not follow. She grows smaller and smaller into the depth of the misty plain until she is a tiny distant figure, still moving, with nobody behind her. Let the distance bring relief.\r\n\r\nEND STATE AND EDIT\r\nFaranak and the child are far away and safe for now. Abtin is free by a few steps only, left sleeve white with chalk dust.\r\n\r\nSOUND\r\nRaw, tearing breath close to the ear, feet hitting stone. At the fall all sound drops out until the baby’s single breath. Smash into the lane: pounding boots, bodies hitting walls, cloth snapping taut. Then sudden open air: wind, her footsteps and breath fading into distance. NO MUSIC. NO DIALOGUE.\r\n\r\nEND BLOCK\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Abtin (CHR-013 V01); match it wherever Abtin appears.\n<<<image_2>>> is Faranak (CHR-029 V01); match it wherever Faranak appears.\n<<<image_3>>> is Fereydoun Newborn (CHR-031 V01); match it wherever Fereydoun Newborn appears.\n<<<image_4>>> is Palace Guards (GRP-005 V01); match it wherever Palace Guards appears.\n<<<image_5>>> is City Streets (LOC-050 V02); match it wherever City Streets appears.\n<<<image_6>>> is Dawn Plain Mountain Foot (LOC-029 V01); match it wherever Dawn Plain Mountain Foot appears.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "480p",
+        "seed": 1870559261,
+        "speedramp": "auto",
+        "width": 854
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261227_163234_f09e5f98-ede4-4432-b02e-34d30c6e48c6.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261227_163234_f09e5f98-ede4-4432-b02e-34d30c6e48c6_thumbnail.webp"
+    }
+  ]
+}

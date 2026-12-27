@@ -392,3 +392,11 @@
 {"batchId":null,"reqId":"jr_mxoqv799yxz8","event":"queued","jobIds":{"J-20261209-YZJ":"J-20261215-DZB"},"assigned":[],"total":null,"ts":"2026-12-15T13:35:44.044Z"}
 {"batchId":null,"reqId":"jr_mxor05acmzvr","event":"queued","jobIds":{"J-20261206-87A":"J-20261215-5NI"},"assigned":[],"total":null,"ts":"2026-12-15T13:39:32.456Z"}
 {"batchId":null,"reqId":"jr_mxst3m7vw9k4","event":"queued","jobIds":{"J-20261206-P09":"J-20261218-0HX"},"assigned":[],"total":null,"ts":"2026-12-18T09:49:19.500Z"}
+{"batchId":"B-20261227-5FG","reqId":"jr_my61pt01b3gc","event":"validated","jobs":[{"key":"r16","ok":true,"target":"NEXT/EP019","jobId":"J-20261227-X08"}],"newEntities":[],"ts":"2026-12-27T16:11:32.659Z"}
+{"batchId":"B-20261227-5FG","event":"price","key":"r16","credits":45,"ts":"2026-12-27T16:11:49.892Z"}
+{"batchId":"B-20261227-5FG","event":"priced","total":45,"unpriced":0,"ts":"2026-12-27T16:11:49.897Z"}
+{"batchId":"B-20261227-5FG","reqId":"jr_my61qgggtn0y","event":"queued","jobIds":{"r16":"J-20261227-X08"},"assigned":[{"key":"r16","proposal":"NEXT/EP019","id":"SHM-EP019-SC001-SH0010","shortId":"EP019-SC001-SH0010"}],"total":45,"ts":"2026-12-27T16:12:02.209Z"}
+{"batchId":"B-20261227-X64","reqId":"jr_my61y417d4x9","event":"validated","jobs":[{"key":"r18","ok":true,"target":"NEXT/EP019","jobId":"J-20261227-R5H"}],"newEntities":[],"ts":"2026-12-27T16:17:58.321Z"}
+{"batchId":"B-20261227-X64","event":"price","key":"r18","credits":45,"ts":"2026-12-27T16:18:12.828Z"}
+{"batchId":"B-20261227-X64","event":"priced","total":45,"unpriced":0,"ts":"2026-12-27T16:18:12.838Z"}
+{"batchId":"B-20261227-X64","reqId":"jr_my61yiilu7dh","event":"queued","jobIds":{"r18":"J-20261227-R5H"},"assigned":[{"key":"r18","proposal":"NEXT/EP019","id":"SHM-EP019-SC002-SH0010","shortId":"EP019-SC002-SH0010"}],"total":45,"ts":"2026-12-27T16:18:19.048Z"}

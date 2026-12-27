@@ -1,4 +1,4 @@
-job_id,content_hash,author,type,target,resolved_target,variant,engine,state,ingested,source_file,parent_job_id,hf_job_id,attempt,cost,machine
+job_id,content_hash,author,type,target,resolved_target,variant,engine,state,ingested,source_file,parent_job_id,hf_job_id,attempt,cost,machine,provider,cost_usd
 J-20260903-101,55b19b06,claude-code,register.entity,NEW/GRP/NOBLES-IRANIAN,SHM-GRP-006-NOBLES-IRANIAN,,,ASSIGNED,2026-09-03 15:26,ep001-entities.txt,,,,,
 J-20260903-102,f5cca973,claude-code,register.entity,NEW/GRP/RIDERS-IRANIAN,SHM-GRP-007-RIDERS-IRANIAN,,,ASSIGNED,2026-09-03 15:26,ep001-entities.txt,,,,,
 J-20260903-103,1ffdf04f,claude-code,register.entity,NEW/GRP/ATTENDANTS-JAMSHID,SHM-GRP-008-ATTENDANTS-JAMSHID,,,ASSIGNED,2026-09-03 15:26,ep001-entities.txt,,,,,
@@ -483,3 +483,7 @@ J-20261215-DZB,,panel:finalize,generate.video,SHM-EP018-SC008-SH0010,SHM-EP018-S
 J-20261215-2ZH,,panel:finalize,generate.video,SHM-EP018-SC007-SH0010,SHM-EP018-SC007-SH0010,V01,higgsfield,GENERATED,2026-12-15T13:38:21.741Z,queue,J-20261209-MXW,4f3b43bb-833e-40a9-8fc7-59e5e75d2b2b,2,240,hamed-pc
 J-20261215-5NI,,panel:finalize,generate.video,SHM-EP018-SC011-SH0010,SHM-EP018-SC011-SH0010,V01,higgsfield,GENERATED,2026-12-15T13:43:29.506Z,queue,J-20261206-87A,26a56a47-c928-4eb0-b7f6-d2fe96963e15,1,240,hamed-pc
 J-20261218-0HX,,panel:finalize,generate.video,SHM-EP018-SC005-SH0010,SHM-EP018-SC005-SH0010,V01,higgsfield,GENERATED,2026-12-18T09:51:12.304Z,queue,J-20261206-P09,0d54a3c7-6c8f-4d65-9554-1d4eeddbd1c3,1,240,hamed-pc
+J-20261227-X08,,panel:batch,generate.video,SHM-EP019-SC001-SH0010,SHM-EP019-SC001-SH0010,V01,higgsfield,GENERATED,2026-12-27T16:13:49.832Z,queue,,c16ddaf4-f8f6-4e21-b997-33671efd8215,1,45,hamed-pc,cli,
+J-20261227-R5H,,panel:batch,generate.video,SHM-EP019-SC002-SH0010,SHM-EP019-SC002-SH0010,V01,higgsfield,GENERATED,2026-12-27T16:20:26.877Z,queue,,95771594-ebcd-4224-98a3-592bafbc17ea,1,45,hamed-pc,cli,
+J-20261227-4ZE,,worker:revision,generate.video,SHM-EP019-SC002-SH0010,SHM-EP019-SC002-SH0010,V01,higgsfield,GENERATED,2026-12-27T16:34:16.846Z,queue,J-20261227-R5H,f09e5f98-ede4-4432-b02e-34d30c6e48c6,2,45,hamed-pc,cli,
+J-20261227-FJ3,,worker:revision,generate.video,SHM-EP019-SC001-SH0010,SHM-EP019-SC001-SH0010,V01,higgsfield,GENERATED,2026-12-27T16:34:24.393Z,queue,J-20261227-X08,e28f641a-bbde-499b-b6cc-0bee99f6e067,2,45,hamed-pc,cli,

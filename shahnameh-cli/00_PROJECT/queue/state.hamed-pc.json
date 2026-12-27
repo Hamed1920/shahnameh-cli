@@ -149,7 +149,11 @@
     "J-20261215-DZB",
     "J-20261215-2ZH",
     "J-20261215-5NI",
-    "J-20261218-0HX"
+    "J-20261218-0HX",
+    "J-20261227-X08",
+    "J-20261227-R5H",
+    "J-20261227-4ZE",
+    "J-20261227-FJ3"
   ],
   "processedDecisions": [
     "rev_mtljtubxafk9",
@@ -292,10 +296,12 @@
     "rev_reopen_sc003_mxoqdzyb1",
     "rev_reopen_sc003_mxoqdzyb2",
     "rev_reopen_sc003_mxoqdzyb3",
-    "rev_reopen_sc003_mxoqdzyb4"
+    "rev_reopen_sc003_mxoqdzyb4",
+    "rev_my62fyiq2af5",
+    "rev_my62gs8xv4me"
   ],
-  "spentCredits": 17370,
-  "updatedAt": "2026-12-18T09:51:12.347Z",
+  "spentCredits": 17550,
+  "updatedAt": "2026-12-27T16:34:24.426Z",
   "failedDecisions": {},
   "processedOps": [
     "op_mu18d6axozqm",
@@ -400,7 +406,11 @@
     "jr_mxoqt4gws7jd",
     "jr_mxoqv799yxz8",
     "jr_mxor05acmzvr",
-    "jr_mxst3m7vw9k4"
+    "jr_mxst3m7vw9k4",
+    "jr_my61pt01b3gc",
+    "jr_my61qgggtn0y",
+    "jr_my61y417d4x9",
+    "jr_my61yiilu7dh"
   ],
   "held": {},
   "failedJobs": {

@@ -1,0 +1,63 @@
+{
+  "jobId": "J-20261227-FQX",
+  "parentJobId": null,
+  "hfJobId": "01a2b6f9-8822-7eba-b0ad-a3cd0eeb0367",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 01",
+  "target": "PP-EP001-SC003-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP001/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 01 | THE STREET IS WORKING\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCES\nField officer A, disguised as a garbage collector — <<<image_1>>>\nField officer B, disguised as a garbage collector — <<<image_2>>>\nThe agent, disguised as a courier, helmet on; her full face is never shown — <<<image_3>>>\n\nLOCATION REFERENCES\nThe street at night — <<<image_4>>>\n\nVEHICLE REFERENCES\nThe garbage truck — <<<image_5>>>\nThe black sedan, outside — <<<image_6>>>\nThe courier's scooter — <<<image_7>>>\nThe dark van — <<<image_8>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe building stands on the far side of the street, its lamp-lit entrance on the ground floor, a shuttered shop to the left of the door. The garbage truck is parked at the right end of the street. Field officer A stands at its rear with a full garbage bag in both hands, field officer B one step to his left, one hand on the truck. The black sedan is parked on the near side, at the left end of the street, its side facing the building. The road in front of the entrance is empty.\nThe reference images give identity, wardrobe, place and objects only. Do not show their labels, captions, panels or layout sheets.\n\nLIGHTING\nLate night after rain. The sky is black. Street lamps light the wet asphalt in separate pools. Shop shutters are closed. Two windows glow side by side on the same middle floor, on the right half of the building's facade.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. The night keeps the cool undertone of the location, but almost drained of color: no blue wash, no teal, no moonlight. About sixty percent of the frame is black, thirty percent neutral grey midtones on wet asphalt, ten percent warm accent where a street lamp or the two windows burn. Light falls from high above in separate pools, with real darkness between them. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Exposure and color follow this section, not the reference images.\n\nCAMERA RHYTHM\n5 shots, 4 hard cuts. Fast and controlled. The camera is already moving when the shot begins and stops hard when something stops. Every cut lands on a loud physical sound. No shaking.\n\nSHOT 01-01 | 00–05s | ALREADY MOVING\nREFS: <<<image_1>>>, <<<image_2>>>, <<<image_5>>>, <<<image_4>>>, <<<image_6>>>\nStarts as an extreme close-up of the bag hitting the steel mouth of the truck. Without stopping, the camera tracks sideways to the left at chest height: past field officer A's hands and face, past field officer B, who lifts his eyes to the building for half a second and looks down again, past the white cab of the truck, and out into the open street, with the building on the far side and the black sedan small at the left end. It stops hard on that picture. The building rises to the top of the frame and the wet road fills the bottom third. Cut the instant the camera stops.\nLIGHT: Hands and faces cross in and out of light from above, eyes mostly in shadow. In the last picture the lamp-lit entrance and the two windows are the only bright points.\n\nSHOT 01-02 | 05–08s | THE COURIER\nREFS: <<<image_3>>>, <<<image_7>>>, <<<image_4>>>\nLow travelling shot beside the scooter, at wheel height, moving at exactly its speed from frame right to frame left. Wet asphalt streaks under it. The agent rides facing left. We see her boots, her hands on the handlebar and the orange box, her head stays above frame. Cut on the brake lever.\nLIGHT: Street lamps slide over her hands and the box one after another, with black between them. The wet road carries the reflections.\n\nSHOT 01-02A | 08–10s | TWO LIT WINDOWS\nREFS: <<<image_3>>>, <<<image_7>>>, <<<image_4>>>\nClose from behind her helmet, over her right shoulder. The scooter brakes and the camera stops hard with it. She tilts her head up. Beyond the helmet, across the street, the two lit windows are sharp. Her face is not visible. Cut as the engine dies.\nLIGHT: The helmet is a black shape filling frame right. The two warm windows are the only bright thing.\n\nSHOT 01-03 | 10–13s | THE WHEEL\nREFS: <<<image_4>>>, <<<image_8>>>\nGround-level close-up, camera on the asphalt in front of the entrance, looking along the road. The front wheel of the dark van drops into a puddle right in front of the lens. Water jumps at us. The wheel stops dead, filling frame right. Cut as the wheel stops.\nLIGHT: Backlit by one street lamp, so that the water flashes for an instant and the wheel stays nearly black.\n\nSHOT 01-03A | 13–15s | THE DOOR\nREFS: <<<image_8>>>\nTight on the side door of the van from the pavement. It slides open with one violent pull. Inside there is only black. Hard cut on the metal stop.\nLIGHT: The lamp touches only the edge of the door. Inside the van no light at all.\n\nEND STATE AND EDIT\nThe van stands in front of the entrance with its side door open. Nobody has stepped out. End on the metal stop.\n\nSOUND\nA steel slam on the first frame, garbage compressor, scooter engine growing and cutting out, a heavy tire hitting water, a van door slamming open. Between them, one distant dog. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 01 | THE STREET IS WORKING\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCES\nField officer A, disguised as a garbage collector — @CHR-009/V01\nField officer B, disguised as a garbage collector — @CHR-010/V01\nThe agent, disguised as a courier, helmet on; her full face is never shown — @CHR-002/V01\n\nLOCATION REFERENCES\nThe street at night — @LOC-001/V01\n\nVEHICLE REFERENCES\nThe garbage truck — @VEH-003/V01\nThe black sedan, outside — @VEH-001/V01\nThe courier's scooter — @VEH-006/V01\nThe dark van — @VEH-002/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe building stands on the far side of the street, its lamp-lit entrance on the ground floor, a shuttered shop to the left of the door. The garbage truck is parked at the right end of the street. Field officer A stands at its rear with a full garbage bag in both hands, field officer B one step to his left, one hand on the truck. The black sedan is parked on the near side, at the left end of the street, its side facing the building. The road in front of the entrance is empty.\nThe reference images give identity, wardrobe, place and objects only. Do not show their labels, captions, panels or layout sheets.\n\nLIGHTING\nLate night after rain. The sky is black. Street lamps light the wet asphalt in separate pools. Shop shutters are closed. Two windows glow side by side on the same middle floor, on the right half of the building's facade.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. The night keeps the cool undertone of the location, but almost drained of color: no blue wash, no teal, no moonlight. About sixty percent of the frame is black, thirty percent neutral grey midtones on wet asphalt, ten percent warm accent where a street lamp or the two windows burn. Light falls from high above in separate pools, with real darkness between them. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Exposure and color follow this section, not the reference images.\n\nCAMERA RHYTHM\n5 shots, 4 hard cuts. Fast and controlled. The camera is already moving when the shot begins and stops hard when something stops. Every cut lands on a loud physical sound. No shaking.\n\nSHOT 01-01 | 00–05s | ALREADY MOVING\nREFS: @CHR-009/V01, @CHR-010/V01, @VEH-003/V01, @LOC-001/V01, @VEH-001/V01\nStarts as an extreme close-up of the bag hitting the steel mouth of the truck. Without stopping, the camera tracks sideways to the left at chest height: past field officer A's hands and face, past field officer B, who lifts his eyes to the building for half a second and looks down again, past the white cab of the truck, and out into the open street, with the building on the far side and the black sedan small at the left end. It stops hard on that picture. The building rises to the top of the frame and the wet road fills the bottom third. Cut the instant the camera stops.\nLIGHT: Hands and faces cross in and out of light from above, eyes mostly in shadow. In the last picture the lamp-lit entrance and the two windows are the only bright points.\n\nSHOT 01-02 | 05–08s | THE COURIER\nREFS: @CHR-002/V01, @VEH-006/V01, @LOC-001/V01\nLow travelling shot beside the scooter, at wheel height, moving at exactly its speed from frame right to frame left. Wet asphalt streaks under it. The agent rides facing left. We see her boots, her hands on the handlebar and the orange box, her head stays above frame. Cut on the brake lever.\nLIGHT: Street lamps slide over her hands and the box one after another, with black between them. The wet road carries the reflections.\n\nSHOT 01-02A | 08–10s | TWO LIT WINDOWS\nREFS: @CHR-002/V01, @VEH-006/V01, @LOC-001/V01\nClose from behind her helmet, over her right shoulder. The scooter brakes and the camera stops hard with it. She tilts her head up. Beyond the helmet, across the street, the two lit windows are sharp. Her face is not visible. Cut as the engine dies.\nLIGHT: The helmet is a black shape filling frame right. The two warm windows are the only bright thing.\n\nSHOT 01-03 | 10–13s | THE WHEEL\nREFS: @LOC-001/V01, @VEH-002/V01\nGround-level close-up, camera on the asphalt in front of the entrance, looking along the road. The front wheel of the dark van drops into a puddle right in front of the lens. Water jumps at us. The wheel stops dead, filling frame right. Cut as the wheel stops.\nLIGHT: Backlit by one street lamp, so that the water flashes for an instant and the wheel stays nearly black.\n\nSHOT 01-03A | 13–15s | THE DOOR\nREFS: @VEH-002/V01\nTight on the side door of the van from the pavement. It slides open with one violent pull. Inside there is only black. Hard cut on the metal stop.\nLIGHT: The lamp touches only the edge of the door. Inside the van no light at all.\n\nEND STATE AND EDIT\nThe van stands in front of the entrance with its side door open. Nobody has stepped out. End on the metal stop.\n\nSOUND\nA steel slam on the first frame, garbage compressor, scooter engine growing and cutting out, a heavy tire hitting water, a van door slamming open. Between them, one distant dog. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-009/V01",
+    "@CHR-010/V01",
+    "@CHR-002/V01",
+    "@LOC-001/V01",
+    "@VEH-003/V01",
+    "@VEH-001/V01",
+    "@VEH-006/V01",
+    "@VEH-002/V01"
+  ],
+  "sentRefs": [
+    "@CHR-009/V01",
+    "@CHR-010/V01",
+    "@CHR-002/V01",
+    "@LOC-001/V01",
+    "@VEH-003/V01",
+    "@VEH-001/V01",
+    "@VEH-006/V01",
+    "@VEH-002/V01"
+  ],
+  "createdAt": "2026-12-27T10:11:21.702Z",
+  "costCredits": null,
+  "costUsd": 1.7655,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2b6f9-8822-7eba-b0ad-a3cd0eeb0367/0b58559c-8adc-4bda-82c9-8a5d488ac2a3.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2b6f9-8822-7eba-b0ad-a3cd0eeb0367",
+    "status_url": "https://api.higgsfield.ai/requests/01a2b6f9-8822-7eba-b0ad-a3cd0eeb0367/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2b6f9-8822-7eba-b0ad-a3cd0eeb0367/cancel",
+    "expires_at": "2027-01-03T10:11:09.743199+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2b6f9-8822-7eba-b0ad-a3cd0eeb0367/0b58559c-8adc-4bda-82c9-8a5d488ac2a3.mp4"
+    }
+  }
+}

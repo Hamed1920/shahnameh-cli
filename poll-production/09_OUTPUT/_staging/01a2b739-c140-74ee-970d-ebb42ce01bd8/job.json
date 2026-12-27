@@ -1,0 +1,61 @@
+{
+  "jobId": "J-20261227-FWO",
+  "parentJobId": null,
+  "hfJobId": "01a2b739-c140-74ee-970d-ebb42ce01bd8",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 09A",
+  "target": "PP-EP001-SC011-SH0020",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP001/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 09A | FROM BEHIND\nDURATION 12 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCES\nThe door guard — <<<image_1>>>\nField officer A, navy field jacket — <<<image_2>>>\nField officer B, charcoal field jacket — <<<image_3>>>\nThe eight-year-old girl — <<<image_4>>>\nThe eight-year-old girl's mother — <<<image_5>>>\n\nLOCATION REFERENCES\nThe middle-floor corridor with two doors facing each other — <<<image_6>>>\nThe eight-year-old girl's front door, seen from inside — <<<image_7>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe guard stands alone in the corridor with his back to the right door. The open, black stairwell is behind his shoulder. Field officer A and field officer B have come up those stairs without a sound and stand in the dark, one step behind him. They come from a real place: we see the dark stairs, then we see from the stairs, then the hand.\nThe girl's apartment door is hinged on its frame and opens INWARD, into the apartment: the mother pulls it toward herself and has to step back to let it swing. It never opens outward into the corridor.\nThe reference images give identity, wardrobe, architecture, materials and color only. Build every place as a real three-dimensional space and film it from the angle described in each shot. Never use a reference image as a flat backdrop and never repeat its framing. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nNight. One weak ceiling lamp in the corridor, the stairwell completely dark. In the girl's hallway a warm ceiling lamp.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Neutral, almost colorless night grade: no blue wash, no teal. Light falls from above and drops quickly into black, eyes mostly in shadow. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Exposure and color follow this section, not the reference images.\n\nCAMERA RHYTHM\n5 shots, 4 hard cuts. Very close. Slow dread, then one sudden movement. No fight.\n\nSHOT 09A-01 | 00–02s | HIS FACE\nREFS: <<<image_1>>>, <<<image_6>>>\nClose-up of the guard from the front, forehead to chin. He is bored, he chews, his eyes wander along the corridor. Behind his ear, out of focus, the black opening of the stairs. Nothing moves in it. Camera locked.\nLIGHT: The ceiling lamp on his forehead and nose, eyes in shadow.\n\nSHOT 09A-02 | 02–04s | HIS NECK\nREFS: <<<image_1>>>, <<<image_2>>>\nReverse, from inside the dark stairwell behind him. The camera moves slowly and silently toward the back of his neck, over the blurred dark shoulder of field officer A in the near foreground. A black glove rises into the bottom of frame. The guard stops chewing. Cut as his head starts to turn.\nLIGHT: He is a dark shape against the lit corridor, the hair on his neck has a thin edge of light.\n\nSHOT 09A-03 | 04–06s | THE HAND\nREFS: <<<image_1>>>, <<<image_2>>>, <<<image_3>>>\nExtreme close-up from the front, the same size as the first shot. The black glove comes from behind his cheek and closes over his mouth in one movement. His eyes open wide in shock, his nostrils flare, his breath stops. A second hand takes his collar. His face is pulled straight back out of the light and out of focus, into the black, two dark outlines on both sides of him.\nLIGHT: Eyes fully lit for one moment, then only darkness.\n\nSHOT 09A-04 | 06–07s | HEELS\nREFS: <<<image_6>>>\nFloor level. The heels of two black boots slide backward over the marble, out of the lamp light and over the first step into the dark. The floor is empty.\nLIGHT: One pool of light, then nothing in it.\n\nSHOT 09A-05 | 07–12s | THE DOOR OPENS TOWARD THEM\nREFS: <<<image_4>>>, <<<image_5>>>, <<<image_7>>>\nInside the warm hallway, behind the mother and the girl, at the girl's height, in slight side view, so that the edge and the hinges of the door can be seen. They hold hands. The mother turns the handle and pulls. The door swings inward, toward them and toward the camera, its edge passes close in front of the mother, and both step back to make room for it. In the open doorway stands a wall of white smoke. A thin layer of it falls over the threshold to their feet. The girl moves behind her mother's arm. They do not go out. Hold.\nLIGHT: Warm lamp behind them, the smoke white and flat, both nearly silhouettes against it.\n\nEND STATE AND EDIT\nThe guard is gone. The mother and the girl stand inside their open door in front of the smoke.\n\nSOUND\nA humming lamp, chewing, then a cloth movement and a breath cut off. Heels scraping on stone. A door handle, hinges, the soft hiss of smoke. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 09A | FROM BEHIND\nDURATION 12 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCES\nThe door guard — @CHR-014/V01\nField officer A, navy field jacket — @CHR-009/V02\nField officer B, charcoal field jacket — @CHR-010/V02\nThe eight-year-old girl — @CHR-003/V01\nThe eight-year-old girl's mother — @CHR-004/V01\n\nLOCATION REFERENCES\nThe middle-floor corridor with two doors facing each other — @LOC-005/V01\nThe eight-year-old girl's front door, seen from inside — @LOC-011/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe guard stands alone in the corridor with his back to the right door. The open, black stairwell is behind his shoulder. Field officer A and field officer B have come up those stairs without a sound and stand in the dark, one step behind him. They come from a real place: we see the dark stairs, then we see from the stairs, then the hand.\nThe girl's apartment door is hinged on its frame and opens INWARD, into the apartment: the mother pulls it toward herself and has to step back to let it swing. It never opens outward into the corridor.\nThe reference images give identity, wardrobe, architecture, materials and color only. Build every place as a real three-dimensional space and film it from the angle described in each shot. Never use a reference image as a flat backdrop and never repeat its framing. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nNight. One weak ceiling lamp in the corridor, the stairwell completely dark. In the girl's hallway a warm ceiling lamp.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Neutral, almost colorless night grade: no blue wash, no teal. Light falls from above and drops quickly into black, eyes mostly in shadow. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Exposure and color follow this section, not the reference images.\n\nCAMERA RHYTHM\n5 shots, 4 hard cuts. Very close. Slow dread, then one sudden movement. No fight.\n\nSHOT 09A-01 | 00–02s | HIS FACE\nREFS: @CHR-014/V01, @LOC-005/V01\nClose-up of the guard from the front, forehead to chin. He is bored, he chews, his eyes wander along the corridor. Behind his ear, out of focus, the black opening of the stairs. Nothing moves in it. Camera locked.\nLIGHT: The ceiling lamp on his forehead and nose, eyes in shadow.\n\nSHOT 09A-02 | 02–04s | HIS NECK\nREFS: @CHR-014/V01, @CHR-009/V02\nReverse, from inside the dark stairwell behind him. The camera moves slowly and silently toward the back of his neck, over the blurred dark shoulder of field officer A in the near foreground. A black glove rises into the bottom of frame. The guard stops chewing. Cut as his head starts to turn.\nLIGHT: He is a dark shape against the lit corridor, the hair on his neck has a thin edge of light.\n\nSHOT 09A-03 | 04–06s | THE HAND\nREFS: @CHR-014/V01, @CHR-009/V02, @CHR-010/V02\nExtreme close-up from the front, the same size as the first shot. The black glove comes from behind his cheek and closes over his mouth in one movement. His eyes open wide in shock, his nostrils flare, his breath stops. A second hand takes his collar. His face is pulled straight back out of the light and out of focus, into the black, two dark outlines on both sides of him.\nLIGHT: Eyes fully lit for one moment, then only darkness.\n\nSHOT 09A-04 | 06–07s | HEELS\nREFS: @LOC-005/V01\nFloor level. The heels of two black boots slide backward over the marble, out of the lamp light and over the first step into the dark. The floor is empty.\nLIGHT: One pool of light, then nothing in it.\n\nSHOT 09A-05 | 07–12s | THE DOOR OPENS TOWARD THEM\nREFS: @CHR-003/V01, @CHR-004/V01, @LOC-011/V01\nInside the warm hallway, behind the mother and the girl, at the girl's height, in slight side view, so that the edge and the hinges of the door can be seen. They hold hands. The mother turns the handle and pulls. The door swings inward, toward them and toward the camera, its edge passes close in front of the mother, and both step back to make room for it. In the open doorway stands a wall of white smoke. A thin layer of it falls over the threshold to their feet. The girl moves behind her mother's arm. They do not go out. Hold.\nLIGHT: Warm lamp behind them, the smoke white and flat, both nearly silhouettes against it.\n\nEND STATE AND EDIT\nThe guard is gone. The mother and the girl stand inside their open door in front of the smoke.\n\nSOUND\nA humming lamp, chewing, then a cloth movement and a breath cut off. Heels scraping on stone. A door handle, hinges, the soft hiss of smoke. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 12,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-014/V01",
+    "@CHR-009/V02",
+    "@CHR-010/V02",
+    "@CHR-003/V01",
+    "@CHR-004/V01",
+    "@LOC-005/V01",
+    "@LOC-011/V01"
+  ],
+  "sentRefs": [
+    "@CHR-014/V01",
+    "@CHR-009/V02",
+    "@CHR-010/V02",
+    "@CHR-003/V01",
+    "@CHR-004/V01",
+    "@LOC-005/V01",
+    "@LOC-011/V01"
+  ],
+  "createdAt": "2026-12-27T11:22:32.099Z",
+  "costCredits": null,
+  "costUsd": 1.4124,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2b739-c140-74ee-970d-ebb42ce01bd8/8d41c333-1a35-4ecd-858c-a89a48ff5035.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2b739-c140-74ee-970d-ebb42ce01bd8",
+    "status_url": "https://api.higgsfield.ai/requests/01a2b739-c140-74ee-970d-ebb42ce01bd8/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2b739-c140-74ee-970d-ebb42ce01bd8/cancel",
+    "expires_at": "2027-01-03T11:22:20.592489+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2b739-c140-74ee-970d-ebb42ce01bd8/8d41c333-1a35-4ecd-858c-a89a48ff5035.mp4"
+    }
+  }
+}

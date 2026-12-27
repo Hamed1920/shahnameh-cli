@@ -1,0 +1,53 @@
+{
+  "jobId": "J-20261227-1XH",
+  "parentJobId": null,
+  "hfJobId": "01a2b734-a80c-729b-85fc-9b0e98e792d4",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 02A",
+  "target": "PP-EP001-SC004-SH0020",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP001/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 02A | THE SAME MAN, SEEN FROM THE FRONT\nDURATION 12 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCES\nThe main suspect, tan jacket — <<<image_1>>>\n\nPROP REFERENCES\nThe black bag — <<<image_2>>>\n\nVEHICLE REFERENCES\nThe dark van — <<<image_3>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe main suspect arrives in the dark van. Its side door slides backward on a rail toward the rear of the van, it is not hinged. The black bag stays in his right hand or on his knees. It never touches the ground. He is an ordinary, tired man in his fifties. Nobody else is in the street.\nThe reference images give identity, wardrobe, architecture, materials and color only. Build every place as a real three-dimensional space and film it from the angle described in each shot. Never use a reference image as a flat backdrop and never repeat its framing. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nLate night, wet street, black sky. One street lamp near the van, one weak lamp above the door of the building.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Neutral, almost colorless night grade: no blue wash, no teal. Light falls from above and drops quickly into black, eyes mostly in shadow. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Exposure and color follow this section, not the reference images.\n\nCAMERA RHYTHM\n4 shots, 3 hard cuts. Coverage of the same arrival from new sides. Calm, exact, no emphasis.\n\nSHOT 02A-01 | 00–03s | INSIDE THE VAN\nREFS: <<<image_1>>>, <<<image_2>>>, <<<image_3>>>\nInside the dark rear of the van, camera beside him, close, in profile. He sits still, the black bag on his knees, both hands on the handles. The side door behind him slides backward and a strip of street light opens over his cheek, his jacket and the bag. He takes one breath and closes his right hand around the handles. Cut as he begins to rise.\nLIGHT: Black first. The light opens from one side like a curtain, only to half of his face.\n\nSHOT 02A-02 | 03–06s | HE STEPS OUT\nREFS: <<<image_1>>>, <<<image_2>>>, <<<image_3>>>\nFrom the pavement in front of the van, frontal three-quarter, waist height, close to the nose of the van. The door is already open toward the rear. He steps down onto the wet asphalt with the bag hanging from his right hand, its weight pulling him to that side, and straightens his back with a small tired effort. The dark street with parked cars runs away behind him.\nLIGHT: The lamp stands behind him: lit outline, dark face.\n\nSHOT 02A-03 | 06–09s | TOWARD US\nREFS: <<<image_1>>>, <<<image_2>>>\nMedium close-up from the front on a longer lens, the camera moving backward at exactly his pace. He walks straight toward us. His breath shows in the cold air, his eyes are on the ground, then they lift once to a window high above us and drop again. The street behind him is soft and dark.\nLIGHT: He passes under the lamp: for one second light on forehead and cheekbones, eyes in shadow, then dark again.\n\nSHOT 02A-04 | 09–12s | THE ENTRANCE\nREFS: <<<image_1>>>, <<<image_2>>>\nFrom behind him, close, at the height of the bag. He reaches an old glazed iron-grille street door set in a rough plaster wall. Only the door and a little wall are in frame. He pushes it inward with his left hand and disappears into the dark hall with the bag. The door falls shut. Hold on the closed door.\nLIGHT: The weak lamp above the door on his shoulders and the bag.\n\nEND STATE AND EDIT\nThe main suspect is inside the building with the bag. The street door is closed.\n\nSOUND\nRain drops on the roof of the van, a sliding door on its rail, shoes on wet ground, bag straps creaking, tired breathing, an iron door falling shut. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 02A | THE SAME MAN, SEEN FROM THE FRONT\nDURATION 12 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCES\nThe main suspect, tan jacket — @CHR-012/V05\n\nPROP REFERENCES\nThe black bag — @PRP-007/V01\n\nVEHICLE REFERENCES\nThe dark van — @VEH-002/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe main suspect arrives in the dark van. Its side door slides backward on a rail toward the rear of the van, it is not hinged. The black bag stays in his right hand or on his knees. It never touches the ground. He is an ordinary, tired man in his fifties. Nobody else is in the street.\nThe reference images give identity, wardrobe, architecture, materials and color only. Build every place as a real three-dimensional space and film it from the angle described in each shot. Never use a reference image as a flat backdrop and never repeat its framing. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nLate night, wet street, black sky. One street lamp near the van, one weak lamp above the door of the building.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Neutral, almost colorless night grade: no blue wash, no teal. Light falls from above and drops quickly into black, eyes mostly in shadow. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Exposure and color follow this section, not the reference images.\n\nCAMERA RHYTHM\n4 shots, 3 hard cuts. Coverage of the same arrival from new sides. Calm, exact, no emphasis.\n\nSHOT 02A-01 | 00–03s | INSIDE THE VAN\nREFS: @CHR-012/V05, @PRP-007/V01, @VEH-002/V01\nInside the dark rear of the van, camera beside him, close, in profile. He sits still, the black bag on his knees, both hands on the handles. The side door behind him slides backward and a strip of street light opens over his cheek, his jacket and the bag. He takes one breath and closes his right hand around the handles. Cut as he begins to rise.\nLIGHT: Black first. The light opens from one side like a curtain, only to half of his face.\n\nSHOT 02A-02 | 03–06s | HE STEPS OUT\nREFS: @CHR-012/V05, @PRP-007/V01, @VEH-002/V01\nFrom the pavement in front of the van, frontal three-quarter, waist height, close to the nose of the van. The door is already open toward the rear. He steps down onto the wet asphalt with the bag hanging from his right hand, its weight pulling him to that side, and straightens his back with a small tired effort. The dark street with parked cars runs away behind him.\nLIGHT: The lamp stands behind him: lit outline, dark face.\n\nSHOT 02A-03 | 06–09s | TOWARD US\nREFS: @CHR-012/V05, @PRP-007/V01\nMedium close-up from the front on a longer lens, the camera moving backward at exactly his pace. He walks straight toward us. His breath shows in the cold air, his eyes are on the ground, then they lift once to a window high above us and drop again. The street behind him is soft and dark.\nLIGHT: He passes under the lamp: for one second light on forehead and cheekbones, eyes in shadow, then dark again.\n\nSHOT 02A-04 | 09–12s | THE ENTRANCE\nREFS: @CHR-012/V05, @PRP-007/V01\nFrom behind him, close, at the height of the bag. He reaches an old glazed iron-grille street door set in a rough plaster wall. Only the door and a little wall are in frame. He pushes it inward with his left hand and disappears into the dark hall with the bag. The door falls shut. Hold on the closed door.\nLIGHT: The weak lamp above the door on his shoulders and the bag.\n\nEND STATE AND EDIT\nThe main suspect is inside the building with the bag. The street door is closed.\n\nSOUND\nRain drops on the roof of the van, a sliding door on its rail, shoes on wet ground, bag straps creaking, tired breathing, an iron door falling shut. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 12,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-012/V05",
+    "@PRP-007/V01",
+    "@VEH-002/V01"
+  ],
+  "sentRefs": [
+    "@CHR-012/V05",
+    "@PRP-007/V01",
+    "@VEH-002/V01"
+  ],
+  "createdAt": "2026-12-27T11:16:11.910Z",
+  "costCredits": null,
+  "costUsd": 1.4124,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2b734-a80c-729b-85fc-9b0e98e792d4/396b5a01-0f60-4d93-9567-bb3616e1d2ad.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2b734-a80c-729b-85fc-9b0e98e792d4",
+    "status_url": "https://api.higgsfield.ai/requests/01a2b734-a80c-729b-85fc-9b0e98e792d4/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2b734-a80c-729b-85fc-9b0e98e792d4/cancel",
+    "expires_at": "2027-01-03T11:16:11.680366+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2b734-a80c-729b-85fc-9b0e98e792d4/396b5a01-0f60-4d93-9567-bb3616e1d2ad.mp4"
+    }
+  }
+}

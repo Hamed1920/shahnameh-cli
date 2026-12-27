@@ -941,8 +941,9 @@ async function runDecisions(state) {
     if (d.verdict === 'reopened') {
       if (DRY) { await log(`DRY-RUN would reopen ${d.candidate}`); continue }
       try {
-        if (lastApplied.get(d.candidate) !== 'discarded') {
-          throw new FilingError(`${d.candidate} was ${lastApplied.get(d.candidate) ?? 'never decided'}, not discarded; only a discarded take is put back`)
+        const was = lastApplied.get(d.candidate)
+        if (was !== 'discarded' && was !== 'denied') {
+          throw new FilingError(`${d.candidate} was ${was ?? 'never decided'}, not discarded or denied; only those are put back`)
         }
         await reopen(d)
         decidedTakes.delete(d.candidate)

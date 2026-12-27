@@ -1,0 +1,61 @@
+{
+  "jobId": "J-20261227-9YD",
+  "parentJobId": null,
+  "hfJobId": "01a2b6f9-6ce8-70ac-aa24-4664cc0bfb16",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 04",
+  "target": "PP-EP001-SC006-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP001/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 04 | THE LAST RAY IS MISSING\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCES\nThe eight-year-old girl — <<<image_1>>>\nThe eight-year-old girl's mother — <<<image_2>>>\n\nLOCATION REFERENCES\nThe eight-year-old girl's desk at night — <<<image_3>>>\nThe eight-year-old girl's living room at night, looking back from the window toward the front door — <<<image_4>>>\n\nPROP REFERENCES\nThe unfinished sun drawing, one ray missing — <<<image_5>>>\nThe yellow pencil: use the broken one after the tip snaps — <<<image_6>>>\n\nVEHICLE REFERENCES\nThe black sedan, outside — <<<image_7>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe desk stands under the window. The girl sits at the desk facing the window, with the room behind her. The drawing lies flat in front of her. She holds a yellow pencil in her right hand. A cup of pencils stands on the right end of the desk. Her mother stands directly behind her chair, also facing the window.\nThe reference images give identity, wardrobe, place and objects only. Do not show their labels, captions, panels or layout sheets.\n\nLIGHTING\nNight. The only light is a table lamp on a small side table at the left of the desk. It lights the paper, the girl's hands and the left side of her face. The room behind her is dark. The street outside is darker than the room.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Brown-amber grade with chocolate-brown shadows. Sixty percent of the frame is dark brown shadow, thirty percent warm midtones, ten percent the brightest spot of lamp light on the paper. The lamp is the only key and nothing fills the dark side of a face. The clean yellow of the drawing stays pure. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Exposure and color follow this section, not the reference images.\n\nCAMERA RHYTHM\n3 shots, 2 hard cuts. Quiet. The camera does not move in this block. The only sudden thing is the pencil. Give the faces time.\n\nSHOT 04-01 | 00–05s | THE PENCIL BREAKS\nREFS: <<<image_1>>>, <<<image_3>>>, <<<image_5>>>, <<<image_6>>>\nExtreme close-up straight down from above the desk, camera locked. The sun fills the frame. The girl's right hand enters from the bottom and moves to the one empty gap between the rays, at the upper right of the sun, to draw the last ray. At 03s the tip snaps as it touches the paper and jumps a few centimeters. The hand stops completely. The gap stays empty. Cut one second after the snap.\nLIGHT: Lamp light rakes across the paper from the left, so the paper grain and the pencil's shadow are visible. The corners fall into brown darkness.\n\nSHOT 04-02 | 05–11s | THE PROMISE\nREFS: <<<image_1>>>, <<<image_2>>>, <<<image_4>>>, <<<image_5>>>, <<<image_6>>>\nMedium close-up in three-quarter view, camera on the window side of the desk, looking back into the room at the girl's eye level. The girl faces us, looking down at the pencil. Her mother stands behind her, visible from the chest down to the hands. The mother's right hand comes down and strokes the girl's hair once. The girl lays the pencil on the paper and speaks without looking up. After the line nobody moves for one second. Cut at the end of that second.\nLIGHT: The left side of the girl's face and the mother's hand are in warm light. The mother above them and the room behind sink into dark brown.\n\nSHOT 04-03 | 11–15s | WHAT IS OUTSIDE\nREFS: <<<image_3>>>, <<<image_5>>>, <<<image_6>>>, <<<image_7>>>\nClose-up at paper height from behind the desk, looking toward the window. No people. The sun and the broken pencil are sharp in the lower half of frame. At 12s the focus jumps, in one quick move, through the glass to the black sedan parked in the street below. Hold on the sedan.\nLIGHT: The paper is lit from the left. After the focus jump the sedan is a dark shape with one thin highlight on its roof. Shallow focus in this shot only.\n\nEND STATE AND EDIT\nThe sun still has one missing ray. The broken pencil lies on the paper, the girl and her mother are at the desk, the sedan is parked in the street. End on the sedan.\n\nSOUND\nPencil on paper, close and loud. One dry snap, then silence for a second. A chair creak, a hand on hair. NO MUSIC. NO DIALOGUE EXCEPT ONE LINE, in SHOT 04-02: the girl says softly in Turkish: {Sabah bitiririm.}\n\nEND BLOCK",
+  "basePrompt": "PLAN 04 | THE LAST RAY IS MISSING\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCES\nThe eight-year-old girl — @CHR-003/V01\nThe eight-year-old girl's mother — @CHR-004/V01\n\nLOCATION REFERENCES\nThe eight-year-old girl's desk at night — @LOC-009/V01\nThe eight-year-old girl's living room at night, looking back from the window toward the front door — @LOC-008/V05\n\nPROP REFERENCES\nThe unfinished sun drawing, one ray missing — @PRP-002/V01\nThe yellow pencil: use the broken one after the tip snaps — @PRP-003/V01\n\nVEHICLE REFERENCES\nThe black sedan, outside — @VEH-001/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe desk stands under the window. The girl sits at the desk facing the window, with the room behind her. The drawing lies flat in front of her. She holds a yellow pencil in her right hand. A cup of pencils stands on the right end of the desk. Her mother stands directly behind her chair, also facing the window.\nThe reference images give identity, wardrobe, place and objects only. Do not show their labels, captions, panels or layout sheets.\n\nLIGHTING\nNight. The only light is a table lamp on a small side table at the left of the desk. It lights the paper, the girl's hands and the left side of her face. The room behind her is dark. The street outside is darker than the room.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Brown-amber grade with chocolate-brown shadows. Sixty percent of the frame is dark brown shadow, thirty percent warm midtones, ten percent the brightest spot of lamp light on the paper. The lamp is the only key and nothing fills the dark side of a face. The clean yellow of the drawing stays pure. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Exposure and color follow this section, not the reference images.\n\nCAMERA RHYTHM\n3 shots, 2 hard cuts. Quiet. The camera does not move in this block. The only sudden thing is the pencil. Give the faces time.\n\nSHOT 04-01 | 00–05s | THE PENCIL BREAKS\nREFS: @CHR-003/V01, @LOC-009/V01, @PRP-002/V01, @PRP-003/V01\nExtreme close-up straight down from above the desk, camera locked. The sun fills the frame. The girl's right hand enters from the bottom and moves to the one empty gap between the rays, at the upper right of the sun, to draw the last ray. At 03s the tip snaps as it touches the paper and jumps a few centimeters. The hand stops completely. The gap stays empty. Cut one second after the snap.\nLIGHT: Lamp light rakes across the paper from the left, so the paper grain and the pencil's shadow are visible. The corners fall into brown darkness.\n\nSHOT 04-02 | 05–11s | THE PROMISE\nREFS: @CHR-003/V01, @CHR-004/V01, @LOC-008/V05, @PRP-002/V01, @PRP-003/V01\nMedium close-up in three-quarter view, camera on the window side of the desk, looking back into the room at the girl's eye level. The girl faces us, looking down at the pencil. Her mother stands behind her, visible from the chest down to the hands. The mother's right hand comes down and strokes the girl's hair once. The girl lays the pencil on the paper and speaks without looking up. After the line nobody moves for one second. Cut at the end of that second.\nLIGHT: The left side of the girl's face and the mother's hand are in warm light. The mother above them and the room behind sink into dark brown.\n\nSHOT 04-03 | 11–15s | WHAT IS OUTSIDE\nREFS: @LOC-009/V01, @PRP-002/V01, @PRP-003/V01, @VEH-001/V01\nClose-up at paper height from behind the desk, looking toward the window. No people. The sun and the broken pencil are sharp in the lower half of frame. At 12s the focus jumps, in one quick move, through the glass to the black sedan parked in the street below. Hold on the sedan.\nLIGHT: The paper is lit from the left. After the focus jump the sedan is a dark shape with one thin highlight on its roof. Shallow focus in this shot only.\n\nEND STATE AND EDIT\nThe sun still has one missing ray. The broken pencil lies on the paper, the girl and her mother are at the desk, the sedan is parked in the street. End on the sedan.\n\nSOUND\nPencil on paper, close and loud. One dry snap, then silence for a second. A chair creak, a hand on hair. NO MUSIC. NO DIALOGUE EXCEPT ONE LINE, in SHOT 04-02: the girl says softly in Turkish: {Sabah bitiririm.}\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-003/V01",
+    "@CHR-004/V01",
+    "@LOC-009/V01",
+    "@LOC-008/V05",
+    "@PRP-002/V01",
+    "@PRP-003/V01",
+    "@VEH-001/V01"
+  ],
+  "sentRefs": [
+    "@CHR-003/V01",
+    "@CHR-004/V01",
+    "@LOC-009/V01",
+    "@LOC-008/V05",
+    "@PRP-002/V01",
+    "@PRP-003/V01",
+    "@VEH-001/V01"
+  ],
+  "createdAt": "2026-12-27T10:12:43.718Z",
+  "costCredits": null,
+  "costUsd": 1.7655,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2b6f9-6ce8-70ac-aa24-4664cc0bfb16/a473a549-6b87-426d-8a64-4c40e3981100.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2b6f9-6ce8-70ac-aa24-4664cc0bfb16",
+    "status_url": "https://api.higgsfield.ai/requests/01a2b6f9-6ce8-70ac-aa24-4664cc0bfb16/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2b6f9-6ce8-70ac-aa24-4664cc0bfb16/cancel",
+    "expires_at": "2027-01-03T10:12:41.442830+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2b6f9-6ce8-70ac-aa24-4664cc0bfb16/a473a549-6b87-426d-8a64-4c40e3981100.mp4"
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "jobId": "J-20261227-XRJ",
+  "parentJobId": null,
+  "hfJobId": "01a2b6fd-1901-7697-9d58-b13a0f7c3c2f",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 08",
+  "target": "PP-EP001-SC010-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP001/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 08 | THERE IS A CHILD ON THIS FLOOR\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCES\nThe door guard — <<<image_1>>>\nThe agent, in her field look — <<<image_2>>>\nField officer A, in his field look — <<<image_3>>>\nField officer B, in his field look — <<<image_4>>>\nThe main suspect — <<<image_5>>>\nThe old man; only his right hand and knee — <<<image_6>>>\n\nLOCATION REFERENCES\nThe middle-floor corridor with two doors facing each other — <<<image_7>>>\nThe stairwell — <<<image_8>>>\nThe suspects' apartment — <<<image_9>>>\n\nPROP REFERENCES\nPink shoes on the floor beside the left door — <<<image_10>>>\nThe black bag — <<<image_11>>>\n\nVEHICLE REFERENCES\nInside the parked car — <<<image_12>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nCorridor, seen from the stairwell at its near end: two closed doors face each other, left and right. The guard stands with his back to the right door, facing the left door. The pink shoes stand beside the left door. The agent crouches on the upper flight at the near end of the corridor, five steps up, looking down through the railing toward the two doors. Field officer A and field officer B stand one and two steps above her, against the wall. The guard has not seen them.\nSuspects' apartment: the dining table stands on frame left in front of the curtained window, a dark sofa on frame right. The main suspect stands behind the table, facing camera, the open bag in front of him.\nThe reference images give identity, wardrobe, place and objects only. Do not show their labels, captions, panels or layout sheets.\n\nLIGHTING\nNight. One weak ceiling lamp in the corridor. The upper stairs are in shadow, with thin bars of light coming through the railing. The suspects' apartment has one weak ceiling lamp. The car is dark except for street light from the right window.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Neutral grade, darkness as the main tone. Light falls from the corridor ceiling and is cut into bars by the railing. The brightest spot is always the thing that matters: the shoes, an eye, the hand. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Exposure and color follow this section, not the reference images.\n\nCAMERA RHYTHM\n5 shots, 4 hard cuts. One hit, then waiting. After the first shot the camera is locked in the stairwell and in the car. Only the shot with the main suspect is fast, so that we feel the time running out while nobody answers.\n\nSHOT 08-01 | 00–03s | WHAT SHE SEES\nREFS: <<<image_1>>>, <<<image_7>>>, <<<image_10>>>\nThe agent's point of view, from above, through the posts of the railing. The guard's boots and the lower half of the right door are on frame right. The camera rushes down past them to the pink shoes beside the left door and stops hard. The shoes fill the frame. Hold. Cut after half a second on the shoes.\nLIGHT: The only patch of light on the floor holds the shoes. The guard's boots stay in shadow.\n\nSHOT 08-02 | 03–06s | SHE SAYS IT\nREFS: <<<image_2>>>, <<<image_8>>>\nTight close-up of the agent through the posts of the railing, slightly from below, in three-quarter view, camera locked. Her eyes go from the shoes to the left door. She lowers her chin to the microphone at her collar and whispers. Cut one beat after the line.\nLIGHT: The railing cuts the light into bars. One bar lies across her eyes, her mouth is in half-shadow.\n\nSHOT 08-03 | 06–09s | NO ANSWER\nREFS: <<<image_2>>>, <<<image_3>>>, <<<image_4>>>, <<<image_8>>>\nMedium shot from the steps above, looking down past the two men. Three bodies crowd the narrow stairs: field officer A and field officer B dark and close on both sides of frame, the agent lower between them with her back to us, one finger on her earpiece. Nobody moves. Camera locked. Cut before any answer comes.\nLIGHT: The two men are black shapes. A thin edge of corridor light falls on the agent's earpiece and finger.\n\nSHOT 08-04 | 09–11s | TIME IS RUNNING OUT\nREFS: <<<image_5>>>, <<<image_9>>>, <<<image_11>>>\nMedium shot in the suspects' apartment, camera at the door side of the table. The main suspect rips the zipper of the bag closed and turns fast toward a coat lying on the sofa on frame right. The camera swings right with him. Hard cut as his hand grabs the coat.\nLIGHT: Weak light from above on the bag and his shoulders. He turns out of it into the dark side of the room.\n\nSHOT 08-05 | 11–15s | THE FINGER STOPS\nREFS: <<<image_6>>>, <<<image_12>>>\nExtreme close-up in the car, camera locked. The old man's right hand lies on his right knee, frame center, empty. His index finger taps, twice, steady as a clock. At 13s it stops in the air and stays there. Hold on the still hand to the end.\nLIGHT: Street light from frame right lies along the top of the finger. The rest of the hand is barely visible.\n\nEND STATE AND EDIT\nThe guard is still at the right door, the agent and the two men are still on the upper stairs, the main suspect holds his coat. No order has been given by voice. End on the finger in the air.\n\nSOUND\nA dry rush into the shoes, then only quiet breathing and faint radio static with no answer. A violent zipper. The finger tapping on cloth. When it stops: total silence, one breath, then two radio clicks. NO MUSIC. NO DIALOGUE EXCEPT ONE LINE, in SHOT 08-02: the agent whispers in Turkish: {Katta çocuk var!}\n\nEND BLOCK",
+  "basePrompt": "PLAN 08 | THERE IS A CHILD ON THIS FLOOR\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCES\nThe door guard — @CHR-014/V01\nThe agent, in her field look — @CHR-002/V02\nField officer A, in his field look — @CHR-009/V02\nField officer B, in his field look — @CHR-010/V02\nThe main suspect — @CHR-012/V05\nThe old man; only his right hand and knee — @CHR-001/V01\n\nLOCATION REFERENCES\nThe middle-floor corridor with two doors facing each other — @LOC-005/V01\nThe stairwell — @LOC-004/V01\nThe suspects' apartment — @LOC-014/V01\n\nPROP REFERENCES\nPink shoes on the floor beside the left door — @PRP-001/V01\nThe black bag — @PRP-007/V01\n\nVEHICLE REFERENCES\nInside the parked car — @VEH-001/V03\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nCorridor, seen from the stairwell at its near end: two closed doors face each other, left and right. The guard stands with his back to the right door, facing the left door. The pink shoes stand beside the left door. The agent crouches on the upper flight at the near end of the corridor, five steps up, looking down through the railing toward the two doors. Field officer A and field officer B stand one and two steps above her, against the wall. The guard has not seen them.\nSuspects' apartment: the dining table stands on frame left in front of the curtained window, a dark sofa on frame right. The main suspect stands behind the table, facing camera, the open bag in front of him.\nThe reference images give identity, wardrobe, place and objects only. Do not show their labels, captions, panels or layout sheets.\n\nLIGHTING\nNight. One weak ceiling lamp in the corridor. The upper stairs are in shadow, with thin bars of light coming through the railing. The suspects' apartment has one weak ceiling lamp. The car is dark except for street light from the right window.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Neutral grade, darkness as the main tone. Light falls from the corridor ceiling and is cut into bars by the railing. The brightest spot is always the thing that matters: the shoes, an eye, the hand. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Exposure and color follow this section, not the reference images.\n\nCAMERA RHYTHM\n5 shots, 4 hard cuts. One hit, then waiting. After the first shot the camera is locked in the stairwell and in the car. Only the shot with the main suspect is fast, so that we feel the time running out while nobody answers.\n\nSHOT 08-01 | 00–03s | WHAT SHE SEES\nREFS: @CHR-014/V01, @LOC-005/V01, @PRP-001/V01\nThe agent's point of view, from above, through the posts of the railing. The guard's boots and the lower half of the right door are on frame right. The camera rushes down past them to the pink shoes beside the left door and stops hard. The shoes fill the frame. Hold. Cut after half a second on the shoes.\nLIGHT: The only patch of light on the floor holds the shoes. The guard's boots stay in shadow.\n\nSHOT 08-02 | 03–06s | SHE SAYS IT\nREFS: @CHR-002/V02, @LOC-004/V01\nTight close-up of the agent through the posts of the railing, slightly from below, in three-quarter view, camera locked. Her eyes go from the shoes to the left door. She lowers her chin to the microphone at her collar and whispers. Cut one beat after the line.\nLIGHT: The railing cuts the light into bars. One bar lies across her eyes, her mouth is in half-shadow.\n\nSHOT 08-03 | 06–09s | NO ANSWER\nREFS: @CHR-002/V02, @CHR-009/V02, @CHR-010/V02, @LOC-004/V01\nMedium shot from the steps above, looking down past the two men. Three bodies crowd the narrow stairs: field officer A and field officer B dark and close on both sides of frame, the agent lower between them with her back to us, one finger on her earpiece. Nobody moves. Camera locked. Cut before any answer comes.\nLIGHT: The two men are black shapes. A thin edge of corridor light falls on the agent's earpiece and finger.\n\nSHOT 08-04 | 09–11s | TIME IS RUNNING OUT\nREFS: @CHR-012/V05, @LOC-014/V01, @PRP-007/V01\nMedium shot in the suspects' apartment, camera at the door side of the table. The main suspect rips the zipper of the bag closed and turns fast toward a coat lying on the sofa on frame right. The camera swings right with him. Hard cut as his hand grabs the coat.\nLIGHT: Weak light from above on the bag and his shoulders. He turns out of it into the dark side of the room.\n\nSHOT 08-05 | 11–15s | THE FINGER STOPS\nREFS: @CHR-001/V01, @VEH-001/V03\nExtreme close-up in the car, camera locked. The old man's right hand lies on his right knee, frame center, empty. His index finger taps, twice, steady as a clock. At 13s it stops in the air and stays there. Hold on the still hand to the end.\nLIGHT: Street light from frame right lies along the top of the finger. The rest of the hand is barely visible.\n\nEND STATE AND EDIT\nThe guard is still at the right door, the agent and the two men are still on the upper stairs, the main suspect holds his coat. No order has been given by voice. End on the finger in the air.\n\nSOUND\nA dry rush into the shoes, then only quiet breathing and faint radio static with no answer. A violent zipper. The finger tapping on cloth. When it stops: total silence, one breath, then two radio clicks. NO MUSIC. NO DIALOGUE EXCEPT ONE LINE, in SHOT 08-02: the agent whispers in Turkish: {Katta çocuk var!}\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-014/V01",
+    "@CHR-002/V02",
+    "@CHR-009/V02",
+    "@CHR-010/V02",
+    "@CHR-012/V05",
+    "@CHR-001/V01",
+    "@LOC-005/V01",
+    "@LOC-004/V01",
+    "@LOC-014/V01",
+    "@PRP-001/V01",
+    "@PRP-007/V01",
+    "@VEH-001/V03"
+  ],
+  "sentRefs": [
+    "@CHR-014/V01",
+    "@CHR-002/V02",
+    "@CHR-009/V02",
+    "@CHR-010/V02",
+    "@CHR-012/V05",
+    "@CHR-001/V01",
+    "@LOC-005/V01",
+    "@LOC-004/V01",
+    "@LOC-014/V01",
+    "@PRP-001/V01",
+    "@PRP-007/V01",
+    "@VEH-001/V03"
+  ],
+  "createdAt": "2026-12-27T10:15:34.099Z",
+  "costCredits": null,
+  "costUsd": 1.7655,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2b6fd-1901-7697-9d58-b13a0f7c3c2f/d668f8da-9f40-40c4-9729-9fc412d428ac.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2b6fd-1901-7697-9d58-b13a0f7c3c2f",
+    "status_url": "https://api.higgsfield.ai/requests/01a2b6fd-1901-7697-9d58-b13a0f7c3c2f/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2b6fd-1901-7697-9d58-b13a0f7c3c2f/cancel",
+    "expires_at": "2027-01-03T10:15:25.693817+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2b6fd-1901-7697-9d58-b13a0f7c3c2f/d668f8da-9f40-40c4-9729-9fc412d428ac.mp4"
+    }
+  }
+}

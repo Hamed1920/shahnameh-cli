@@ -1,0 +1,61 @@
+{
+  "jobId": "J-20261227-55O",
+  "parentJobId": null,
+  "hfJobId": "01a2b739-c0fd-73ef-a940-d58ac156e5dc",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 08A",
+  "target": "PP-EP001-SC010-SH0020",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP001/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 08A | EVERYBODY WAITS\nDURATION 12 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCES\nThe agent, in her graphite sweater, hair tied back — <<<image_1>>>\nField officer A, navy field jacket — <<<image_2>>>\nField officer B, charcoal field jacket — <<<image_3>>>\nThe old man; only his right hand and knee — <<<image_4>>>\n\nLOCATION REFERENCES\nThe middle-floor corridor with two doors facing each other — <<<image_5>>>\n\nPROP REFERENCES\nOne pair of pink child shoes — <<<image_6>>>\n\nVEHICLE REFERENCES\nInside the parked car — <<<image_7>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nIt is deep night in every shot of this block. Corridor: exactly one pair of pink child shoes, two shoes, stands on the floor in front of the closed left door, toes to the door.\nStairs: the agent crouches behind the railing of the upper flight. Field officer A and field officer B wait on the steps behind her. They are shown one at a time in close shots. The light on the faces is one soft, weak light from the corridor lamp below. There are no bars of light, no stripes of light and no glowing lines on any face.\nCar: the old man sits in the parked car in the dark street.\nThe reference images give identity, wardrobe, architecture, materials and color only. Build every place as a real three-dimensional space and film it from the angle described in each shot. Never use a reference image as a flat backdrop and never repeat its framing. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nDeep night. One weak ceiling lamp in the corridor, below and to one side of the faces. The stairs are dark. In the car there is only a trace of light from a distant street lamp.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Neutral, almost colorless night grade: no blue wash, no teal. Light falls from above and drops quickly into black, eyes mostly in shadow. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Exposure and color follow this section, not the reference images.\n\nCAMERA RHYTHM\n6 shots, 5 hard cuts. Waiting. The camera is locked in every shot. Three quick faces, then one hand.\n\nSHOT 08A-01 | 00–02s | THE SHOES\nREFS: <<<image_6>>>, <<<image_5>>>\nFrom above, between two blurred posts of the railing: the foot of the closed left door, its frame, a piece of wall, and the one pair of pink shoes in front of it. Hold.\nLIGHT: A thin, weak warm line under the door, only just reaching the tips of the shoes. The floor is dim.\n\nSHOT 08A-02 | 02–05s | SHE SAYS IT\nREFS: <<<image_1>>>\nTight close-up of the agent beside a post of the railing, slightly from below, three-quarter view. Her eyes stay on the shoes, then go to the left door. She lowers her chin to the small microphone at her collar and whispers. Cut one beat after the line.\nLIGHT: Soft weak light from below on one side of her face, the other side in shadow, a small reflection in her eyes.\n\nSHOT 08A-03 | 05–06s | OFFICER A\nREFS: <<<image_2>>>\nTight profile against the dark wall. He swallows. His eyes stay down.\nLIGHT: Only the outline of forehead and nose.\n\nSHOT 08A-04 | 06–07s | OFFICER B\nREFS: <<<image_3>>>\nTight, from the front, his face half covered by the dark blurred shoulder of the man before him. He looks at the agent and waits.\nLIGHT: Dim soft light on one eye and cheek.\n\nSHOT 08A-05 | 07–08s | NO ANSWER\nREFS: <<<image_1>>>\nExtreme close-up of her ear, dark hair and two fingers pressing the earpiece.\nLIGHT: A soft edge of light on ear and fingertips.\n\nSHOT 08A-06 | 08–12s | THE FINGER, AT NIGHT\nREFS: <<<image_4>>>, <<<image_7>>>\nExtreme close-up from above in the dark car. The old man's right hand lies on his right knee, empty. The index finger taps on the cloth, twice, steady as a clock. At 10s it stops in the air and stays there. No window and no door panel in frame. Hold to the end.\nLIGHT: Almost black. One thin cold line of street light along the top of the finger and two knuckles. Everything else disappears.\n\nEND STATE AND EDIT\nNo answer has come. End on the finger in the air.\n\nSOUND\nQuiet breathing, faint radio static with no answer, a finger tapping on cloth. When it stops: total silence, one breath, then two radio clicks. NO MUSIC. NO DIALOGUE EXCEPT ONE LINE, in SHOT 08A-02: the agent whispers in Turkish: {Katta çocuk var!}\n\nEND BLOCK",
+  "basePrompt": "PLAN 08A | EVERYBODY WAITS\nDURATION 12 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCES\nThe agent, in her graphite sweater, hair tied back — @CHR-002/V02\nField officer A, navy field jacket — @CHR-009/V02\nField officer B, charcoal field jacket — @CHR-010/V02\nThe old man; only his right hand and knee — @CHR-001/V01\n\nLOCATION REFERENCES\nThe middle-floor corridor with two doors facing each other — @LOC-005/V01\n\nPROP REFERENCES\nOne pair of pink child shoes — @PRP-001/V01\n\nVEHICLE REFERENCES\nInside the parked car — @VEH-001/V03\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nIt is deep night in every shot of this block. Corridor: exactly one pair of pink child shoes, two shoes, stands on the floor in front of the closed left door, toes to the door.\nStairs: the agent crouches behind the railing of the upper flight. Field officer A and field officer B wait on the steps behind her. They are shown one at a time in close shots. The light on the faces is one soft, weak light from the corridor lamp below. There are no bars of light, no stripes of light and no glowing lines on any face.\nCar: the old man sits in the parked car in the dark street.\nThe reference images give identity, wardrobe, architecture, materials and color only. Build every place as a real three-dimensional space and film it from the angle described in each shot. Never use a reference image as a flat backdrop and never repeat its framing. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nDeep night. One weak ceiling lamp in the corridor, below and to one side of the faces. The stairs are dark. In the car there is only a trace of light from a distant street lamp.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Neutral, almost colorless night grade: no blue wash, no teal. Light falls from above and drops quickly into black, eyes mostly in shadow. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Exposure and color follow this section, not the reference images.\n\nCAMERA RHYTHM\n6 shots, 5 hard cuts. Waiting. The camera is locked in every shot. Three quick faces, then one hand.\n\nSHOT 08A-01 | 00–02s | THE SHOES\nREFS: @PRP-001/V01, @LOC-005/V01\nFrom above, between two blurred posts of the railing: the foot of the closed left door, its frame, a piece of wall, and the one pair of pink shoes in front of it. Hold.\nLIGHT: A thin, weak warm line under the door, only just reaching the tips of the shoes. The floor is dim.\n\nSHOT 08A-02 | 02–05s | SHE SAYS IT\nREFS: @CHR-002/V02\nTight close-up of the agent beside a post of the railing, slightly from below, three-quarter view. Her eyes stay on the shoes, then go to the left door. She lowers her chin to the small microphone at her collar and whispers. Cut one beat after the line.\nLIGHT: Soft weak light from below on one side of her face, the other side in shadow, a small reflection in her eyes.\n\nSHOT 08A-03 | 05–06s | OFFICER A\nREFS: @CHR-009/V02\nTight profile against the dark wall. He swallows. His eyes stay down.\nLIGHT: Only the outline of forehead and nose.\n\nSHOT 08A-04 | 06–07s | OFFICER B\nREFS: @CHR-010/V02\nTight, from the front, his face half covered by the dark blurred shoulder of the man before him. He looks at the agent and waits.\nLIGHT: Dim soft light on one eye and cheek.\n\nSHOT 08A-05 | 07–08s | NO ANSWER\nREFS: @CHR-002/V02\nExtreme close-up of her ear, dark hair and two fingers pressing the earpiece.\nLIGHT: A soft edge of light on ear and fingertips.\n\nSHOT 08A-06 | 08–12s | THE FINGER, AT NIGHT\nREFS: @CHR-001/V01, @VEH-001/V03\nExtreme close-up from above in the dark car. The old man's right hand lies on his right knee, empty. The index finger taps on the cloth, twice, steady as a clock. At 10s it stops in the air and stays there. No window and no door panel in frame. Hold to the end.\nLIGHT: Almost black. One thin cold line of street light along the top of the finger and two knuckles. Everything else disappears.\n\nEND STATE AND EDIT\nNo answer has come. End on the finger in the air.\n\nSOUND\nQuiet breathing, faint radio static with no answer, a finger tapping on cloth. When it stops: total silence, one breath, then two radio clicks. NO MUSIC. NO DIALOGUE EXCEPT ONE LINE, in SHOT 08A-02: the agent whispers in Turkish: {Katta çocuk var!}\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 12,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-002/V02",
+    "@CHR-009/V02",
+    "@CHR-010/V02",
+    "@CHR-001/V01",
+    "@LOC-005/V01",
+    "@PRP-001/V01",
+    "@VEH-001/V03"
+  ],
+  "sentRefs": [
+    "@CHR-002/V02",
+    "@CHR-009/V02",
+    "@CHR-010/V02",
+    "@CHR-001/V01",
+    "@LOC-005/V01",
+    "@PRP-001/V01",
+    "@VEH-001/V03"
+  ],
+  "createdAt": "2026-12-27T11:22:22.795Z",
+  "costCredits": null,
+  "costUsd": 1.4124,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2b739-c0fd-73ef-a940-d58ac156e5dc/878c3a63-03c5-41de-842c-9d34da57048a.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2b739-c0fd-73ef-a940-d58ac156e5dc",
+    "status_url": "https://api.higgsfield.ai/requests/01a2b739-c0fd-73ef-a940-d58ac156e5dc/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2b739-c0fd-73ef-a940-d58ac156e5dc/cancel",
+    "expires_at": "2027-01-03T11:22:14.065935+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2b739-c0fd-73ef-a940-d58ac156e5dc/878c3a63-03c5-41de-842c-9d34da57048a.mp4"
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "jobId": "J-20261227-FR4",
+  "parentJobId": "J-20261227-GR1",
+  "hfJobId": "01a2b716-aa55-7aeb-ad27-9648ddf5e027",
+  "provider": "api",
+  "attempt": 2,
+  "stage": "draft",
+  "label": "PLAN 11",
+  "target": "PP-EP001-SC012-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP001/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 11 | THE NOISE STOPS\r\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTER REFERENCES\r\nThe main suspect — @Main Suspect (look 5)\r\nThe second suspect — @Second Suspect (look 1)\r\nThe door guard — @Door Guard (look 1)\r\nField officer A, in his field look — @Field Officer A (look 2)\r\nField officer B, in his field look — @Field Officer B (look 2)\r\n\r\nLOCATION REFERENCES\r\nThe eight-year-old girl's desk at night — @Little Girls Drawing Desk (look 1)\r\nThe suspects' apartment — @Suspects Apartment (look 1)\r\n\r\nPROP REFERENCES\r\nThe unfinished sun drawing, one ray missing — @Sun Drawing (look 1)\r\nThe black bag — @Black Duffel Bag (look 1)\r\n\r\nSTART BLOCK\r\n\r\nCONTINUITY AND BLOCKING\r\nGirl's room: nobody is present. The drawing lies flat on the desk. One plain yellow wooden pencil lies on its side on the paper, below the sun. Its writing end is broken: a blunt, splintered stump of bare wood, no point. It is a real pencil with real weight. It never leaves the surface, never floats, never stands up and never spins. It can only roll on its side.\r\nSuspects' apartment: the dining table stands on frame left in front of the curtained window, a dark sofa on frame right. On the open floor in the center three men kneel upright in a row, hands cuffed behind their backs: second suspect left, main suspect center, door guard right. They are conscious, heads low, chests moving. Field officer A stands still behind the door guard. Field officer B stands at the table with a small camera. The black bag lies open on the table, papers beside it.\r\nThe reference images give identity, wardrobe, architecture, materials and color only. Build every place as a real three-dimensional space and film it from the angle described in each shot. Never use a reference image as a flat backdrop and never repeat its framing. Do not show labels, captions, panels or layout sheets.\r\n\r\nLIGHTING\r\nNight, no electricity in either room. Weak street light comes through the windows only. The girl's room is dark, with the paper as the brightest thing in frame. In the suspects' apartment, smoke hangs in the window light and the corners stay black.\r\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Neutral, almost colorless grade. Sixty percent black, thirty percent grey midtones, the accent is the paper in the first shot and the camera flash in the second. No other light. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\r\nExposure stays fixed inside each shot. Exposure and color follow this section, not the reference images.\r\n\r\nCAMERA RHYTHM\r\n2 shots, 1 hard cut. Silence after the blow. The first shot is locked. The second is one slow, steady movement from above that does not stop for anyone and judges everyone the same.\r\n\r\nSHOT 11-01 | 00–05s | THE PENCIL\r\nREFS: @Little Girls Drawing Desk (look 1), @Sun Drawing (look 1)\r\nExtreme close-up straight down from above the desk, camera locked, the same view as when the pencil broke. The sun drawing fills the frame, the one empty gap at the upper right of the sun clearly visible. The broken pencil lies still on the paper. For one second nothing moves. At 01s one heavy impact is heard through the wall: the paper and the pencil jolt once, by a few millimeters. The pencil begins to roll on its side, slowly, in contact with the paper all the time, a few centimeters toward the upper right, loses speed and comes to rest beside the empty gap. After 03s nothing moves at all. Cut at 05s.\r\nLIGHT: Very weak street light from the window side, no lamp. The paper is dim grey, the yellow barely alive, everything outside the paper black.\r\n\r\nSHOT 11-02 | 05–15s | FROM ABOVE\r\nREFS: @Main Suspect (look 5), @Second Suspect (look 1), @Door Guard (look 1), @Field Officer A (look 2), @Field Officer B (look 2), @Suspects Apartment (look 1), @Black Duffel Bag (look 1)\r\nStraight down from just under the ceiling, the camera moves slowly from the sofa side to the table side, frame right to frame left of the room. Thin smoke passes under the lens. First the door guard and field officer A, then the main suspect directly below us. At 10s a camera flash goes off and the main suspect lifts his face toward the light, straight up at us, then lowers it. The camera does not wait for him. It passes the second suspect and ends above the table: the open black bag in the center, the papers beside it, field officer B's hands with the small camera. Hold.\r\nLIGHT: Window light comes from the table side and dies before it reaches the corners. The men are lit only on heads and shoulders. The flash is the one moment when everything is visible, and it does not burn out the faces.\r\n\r\nEND STATE AND EDIT\r\nThe three men are still kneeling, conscious and breathing. The open bag and the papers are on the table. The broken pencil lies still beside the gap of the drawing. End above the table.\r\n\r\nSOUND\r\nOne heavy thud, then nothing. Three men breathing hard. One camera flash with its thin whine. NO MUSIC. NO DIALOGUE.\r\n\r\nEND BLOCK\n\n<<<image_1>>> is Main Suspect (CHR-012 V05); match it wherever Main Suspect appears.\n<<<image_2>>> is Second Suspect (CHR-013 V01); match it wherever Second Suspect appears.\n<<<image_3>>> is Door Guard (CHR-014 V01); match it wherever Door Guard appears.\n<<<image_4>>> is Field Officer A (CHR-009 V02); match it wherever Field Officer A appears.\n<<<image_5>>> is Field Officer B (CHR-010 V02); match it wherever Field Officer B appears.\n<<<image_6>>> is Little Girls Drawing Desk (LOC-009 V01); match it wherever Little Girls Drawing Desk appears.\n<<<image_7>>> is Suspects Apartment (LOC-014 V01); match it wherever Suspects Apartment appears.\n<<<image_8>>> is Sun Drawing (PRP-002 V01); match it wherever Sun Drawing appears.\n<<<image_9>>> is Black Duffel Bag (PRP-007 V01); match it wherever Black Duffel Bag appears.",
+  "basePrompt": "PLAN 11 | THE NOISE STOPS\r\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nCHARACTER REFERENCES\r\nThe main suspect — @Main Suspect (look 5)\r\nThe second suspect — @Second Suspect (look 1)\r\nThe door guard — @Door Guard (look 1)\r\nField officer A, in his field look — @Field Officer A (look 2)\r\nField officer B, in his field look — @Field Officer B (look 2)\r\n\r\nLOCATION REFERENCES\r\nThe eight-year-old girl's desk at night — @Little Girls Drawing Desk (look 1)\r\nThe suspects' apartment — @Suspects Apartment (look 1)\r\n\r\nPROP REFERENCES\r\nThe unfinished sun drawing, one ray missing — @Sun Drawing (look 1)\r\nThe black bag — @Black Duffel Bag (look 1)\r\n\r\nSTART BLOCK\r\n\r\nCONTINUITY AND BLOCKING\r\nGirl's room: nobody is present. The drawing lies flat on the desk. One plain yellow wooden pencil lies on its side on the paper, below the sun. Its writing end is broken: a blunt, splintered stump of bare wood, no point. It is a real pencil with real weight. It never leaves the surface, never floats, never stands up and never spins. It can only roll on its side.\r\nSuspects' apartment: the dining table stands on frame left in front of the curtained window, a dark sofa on frame right. On the open floor in the center three men kneel upright in a row, hands cuffed behind their backs: second suspect left, main suspect center, door guard right. They are conscious, heads low, chests moving. Field officer A stands still behind the door guard. Field officer B stands at the table with a small camera. The black bag lies open on the table, papers beside it.\r\nThe reference images give identity, wardrobe, architecture, materials and color only. Build every place as a real three-dimensional space and film it from the angle described in each shot. Never use a reference image as a flat backdrop and never repeat its framing. Do not show labels, captions, panels or layout sheets.\r\n\r\nLIGHTING\r\nNight, no electricity in either room. Weak street light comes through the windows only. The girl's room is dark, with the paper as the brightest thing in frame. In the suspects' apartment, smoke hangs in the window light and the corners stay black.\r\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Neutral, almost colorless grade. Sixty percent black, thirty percent grey midtones, the accent is the paper in the first shot and the camera flash in the second. No other light. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\r\nExposure stays fixed inside each shot. Exposure and color follow this section, not the reference images.\r\n\r\nCAMERA RHYTHM\r\n2 shots, 1 hard cut. Silence after the blow. The first shot is locked. The second is one slow, steady movement from above that does not stop for anyone and judges everyone the same.\r\n\r\nSHOT 11-01 | 00–05s | THE PENCIL\r\nREFS: @Little Girls Drawing Desk (look 1), @Sun Drawing (look 1)\r\nExtreme close-up straight down from above the desk, camera locked, the same view as when the pencil broke. The sun drawing fills the frame, the one empty gap at the upper right of the sun clearly visible. The broken pencil lies still on the paper. For one second nothing moves. At 01s one heavy impact is heard through the wall: the paper and the pencil jolt once, by a few millimeters. The pencil begins to roll on its side, slowly, in contact with the paper all the time, a few centimeters toward the upper right, loses speed and comes to rest beside the empty gap. After 03s nothing moves at all. Cut at 05s.\r\nLIGHT: Very weak street light from the window side, no lamp. The paper is dim grey, the yellow barely alive, everything outside the paper black.\r\n\r\nSHOT 11-02 | 05–15s | FROM ABOVE\r\nREFS: @Main Suspect (look 5), @Second Suspect (look 1), @Door Guard (look 1), @Field Officer A (look 2), @Field Officer B (look 2), @Suspects Apartment (look 1), @Black Duffel Bag (look 1)\r\nStraight down from just under the ceiling, the camera moves slowly from the sofa side to the table side, frame right to frame left of the room. Thin smoke passes under the lens. First the door guard and field officer A, then the main suspect directly below us. At 10s a camera flash goes off and the main suspect lifts his face toward the light, straight up at us, then lowers it. The camera does not wait for him. It passes the second suspect and ends above the table: the open black bag in the center, the papers beside it, field officer B's hands with the small camera. Hold.\r\nLIGHT: Window light comes from the table side and dies before it reaches the corners. The men are lit only on heads and shoulders. The flash is the one moment when everything is visible, and it does not burn out the faces.\r\n\r\nEND STATE AND EDIT\r\nThe three men are still kneeling, conscious and breathing. The open bag and the papers are on the table. The broken pencil lies still beside the gap of the drawing. End above the table.\r\n\r\nSOUND\r\nOne heavy thud, then nothing. Three men breathing hard. One camera flash with its thin whine. NO MUSIC. NO DIALOGUE.\r\n\r\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-012/V05",
+    "@CHR-013/V01",
+    "@CHR-014/V01",
+    "@CHR-009/V02",
+    "@CHR-010/V02",
+    "@LOC-009/V01",
+    "@LOC-014/V01",
+    "@PRP-002/V01",
+    "@PRP-007/V01"
+  ],
+  "sentRefs": [
+    "@CHR-012/V05",
+    "@CHR-013/V01",
+    "@CHR-014/V01",
+    "@CHR-009/V02",
+    "@CHR-010/V02",
+    "@LOC-009/V01",
+    "@LOC-014/V01",
+    "@PRP-002/V01",
+    "@PRP-007/V01"
+  ],
+  "createdAt": "2026-12-27T10:43:21.429Z",
+  "costCredits": null,
+  "costUsd": 1.7655,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2b716-aa55-7aeb-ad27-9648ddf5e027/c1ea2225-8725-495c-9542-291afaec532b.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2b716-aa55-7aeb-ad27-9648ddf5e027",
+    "status_url": "https://api.higgsfield.ai/requests/01a2b716-aa55-7aeb-ad27-9648ddf5e027/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2b716-aa55-7aeb-ad27-9648ddf5e027/cancel",
+    "expires_at": "2027-01-03T10:43:09.047460+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2b716-aa55-7aeb-ad27-9648ddf5e027/c1ea2225-8725-495c-9542-291afaec532b.mp4"
+    }
+  }
+}

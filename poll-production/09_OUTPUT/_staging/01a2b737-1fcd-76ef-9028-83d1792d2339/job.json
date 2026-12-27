@@ -1,0 +1,55 @@
+{
+  "jobId": "J-20261227-VYB",
+  "parentJobId": null,
+  "hfJobId": "01a2b737-1fcd-76ef-9028-83d1792d2339",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 04A",
+  "target": "PP-EP001-SC006-SH0020",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP001/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 04A | THE YELLOW POINT\nDURATION 12 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCES\nThe eight-year-old girl — <<<image_1>>>\n\nLOCATION REFERENCES\nThe eight-year-old girl's desk at night — <<<image_2>>>\n\nPROP REFERENCES\nThe unfinished sun drawing, one ray missing — <<<image_3>>>\n\nVEHICLE REFERENCES\nThe black sedan, outside — <<<image_4>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe eight-year-old girl sits at her desk under the window, at night. The unfinished sun drawing lies in front of her. The pencil is a yellow coloring pencil: a plain yellow painted wooden barrel with a YELLOW coloring lead that draws yellow. It is not a graphite pencil: no black or grey lead, no eraser, no metal band. Its yellow point breaks off in the first shot. In the later shots the pencil itself is not shown any more, only the broken point.\nThe reference images give identity, wardrobe, architecture, materials and color only. Build every place as a real three-dimensional space and film it from the angle described in each shot. Never use a reference image as a flat backdrop and never repeat its framing. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nNight. One warm table lamp on the left of the desk, the room behind dark brown. Outside, a dark wet street with one lamp.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Neutral, almost colorless night grade: no blue wash, no teal. Light falls from above and drops quickly into black, eyes mostly in shadow. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Exposure and color follow this section, not the reference images.\n\nCAMERA RHYTHM\n4 shots, 3 hard cuts. Quiet, very close pictures. Nothing moves except a hand and one small broken point.\n\nSHOT 04A-01 | 00–03s | IT BREAKS\nREFS: <<<image_1>>>, <<<image_3>>>\nMacro side view at paper level. The yellow coloring lead comes down onto white paper beside the edge of the yellow sun and presses. It draws one millimeter of yellow and snaps. The yellow point jumps away and rolls toward the lens. The pencil lifts out of the top of frame. Cut.\nLIGHT: Lamp light rakes over the paper, every fiber visible, the yellow clean and pure.\n\nSHOT 04A-02 | 03–05s | HER FACE\nREFS: <<<image_1>>>, <<<image_2>>>\nClose-up of the girl from the front, slightly below her eye level, across the desk. She flinches at the snap, blinks once, and looks at the paper with her lips pressed together. No pencil in frame.\nLIGHT: The lamp lights the left side of her face, the other side is dark brown.\n\nSHOT 04A-03 | 05–08s | THE GAP\nREFS: <<<image_1>>>, <<<image_3>>>\nClose-up straight down on the upper right of the sun: the rays on both sides and one empty gap between them. The small broken yellow point lies there. Her fingertip comes in, touches it and pushes it slowly into the gap, where the missing ray should be. The finger stays.\nLIGHT: Warm light from the left, a tiny shadow behind the yellow point.\n\nSHOT 04A-04 | 08–12s | FROM THE STREET\nREFS: <<<image_1>>>, <<<image_4>>>\nLow angle from the street, camera behind the black sedan. Its wet roof fills the bottom of frame, dark and close, out of focus. Beyond it, high above on the fourth floor of an old plaster wall, one warm window with the small shape of a child bent over a desk behind a thin curtain. Steep perspective from below, only this part of the wall in frame. Hold.\nLIGHT: The window is the only warm point. Drops on the roof of the car catch a little of it.\n\nEND STATE AND EDIT\nThe broken yellow point lies in the empty gap. The car stands below the window.\n\nSOUND\nPencil on paper, very close, one dry snap, silence, a fingertip on paper. Outside, distant rain drops on metal. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 04A | THE YELLOW POINT\nDURATION 12 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCES\nThe eight-year-old girl — @CHR-003/V01\n\nLOCATION REFERENCES\nThe eight-year-old girl's desk at night — @LOC-009/V01\n\nPROP REFERENCES\nThe unfinished sun drawing, one ray missing — @PRP-002/V01\n\nVEHICLE REFERENCES\nThe black sedan, outside — @VEH-001/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe eight-year-old girl sits at her desk under the window, at night. The unfinished sun drawing lies in front of her. The pencil is a yellow coloring pencil: a plain yellow painted wooden barrel with a YELLOW coloring lead that draws yellow. It is not a graphite pencil: no black or grey lead, no eraser, no metal band. Its yellow point breaks off in the first shot. In the later shots the pencil itself is not shown any more, only the broken point.\nThe reference images give identity, wardrobe, architecture, materials and color only. Build every place as a real three-dimensional space and film it from the angle described in each shot. Never use a reference image as a flat backdrop and never repeat its framing. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nNight. One warm table lamp on the left of the desk, the room behind dark brown. Outside, a dark wet street with one lamp.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Neutral, almost colorless night grade: no blue wash, no teal. Light falls from above and drops quickly into black, eyes mostly in shadow. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Exposure and color follow this section, not the reference images.\n\nCAMERA RHYTHM\n4 shots, 3 hard cuts. Quiet, very close pictures. Nothing moves except a hand and one small broken point.\n\nSHOT 04A-01 | 00–03s | IT BREAKS\nREFS: @CHR-003/V01, @PRP-002/V01\nMacro side view at paper level. The yellow coloring lead comes down onto white paper beside the edge of the yellow sun and presses. It draws one millimeter of yellow and snaps. The yellow point jumps away and rolls toward the lens. The pencil lifts out of the top of frame. Cut.\nLIGHT: Lamp light rakes over the paper, every fiber visible, the yellow clean and pure.\n\nSHOT 04A-02 | 03–05s | HER FACE\nREFS: @CHR-003/V01, @LOC-009/V01\nClose-up of the girl from the front, slightly below her eye level, across the desk. She flinches at the snap, blinks once, and looks at the paper with her lips pressed together. No pencil in frame.\nLIGHT: The lamp lights the left side of her face, the other side is dark brown.\n\nSHOT 04A-03 | 05–08s | THE GAP\nREFS: @CHR-003/V01, @PRP-002/V01\nClose-up straight down on the upper right of the sun: the rays on both sides and one empty gap between them. The small broken yellow point lies there. Her fingertip comes in, touches it and pushes it slowly into the gap, where the missing ray should be. The finger stays.\nLIGHT: Warm light from the left, a tiny shadow behind the yellow point.\n\nSHOT 04A-04 | 08–12s | FROM THE STREET\nREFS: @CHR-003/V01, @VEH-001/V01\nLow angle from the street, camera behind the black sedan. Its wet roof fills the bottom of frame, dark and close, out of focus. Beyond it, high above on the fourth floor of an old plaster wall, one warm window with the small shape of a child bent over a desk behind a thin curtain. Steep perspective from below, only this part of the wall in frame. Hold.\nLIGHT: The window is the only warm point. Drops on the roof of the car catch a little of it.\n\nEND STATE AND EDIT\nThe broken yellow point lies in the empty gap. The car stands below the window.\n\nSOUND\nPencil on paper, very close, one dry snap, silence, a fingertip on paper. Outside, distant rain drops on metal. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 12,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-003/V01",
+    "@LOC-009/V01",
+    "@PRP-002/V01",
+    "@VEH-001/V01"
+  ],
+  "sentRefs": [
+    "@CHR-003/V01",
+    "@LOC-009/V01",
+    "@PRP-002/V01",
+    "@VEH-001/V01"
+  ],
+  "createdAt": "2026-12-27T11:18:59.425Z",
+  "costCredits": null,
+  "costUsd": 1.4124,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2b737-1fcd-76ef-9028-83d1792d2339/4b8db3b4-12f1-426b-8507-e8ab06881464.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2b737-1fcd-76ef-9028-83d1792d2339",
+    "status_url": "https://api.higgsfield.ai/requests/01a2b737-1fcd-76ef-9028-83d1792d2339/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2b737-1fcd-76ef-9028-83d1792d2339/cancel",
+    "expires_at": "2027-01-03T11:18:53.460075+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2b737-1fcd-76ef-9028-83d1792d2339/4b8db3b4-12f1-426b-8507-e8ab06881464.mp4"
+    }
+  }
+}

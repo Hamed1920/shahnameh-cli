@@ -1,0 +1,59 @@
+{
+  "jobId": "J-20261227-LO5",
+  "parentJobId": null,
+  "hfJobId": "01a2b6f9-713b-772a-b276-a49bd8ca64d3",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 03",
+  "target": "PP-EP001-SC005-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP001/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 03 | THE DOOR ACROSS THE CORRIDOR\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCES\nThe main suspect; his face is not shown — <<<image_1>>>\nThe second suspect; only a hand and forearm are visible — <<<image_2>>>\n\nLOCATION REFERENCES\nThe middle-floor corridor with two doors facing each other — <<<image_3>>>\nThe stairwell — <<<image_4>>>\n\nPROP REFERENCES\nPink shoes on the floor beside the left door — <<<image_5>>>\nThe black bag — <<<image_6>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe main suspect is on the lower flight, a few steps below the corridor, already climbing away from camera. The bag hangs from his right hand. The camera is one step behind him, at the height of the bag. The pink shoes stand side by side on the floor next to the left door, on the side nearest the stairs. Both doors are closed. The corridor is empty.\nThe reference images give identity, wardrobe, place and objects only. Do not show their labels, captions, panels or layout sheets.\n\nLIGHTING\nNight. One weak ceiling lamp in the corridor. The stairs are almost black. The stairwell is at the near end, where the lower flight arrives and the upper flight begins. From the top of the lower flight, the corridor runs straight away from us: the left door and the right door face each other in its two side walls, close to us, and a plain wall closes the far end. A thin line of warm light shows under the left door only.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Neutral, nearly colorless grade on the stairs. The warm line under the left door is the only accent. Light falls from above and drops quickly into black. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Exposure and color follow this section, not the reference images.\n\nCAMERA RHYTHM\nOne shot, no cuts. One smooth walking take at the man's pace, with no cut. For ten seconds the camera belongs to him. Then he is gone and it stays behind. The sudden quiet after the door is the strongest moment.\n\nSHOT 03-01 | 00–15s | ONE TAKE, NO CUTS\nREFS: <<<image_1>>>, <<<image_2>>>, <<<image_3>>>, <<<image_4>>>, <<<image_5>>>, <<<image_6>>>\n00–05s: Follow close behind the bag up the last steps. The bag fills frame right, swinging, his legs and hand above it. His back closes the top of the frame.\n05–07s: He turns into the corridor without slowing down. The bag passes the pink shoes on frame left, almost touching them. He does not look.\n07–09s: He stops at the right door, his back three-quarter to us, and knocks once. The door opens inward at once, a hand pulls it wide, he goes in and the door shuts hard. The camera stops in the middle of the corridor.\n09–15s: The camera leaves him. It turns left, away from the shut door, across the empty corridor, to the closed left door, and stops with the pink shoes at the bottom of frame and the line of warm light beside them. Hold completely still for the last three seconds.\nLIGHT: On the stairs he is a dark shape against a slightly lighter wall. The corridor lamp lights shoulders and the top of the bag, never his eyes. At the end the warm line under the door is the brightest thing and it touches the side of the pink shoes.\n\nEND STATE AND EDIT\nThe main suspect is inside the right apartment, both doors are closed, the pink shoes have not moved, the corridor is empty. End on the closed left door.\n\nSOUND\nHeavy steps, tired breathing, bag straps creaking, one knock, a door shut hard, a lock. Then nothing, and in the nothing a pencil scratching on paper behind the left door. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 03 | THE DOOR ACROSS THE CORRIDOR\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCES\nThe main suspect; his face is not shown — @CHR-012/V05\nThe second suspect; only a hand and forearm are visible — @CHR-013/V01\n\nLOCATION REFERENCES\nThe middle-floor corridor with two doors facing each other — @LOC-005/V01\nThe stairwell — @LOC-004/V01\n\nPROP REFERENCES\nPink shoes on the floor beside the left door — @PRP-001/V01\nThe black bag — @PRP-007/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe main suspect is on the lower flight, a few steps below the corridor, already climbing away from camera. The bag hangs from his right hand. The camera is one step behind him, at the height of the bag. The pink shoes stand side by side on the floor next to the left door, on the side nearest the stairs. Both doors are closed. The corridor is empty.\nThe reference images give identity, wardrobe, place and objects only. Do not show their labels, captions, panels or layout sheets.\n\nLIGHTING\nNight. One weak ceiling lamp in the corridor. The stairs are almost black. The stairwell is at the near end, where the lower flight arrives and the upper flight begins. From the top of the lower flight, the corridor runs straight away from us: the left door and the right door face each other in its two side walls, close to us, and a plain wall closes the far end. A thin line of warm light shows under the left door only.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Neutral, nearly colorless grade on the stairs. The warm line under the left door is the only accent. Light falls from above and drops quickly into black. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Exposure and color follow this section, not the reference images.\n\nCAMERA RHYTHM\nOne shot, no cuts. One smooth walking take at the man's pace, with no cut. For ten seconds the camera belongs to him. Then he is gone and it stays behind. The sudden quiet after the door is the strongest moment.\n\nSHOT 03-01 | 00–15s | ONE TAKE, NO CUTS\nREFS: @CHR-012/V05, @CHR-013/V01, @LOC-005/V01, @LOC-004/V01, @PRP-001/V01, @PRP-007/V01\n00–05s: Follow close behind the bag up the last steps. The bag fills frame right, swinging, his legs and hand above it. His back closes the top of the frame.\n05–07s: He turns into the corridor without slowing down. The bag passes the pink shoes on frame left, almost touching them. He does not look.\n07–09s: He stops at the right door, his back three-quarter to us, and knocks once. The door opens inward at once, a hand pulls it wide, he goes in and the door shuts hard. The camera stops in the middle of the corridor.\n09–15s: The camera leaves him. It turns left, away from the shut door, across the empty corridor, to the closed left door, and stops with the pink shoes at the bottom of frame and the line of warm light beside them. Hold completely still for the last three seconds.\nLIGHT: On the stairs he is a dark shape against a slightly lighter wall. The corridor lamp lights shoulders and the top of the bag, never his eyes. At the end the warm line under the door is the brightest thing and it touches the side of the pink shoes.\n\nEND STATE AND EDIT\nThe main suspect is inside the right apartment, both doors are closed, the pink shoes have not moved, the corridor is empty. End on the closed left door.\n\nSOUND\nHeavy steps, tired breathing, bag straps creaking, one knock, a door shut hard, a lock. Then nothing, and in the nothing a pencil scratching on paper behind the left door. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-012/V05",
+    "@CHR-013/V01",
+    "@LOC-005/V01",
+    "@LOC-004/V01",
+    "@PRP-001/V01",
+    "@PRP-007/V01"
+  ],
+  "sentRefs": [
+    "@CHR-012/V05",
+    "@CHR-013/V01",
+    "@LOC-005/V01",
+    "@LOC-004/V01",
+    "@PRP-001/V01",
+    "@PRP-007/V01"
+  ],
+  "createdAt": "2026-12-27T10:11:46.044Z",
+  "costCredits": null,
+  "costUsd": 1.7655,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2b6f9-713b-772a-b276-a49bd8ca64d3/cb0a3aae-804d-4676-8047-ceccc32f36e1.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2b6f9-713b-772a-b276-a49bd8ca64d3",
+    "status_url": "https://api.higgsfield.ai/requests/01a2b6f9-713b-772a-b276-a49bd8ca64d3/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2b6f9-713b-772a-b276-a49bd8ca64d3/cancel",
+    "expires_at": "2027-01-03T10:11:41.933523+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2b6f9-713b-772a-b276-a49bd8ca64d3/cb0a3aae-804d-4676-8047-ceccc32f36e1.mp4"
+    }
+  }
+}

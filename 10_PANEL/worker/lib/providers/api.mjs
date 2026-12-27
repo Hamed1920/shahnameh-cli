@@ -204,6 +204,30 @@ async function buildRequest(model, params, entry, toUrl) {
 }
 
 /**
+ * Some models (Seedance) answer the estimate with a price list in words, not a
+ * dollar figure: "Without video input: 480p: $0.1177; 720p: $0.2647 ... With
+ * video input: ...". Total = rate x seconds. NaN, never a guess, when the list
+ * has no rate for the resolution asked or the length is unknown, so the row
+ * stays unpriced and nothing is bought on a made-up price.
+ */
+export function priceFromDescription(text, params, entry) {
+  const t = String(text ?? '')
+  if (!t) return NaN
+  // What the model does when the job names none is its catalogue default, not its cheapest stage.
+  const dflt = (name) => entry?.params?.find?.((p) => p.name === name)?.default
+  const resolution = String(params?.resolution ?? dflt('resolution') ?? '').trim()
+  const seconds = Number(params?.duration ?? dflt('duration'))
+  if (!/^(\d{3,4}p|4k)$/i.test(resolution) || !Number.isFinite(seconds) || seconds <= 0) return NaN
+  const hasVideo = [params?.video_references].flat().some((v) => v !== undefined && v !== null && v !== '')
+  // "With video input" is not inside "Without video input", so this splits the two lists.
+  const at = t.indexOf('With video input')
+  const section = at < 0 ? t : hasVideo ? t.slice(at) : t.slice(0, at)
+  const m = new RegExp(`(?:^|[^0-9a-z])${resolution}\\s*:\\s*\\$\\s*([0-9]+(?:\\.[0-9]+)?)`, 'i').exec(section)
+  if (!m) return NaN
+  return Math.round(Number(m[1]) * seconds * 1e6) / 1e6
+}
+
+/**
  * @param {object} [options]  timings and fetch, injected by tests
  */
 export function createApiProvider({
@@ -381,7 +405,9 @@ export function createApiProvider({
       const req = await buildRequest(model, params, entry, async (_file, kind) => `https://example.com/reference-${++n}.${ext[kind]}`)
       const { res, json } = await sendFree(conn, `estimate/${req.path}`, req.body)
       if (!res.ok) return fail(withCorrelation(refusal(res, json).reason, res), json)
-      const usd = json?.usd === undefined || json.usd === null || json.usd === '' ? NaN : Number(json.usd)
+      let usd = json?.usd === undefined || json.usd === null || json.usd === '' ? NaN : Number(json.usd)
+      // Seedance answers with a price list in words instead of `usd`.
+      if (!Number.isFinite(usd)) usd = priceFromDescription(json?.pricing_description, params, entry)
       if (!Number.isFinite(usd) || usd < 0) return fail('the price came back without a dollar figure', json)
       return { amount: { unit: 'usd', value: roundUsd(usd) }, raw: scrub(json), error: null }
     } catch (e) {

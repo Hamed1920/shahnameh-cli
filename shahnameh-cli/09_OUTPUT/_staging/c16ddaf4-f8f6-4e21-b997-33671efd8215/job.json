@@ -1,0 +1,113 @@
+{
+  "jobId": "J-20261227-X08",
+  "parentJobId": null,
+  "hfJobId": "c16ddaf4-f8f6-4e21-b997-33671efd8215",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 01 | A HAND TO HOLD",
+  "target": "SHM-EP019-SC001-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/SHM-EP019/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 01 | A HAND TO HOLD\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCES\nAbtin {{CHAR_ABTIN}}; Faranak {{CHAR_FARANAK}}; Fereydun — unmasked newborn {{CHAR_FEREYDUN_NEWBORN}}\n\nLOCATION REFERENCES\nFamily hideout {{LOC_HIDEOUT}}\n\nPROP REFERENCES\nBaby wrap / carrier {{PROP_BABY_WRAP}}; Abtin’s garment strap {{PROP_ABTIN_STRAP}}\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nAbtin sits left beside Faranak, right. Baby lies across his forearms, head toward her. Rear opening is screen right; lane door is left. Keep adult masks rigid; convey attention through head angle, breath and weight. Keep the newborn unmasked and naturally supported.\n\nLIGHT AND CAMERA\nSoft early daylight enters through the rear opening, grazing the family from frame right. Earth tones, soft falloff, no exposure or colour change when danger arrives. Natural Alexa-like exposure, fine analogue grain.\n\nSHOT 01-01 | 00–09s | MAKE ROOM\nSeated-height 35mm shared medium close. Baby stirs. Abtin adjusts his elbow but the wrap bunches; Faranak slips two fingers beneath its fold. Stay on both bodies as his forearm settles and the fuss subsides.\n\nSHOT 01-02 | 09–15s | FIRST GRIP\n65mm beside the wrap, both parents soft behind it. Abtin offers one finger with his free hand. The tiny fingers close around it; he stops adjusting anything. Hold the stillness his hand has learned.\n\nEND STATE AND EDIT\nBaby remains in his arms. Carry the grip into the next beat.\n\nSOUND\nSoft fuss, settling cloth, two different breathing rhythms. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Abtin (CHR-013 V01); match it wherever Abtin appears.\n<<<image_2>>> is Faranak (CHR-029 V01); match it wherever Faranak appears.\n<<<image_3>>> is Fereydoun Newborn (CHR-031 V01); match it wherever Fereydoun Newborn appears.\n<<<image_4>>> is Abtin Faranak Shelter (LOC-049 V01); match it wherever Abtin Faranak Shelter appears.",
+  "basePrompt": "PLAN 01 | A HAND TO HOLD\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCES\nAbtin {{CHAR_ABTIN}}; Faranak {{CHAR_FARANAK}}; Fereydun — unmasked newborn {{CHAR_FEREYDUN_NEWBORN}}\n\nLOCATION REFERENCES\nFamily hideout {{LOC_HIDEOUT}}\n\nPROP REFERENCES\nBaby wrap / carrier {{PROP_BABY_WRAP}}; Abtin’s garment strap {{PROP_ABTIN_STRAP}}\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nAbtin sits left beside Faranak, right. Baby lies across his forearms, head toward her. Rear opening is screen right; lane door is left. Keep adult masks rigid; convey attention through head angle, breath and weight. Keep the newborn unmasked and naturally supported.\n\nLIGHT AND CAMERA\nSoft early daylight enters through the rear opening, grazing the family from frame right. Earth tones, soft falloff, no exposure or colour change when danger arrives. Natural Alexa-like exposure, fine analogue grain.\n\nSHOT 01-01 | 00–09s | MAKE ROOM\nSeated-height 35mm shared medium close. Baby stirs. Abtin adjusts his elbow but the wrap bunches; Faranak slips two fingers beneath its fold. Stay on both bodies as his forearm settles and the fuss subsides.\n\nSHOT 01-02 | 09–15s | FIRST GRIP\n65mm beside the wrap, both parents soft behind it. Abtin offers one finger with his free hand. The tiny fingers close around it; he stops adjusting anything. Hold the stillness his hand has learned.\n\nEND STATE AND EDIT\nBaby remains in his arms. Carry the grip into the next beat.\n\nSOUND\nSoft fuss, settling cloth, two different breathing rhythms. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-013/V01",
+    "@CHR-029/V01",
+    "@CHR-031/V01",
+    "@LOC-049/V01"
+  ],
+  "sentRefs": [
+    "@CHR-013/V01",
+    "@CHR-029/V01",
+    "@CHR-031/V01",
+    "@LOC-049/V01"
+  ],
+  "hfDraft": true,
+  "createdAt": "2026-12-27T16:13:49.830Z",
+  "costCredits": 45,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261227_161229_c16ddaf4-f8f6-4e21-b997-33671efd8215.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-27T16:12:29.15824Z",
+      "display_name": "Seedance 2.5",
+      "id": "c16ddaf4-f8f6-4e21-b997-33671efd8215",
+      "job_type": "seedance_2_5",
+      "min_result_url": null,
+      "params": {
+        "aspect_ratio": "16:9",
+        "bitrate_mode": "standard",
+        "draft": true,
+        "draft_job_id": null,
+        "duration": 15,
+        "extension_mode": null,
+        "generate_audio": true,
+        "genre": "auto",
+        "height": 480,
+        "medias": [
+          {
+            "data": {
+              "id": "aedc644f-4e69-486e-9280-262335aac7b0",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/aedc644f-4e69-486e-9280-262335aac7b0.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "ac49c2c7-f719-438b-8bc7-2b5e23fb5db8",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/ac49c2c7-f719-438b-8bc7-2b5e23fb5db8.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "1e73e4cf-beea-4740-adac-c116521a3333",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/1e73e4cf-beea-4740-adac-c116521a3333.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "6985538b-a30d-4c26-a873-3c0975ee40f3",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/6985538b-a30d-4c26-a873-3c0975ee40f3.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "model": "default",
+        "multi_prompt": [],
+        "multi_shot_mode": "custom",
+        "multi_shots": false,
+        "prompt": "PLAN 01 | A HAND TO HOLD\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCES\nAbtin {{CHAR_ABTIN}}; Faranak {{CHAR_FARANAK}}; Fereydun — unmasked newborn {{CHAR_FEREYDUN_NEWBORN}}\n\nLOCATION REFERENCES\nFamily hideout {{LOC_HIDEOUT}}\n\nPROP REFERENCES\nBaby wrap / carrier {{PROP_BABY_WRAP}}; Abtin’s garment strap {{PROP_ABTIN_STRAP}}\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nAbtin sits left beside Faranak, right. Baby lies across his forearms, head toward her. Rear opening is screen right; lane door is left. Keep adult masks rigid; convey attention through head angle, breath and weight. Keep the newborn unmasked and naturally supported.\n\nLIGHT AND CAMERA\nSoft early daylight enters through the rear opening, grazing the family from frame right. Earth tones, soft falloff, no exposure or colour change when danger arrives. Natural Alexa-like exposure, fine analogue grain.\n\nSHOT 01-01 | 00–09s | MAKE ROOM\nSeated-height 35mm shared medium close. Baby stirs. Abtin adjusts his elbow but the wrap bunches; Faranak slips two fingers beneath its fold. Stay on both bodies as his forearm settles and the fuss subsides.\n\nSHOT 01-02 | 09–15s | FIRST GRIP\n65mm beside the wrap, both parents soft behind it. Abtin offers one finger with his free hand. The tiny fingers close around it; he stops adjusting anything. Hold the stillness his hand has learned.\n\nEND STATE AND EDIT\nBaby remains in his arms. Carry the grip into the next beat.\n\nSOUND\nSoft fuss, settling cloth, two different breathing rhythms. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK\n\nEstablished requirements for this subject:\n- No human appears without a mask. Every person on screen, including nobles, gift-bearers, servants and background figures, wears a mask. A figure who is not a named character takes one of the masked caste looks in REF-001, Civilization Caste Board. Never show a bare human face.\n\n<<<image_1>>> is Abtin (CHR-013 V01); match it wherever Abtin appears.\n<<<image_2>>> is Faranak (CHR-029 V01); match it wherever Faranak appears.\n<<<image_3>>> is Fereydoun Newborn (CHR-031 V01); match it wherever Fereydoun Newborn appears.\n<<<image_4>>> is Abtin Faranak Shelter (LOC-049 V01); match it wherever Abtin Faranak Shelter appears.",
+        "prompt_language": "en",
+        "reference_elements": [],
+        "resolution": "480p",
+        "seed": 641176143,
+        "speedramp": "auto",
+        "width": 854
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261227_161229_c16ddaf4-f8f6-4e21-b997-33671efd8215.mp4",
+      "status": "completed",
+      "thumbnail_url": "https://cdn.higgsfield.ai/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261227_161229_c16ddaf4-f8f6-4e21-b997-33671efd8215_thumbnail.webp"
+    }
+  ]
+}

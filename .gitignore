@@ -35,6 +35,7 @@
 !/jayson/
 !/shajarian/
 !/kelasor/
+!/poll-production/
 
 # The half-built folder of a project being created, the machine-wide
 # generation lock, and "Stop all workers" (Queue page). Never travel.

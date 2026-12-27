@@ -404,6 +404,19 @@ test('a discarded take is put back on Review, once, and only from _discarded', a
   await assert.rejects(() => reopen({ ...decision, hfJobId: 'nope', candidate: '09_OUTPUT/_staging/nope/T01.mp4' }), FilingError)
 })
 
+test('a denied take is put back on Review from _rejected, and its index line stays', async () => {
+  const { P } = lib.project
+  const { reopen } = lib.promote
+  const hf = 'ddddeeee-cccc-dddd-eeee-ffff00002222'
+  fs.mkdirSync(path.join(P.rejected, hf), { recursive: true })
+  fs.writeFileSync(path.join(P.rejected, hf, 'T01.mp4'), 'denied video')
+  fs.writeFileSync(path.join(P.rejected, 'index.jsonl'), '{"id":"rev_x"}\n')
+  await reopen({ id: 'rev_re2', verdict: 'reopened', hfJobId: hf, candidate: `09_OUTPUT/_staging/${hf}/T01.mp4` })
+  assert.equal(fs.readFileSync(path.join(P.staging, hf, 'T01.mp4'), 'utf8'), 'denied video')
+  assert.equal(fs.existsSync(path.join(P.rejected, hf, 'T01.mp4')), false)
+  assert.equal(fs.readFileSync(path.join(P.rejected, 'index.jsonl'), 'utf8'), '{"id":"rev_x"}\n')
+})
+
 test('a voice (VOX) takes a recording and nothing else takes one', async () => {
   const { P } = lib.project
   const { checkUploads, FilingError } = lib.promote
