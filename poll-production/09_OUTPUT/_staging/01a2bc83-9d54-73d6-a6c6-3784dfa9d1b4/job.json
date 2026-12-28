@@ -1,0 +1,77 @@
+{
+  "jobId": "J-20261228-2WN",
+  "parentJobId": null,
+  "hfJobId": "01a2bc83-9d54-73d6-a6c6-3784dfa9d1b4",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 10A_v1",
+  "target": "PP-EP002-SC026-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 10A_v1 | A TORCH IN THE SMOKE\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 10A-01 — <<<image_8>>>, then <<<image_9>>>\nSHOT 10A-02 — <<<image_10>>>\nSHOT 10A-03 — <<<image_11>>>\nSHOT 10A-04 — <<<image_12>>>\nSHOT 10A-05 — <<<image_13>>>, then <<<image_14>>>\n\nCHARACTER REFERENCES\nThe agent, graphite sweater, hair tied back, bareheaded — <<<image_1>>>\nThe eight-year-old girl — <<<image_2>>>\nThe eight-year-old girl's mother — <<<image_3>>>\nField officer A, navy field jacket — <<<image_4>>>\nField officer B, charcoal field jacket — <<<image_5>>>\n\nLOCATION REFERENCES\nThe girl's front door, seen from inside — <<<image_6>>>\nThe middle-floor corridor with two doors facing each other — <<<image_7>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe electricity has been cut a moment ago. The girl's apartment, the corridor and the stairs are black and full of thin grey smoke.\nThe mother and the girl stand just inside their open door. The door is hinged on its frame and stands open inward. The agent comes from the stairs with a small white hand torch in her right hand. Field officer A and field officer B each have a hand torch too and go to the opposite door.\nThe torch is always held by somebody or lies on the floor, and the light always comes from where the torch is.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nThe building has NO ELECTRICITY in this block. In the reference images some lamps are on; here every ceiling lamp, wall lamp and window of the building is dead and black. There is no red light and no emergency light. The only light sources are the ones named in the shots: small white hand torches of the officers and weak street light from outside.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field. Neutral, almost colorless night grade: no blue wash, no teal. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\n5 shots, 4 hard cuts, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 10A-01 | 00–03s | THE BEAM\nREFS: <<<image_8>>>, <<<image_9>>>, <<<image_1>>>, <<<image_2>>>, <<<image_3>>>, <<<image_6>>>, <<<image_7>>>\nFrom inside the dark hallway, behind the girl's shoulder at her height. Black doorway, smoke. A white torch beam comes from the right, cuts through the smoke, finds the door frame, then the girl's face, and is lowered at once to the floor so as not to blind her. Behind the beam the agent's figure steps out of the smoke and stops.\nLIGHT: Only the beam. When it sinks to the floor, a soft white reflection from the marble shows the agent from below.\n\nSHOT 10A-02 | 03–05s | THE OTHER DOOR\nREFS: <<<image_10>>>, <<<image_4>>>, <<<image_5>>>, <<<image_7>>>\nLow in the corridor, side view. Field officer A and field officer B run past close to the lens, two torch beams swinging through the smoke, and go through the open right door. The beams disappear inside, the corridor falls black again.\nLIGHT: Two hard beams, bodies only as outlines.\n\nSHOT 10A-03 | 05–09s | EYE LEVEL\nREFS: <<<image_11>>>, <<<image_1>>>, <<<image_2>>>, <<<image_3>>>, <<<image_6>>>\nSide view in the doorway, close. The agent goes down on one knee and lays the torch on the floor between them, pointing at the wall. Their faces are at the same height. The mother holds the girl's shoulders from behind. The agent speaks. The girl looks at her, does not answer and does not move back any more.\nLIGHT: The torch on the floor lights the wall, and the wall lights one side of both faces, soft and white. Everything else is black.\n\nSHOT 10A-04 | 09–12s | CONTACT\nREFS: <<<image_12>>>, <<<image_1>>>, <<<image_2>>>, <<<image_6>>>\nExtreme close-up between them. The agent's open hand waits, palm up. The girl's hand comes, stops in the air, then takes hold of two fingers. Both hands stay completely still for one full second.\nLIGHT: Soft white light from the floor along the edges of the fingers, thin smoke moving behind.\n\nSHOT 10A-05 | 12–15s | UP\nREFS: <<<image_13>>>, <<<image_14>>>, <<<image_1>>>, <<<image_2>>>, <<<image_3>>>, <<<image_6>>>\nMedium close shot. The agent lifts the girl onto her left arm, with real weight, one breath of effort. The girl's arms close around her neck. The mother bends down, picks up the torch from the floor and holds it. The light rises with it and swings toward the corridor. They turn to go.\nLIGHT: The moving torch throws their shadows large over the wall and away.\n\nSOUND\nA fire alarm far away and muffled, breathing, a torch laid on stone. When the hands touch, every sound drops out for one second. NO MUSIC. NO DIALOGUE EXCEPT ONE LINE, in SHOT 10A-03: the agent says calmly in Turkish: {Ben buradayım.}\n\nEND BLOCK",
+  "basePrompt": "PLAN 10A_v1 | A TORCH IN THE SMOKE\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 10A-01 — @REF-002/V26, then @REF-002/V27\nSHOT 10A-02 — @REF-002/V28\nSHOT 10A-03 — @REF-002/V29\nSHOT 10A-04 — @REF-002/V30\nSHOT 10A-05 — @REF-002/V31, then @REF-002/V32\n\nCHARACTER REFERENCES\nThe agent, graphite sweater, hair tied back, bareheaded — @CHR-002/V02\nThe eight-year-old girl — @CHR-003/V01\nThe eight-year-old girl's mother — @CHR-004/V01\nField officer A, navy field jacket — @CHR-009/V02\nField officer B, charcoal field jacket — @CHR-010/V02\n\nLOCATION REFERENCES\nThe girl's front door, seen from inside — @LOC-011/V01\nThe middle-floor corridor with two doors facing each other — @LOC-005/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe electricity has been cut a moment ago. The girl's apartment, the corridor and the stairs are black and full of thin grey smoke.\nThe mother and the girl stand just inside their open door. The door is hinged on its frame and stands open inward. The agent comes from the stairs with a small white hand torch in her right hand. Field officer A and field officer B each have a hand torch too and go to the opposite door.\nThe torch is always held by somebody or lies on the floor, and the light always comes from where the torch is.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nThe building has NO ELECTRICITY in this block. In the reference images some lamps are on; here every ceiling lamp, wall lamp and window of the building is dead and black. There is no red light and no emergency light. The only light sources are the ones named in the shots: small white hand torches of the officers and weak street light from outside.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field. Neutral, almost colorless night grade: no blue wash, no teal. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\n5 shots, 4 hard cuts, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 10A-01 | 00–03s | THE BEAM\nREFS: @REF-002/V26, @REF-002/V27, @CHR-002/V02, @CHR-003/V01, @CHR-004/V01, @LOC-011/V01, @LOC-005/V01\nFrom inside the dark hallway, behind the girl's shoulder at her height. Black doorway, smoke. A white torch beam comes from the right, cuts through the smoke, finds the door frame, then the girl's face, and is lowered at once to the floor so as not to blind her. Behind the beam the agent's figure steps out of the smoke and stops.\nLIGHT: Only the beam. When it sinks to the floor, a soft white reflection from the marble shows the agent from below.\n\nSHOT 10A-02 | 03–05s | THE OTHER DOOR\nREFS: @REF-002/V28, @CHR-009/V02, @CHR-010/V02, @LOC-005/V01\nLow in the corridor, side view. Field officer A and field officer B run past close to the lens, two torch beams swinging through the smoke, and go through the open right door. The beams disappear inside, the corridor falls black again.\nLIGHT: Two hard beams, bodies only as outlines.\n\nSHOT 10A-03 | 05–09s | EYE LEVEL\nREFS: @REF-002/V29, @CHR-002/V02, @CHR-003/V01, @CHR-004/V01, @LOC-011/V01\nSide view in the doorway, close. The agent goes down on one knee and lays the torch on the floor between them, pointing at the wall. Their faces are at the same height. The mother holds the girl's shoulders from behind. The agent speaks. The girl looks at her, does not answer and does not move back any more.\nLIGHT: The torch on the floor lights the wall, and the wall lights one side of both faces, soft and white. Everything else is black.\n\nSHOT 10A-04 | 09–12s | CONTACT\nREFS: @REF-002/V30, @CHR-002/V02, @CHR-003/V01, @LOC-011/V01\nExtreme close-up between them. The agent's open hand waits, palm up. The girl's hand comes, stops in the air, then takes hold of two fingers. Both hands stay completely still for one full second.\nLIGHT: Soft white light from the floor along the edges of the fingers, thin smoke moving behind.\n\nSHOT 10A-05 | 12–15s | UP\nREFS: @REF-002/V31, @REF-002/V32, @CHR-002/V02, @CHR-003/V01, @CHR-004/V01, @LOC-011/V01\nMedium close shot. The agent lifts the girl onto her left arm, with real weight, one breath of effort. The girl's arms close around her neck. The mother bends down, picks up the torch from the floor and holds it. The light rises with it and swings toward the corridor. They turn to go.\nLIGHT: The moving torch throws their shadows large over the wall and away.\n\nSOUND\nA fire alarm far away and muffled, breathing, a torch laid on stone. When the hands touch, every sound drops out for one second. NO MUSIC. NO DIALOGUE EXCEPT ONE LINE, in SHOT 10A-03: the agent says calmly in Turkish: {Ben buradayım.}\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-002/V02",
+    "@CHR-003/V01",
+    "@CHR-004/V01",
+    "@CHR-009/V02",
+    "@CHR-010/V02",
+    "@LOC-011/V01",
+    "@LOC-005/V01",
+    "@REF-002/V26",
+    "@REF-002/V27",
+    "@REF-002/V28",
+    "@REF-002/V29",
+    "@REF-002/V30",
+    "@REF-002/V31",
+    "@REF-002/V32"
+  ],
+  "sentRefs": [
+    "@CHR-002/V02",
+    "@CHR-003/V01",
+    "@CHR-004/V01",
+    "@CHR-009/V02",
+    "@CHR-010/V02",
+    "@LOC-011/V01",
+    "@LOC-005/V01",
+    "@REF-002/V26",
+    "@REF-002/V27",
+    "@REF-002/V28",
+    "@REF-002/V29",
+    "@REF-002/V30",
+    "@REF-002/V31",
+    "@REF-002/V32"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-04T11:59:30.258Z",
+  "createdAt": "2026-12-28T11:59:38.239Z",
+  "costCredits": null,
+  "costUsd": 1.7655,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bc83-9d54-73d6-a6c6-3784dfa9d1b4/9139a482-d643-4c0d-92bc-39c538daf320.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bc83-9d54-73d6-a6c6-3784dfa9d1b4",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bc83-9d54-73d6-a6c6-3784dfa9d1b4/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bc83-9d54-73d6-a6c6-3784dfa9d1b4/cancel",
+    "expires_at": "2027-01-04T11:59:30.258754+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bc83-9d54-73d6-a6c6-3784dfa9d1b4/9139a482-d643-4c0d-92bc-39c538daf320.mp4"
+    }
+  }
+}

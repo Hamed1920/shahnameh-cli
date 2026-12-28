@@ -171,6 +171,15 @@ async function buildRequest(model, params, entry, toUrl) {
   if (!spec?.endpoints) throw new UploadError('failed', `${model} is not available through the Higgsfield API; switch to CLI for this model`)
   const present = Object.entries(params ?? {})
     .filter(([, v]) => v !== undefined && v !== null && v !== '' && !(Array.isArray(v) && v.length === 0))
+  // Finishing a draft: its prompt, references, length and sound are Higgsfield's already, so only its id
+  // and the resolution are sent and nothing is uploaded. Never a fresh generation in its place.
+  if (params?.draft_job_id) {
+    if (!spec.finalize?.path) throw new UploadError('failed', `${model} drafts cannot be finished through the Higgsfield API`)
+    return {
+      path: String(spec.finalize.path).replace(/^\/+/, ''),
+      body: { [spec.finalize.idField]: String(params.draft_job_id), ...(params.resolution && { resolution: params.resolution }) },
+    }
+  }
   const hasRefs = present.some(([k]) => REFERENCE_KINDS[k])
   const endpoint = hasRefs ? spec.endpoints.refs : spec.endpoints.text
   if (!endpoint?.path) {
@@ -223,6 +232,8 @@ export function priceFromDescription(text, params, entry) {
   const at = t.indexOf('With video input')
   const section = at < 0 ? t : hasVideo ? t.slice(at) : t.slice(0, at)
   const m = new RegExp(`(?:^|[^0-9a-z])${resolution}\\s*:\\s*\\$\\s*([0-9]+(?:\\.[0-9]+)?)`, 'i').exec(section)
+    // Finishing a draft may be worded the other way round: "$0.197 (1080p)".
+    ?? new RegExp(`\\$\\s*([0-9]+(?:\\.[0-9]+)?)\\s*\\(${resolution}\\)`, 'i').exec(section)
   if (!m) return NaN
   return Math.round(Number(m[1]) * seconds * 1e6) / 1e6
 }
@@ -408,6 +419,12 @@ export function createApiProvider({
       let usd = json?.usd === undefined || json.usd === null || json.usd === '' ? NaN : Number(json.usd)
       // Seedance answers with a price list in words instead of `usd`.
       if (!Number.isFinite(usd)) usd = priceFromDescription(json?.pricing_description, params, entry)
+      // A finish whose answer cannot be read: Higgsfield documents it at the same rate per second as a
+      // generation of that resolution, so that is asked instead. Only after it accepted the draft itself.
+      if (!Number.isFinite(usd) && params?.draft_job_id) {
+        const { draft_job_id: _id, draft: _draft, ...plain } = params
+        return await estimate(model, plain, { entry })
+      }
       if (!Number.isFinite(usd) || usd < 0) return fail('the price came back without a dollar figure', json)
       return { amount: { unit: 'usd', value: roundUsd(usd) }, raw: scrub(json), error: null }
     } catch (e) {

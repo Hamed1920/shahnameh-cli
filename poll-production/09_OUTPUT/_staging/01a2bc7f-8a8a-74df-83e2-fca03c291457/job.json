@@ -1,0 +1,69 @@
+{
+  "jobId": "J-20261228-W9X",
+  "parentJobId": null,
+  "hfJobId": "01a2bc7f-8a8a-74df-83e2-fca03c291457",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 05A_v1",
+  "target": "PP-EP002-SC013-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 05A_v1 | FOLLOWED THROUGH FIVE CITIES\nDURATION 11 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 05A-01 — <<<image_6>>>\nSHOT 05A-02 — <<<image_7>>>\nSHOT 05A-03 — <<<image_8>>>\nSHOT 05A-04 — <<<image_9>>>\nSHOT 05A-05 — <<<image_10>>>\n\nCHARACTER REFERENCES\nThe main suspect in Berlin, face and clothes only — <<<image_1>>>\nThe main suspect in Moscow, face and clothes only — <<<image_2>>>\nThe main suspect in London, face and clothes only — <<<image_3>>>\nThe main suspect in Brussels, face and clothes only — <<<image_4>>>\nThe main suspect, tan jacket — <<<image_5>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThis block is real surveillance material: five short pieces of footage shot secretly by a team that has followed one man for years. The only subject is the main suspect. He is always somewhere inside a real, busy public place, doing something ordinary: walking, waiting, paying, lighting a cigarette. He does not pose and he does not know about the camera, except in the last shot. Passers-by, cars, poles and window frames pass between the camera and him and cover him for a moment. He is off center, partly cut by the frame, and the operator has to find him again.\nHe belongs to the place: the light of the place falls on his skin and his coat, his shoes touch the ground and throw a shadow, his clothes are creased and damp, his hair moves in the wind, people around him at the same distance have the same sharpness and the same grain. He is never cut out in front of a background. Skin is ordinary: pores, stubble, red nose from the cold, bags under the eyes. No studio light, no grey background, no portrait, no frontal pose, no smooth skin, no beauty blur.\nNo analysts, no monitor, no screen frame, no interface, no caption and no readable text.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nReal available light of five places: dull daylight, falling snow, rain, a cafe window, a bright harbor morning. Nothing is lit for the camera.\nDocumentary telephoto look: a 300 to 600mm lens from far away, strongly compressed distance, thin focus, soft out-of-focus shapes in the near foreground. Handheld on a car window or on a tripod with small nervous corrections, quick refocusing, slightly wrong exposure, highlights a little burned. Ordinary video camera texture: noise in the shadows, muted color, no film glamour. Each city has its own color and weather. Exposure and color follow this section, not the reference images.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\n5 shots, 4 hard cuts, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 05A-01 | 00–02s | BERLIN\nREFS: <<<image_6>>>, <<<image_1>>>\nLong lens from inside a parked car across a wide street in Berlin. He stands at the curb in his dark long coat and scarf, collar turned up against the wind, in three-quarter profile, looking left for traffic. Head and shoulders. People and cars pass far out of focus. Freeze on his profile at the very end.\n\nSHOT 05A-02 | 02–04s | MOSCOW\nREFS: <<<image_7>>>, <<<image_2>>>\nVery long lens across a snowy market street in Moscow. He stands at a kiosk in the green parka, hood down, snow in his hair, a paper cup in his bare hands, seen between two people in the foreground. He lifts his head. Freeze at the very end.\n\nSHOT 05A-03 | 04–06s | LONDON\nREFS: <<<image_8>>>, <<<image_3>>>\nFrom a first-floor window steeply down onto a rainy street in London. He walks fast in the beige coat, wet hair on his forehead, a newspaper under his arm, a red bus passing close behind him. The camera pans with him. He lifts his face to look up. Freeze at the very end.\n\nSHOT 05A-04 | 06–08s | BRUSSELS\nREFS: <<<image_9>>>, <<<image_4>>>\nThrough the window of a corner cafe from the other side of the street, reflections of passing cars on the glass. He sits inside in the brown jacket and beige sweater, bent toward somebody we do not see, speaking quietly, a cigarette unlit between his fingers. He stops talking and looks sideways to the door. Freeze on his eyes, half hidden behind a reflection.\nLIGHT: Warm lamp inside, cold street outside, both on the same glass.\n\nSHOT 05A-05 | 08–11s | HE FEELS IT\nREFS: <<<image_10>>>, <<<image_5>>>\nA crowded ferry pier in Istanbul in the morning, gulls, people leaving the boat. Very long lens from the opposite quay. He walks in the crowd toward us in the tan jacket and olive shirt, tired, unshaven. The camera follows his head between other heads and tightens slowly. He slows down, as if he feels something on his neck, and turns his face until he looks almost directly into the lens, not quite. His eyes search. Hold on his face to the end, then freeze.\nLIGHT: Low side sun over the water, hard light on one cheek, the other side in natural shadow, squinting eyes.\n\nSOUND\nReal street sound of each place: a tram, steps in snow, rain and a bus, muffled cafe voices, gulls and a ferry horn. A camera shutter at the end of each shot. After the last shutter, silence. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 05A_v1 | FOLLOWED THROUGH FIVE CITIES\nDURATION 11 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 05A-01 — @REF-001/V32\nSHOT 05A-02 — @REF-001/V33\nSHOT 05A-03 — @REF-001/V34\nSHOT 05A-04 — @REF-001/V35\nSHOT 05A-05 — @REF-001/V36\n\nCHARACTER REFERENCES\nThe main suspect in Berlin, face and clothes only — @CHR-012/V01\nThe main suspect in Moscow, face and clothes only — @CHR-012/V02\nThe main suspect in London, face and clothes only — @CHR-012/V03\nThe main suspect in Brussels, face and clothes only — @CHR-012/V04\nThe main suspect, tan jacket — @CHR-012/V05\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThis block is real surveillance material: five short pieces of footage shot secretly by a team that has followed one man for years. The only subject is the main suspect. He is always somewhere inside a real, busy public place, doing something ordinary: walking, waiting, paying, lighting a cigarette. He does not pose and he does not know about the camera, except in the last shot. Passers-by, cars, poles and window frames pass between the camera and him and cover him for a moment. He is off center, partly cut by the frame, and the operator has to find him again.\nHe belongs to the place: the light of the place falls on his skin and his coat, his shoes touch the ground and throw a shadow, his clothes are creased and damp, his hair moves in the wind, people around him at the same distance have the same sharpness and the same grain. He is never cut out in front of a background. Skin is ordinary: pores, stubble, red nose from the cold, bags under the eyes. No studio light, no grey background, no portrait, no frontal pose, no smooth skin, no beauty blur.\nNo analysts, no monitor, no screen frame, no interface, no caption and no readable text.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nReal available light of five places: dull daylight, falling snow, rain, a cafe window, a bright harbor morning. Nothing is lit for the camera.\nDocumentary telephoto look: a 300 to 600mm lens from far away, strongly compressed distance, thin focus, soft out-of-focus shapes in the near foreground. Handheld on a car window or on a tripod with small nervous corrections, quick refocusing, slightly wrong exposure, highlights a little burned. Ordinary video camera texture: noise in the shadows, muted color, no film glamour. Each city has its own color and weather. Exposure and color follow this section, not the reference images.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\n5 shots, 4 hard cuts, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 05A-01 | 00–02s | BERLIN\nREFS: @REF-001/V32, @CHR-012/V01\nLong lens from inside a parked car across a wide street in Berlin. He stands at the curb in his dark long coat and scarf, collar turned up against the wind, in three-quarter profile, looking left for traffic. Head and shoulders. People and cars pass far out of focus. Freeze on his profile at the very end.\n\nSHOT 05A-02 | 02–04s | MOSCOW\nREFS: @REF-001/V33, @CHR-012/V02\nVery long lens across a snowy market street in Moscow. He stands at a kiosk in the green parka, hood down, snow in his hair, a paper cup in his bare hands, seen between two people in the foreground. He lifts his head. Freeze at the very end.\n\nSHOT 05A-03 | 04–06s | LONDON\nREFS: @REF-001/V34, @CHR-012/V03\nFrom a first-floor window steeply down onto a rainy street in London. He walks fast in the beige coat, wet hair on his forehead, a newspaper under his arm, a red bus passing close behind him. The camera pans with him. He lifts his face to look up. Freeze at the very end.\n\nSHOT 05A-04 | 06–08s | BRUSSELS\nREFS: @REF-001/V35, @CHR-012/V04\nThrough the window of a corner cafe from the other side of the street, reflections of passing cars on the glass. He sits inside in the brown jacket and beige sweater, bent toward somebody we do not see, speaking quietly, a cigarette unlit between his fingers. He stops talking and looks sideways to the door. Freeze on his eyes, half hidden behind a reflection.\nLIGHT: Warm lamp inside, cold street outside, both on the same glass.\n\nSHOT 05A-05 | 08–11s | HE FEELS IT\nREFS: @REF-001/V36, @CHR-012/V05\nA crowded ferry pier in Istanbul in the morning, gulls, people leaving the boat. Very long lens from the opposite quay. He walks in the crowd toward us in the tan jacket and olive shirt, tired, unshaven. The camera follows his head between other heads and tightens slowly. He slows down, as if he feels something on his neck, and turns his face until he looks almost directly into the lens, not quite. His eyes search. Hold on his face to the end, then freeze.\nLIGHT: Low side sun over the water, hard light on one cheek, the other side in natural shadow, squinting eyes.\n\nSOUND\nReal street sound of each place: a tram, steps in snow, rain and a bus, muffled cafe voices, gulls and a ferry horn. A camera shutter at the end of each shot. After the last shutter, silence. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 11,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-012/V01",
+    "@CHR-012/V02",
+    "@CHR-012/V03",
+    "@CHR-012/V04",
+    "@CHR-012/V05",
+    "@REF-001/V32",
+    "@REF-001/V33",
+    "@REF-001/V34",
+    "@REF-001/V35",
+    "@REF-001/V36"
+  ],
+  "sentRefs": [
+    "@CHR-012/V01",
+    "@CHR-012/V02",
+    "@CHR-012/V03",
+    "@CHR-012/V04",
+    "@CHR-012/V05",
+    "@REF-001/V32",
+    "@REF-001/V33",
+    "@REF-001/V34",
+    "@REF-001/V35",
+    "@REF-001/V36"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-04T11:54:51.002Z",
+  "createdAt": "2026-12-28T11:54:54.272Z",
+  "costCredits": null,
+  "costUsd": 1.2947,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bc7f-8a8a-74df-83e2-fca03c291457/b6172e90-8a7c-4fad-8ab3-57930e10d4ab.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bc7f-8a8a-74df-83e2-fca03c291457",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bc7f-8a8a-74df-83e2-fca03c291457/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bc7f-8a8a-74df-83e2-fca03c291457/cancel",
+    "expires_at": "2027-01-04T11:54:51.002969+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bc7f-8a8a-74df-83e2-fca03c291457/b6172e90-8a7c-4fad-8ab3-57930e10d4ab.mp4"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "jobId": "J-20261228-UEG",
+  "parentJobId": null,
+  "hfJobId": "01a2bbaa-c0ef-7b64-9e1c-5716823cfce2",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 01A V2",
+  "target": "PP-EP001-SC003-SH0030",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP001/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 01A V2 | THE VAN AT THE BUILDING\nDURATION 5 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nLOCATION REFERENCES\nThe building at street level, seen at an angle: shutter, entrance, barred windows — <<<image_1>>>\nThe street outside the building, as already filmed: wet asphalt, parked cars along the curb, closed shutters, one street lamp — <<<image_2>>>\n\nVEHICLE REFERENCES\nThe dark van — <<<image_3>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe dark van stops at the curb directly in front of the old apartment building, on the same narrow street with the parked cars. It is an ordinary used van: wet, dusty, with dirt splashes along the lower doors. It is part of the street, not a car advertisement.\nThe sliding side door faces the pavement and the entrance of the building. The door is not hinged. It slides on a rail straight BACKWARD, away from the front wheel, toward the rear wheel.\nThe location images show the real place where this happens. Its doors, walls, shutters, floor, stairs and colors must be recognizable in every shot, built as one real three-dimensional space around the people and filmed from the angle each shot describes. Do not put anyone in front of a flat picture and do not repeat the framing of a reference image. People stand on the ground, throw shadows and take the light of the place. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nLate night after rain, black sky. The small lamp above the entrance and one street lamp. Wet pavement with their reflections.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field. Neutral, almost colorless night grade: no blue wash, no teal. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Exposure and color follow this section, not the reference images.\n\nCAMERA RHYTHM\n2 shots, 1 hard cut. Fast and controlled, the camera locked and close.\n\nSHOT 01A V2-01 | 00–02s | THE WHEEL\nREFS: <<<image_3>>>, <<<image_1>>>, <<<image_2>>>\nGround-level close-up from the gutter, looking along the curb. The front wheel of the dark van drops into a puddle right in front of the lens and stops dead. Water jumps at us. Behind the wheel, out of focus but recognizable, the pavement, the closed metal shutter and the lamp-lit entrance of the building.\nLIGHT: The entrance lamp behind draws the edge of the tire and flashes in the water.\n\nSHOT 01A V2-02 | 02–05s | THE DOOR\nREFS: <<<image_3>>>, <<<image_1>>>, <<<image_2>>>\nMedium shot at chest height on the pavement, the camera standing close to the wall of the building and looking along it. On frame left the rough plaster wall runs away from us with the metal shutter and the lamp-lit iron-grille entrance. On frame right, one meter from the wall, the side of the van, its front end nearest to us, parked cars and the dark street behind it. With one violent pull from inside, the side door slides away from us, backward along the van, and hits its stop. Inside only black. Hold.\nLIGHT: The entrance lamp lights the pavement between wall and van and one line along the moving door. The van stays dark.\n\nEND STATE AND EDIT\nThe van stands in front of the entrance with its side door open toward the rear. Nobody has stepped out.\n\nSOUND\nA tire hitting water, brakes, a van door running along its rail and slamming into its stop. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 01A V2 | THE VAN AT THE BUILDING\nDURATION 5 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nLOCATION REFERENCES\nThe building at street level, seen at an angle: shutter, entrance, barred windows — @LOC-002/V03\nThe street outside the building, as already filmed: wet asphalt, parked cars along the curb, closed shutters, one street lamp — @LOC-018/V01\n\nVEHICLE REFERENCES\nThe dark van — @VEH-002/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe dark van stops at the curb directly in front of the old apartment building, on the same narrow street with the parked cars. It is an ordinary used van: wet, dusty, with dirt splashes along the lower doors. It is part of the street, not a car advertisement.\nThe sliding side door faces the pavement and the entrance of the building. The door is not hinged. It slides on a rail straight BACKWARD, away from the front wheel, toward the rear wheel.\nThe location images show the real place where this happens. Its doors, walls, shutters, floor, stairs and colors must be recognizable in every shot, built as one real three-dimensional space around the people and filmed from the angle each shot describes. Do not put anyone in front of a flat picture and do not repeat the framing of a reference image. People stand on the ground, throw shadows and take the light of the place. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nLate night after rain, black sky. The small lamp above the entrance and one street lamp. Wet pavement with their reflections.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field. Neutral, almost colorless night grade: no blue wash, no teal. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Exposure and color follow this section, not the reference images.\n\nCAMERA RHYTHM\n2 shots, 1 hard cut. Fast and controlled, the camera locked and close.\n\nSHOT 01A V2-01 | 00–02s | THE WHEEL\nREFS: @VEH-002/V01, @LOC-002/V03, @LOC-018/V01\nGround-level close-up from the gutter, looking along the curb. The front wheel of the dark van drops into a puddle right in front of the lens and stops dead. Water jumps at us. Behind the wheel, out of focus but recognizable, the pavement, the closed metal shutter and the lamp-lit entrance of the building.\nLIGHT: The entrance lamp behind draws the edge of the tire and flashes in the water.\n\nSHOT 01A V2-02 | 02–05s | THE DOOR\nREFS: @VEH-002/V01, @LOC-002/V03, @LOC-018/V01\nMedium shot at chest height on the pavement, the camera standing close to the wall of the building and looking along it. On frame left the rough plaster wall runs away from us with the metal shutter and the lamp-lit iron-grille entrance. On frame right, one meter from the wall, the side of the van, its front end nearest to us, parked cars and the dark street behind it. With one violent pull from inside, the side door slides away from us, backward along the van, and hits its stop. Inside only black. Hold.\nLIGHT: The entrance lamp lights the pavement between wall and van and one line along the moving door. The van stays dark.\n\nEND STATE AND EDIT\nThe van stands in front of the entrance with its side door open toward the rear. Nobody has stepped out.\n\nSOUND\nA tire hitting water, brakes, a van door running along its rail and slamming into its stop. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 5,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@LOC-002/V03",
+    "@LOC-018/V01",
+    "@VEH-002/V01"
+  ],
+  "sentRefs": [
+    "@LOC-002/V03",
+    "@LOC-018/V01",
+    "@VEH-002/V01"
+  ],
+  "createdAt": "2026-12-28T08:03:30.425Z",
+  "costCredits": null,
+  "costUsd": 0.5885,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bbaa-c0ef-7b64-9e1c-5716823cfce2/fbf8e77a-7a3f-453a-9918-ac9c4b3a273f.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bbaa-c0ef-7b64-9e1c-5716823cfce2",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bbaa-c0ef-7b64-9e1c-5716823cfce2/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bbaa-c0ef-7b64-9e1c-5716823cfce2/cancel",
+    "expires_at": "2027-01-04T08:03:20.241684+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bbaa-c0ef-7b64-9e1c-5716823cfce2/fbf8e77a-7a3f-453a-9918-ac9c4b3a273f.mp4"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "jobId": "J-20261228-3SG",
+  "parentJobId": null,
+  "hfJobId": "01a2bc7e-4777-7f04-bfb5-310f155f0706",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 04A_v1",
+  "target": "PP-EP002-SC010-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 04A_v1 | THE YELLOW POINT\nDURATION 6 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 04A-01 — <<<image_4>>>, then <<<image_5>>>\nSHOT 04A-02 — <<<image_6>>>\n\nCHARACTER REFERENCES\nThe eight-year-old girl — <<<image_1>>>\n\nLOCATION REFERENCES\nThe eight-year-old girl's desk at night — <<<image_2>>>\n\nPROP REFERENCES\nThe unfinished sun drawing, one ray missing — <<<image_3>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe eight-year-old girl sits at her desk under the window, at night. The unfinished sun drawing lies in front of her. The pencil is a yellow coloring pencil: a plain yellow painted wooden barrel with a YELLOW coloring lead that draws yellow. It is not a graphite pencil: no black or grey lead, no eraser, no metal band. Its yellow point breaks off in the first shot. In the later shots the pencil itself is not shown any more, only the broken point.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nNight. One warm table lamp on the left of the desk, the room behind dark brown. Outside, a dark wet street with one lamp.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Neutral, almost colorless night grade: no blue wash, no teal. Light falls from above and drops quickly into black, eyes mostly in shadow. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\n2 shots, 1 hard cut, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 04A-01 | 00–03s | IT BREAKS\nREFS: <<<image_4>>>, <<<image_5>>>, <<<image_1>>>, <<<image_3>>>\nMacro side view at paper level. The yellow coloring lead comes down onto white paper beside the edge of the yellow sun and presses. It draws one millimeter of yellow and snaps. The yellow point jumps away and rolls toward the lens. The pencil lifts out of the top of frame. Cut.\nLIGHT: Lamp light rakes over the paper, every fiber visible, the yellow clean and pure.\n\nSHOT 04A-02 | 03–06s | HER FACE\nREFS: <<<image_6>>>, <<<image_1>>>, <<<image_2>>>\nClose-up of the girl from the front, slightly below her eye level, across the desk. She flinches at the snap, blinks once, and looks at the paper with her lips pressed together. No pencil in frame.\nLIGHT: The lamp lights the left side of her face, the other side is dark brown.\n\nSOUND\nPencil on paper, very close, one dry snap, silence, a fingertip on paper. Outside, distant rain drops on metal. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 04A_v1 | THE YELLOW POINT\nDURATION 6 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 04A-01 — @REF-001/V24, then @REF-001/V25\nSHOT 04A-02 — @REF-001/V26\n\nCHARACTER REFERENCES\nThe eight-year-old girl — @CHR-003/V01\n\nLOCATION REFERENCES\nThe eight-year-old girl's desk at night — @LOC-009/V01\n\nPROP REFERENCES\nThe unfinished sun drawing, one ray missing — @PRP-002/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe eight-year-old girl sits at her desk under the window, at night. The unfinished sun drawing lies in front of her. The pencil is a yellow coloring pencil: a plain yellow painted wooden barrel with a YELLOW coloring lead that draws yellow. It is not a graphite pencil: no black or grey lead, no eraser, no metal band. Its yellow point breaks off in the first shot. In the later shots the pencil itself is not shown any more, only the broken point.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nNight. One warm table lamp on the left of the desk, the room behind dark brown. Outside, a dark wet street with one lamp.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Neutral, almost colorless night grade: no blue wash, no teal. Light falls from above and drops quickly into black, eyes mostly in shadow. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\n2 shots, 1 hard cut, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 04A-01 | 00–03s | IT BREAKS\nREFS: @REF-001/V24, @REF-001/V25, @CHR-003/V01, @PRP-002/V01\nMacro side view at paper level. The yellow coloring lead comes down onto white paper beside the edge of the yellow sun and presses. It draws one millimeter of yellow and snaps. The yellow point jumps away and rolls toward the lens. The pencil lifts out of the top of frame. Cut.\nLIGHT: Lamp light rakes over the paper, every fiber visible, the yellow clean and pure.\n\nSHOT 04A-02 | 03–06s | HER FACE\nREFS: @REF-001/V26, @CHR-003/V01, @LOC-009/V01\nClose-up of the girl from the front, slightly below her eye level, across the desk. She flinches at the snap, blinks once, and looks at the paper with her lips pressed together. No pencil in frame.\nLIGHT: The lamp lights the left side of her face, the other side is dark brown.\n\nSOUND\nPencil on paper, very close, one dry snap, silence, a fingertip on paper. Outside, distant rain drops on metal. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 6,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-003/V01",
+    "@LOC-009/V01",
+    "@PRP-002/V01",
+    "@REF-001/V24",
+    "@REF-001/V25",
+    "@REF-001/V26"
+  ],
+  "sentRefs": [
+    "@CHR-003/V01",
+    "@LOC-009/V01",
+    "@PRP-002/V01",
+    "@REF-001/V24",
+    "@REF-001/V25",
+    "@REF-001/V26"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-04T11:53:12.515Z",
+  "createdAt": "2026-12-28T11:53:18.307Z",
+  "costCredits": null,
+  "costUsd": 0.7062,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bc7e-4777-7f04-bfb5-310f155f0706/76e17150-549d-4c5e-b98f-a922778c3009.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bc7e-4777-7f04-bfb5-310f155f0706",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bc7e-4777-7f04-bfb5-310f155f0706/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bc7e-4777-7f04-bfb5-310f155f0706/cancel",
+    "expires_at": "2027-01-04T11:53:12.515690+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bc7e-4777-7f04-bfb5-310f155f0706/76e17150-549d-4c5e-b98f-a922778c3009.mp4"
+    }
+  }
+}

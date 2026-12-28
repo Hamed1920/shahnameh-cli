@@ -1,0 +1,57 @@
+{
+  "jobId": "J-20261228-B2A",
+  "parentJobId": null,
+  "hfJobId": "01a2bc84-c197-7d2e-bb82-460a9f465d84",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 10C_v1",
+  "target": "PP-EP002-SC027-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 10C_v1 | THE OTHER DOOR\nDURATION 4 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 10C-01 — <<<image_4>>>\n\nCHARACTER REFERENCES\nField officer A, navy field jacket — <<<image_1>>>\nField officer B, charcoal field jacket — <<<image_2>>>\n\nLOCATION REFERENCES\nThe middle-floor corridor during the power cut — <<<image_3>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nRight after the power cut. The corridor has two doors facing each other. Field officer A and field officer B go into the RIGHT apartment, the bare dark apartment of the suspects with a dining table, a dark sofa and curtains. It is not the family apartment: no coats on the wall, no pictures, no flowers.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nThe building has NO ELECTRICITY. Every ceiling lamp, wall lamp, the lamp above the street door and every window of the building is dead and black, in every shot, from the first to the last frame. No red light, no emergency light. Wherever no torch points it is black. The only light sources are white hand torches and, outside, the street lamp and the blue light of the ambulance.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field. Neutral, almost colorless night grade. Deep blacks, restrained color, fine-to-medium film grain, underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\nOne shot, no cuts.\n\nSHOT 10C-01 | 00–04s | IN\nREFS: <<<image_4>>>, <<<image_1>>>, <<<image_2>>>, <<<image_3>>>\nLow in the black corridor, side view. Two torch beams swing through thin smoke. Field officer A and field officer B, one close behind the other, run past the lens and through the open right door.\nLIGHT: Two hard white beams, bodies only as outlines. Both ceiling lamps are off.\nThe door swings INWARD into the apartment. The corridor is black, the ceiling lamps are off.\n\nSOUND\nRunning steps, a door hitting a wall, short sharp breathing, a chair falling. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 10C_v1 | THE OTHER DOOR\nDURATION 4 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 10C-01 — @REF-002/V33\n\nCHARACTER REFERENCES\nField officer A, navy field jacket — @CHR-009/V02\nField officer B, charcoal field jacket — @CHR-010/V02\n\nLOCATION REFERENCES\nThe middle-floor corridor during the power cut — @LOC-005/V02\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nRight after the power cut. The corridor has two doors facing each other. Field officer A and field officer B go into the RIGHT apartment, the bare dark apartment of the suspects with a dining table, a dark sofa and curtains. It is not the family apartment: no coats on the wall, no pictures, no flowers.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nThe building has NO ELECTRICITY. Every ceiling lamp, wall lamp, the lamp above the street door and every window of the building is dead and black, in every shot, from the first to the last frame. No red light, no emergency light. Wherever no torch points it is black. The only light sources are white hand torches and, outside, the street lamp and the blue light of the ambulance.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field. Neutral, almost colorless night grade. Deep blacks, restrained color, fine-to-medium film grain, underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\nOne shot, no cuts.\n\nSHOT 10C-01 | 00–04s | IN\nREFS: @REF-002/V33, @CHR-009/V02, @CHR-010/V02, @LOC-005/V02\nLow in the black corridor, side view. Two torch beams swing through thin smoke. Field officer A and field officer B, one close behind the other, run past the lens and through the open right door.\nLIGHT: Two hard white beams, bodies only as outlines. Both ceiling lamps are off.\nThe door swings INWARD into the apartment. The corridor is black, the ceiling lamps are off.\n\nSOUND\nRunning steps, a door hitting a wall, short sharp breathing, a chair falling. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 4,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-009/V02",
+    "@CHR-010/V02",
+    "@LOC-005/V02",
+    "@REF-002/V33"
+  ],
+  "sentRefs": [
+    "@CHR-009/V02",
+    "@CHR-010/V02",
+    "@LOC-005/V02",
+    "@REF-002/V33"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-04T12:00:06.052Z",
+  "createdAt": "2026-12-28T12:00:10.147Z",
+  "costCredits": null,
+  "costUsd": 0.4708,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bc84-c197-7d2e-bb82-460a9f465d84/442ac784-1516-45b7-a31d-0c32af70fe11.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bc84-c197-7d2e-bb82-460a9f465d84",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bc84-c197-7d2e-bb82-460a9f465d84/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bc84-c197-7d2e-bb82-460a9f465d84/cancel",
+    "expires_at": "2027-01-04T12:00:06.052816+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bc84-c197-7d2e-bb82-460a9f465d84/442ac784-1516-45b7-a31d-0c32af70fe11.mp4"
+    }
+  }
+}

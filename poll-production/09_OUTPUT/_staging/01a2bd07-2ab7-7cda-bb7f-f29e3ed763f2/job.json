@@ -1,0 +1,56 @@
+{
+  "jobId": "J-20261228-3KK",
+  "parentJobId": null,
+  "hfJobId": "01a2bd07-2ab7-7cda-bb7f-f29e3ed763f2",
+  "provider": "api",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Revision Plates",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my7d3mcs9a894",
+    "genId": "gmy7d7ukm9xy",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Revision Plates"
+    }
+  },
+  "model": "muse_image_2_0",
+  "prompt": "Photorealistic aerial still filmed by a drone at night after rain, live-action film. High oblique view over a dense old hilly district of Istanbul: hundreds of tiled roofs and old apartment blocks, mosque with minaret lit in the distance, a dark strip of the Bosphorus with ship lights at the horizon, warm windows, a web of narrow wet streets shining under street lamps. In the center of the picture one narrow alley with parked cars and an orange garbage truck is visible, small. Neutral dark grade, true blacks, fine grain. No interface, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.",
+  "basePrompt": "Photorealistic aerial still filmed by a drone at night after rain, live-action film. High oblique view over a dense old hilly district of Istanbul: hundreds of tiled roofs and old apartment blocks, mosque with minaret lit in the distance, a dark strip of the Bosphorus with ship lights at the horizon, warm windows, a web of narrow wet streets shining under street lamps. In the center of the picture one narrow alley with parked cars and an orange garbage truck is visible, small. Neutral dark grade, true blacks, fine grain. No interface, no text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_my7d3mcs9a894/u11"
+  ],
+  "sentRefs": [
+    "studio:ss_my7d3mcs9a894/u11"
+  ],
+  "createdAt": "2026-12-28T14:21:52.083Z",
+  "costCredits": null,
+  "costUsd": 0.01,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd07-2ab7-7cda-bb7f-f29e3ed763f2/475c7192-ec46-4b91-b594-1bfe6f1cb896.png"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bd07-2ab7-7cda-bb7f-f29e3ed763f2",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bd07-2ab7-7cda-bb7f-f29e3ed763f2/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bd07-2ab7-7cda-bb7f-f29e3ed763f2/cancel",
+    "expires_at": "2027-01-04T14:21:50.064680+00:00",
+    "images": [
+      {
+        "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd07-2ab7-7cda-bb7f-f29e3ed763f2/475c7192-ec46-4b91-b594-1bfe6f1cb896.png"
+      }
+    ]
+  }
+}

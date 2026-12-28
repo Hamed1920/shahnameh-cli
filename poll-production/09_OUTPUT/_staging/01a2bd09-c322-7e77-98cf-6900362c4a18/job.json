@@ -1,0 +1,56 @@
+{
+  "jobId": "J-20261228-WB2",
+  "parentJobId": null,
+  "hfJobId": "01a2bd09-c322-7e77-98cf-6900362c4a18",
+  "provider": "api",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Revision Plates",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my7d3mcs9a894",
+    "genId": "gmy7da23yj02",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Revision Plates"
+    }
+  },
+  "model": "muse_image_2_0",
+  "prompt": "Keep this picture, the same city, light and camera. Change only the flag: the same Turkish flag on the same pole is now truly gigantic, three times larger, the cloth as wide as a whole row of houses, the very tall white flagpole twice as thick and higher, it dominates the whole sky above the city. Correct flag: plain red, one white crescent, one white five-pointed star. Photorealistic aerial film still, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.",
+  "basePrompt": "Keep this picture, the same city, light and camera. Change only the flag: the same Turkish flag on the same pole is now truly gigantic, three times larger, the cloth as wide as a whole row of houses, the very tall white flagpole twice as thick and higher, it dominates the whole sky above the city. Correct flag: plain red, one white crescent, one white five-pointed star. Photorealistic aerial film still, no text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_my7d3mcs9a894/u33"
+  ],
+  "sentRefs": [
+    "studio:ss_my7d3mcs9a894/u33"
+  ],
+  "createdAt": "2026-12-28T14:24:53.358Z",
+  "costCredits": null,
+  "costUsd": 0.01,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd09-c322-7e77-98cf-6900362c4a18/d0cec069-29d9-4311-b446-a7a0d0ab33a7.png"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bd09-c322-7e77-98cf-6900362c4a18",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bd09-c322-7e77-98cf-6900362c4a18/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bd09-c322-7e77-98cf-6900362c4a18/cancel",
+    "expires_at": "2027-01-04T14:24:46.476535+00:00",
+    "images": [
+      {
+        "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd09-c322-7e77-98cf-6900362c4a18/d0cec069-29d9-4311-b446-a7a0d0ab33a7.png"
+      }
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "jobId": "J-20261228-TQ3",
+  "parentJobId": null,
+  "hfJobId": "fb247052-914c-4f6b-9f0c-b65af9b75e5d",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Revision Plates",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my7d3mcs9a894",
+    "genId": "gmy7dmp14rs0",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Revision Plates"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Edit the first picture. Keep everything exactly: camera, room, desk, objects, pose, hands, clothes, light and grade. Replace only the girl's head and hair: she is now the twelve-year-old girl of the character sheet in the second picture, same face with freckles, thick curly ginger red hair to the shoulders with a fringe. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text. She sleeps with her head on the notebook, red curls over her arm.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.",
+  "basePrompt": "Edit the first picture. Keep everything exactly: camera, room, desk, objects, pose, hands, clothes, light and grade. Replace only the girl's head and hair: she is now the twelve-year-old girl of the character sheet in the second picture, same face with freckles, thick curly ginger red hair to the shoulders with a fringe. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text. She sleeps with her head on the notebook, red curls over her arm.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_my7d3mcs9a894/u59",
+    "studio:ss_my7d3mcs9a894/u60"
+  ],
+  "sentRefs": [
+    "studio:ss_my7d3mcs9a894/u59",
+    "studio:ss_my7d3mcs9a894/u60"
+  ],
+  "createdAt": "2026-12-28T14:33:54.120Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261228_143329_fb247052-914c-4f6b-9f0c-b65af9b75e5d.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-28T14:33:29.132846Z",
+      "display_name": "Seedream 5.5",
+      "id": "fb247052-914c-4f6b-9f0c-b65af9b75e5d",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/ec7d180d-744b-4db4-8ce4-c053840af08c.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "cc229c48-1c81-4624-9347-ab67107f8f47",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/cc229c48-1c81-4624-9347-ab67107f8f47.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "70826b9e-729d-494c-a2b0-251df62f1ed9",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/70826b9e-729d-494c-a2b0-251df62f1ed9.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Edit the first picture. Keep everything exactly: camera, room, desk, objects, pose, hands, clothes, light and grade. Replace only the girl's head and hair: she is now the twelve-year-old girl of the character sheet in the second picture, same face with freckles, thick curly ginger red hair to the shoulders with a fringe. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text. She sleeps with her head on the notebook, red curls over her arm.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261228_143329_fb247052-914c-4f6b-9f0c-b65af9b75e5d.png",
+      "status": "completed"
+    }
+  ]
+}

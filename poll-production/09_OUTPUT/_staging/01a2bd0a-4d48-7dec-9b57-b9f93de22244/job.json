@@ -1,0 +1,56 @@
+{
+  "jobId": "J-20261228-0SY",
+  "parentJobId": null,
+  "hfJobId": "01a2bd0a-4d48-7dec-9b57-b9f93de22244",
+  "provider": "api",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Revision Plates",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my7d3mcs9a894",
+    "genId": "gmy7davzphxk",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Revision Plates"
+    }
+  },
+  "model": "muse_image_2_0",
+  "prompt": "Keep this picture exactly: same car standing at exactly the same place, same old man in the same pose, same camera, and through the window exactly the same alley, the same grey house with the red awning and the iron door, the same row of parked cars. Change only the time: it is now early dawn after the rain, soft pale daylight, first low sun touching the upper floors, all lamps off, dry marks of raindrops on the glass. The inside of the car stays in soft shadow, his white hair and shoulder catch the daylight. Photorealistic film still, natural color, fine grain, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.",
+  "basePrompt": "Keep this picture exactly: same car standing at exactly the same place, same old man in the same pose, same camera, and through the window exactly the same alley, the same grey house with the red awning and the iron door, the same row of parked cars. Change only the time: it is now early dawn after the rain, soft pale daylight, first low sun touching the upper floors, all lamps off, dry marks of raindrops on the glass. The inside of the car stays in soft shadow, his white hair and shoulder catch the daylight. Photorealistic film still, natural color, fine grain, no text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_my7d3mcs9a894/u39"
+  ],
+  "sentRefs": [
+    "studio:ss_my7d3mcs9a894/u39"
+  ],
+  "createdAt": "2026-12-28T14:25:17.756Z",
+  "costCredits": null,
+  "costUsd": 0.01,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd0a-4d48-7dec-9b57-b9f93de22244/2735bafb-aa5e-4998-8ae9-36accb1347bb.png"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bd0a-4d48-7dec-9b57-b9f93de22244",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bd0a-4d48-7dec-9b57-b9f93de22244/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bd0a-4d48-7dec-9b57-b9f93de22244/cancel",
+    "expires_at": "2027-01-04T14:25:11.132271+00:00",
+    "images": [
+      {
+        "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd0a-4d48-7dec-9b57-b9f93de22244/2735bafb-aa5e-4998-8ae9-36accb1347bb.png"
+      }
+    ]
+  }
+}

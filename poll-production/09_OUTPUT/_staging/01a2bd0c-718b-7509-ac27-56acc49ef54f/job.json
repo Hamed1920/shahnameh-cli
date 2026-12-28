@@ -1,0 +1,52 @@
+{
+  "jobId": "J-20261228-TCF",
+  "parentJobId": null,
+  "hfJobId": "01a2bd0c-718b-7509-ac27-56acc49ef54f",
+  "provider": "api",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Revision Plates",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my7d3mcs9a894",
+    "genId": "gmy7dfehndvg",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Revision Plates"
+    }
+  },
+  "model": "muse_image_2_0",
+  "prompt": "Photorealistic film still, night after rain, in front of the lamp-lit iron-grille street door of the old apartment house of the first picture. The two plainclothes policemen of the character sheets help an old couple out of the house, gently, like sons helping their parents. The older policeman with stubble, navy field jacket, faces us, his face fully lit by the door lamp, warm and concerned, one hand under the old man's elbow, the other open, showing him the step. The younger policeman with black hair, charcoal field jacket, face also clearly visible, holds the old woman's hand and has put his own arm around her shoulders. The old man with white hair and cardigan leans on his walking stick, the old woman in headscarf and shawl looks at the policeman with trust. Medium shot at chest height, all four faces readable. No weapons, no masks, no force. Fine grain, no text.",
+  "basePrompt": "Photorealistic film still, night after rain, in front of the lamp-lit iron-grille street door of the old apartment house of the first picture. The two plainclothes policemen of the character sheets help an old couple out of the house, gently, like sons helping their parents. The older policeman with stubble, navy field jacket, faces us, his face fully lit by the door lamp, warm and concerned, one hand under the old man's elbow, the other open, showing him the step. The younger policeman with black hair, charcoal field jacket, face also clearly visible, holds the old woman's hand and has put his own arm around her shoulders. The old man with white hair and cardigan leans on his walking stick, the old woman in headscarf and shawl looks at the policeman with trust. Medium shot at chest height, all four faces readable. No weapons, no masks, no force. Fine grain, no text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [],
+  "sentRefs": [],
+  "createdAt": "2026-12-28T14:27:37.719Z",
+  "costCredits": null,
+  "costUsd": 0.01,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd0c-718b-7509-ac27-56acc49ef54f/aff40b36-aa82-49c0-9b2e-03f3b6777591.png"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bd0c-718b-7509-ac27-56acc49ef54f",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bd0c-718b-7509-ac27-56acc49ef54f/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bd0c-718b-7509-ac27-56acc49ef54f/cancel",
+    "expires_at": "2027-01-04T14:27:35.530982+00:00",
+    "images": [
+      {
+        "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd0c-718b-7509-ac27-56acc49ef54f/aff40b36-aa82-49c0-9b2e-03f3b6777591.png"
+      }
+    ]
+  }
+}

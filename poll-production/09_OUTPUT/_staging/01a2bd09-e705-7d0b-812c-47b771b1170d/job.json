@@ -1,0 +1,60 @@
+{
+  "jobId": "J-20261228-PSL",
+  "parentJobId": null,
+  "hfJobId": "01a2bd09-e705-7d0b-812c-47b771b1170d",
+  "provider": "api",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Revision Plates",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my7d3mcs9a894",
+    "genId": "gmy7dabje096",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Revision Plates"
+    }
+  },
+  "model": "muse_image_2_0",
+  "prompt": "Photorealistic film still, warm evening. Keep the room, desk, lamp, mother-of-the-house furniture and light of the first picture. The eight-year-old girl of the character sheet, same face, dark hair to the shoulders, cream floral pajamas, sits alone at the desk and is really drawing: she leans over the paper on her left forearm, holds a yellow coloring pencil in her right fist low near the tip, pressing it on the big sun she is filling in, the tip of her tongue at the corner of her mouth, a small private smile, completely absorbed and happy. Three-quarter view from the window side at her eye level, medium close. On the paper: a big round yellow sun drawn by a child with rays around it. Fine grain, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+  "basePrompt": "Photorealistic film still, warm evening. Keep the room, desk, lamp, mother-of-the-house furniture and light of the first picture. The eight-year-old girl of the character sheet, same face, dark hair to the shoulders, cream floral pajamas, sits alone at the desk and is really drawing: she leans over the paper on her left forearm, holds a yellow coloring pencil in her right fist low near the tip, pressing it on the big sun she is filling in, the tip of her tongue at the corner of her mouth, a small private smile, completely absorbed and happy. Three-quarter view from the window side at her eye level, medium close. On the paper: a big round yellow sun drawn by a child with rays around it. Fine grain, no text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_my7d3mcs9a894/u35",
+    "studio:ss_my7d3mcs9a894/u36",
+    "studio:ss_my7d3mcs9a894/u37"
+  ],
+  "sentRefs": [
+    "studio:ss_my7d3mcs9a894/u35",
+    "studio:ss_my7d3mcs9a894/u36",
+    "studio:ss_my7d3mcs9a894/u37"
+  ],
+  "createdAt": "2026-12-28T14:24:51.894Z",
+  "costCredits": null,
+  "costUsd": 0.01,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd09-e705-7d0b-812c-47b771b1170d/98bbc0cd-eaf6-44ab-948d-45b22ee0cdd8.png"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bd09-e705-7d0b-812c-47b771b1170d",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bd09-e705-7d0b-812c-47b771b1170d/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bd09-e705-7d0b-812c-47b771b1170d/cancel",
+    "expires_at": "2027-01-04T14:24:50.613058+00:00",
+    "images": [
+      {
+        "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd09-e705-7d0b-812c-47b771b1170d/98bbc0cd-eaf6-44ab-948d-45b22ee0cdd8.png"
+      }
+    ]
+  }
+}

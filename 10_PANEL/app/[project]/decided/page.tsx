@@ -312,7 +312,7 @@ export default async function DecidedPage({ params, searchParams }: PageProps<'/
                   <DecisionDetails decision={e.decision} filings={e.filings} failed={e.failedReason ?? undefined} />
                   <Location entry={e} />
                   {e.canFinalize && (
-                    <FinalizeButton jobId={e.decision.jobId} decisionId={e.decision.id} cost={e.finalizeCost} draft={e.provider} made={e.finalsMade} resolution={regenCfg.videoFinalResolution} />
+                    <FinalizeButton jobId={e.decision.jobId} decisionId={e.decision.id} cost={e.finalizeCost} draft={e.provider} info={e.draftInfo} made={e.finalsMade} resolution={regenCfg.videoFinalResolution} />
                   )}
                   {e.status === 'applied' && (
                     <RegenerateButton
@@ -356,7 +356,7 @@ export default async function DecidedPage({ params, searchParams }: PageProps<'/
                     <DecisionDetails decision={e.decision} filings={e.filings} failed={e.failedReason ?? undefined} />
                     <Location entry={e} />
                     {e.canFinalize && (
-                      <FinalizeButton jobId={e.decision.jobId} decisionId={e.decision.id} cost={e.finalizeCost} draft={e.provider} made={e.finalsMade} resolution={regenCfg.videoFinalResolution} />
+                      <FinalizeButton jobId={e.decision.jobId} decisionId={e.decision.id} cost={e.finalizeCost} draft={e.provider} info={e.draftInfo} made={e.finalsMade} resolution={regenCfg.videoFinalResolution} />
                     )}
                   </div>
                 </Card>

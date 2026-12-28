@@ -1,0 +1,67 @@
+{
+  "jobId": "J-20261228-0BD",
+  "parentJobId": "J-20261228-AT0",
+  "hfJobId": "01a2bc8e-1260-7242-b167-a1082af0f7a9",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 11_v1",
+  "target": "PP-EP002-SC034-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 11_v1 | THE NOISE STOPS\nDURATION 5 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 11-02 — <<<image_8>>>, then <<<image_9>>>\n\nCHARACTER REFERENCES\nThe main suspect — <<<image_1>>>\nThe second suspect — <<<image_2>>>\nThe door guard — <<<image_3>>>\nField officer A, in his field look — <<<image_4>>>\nField officer B, in his field look — <<<image_5>>>\n\nLOCATION REFERENCES\nThe suspects' apartment — <<<image_6>>>\n\nPROP REFERENCES\nThe black bag — <<<image_7>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nSuspects' apartment: the dining table stands on frame left in front of the curtained window, a dark sofa on frame right. On the open floor in the center three men kneel upright in a row, hands cuffed behind their backs: second suspect left, main suspect center, door guard right. They are conscious, heads low, chests moving. Field officer A stands still behind the door guard. Field officer B stands at the table with a small camera. The bag is open on the table, papers beside it.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nNight, no electricity in either room. Weak street light comes through the windows only. In the suspects' apartment, smoke hangs in the window light and the corners stay black.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Neutral, almost colorless grade. Sixty percent black, thirty percent grey midtones, the accent is the camera flash. No other light. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\nOne shot, no cuts.\n\nSHOT 11-02 | 00–05s | FROM ABOVE\nREFS: <<<image_8>>>, <<<image_9>>>, <<<image_1>>>, <<<image_2>>>, <<<image_3>>>, <<<image_4>>>, <<<image_5>>>, <<<image_6>>>, <<<image_7>>>\nStraight down from just under the ceiling, the camera moves slowly and evenly over the men, frame right to frame left. Thin smoke passes under the lens. It begins above the main suspect, directly below us. At 01s a camera flash goes off and he lifts his face toward the light, straight up at us, then lowers it. The camera does not wait for him. It passes over the bent head of the second suspect beside him and moves on toward the edge of the table.\nLIGHT: One flash from above. Otherwise only weak window light and black corners.\n\nSOUND\nOne heavy thud, then nothing. Three men breathing hard. One camera flash with its thin whine. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 11_v1 | THE NOISE STOPS\nDURATION 5 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 11-02 — @REF-003/V11, then @REF-003/V12\n\nCHARACTER REFERENCES\nThe main suspect — @CHR-012/V05\nThe second suspect — @CHR-013/V01\nThe door guard — @CHR-014/V01\nField officer A, in his field look — @CHR-009/V02\nField officer B, in his field look — @CHR-010/V02\n\nLOCATION REFERENCES\nThe suspects' apartment — @LOC-014/V01\n\nPROP REFERENCES\nThe black bag — @PRP-007/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nSuspects' apartment: the dining table stands on frame left in front of the curtained window, a dark sofa on frame right. On the open floor in the center three men kneel upright in a row, hands cuffed behind their backs: second suspect left, main suspect center, door guard right. They are conscious, heads low, chests moving. Field officer A stands still behind the door guard. Field officer B stands at the table with a small camera. The bag is open on the table, papers beside it.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nNight, no electricity in either room. Weak street light comes through the windows only. In the suspects' apartment, smoke hangs in the window light and the corners stay black.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Neutral, almost colorless grade. Sixty percent black, thirty percent grey midtones, the accent is the camera flash. No other light. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\nOne shot, no cuts.\n\nSHOT 11-02 | 00–05s | FROM ABOVE\nREFS: @REF-003/V11, @REF-003/V12, @CHR-012/V05, @CHR-013/V01, @CHR-014/V01, @CHR-009/V02, @CHR-010/V02, @LOC-014/V01, @PRP-007/V01\nStraight down from just under the ceiling, the camera moves slowly and evenly over the men, frame right to frame left. Thin smoke passes under the lens. It begins above the main suspect, directly below us. At 01s a camera flash goes off and he lifts his face toward the light, straight up at us, then lowers it. The camera does not wait for him. It passes over the bent head of the second suspect beside him and moves on toward the edge of the table.\nLIGHT: One flash from above. Otherwise only weak window light and black corners.\n\nSOUND\nOne heavy thud, then nothing. Three men breathing hard. One camera flash with its thin whine. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 5,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-012/V05",
+    "@CHR-013/V01",
+    "@CHR-014/V01",
+    "@CHR-009/V02",
+    "@CHR-010/V02",
+    "@LOC-014/V01",
+    "@PRP-007/V01",
+    "@REF-003/V11",
+    "@REF-003/V12"
+  ],
+  "sentRefs": [
+    "@CHR-012/V05",
+    "@CHR-013/V01",
+    "@CHR-014/V01",
+    "@CHR-009/V02",
+    "@CHR-010/V02",
+    "@LOC-014/V01",
+    "@PRP-007/V01",
+    "@REF-003/V11",
+    "@REF-003/V12"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-04T12:10:29.940Z",
+  "createdAt": "2026-12-28T12:10:31.053Z",
+  "costCredits": null,
+  "costUsd": 0.5885,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bc8e-1260-7242-b167-a1082af0f7a9/a579a2f1-a539-4b67-9c81-3f7d0cf7d17e.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bc8e-1260-7242-b167-a1082af0f7a9",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bc8e-1260-7242-b167-a1082af0f7a9/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bc8e-1260-7242-b167-a1082af0f7a9/cancel",
+    "expires_at": "2027-01-04T12:10:29.940854+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bc8e-1260-7242-b167-a1082af0f7a9/a579a2f1-a539-4b67-9c81-3f7d0cf7d17e.mp4"
+    }
+  }
+}

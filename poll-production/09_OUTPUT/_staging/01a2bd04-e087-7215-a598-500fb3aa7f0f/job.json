@@ -1,0 +1,62 @@
+{
+  "jobId": "J-20261228-K18",
+  "parentJobId": null,
+  "hfJobId": "01a2bd04-e087-7215-a598-500fb3aa7f0f",
+  "provider": "api",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Revision Plates",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my7d3mcs9a894",
+    "genId": "gmy7d4sw75yw",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Revision Plates"
+    }
+  },
+  "model": "muse_image_2_0",
+  "prompt": "Photorealistic still from a live-action film, 35mm, night after rain. Wide establishing view from a second-floor height, looking down the length of ONE narrow old residential alley in Istanbul, strong vanishing point, eye-level horizon in the upper third. Everything stands on the same wet asphalt.\r\nLEFT SIDE of the alley, middle distance and clearly the main building: an old grey plaster five-storey apartment house with narrow balconies. At its foot a closed metal shutter with a dark red fabric awning, beside it the iron-grille street door with one small warm lamp burning above it, then two barred ground-floor windows. A few windows upstairs glow warm. The curb in front of this door is EMPTY, a free parking place.\r\nRIGHT SIDE, foreground: the orange municipal garbage truck with white cab parked at the curb, seen from behind in three-quarter, two garbage collectors in orange work clothes at its rear.\r\nRIGHT SIDE, farther down, on the opposite curb diagonally across from the iron door: the long black sedan, parked, lights off, dark windows.\r\nOther ordinary parked cars along both curbs, street lamps, bare trees, cables. Calm ordinary night, no other people. Neutral dark grade with true blacks, fine film grain. The pictures provided are: the alley, the facade with its door, the garbage truck, the black sedan. No text, no captions, no split screen.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.\n<<<image_4>>> is an attached reference picture; follow it.",
+  "basePrompt": "Photorealistic still from a live-action film, 35mm, night after rain. Wide establishing view from a second-floor height, looking down the length of ONE narrow old residential alley in Istanbul, strong vanishing point, eye-level horizon in the upper third. Everything stands on the same wet asphalt.\r\nLEFT SIDE of the alley, middle distance and clearly the main building: an old grey plaster five-storey apartment house with narrow balconies. At its foot a closed metal shutter with a dark red fabric awning, beside it the iron-grille street door with one small warm lamp burning above it, then two barred ground-floor windows. A few windows upstairs glow warm. The curb in front of this door is EMPTY, a free parking place.\r\nRIGHT SIDE, foreground: the orange municipal garbage truck with white cab parked at the curb, seen from behind in three-quarter, two garbage collectors in orange work clothes at its rear.\r\nRIGHT SIDE, farther down, on the opposite curb diagonally across from the iron door: the long black sedan, parked, lights off, dark windows.\r\nOther ordinary parked cars along both curbs, street lamps, bare trees, cables. Calm ordinary night, no other people. Neutral dark grade with true blacks, fine film grain. The pictures provided are: the alley, the facade with its door, the garbage truck, the black sedan. No text, no captions, no split screen.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_my7d3mcs9a894/u1",
+    "studio:ss_my7d3mcs9a894/u2",
+    "studio:ss_my7d3mcs9a894/u3",
+    "studio:ss_my7d3mcs9a894/u4"
+  ],
+  "sentRefs": [
+    "studio:ss_my7d3mcs9a894/u1",
+    "studio:ss_my7d3mcs9a894/u2",
+    "studio:ss_my7d3mcs9a894/u3",
+    "studio:ss_my7d3mcs9a894/u4"
+  ],
+  "createdAt": "2026-12-28T14:19:33.076Z",
+  "costCredits": null,
+  "costUsd": 0.01,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd04-e087-7215-a598-500fb3aa7f0f/cf6ca61a-a049-4e88-8ee9-62e5b1349b4c.png"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bd04-e087-7215-a598-500fb3aa7f0f",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bd04-e087-7215-a598-500fb3aa7f0f/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bd04-e087-7215-a598-500fb3aa7f0f/cancel",
+    "expires_at": "2027-01-04T14:19:27.626603+00:00",
+    "images": [
+      {
+        "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd04-e087-7215-a598-500fb3aa7f0f/cf6ca61a-a049-4e88-8ee9-62e5b1349b4c.png"
+      }
+    ]
+  }
+}

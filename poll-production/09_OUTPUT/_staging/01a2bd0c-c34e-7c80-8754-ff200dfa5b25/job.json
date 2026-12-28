@@ -1,0 +1,62 @@
+{
+  "jobId": "J-20261228-300",
+  "parentJobId": null,
+  "hfJobId": "01a2bd0c-c34e-7c80-8754-ff200dfa5b25",
+  "provider": "api",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Revision Plates",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my7d3mcs9a894",
+    "genId": "gmy7dfhnpwwr",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Revision Plates"
+    }
+  },
+  "model": "muse_image_2_0",
+  "prompt": "Photorealistic film still, night, upper-floor landing of the old apartment building of the first picture, weak ceiling lamp. The policewoman of the character sheet, same face, dark hair tied back, graphite knitted sweater, faces us in three-quarter view, her face fully visible, calm and warm: she looks a frightened middle-aged couple in the eyes, one hand on the wife's arm, the forefinger of the other hand gently on her own lips. The couple of the character sheets stands in their open brown apartment door in house clothes, he with curly hair and moustache, she in a flowered headscarf holding his sleeve; they begin to trust her. Medium shot, three faces readable. No weapons. Fine grain, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.\n<<<image_4>>> is an attached reference picture; follow it.",
+  "basePrompt": "Photorealistic film still, night, upper-floor landing of the old apartment building of the first picture, weak ceiling lamp. The policewoman of the character sheet, same face, dark hair tied back, graphite knitted sweater, faces us in three-quarter view, her face fully visible, calm and warm: she looks a frightened middle-aged couple in the eyes, one hand on the wife's arm, the forefinger of the other hand gently on her own lips. The couple of the character sheets stands in their open brown apartment door in house clothes, he with curly hair and moustache, she in a flowered headscarf holding his sleeve; they begin to trust her. Medium shot, three faces readable. No weapons. Fine grain, no text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_my7d3mcs9a894/u53",
+    "studio:ss_my7d3mcs9a894/u54",
+    "studio:ss_my7d3mcs9a894/u55",
+    "studio:ss_my7d3mcs9a894/u56"
+  ],
+  "sentRefs": [
+    "studio:ss_my7d3mcs9a894/u53",
+    "studio:ss_my7d3mcs9a894/u54",
+    "studio:ss_my7d3mcs9a894/u55",
+    "studio:ss_my7d3mcs9a894/u56"
+  ],
+  "createdAt": "2026-12-28T14:28:08.727Z",
+  "costCredits": null,
+  "costUsd": 0.01,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd0c-c34e-7c80-8754-ff200dfa5b25/59ff45f1-30cc-4fa2-9a71-0469cabe7b97.png"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bd0c-c34e-7c80-8754-ff200dfa5b25",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bd0c-c34e-7c80-8754-ff200dfa5b25/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bd0c-c34e-7c80-8754-ff200dfa5b25/cancel",
+    "expires_at": "2027-01-04T14:27:59.170967+00:00",
+    "images": [
+      {
+        "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd0c-c34e-7c80-8754-ff200dfa5b25/59ff45f1-30cc-4fa2-9a71-0469cabe7b97.png"
+      }
+    ]
+  }
+}

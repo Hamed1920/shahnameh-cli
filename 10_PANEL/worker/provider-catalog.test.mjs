@@ -37,7 +37,7 @@ test('the API catalogue holds the four models with the limits of their published
   assert.deepEqual(Object.keys(api.models), ['grok_image_2_0', 'muse_image_2_0', 'seedance_2_0', 'seedance_2_5'])
   for (const m of Object.values(api.models)) {
     assert.equal(m.usable, true)
-    assert.ok(m.api.sources.length && m.api.sources.every((u) => u.startsWith('https://docs.higgsfield.ai/docs/models/')))
+    assert.ok(m.api.sources.length && m.api.sources.every((u) => /^https:\/\/(docs\.higgsfield\.ai\/docs|open\.higgsfield\.ai)\/models\//.test(u)))
     for (const kind of ['text', 'refs']) assert.match(m.api.endpoints[kind].path, /^\//)
     // The API's names live in api.fields only.
     assert.ok(!m.params.some((p) => p.name.endsWith('_urls')))
@@ -93,6 +93,17 @@ test('a draft made through the CLI is never finished as one on the API', () => {
   const out = mapParams(e('seedance_2_5'), { params: { draft: true, draft_job_id: 'j1' }, cfg })
   assert.equal(out.params.draft, undefined)
   assert.equal(out.params.draft_job_id, undefined)
+})
+
+test('an API draft is finished on the API only, as a real draft and before it expires', () => {
+  const now = Date.parse('2026-12-28T12:00:00Z')
+  const sidecar = { provider: 'api', model: 'seedance_2_5', prompt: 'p', refs: [], sentRefs: [], hfDraft: true, hfJobId: 'j1', params: {}, draftExpiresAt: '2027-01-04T12:00:00Z' }
+  const go = (over = {}, entry = e('seedance_2_5')) => finishesDraft({ decision: {}, sidecar: { ...sidecar, ...over }, entry, cfg, now }).convert
+  assert.equal(go(), true)
+  assert.equal(go({ hfDraft: undefined }), false, 'an ordinary 480p made before drafts were wired up')
+  assert.equal(go({ draftExpiresAt: '2026-12-28T11:00:00Z' }), false, 'expired')
+  assert.equal(go({}, { params: [{ name: 'draft' }, { name: 'draft_job_id' }] }), false, 'the CLI cannot finish it')
+  assert.equal(go({}, e('seedance_2_0')), false, 'a model without drafts')
 })
 
 test('a model the API does not have says to switch to CLI', () => {

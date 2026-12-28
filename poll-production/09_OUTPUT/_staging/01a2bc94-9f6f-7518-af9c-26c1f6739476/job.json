@@ -1,0 +1,65 @@
+{
+  "jobId": "J-20261228-NYD",
+  "parentJobId": null,
+  "hfJobId": "01a2bc94-9f6f-7518-af9c-26c1f6739476",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 07B_v1",
+  "target": "PP-EP002-SC020-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 07B_v1 | OUT OF THE HOUSE\nDURATION 4 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 07B-01 — <<<image_8>>> (only the hall and the direction)\nSHOT 07B-02 — <<<image_7>>>\n\nCHARACTER REFERENCES\nThe old husband of the ground floor — <<<image_1>>>\nThe old wife of the ground floor — <<<image_2>>>\nField officer B, charcoal field jacket — <<<image_3>>>\nField officer A, navy field jacket — <<<image_4>>>\n\nLOCATION REFERENCES\nThe street door of the building, from the front — <<<image_5>>>\nThe street outside the building, as already filmed: wet asphalt, parked cars along the curb, closed shutters, one street lamp — <<<image_6>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe electricity is still on. Exactly two old people, husband and wife. They are afraid. The old wife leads, her husband follows on her hand. Field officer A and field officer B are close to them and hurry them without words. No orange clothes, no vests. Nobody stands still and nobody stands in a row.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nNight. A weak ceiling lamp in the entrance hall, the small lamp above the entrance outside, one street lamp.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field. Neutral, almost colorless night grade: no blue wash, no teal. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\n2 shots, 1 hard cut, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 07B-01 | 00–02s | THE HALL\nREFS: <<<image_1>>>, <<<image_2>>>, <<<image_3>>>, <<<image_8>>>\nThe place and the camera direction are exactly those of <<<image_8>>>: inside the narrow entrance hall, looking OUT toward the black iron-grille street door, the metal mailboxes on the right wall. The people in that picture are not in this shot. The street door stands open and the dark street with parked cars is visible through it. The old couple is seen from behind, close to the lens at shoulder height, hurrying away from us and out through the open door. The old wife on frame left, in headscarf and pale knitted shawl, pulls her husband by the arm and looks back over her shoulder toward us once, frightened. He is on frame right, his broad back in a dark knitted cardigan. Field officer B is already outside on the pavement, waving them out. There is no staircase, no railing and no second wall ahead of them in this picture.\nLIGHT: A weak ceiling lamp above them, the street in front of them dark.\n\nSHOT 07B-02 | 02–04s | THE STEP\nREFS: <<<image_7>>>, <<<image_1>>>, <<<image_2>>>, <<<image_4>>>, <<<image_5>>>, <<<image_6>>>\nOutside, low beside the entrance, very close side view. The old man's foot feels for the step and slips. Field officer A's hand catches his arm, his wife's hand takes his collar. Faces close together, breath in the cold air.\nLIGHT: The lamp above the entrance falls steeply on hands and hair.\n\nSOUND\nA walking stick on marble, short frightened breathing, an iron door, a stumble, steps on wet stone. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 07B_v1 | OUT OF THE HOUSE\nDURATION 4 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 07B-01 — @REF-002/V38 (only the hall and the direction)\nSHOT 07B-02 — @REF-002/V10\n\nCHARACTER REFERENCES\nThe old husband of the ground floor — @CHR-017/V01\nThe old wife of the ground floor — @CHR-018/V01\nField officer B, charcoal field jacket — @CHR-010/V02\nField officer A, navy field jacket — @CHR-009/V02\n\nLOCATION REFERENCES\nThe street door of the building, from the front — @LOC-002/V01\nThe street outside the building, as already filmed: wet asphalt, parked cars along the curb, closed shutters, one street lamp — @LOC-018/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe electricity is still on. Exactly two old people, husband and wife. They are afraid. The old wife leads, her husband follows on her hand. Field officer A and field officer B are close to them and hurry them without words. No orange clothes, no vests. Nobody stands still and nobody stands in a row.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nNight. A weak ceiling lamp in the entrance hall, the small lamp above the entrance outside, one street lamp.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field. Neutral, almost colorless night grade: no blue wash, no teal. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\n2 shots, 1 hard cut, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 07B-01 | 00–02s | THE HALL\nREFS: @CHR-017/V01, @CHR-018/V01, @CHR-010/V02, @REF-002/V38\nThe place and the camera direction are exactly those of @REF-002/V38: inside the narrow entrance hall, looking OUT toward the black iron-grille street door, the metal mailboxes on the right wall. The people in that picture are not in this shot. The street door stands open and the dark street with parked cars is visible through it. The old couple is seen from behind, close to the lens at shoulder height, hurrying away from us and out through the open door. The old wife on frame left, in headscarf and pale knitted shawl, pulls her husband by the arm and looks back over her shoulder toward us once, frightened. He is on frame right, his broad back in a dark knitted cardigan. Field officer B is already outside on the pavement, waving them out. There is no staircase, no railing and no second wall ahead of them in this picture.\nLIGHT: A weak ceiling lamp above them, the street in front of them dark.\n\nSHOT 07B-02 | 02–04s | THE STEP\nREFS: @REF-002/V10, @CHR-017/V01, @CHR-018/V01, @CHR-009/V02, @LOC-002/V01, @LOC-018/V01\nOutside, low beside the entrance, very close side view. The old man's foot feels for the step and slips. Field officer A's hand catches his arm, his wife's hand takes his collar. Faces close together, breath in the cold air.\nLIGHT: The lamp above the entrance falls steeply on hands and hair.\n\nSOUND\nA walking stick on marble, short frightened breathing, an iron door, a stumble, steps on wet stone. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 4,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-017/V01",
+    "@CHR-018/V01",
+    "@CHR-010/V02",
+    "@CHR-009/V02",
+    "@LOC-002/V01",
+    "@LOC-018/V01",
+    "@REF-002/V10",
+    "@REF-002/V38"
+  ],
+  "sentRefs": [
+    "@CHR-017/V01",
+    "@CHR-018/V01",
+    "@CHR-010/V02",
+    "@CHR-009/V02",
+    "@LOC-002/V01",
+    "@LOC-018/V01",
+    "@REF-002/V10",
+    "@REF-002/V38"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-04T12:17:39.105Z",
+  "createdAt": "2026-12-28T12:17:43.023Z",
+  "costCredits": null,
+  "costUsd": 0.4708,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bc94-9f6f-7518-af9c-26c1f6739476/181947c8-53c2-45c0-a326-6dc6ff7c79dc.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bc94-9f6f-7518-af9c-26c1f6739476",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bc94-9f6f-7518-af9c-26c1f6739476/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bc94-9f6f-7518-af9c-26c1f6739476/cancel",
+    "expires_at": "2027-01-04T12:17:39.105015+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bc94-9f6f-7518-af9c-26c1f6739476/181947c8-53c2-45c0-a326-6dc6ff7c79dc.mp4"
+    }
+  }
+}

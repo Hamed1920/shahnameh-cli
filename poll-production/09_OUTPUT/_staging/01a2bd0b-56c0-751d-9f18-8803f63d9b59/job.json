@@ -1,0 +1,60 @@
+{
+  "jobId": "J-20261228-55W",
+  "parentJobId": "J-20261228-91C",
+  "hfJobId": "01a2bd0b-56c0-751d-9f18-8803f63d9b59",
+  "provider": "api",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Revision Plates",
+  "target": "",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my7d3mcs9a894",
+    "genId": "gmy7d9vxu5ya",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Revision Plates"
+    }
+  },
+  "model": "muse_image_2_0",
+  "prompt": "Photorealistic aerial still filmed by a drone at night after rain, live-action film. Steep view almost straight down from about sixty meters onto the SAME alley as in the first picture: wet asphalt as a bright diagonal strip between dark flat and tiled roofs. At the left curb in front of the grey five-storey house with the red awning stands the dark minivan with its side door open, headlights on. In front of it a small scooter with an orange box. On the other side of the alley the orange garbage truck and, a few meters beyond its front, the long black sedan parked at the curb under the street lamp. Parked cars along the curbs. One man in a tan jacket has just stepped out of the van, a black bag in his right hand, tiny, with a long shadow. Neutral dark grade, fine grain. No interface, no crosshair, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+  "basePrompt": "Photorealistic aerial still filmed by a drone at night after rain, live-action film. Steep view almost straight down from about sixty meters onto the SAME alley as in the first picture: wet asphalt as a bright diagonal strip between dark flat and tiled roofs. At the left curb in front of the grey five-storey house with the red awning stands the dark minivan with its side door open, headlights on. In front of it a small scooter with an orange box. On the other side of the alley the orange garbage truck and, a few meters beyond its front, the long black sedan parked at the curb under the street lamp. Parked cars along the curbs. One man in a tan jacket has just stepped out of the van, a black bag in his right hand, tiny, with a long shadow. Neutral dark grade, fine grain. No interface, no crosshair, no text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_my7d3mcs9a894/u30",
+    "studio:ss_my7d3mcs9a894/u31",
+    "studio:ss_my7d3mcs9a894/u32"
+  ],
+  "sentRefs": [
+    "studio:ss_my7d3mcs9a894/u30",
+    "studio:ss_my7d3mcs9a894/u31",
+    "studio:ss_my7d3mcs9a894/u32"
+  ],
+  "createdAt": "2026-12-28T14:26:26.485Z",
+  "costCredits": null,
+  "costUsd": 0.01,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd0b-56c0-751d-9f18-8803f63d9b59/5ad0bc12-0235-467e-b242-75d66c717b78.png"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bd0b-56c0-751d-9f18-8803f63d9b59",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bd0b-56c0-751d-9f18-8803f63d9b59/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bd0b-56c0-751d-9f18-8803f63d9b59/cancel",
+    "expires_at": "2027-01-04T14:26:24.222285+00:00",
+    "images": [
+      {
+        "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd0b-56c0-751d-9f18-8803f63d9b59/5ad0bc12-0235-467e-b242-75d66c717b78.png"
+      }
+    ]
+  }
+}

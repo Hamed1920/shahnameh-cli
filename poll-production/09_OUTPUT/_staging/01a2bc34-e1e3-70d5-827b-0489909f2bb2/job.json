@@ -1,0 +1,53 @@
+{
+  "jobId": "J-20261228-GIM",
+  "parentJobId": null,
+  "hfJobId": "01a2bc34-e1e3-70d5-827b-0489909f2bb2",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 05B",
+  "target": "PP-EP001-SC007-SH0030",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP001/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 05B | THE HOME NEXT DOOR\nDURATION 4 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nLOCATION REFERENCES\nTHE EXACT FRAME of this shot: composition, positions, grey tones — <<<image_3>>>\n\nCHARACTER REFERENCES\nThe mother, only her body shape, hair and sweater, no color — <<<image_1>>>\nHer eight-year-old daughter, only her body shape and hair, no color — <<<image_2>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nOne full-frame image from a military thermal camera that looks through the outer wall of one floor of an apartment building. Two apartments side by side, cut open like a doll's house. A solid grey concrete wall stands from the top to the bottom of the frame, just left of the center, and separates them completely.\nLEFT of the wall, close and large: an ordinary family home in the evening. A little girl sits at a desk at the lower left, her face in profile to the left, and draws on a sheet of paper with a pencil. Her mother stands close behind her, a slim woman with a gentle bent head, dark curly hair pinned up in a loose bun, thick cable-knit sweater. The mother's hand rests on her daughter's hair and strokes it slowly. It is a tender, calm, everyday gesture between a mother and her child. Both have loose natural hair, no hood, no scarf, no hat.\nRIGHT of the wall, a little farther away: a bare room. Four big men stand around a table, seen as pale body-heat shapes without faces. They are busy with something on the table. They do not know who lives on the other side of the wall.\nThe two groups never touch, never look at each other and never cross the wall. Nobody on the left is a man. Nobody threatens anybody.\n\nLIGHTING\nReal thermal imaging, black and grey only, no color palette. Skin is the warmest and nearly white: faces and hands of the mother and the girl, with soft natural features. Hair is dark grey, clothes are middle grey with soft folds, the desk and the paper are dark grey, the rooms are almost black. Soft edges, slight heat bloom, fine sensor noise, low contrast in the background. The people look like real living bodies with volume, not like flat paper cut-outs. No text, no numbers, no crosshair, no frame, no logo.\n\nCAMERA RHYTHM\n1 shot. Camera completely locked. The picture is clear and readable from the very first frame.\n\nSHOT 05-06B | 00–04s | THE HOME NEXT DOOR\nREFS: <<<image_3>>>, <<<image_1>>>, <<<image_2>>>\nThe frame of the reference. On the left the girl's hand draws small strokes and her mother's hand strokes her hair once, slowly, from the top of the head down. On the right the men shift their weight around the table and one of them leans over it. Hold to the end.\nLIGHT: The faces and hands of the girl and her mother are the brightest points of the picture.\n\nSOUND\nOnly a low electronic hum. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 05B | THE HOME NEXT DOOR\nDURATION 4 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nLOCATION REFERENCES\nTHE EXACT FRAME of this shot: composition, positions, grey tones — @LOC-023/V01\n\nCHARACTER REFERENCES\nThe mother, only her body shape, hair and sweater, no color — @CHR-004/V01\nHer eight-year-old daughter, only her body shape and hair, no color — @CHR-003/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nOne full-frame image from a military thermal camera that looks through the outer wall of one floor of an apartment building. Two apartments side by side, cut open like a doll's house. A solid grey concrete wall stands from the top to the bottom of the frame, just left of the center, and separates them completely.\nLEFT of the wall, close and large: an ordinary family home in the evening. A little girl sits at a desk at the lower left, her face in profile to the left, and draws on a sheet of paper with a pencil. Her mother stands close behind her, a slim woman with a gentle bent head, dark curly hair pinned up in a loose bun, thick cable-knit sweater. The mother's hand rests on her daughter's hair and strokes it slowly. It is a tender, calm, everyday gesture between a mother and her child. Both have loose natural hair, no hood, no scarf, no hat.\nRIGHT of the wall, a little farther away: a bare room. Four big men stand around a table, seen as pale body-heat shapes without faces. They are busy with something on the table. They do not know who lives on the other side of the wall.\nThe two groups never touch, never look at each other and never cross the wall. Nobody on the left is a man. Nobody threatens anybody.\n\nLIGHTING\nReal thermal imaging, black and grey only, no color palette. Skin is the warmest and nearly white: faces and hands of the mother and the girl, with soft natural features. Hair is dark grey, clothes are middle grey with soft folds, the desk and the paper are dark grey, the rooms are almost black. Soft edges, slight heat bloom, fine sensor noise, low contrast in the background. The people look like real living bodies with volume, not like flat paper cut-outs. No text, no numbers, no crosshair, no frame, no logo.\n\nCAMERA RHYTHM\n1 shot. Camera completely locked. The picture is clear and readable from the very first frame.\n\nSHOT 05-06B | 00–04s | THE HOME NEXT DOOR\nREFS: @LOC-023/V01, @CHR-004/V01, @CHR-003/V01\nThe frame of the reference. On the left the girl's hand draws small strokes and her mother's hand strokes her hair once, slowly, from the top of the head down. On the right the men shift their weight around the table and one of them leans over it. Hold to the end.\nLIGHT: The faces and hands of the girl and her mother are the brightest points of the picture.\n\nSOUND\nOnly a low electronic hum. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 4,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-004/V01",
+    "@CHR-003/V01",
+    "@LOC-023/V01"
+  ],
+  "sentRefs": [
+    "@CHR-004/V01",
+    "@CHR-003/V01",
+    "@LOC-023/V01"
+  ],
+  "createdAt": "2026-12-28T10:36:03.843Z",
+  "costCredits": null,
+  "costUsd": 0.4708,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bc34-e1e3-70d5-827b-0489909f2bb2/20a19363-da31-4f68-8a25-3d3705fe51d4.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bc34-e1e3-70d5-827b-0489909f2bb2",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bc34-e1e3-70d5-827b-0489909f2bb2/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bc34-e1e3-70d5-827b-0489909f2bb2/cancel",
+    "expires_at": "2027-01-04T10:36:03.360112+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bc34-e1e3-70d5-827b-0489909f2bb2/20a19363-da31-4f68-8a25-3d3705fe51d4.mp4"
+    }
+  }
+}

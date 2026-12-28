@@ -1,0 +1,73 @@
+{
+  "jobId": "J-20261228-17F",
+  "parentJobId": null,
+  "hfJobId": "01a2bc86-2de2-7076-9293-19c26f9fe066",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 11A_v2",
+  "target": "PP-EP002-SC032-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 11A_v2 | EVIDENCE BY FLASH\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 11A V2-01 — <<<image_8>>>\nSHOT 11A V2-02 — <<<image_9>>>\nSHOT 11A V2-04 — <<<image_10>>>\nSHOT 11A V2-05 — <<<image_11>>>\nSHOT 11A V2-06 — <<<image_12>>>\n\nCHARACTER REFERENCES\nField officer B, charcoal field jacket — <<<image_1>>>\nThe door guard — <<<image_2>>>\nThe second suspect — <<<image_3>>>\nField officer A, navy field jacket — <<<image_4>>>\nThe main suspect, tan jacket — <<<image_5>>>\n\nLOCATION REFERENCES\nThe suspects' apartment — <<<image_6>>>\n\nPROP REFERENCES\nThe black bag — <<<image_7>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nAfter the arrest, in the dark living room of the suspects. Field officer B photographs everything with a black digital STILL camera with a flash unit on top, held to his eye. It is a photo camera, not a video camera: no fold-out screen, no camcorder shape, no brand name and no lettering on it.\nThe three men kneel upright on the floor in front of the dark sofa, hands cuffed behind their backs, conscious, breathing, unhurt. Field officer A stands behind them with a hand torch pointed at the floor. The open black bag and the papers are on the dining table in front of the curtained window.\nEach flash is clearly seen as a flash: the picture is dark, for one tenth of a second everything is lit hard and white with a sharp black shadow on the wall behind, then it is dark again. Skin, cloth and paper keep their detail, the picture never turns fully white.\nOn the table there are no passports, no flags, no coats of arms and no readable print.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nThe building has NO ELECTRICITY in this block. In the reference images some lamps are on; here every ceiling lamp, wall lamp and window of the building is dead and black. There is no red light and no emergency light. The only light sources are the ones named in the shots: small white hand torches of the officers and weak street light from outside. In this room: weak street light through the curtain, one torch on the floor, and the camera flash.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field. Neutral, almost colorless night grade: no blue wash, no teal. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\n5 shots, 4 hard cuts, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 11A V2-01 | 00–02s | THE CAMERA\nREFS: <<<image_8>>>, <<<image_1>>>, <<<image_6>>>\nClose-up of field officer B in the dark room, the photo camera at his eye, one finger on the button. The flash unit fires toward us once. After it only his outline against the grey curtain.\nLIGHT: Dark, one white burst from the camera, dark.\n\nSHOT 11A V2-02 | 02–04s | THE BAG\nREFS: <<<image_9>>>, <<<image_7>>>, <<<image_6>>>\nFrom above the dining table: the open black bag with plain wrapped bundles, the chair backs and the edge of the curtain around it. Flash.\nLIGHT: The shadow of the bag jumps over the wood and is gone.\n\nSHOT 11A V2-04 | 04–06s | THE GUARD\nREFS: <<<image_10>>>, <<<image_2>>>, <<<image_6>>>\nClose-up of the kneeling door guard in front of the dark sofa. He looks at the floor. Flash. He squeezes his eyes shut.\nLIGHT: His hard shadow on the wall for one instant.\n\nSHOT 11A V2-05 | 06–08s | THE YOUNG ONE\nREFS: <<<image_11>>>, <<<image_3>>>, <<<image_4>>>, <<<image_6>>>\nClose-up of the second suspect, his face turned away. Field officer A's hand on his shoulder. He turns back. Flash. Sweat on his lip.\nLIGHT: The same flash, the same distance.\n\nSHOT 11A V2-06 | 08–10s | THE MAN FROM FIVE CITIES\nREFS: <<<image_12>>>, <<<image_5>>>, <<<image_6>>>\nThe tightest close-up. The main suspect lifts his head by himself and looks straight into the lens. Flash. He does not blink. Dark and silence for one second. Second flash. The same look.\nLIGHT: Between the flashes only his outline before the curtain.\n\nSOUND\nThree men breathing. A flash charging with a thin whine, a shutter, again and again in a slow regular rhythm. Paper, cloth. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 11A_v2 | EVIDENCE BY FLASH\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 11A V2-01 — @REF-003/V05\nSHOT 11A V2-02 — @REF-003/V06\nSHOT 11A V2-04 — @REF-003/V07\nSHOT 11A V2-05 — @REF-003/V08\nSHOT 11A V2-06 — @REF-003/V09\n\nCHARACTER REFERENCES\nField officer B, charcoal field jacket — @CHR-010/V02\nThe door guard — @CHR-014/V01\nThe second suspect — @CHR-013/V01\nField officer A, navy field jacket — @CHR-009/V02\nThe main suspect, tan jacket — @CHR-012/V05\n\nLOCATION REFERENCES\nThe suspects' apartment — @LOC-014/V01\n\nPROP REFERENCES\nThe black bag — @PRP-007/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nAfter the arrest, in the dark living room of the suspects. Field officer B photographs everything with a black digital STILL camera with a flash unit on top, held to his eye. It is a photo camera, not a video camera: no fold-out screen, no camcorder shape, no brand name and no lettering on it.\nThe three men kneel upright on the floor in front of the dark sofa, hands cuffed behind their backs, conscious, breathing, unhurt. Field officer A stands behind them with a hand torch pointed at the floor. The open black bag and the papers are on the dining table in front of the curtained window.\nEach flash is clearly seen as a flash: the picture is dark, for one tenth of a second everything is lit hard and white with a sharp black shadow on the wall behind, then it is dark again. Skin, cloth and paper keep their detail, the picture never turns fully white.\nOn the table there are no passports, no flags, no coats of arms and no readable print.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nThe building has NO ELECTRICITY in this block. In the reference images some lamps are on; here every ceiling lamp, wall lamp and window of the building is dead and black. There is no red light and no emergency light. The only light sources are the ones named in the shots: small white hand torches of the officers and weak street light from outside. In this room: weak street light through the curtain, one torch on the floor, and the camera flash.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field. Neutral, almost colorless night grade: no blue wash, no teal. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\n5 shots, 4 hard cuts, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 11A V2-01 | 00–02s | THE CAMERA\nREFS: @REF-003/V05, @CHR-010/V02, @LOC-014/V01\nClose-up of field officer B in the dark room, the photo camera at his eye, one finger on the button. The flash unit fires toward us once. After it only his outline against the grey curtain.\nLIGHT: Dark, one white burst from the camera, dark.\n\nSHOT 11A V2-02 | 02–04s | THE BAG\nREFS: @REF-003/V06, @PRP-007/V01, @LOC-014/V01\nFrom above the dining table: the open black bag with plain wrapped bundles, the chair backs and the edge of the curtain around it. Flash.\nLIGHT: The shadow of the bag jumps over the wood and is gone.\n\nSHOT 11A V2-04 | 04–06s | THE GUARD\nREFS: @REF-003/V07, @CHR-014/V01, @LOC-014/V01\nClose-up of the kneeling door guard in front of the dark sofa. He looks at the floor. Flash. He squeezes his eyes shut.\nLIGHT: His hard shadow on the wall for one instant.\n\nSHOT 11A V2-05 | 06–08s | THE YOUNG ONE\nREFS: @REF-003/V08, @CHR-013/V01, @CHR-009/V02, @LOC-014/V01\nClose-up of the second suspect, his face turned away. Field officer A's hand on his shoulder. He turns back. Flash. Sweat on his lip.\nLIGHT: The same flash, the same distance.\n\nSHOT 11A V2-06 | 08–10s | THE MAN FROM FIVE CITIES\nREFS: @REF-003/V09, @CHR-012/V05, @LOC-014/V01\nThe tightest close-up. The main suspect lifts his head by himself and looks straight into the lens. Flash. He does not blink. Dark and silence for one second. Second flash. The same look.\nLIGHT: Between the flashes only his outline before the curtain.\n\nSOUND\nThree men breathing. A flash charging with a thin whine, a shutter, again and again in a slow regular rhythm. Paper, cloth. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 10,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-010/V02",
+    "@CHR-014/V01",
+    "@CHR-013/V01",
+    "@CHR-009/V02",
+    "@CHR-012/V05",
+    "@LOC-014/V01",
+    "@PRP-007/V01",
+    "@REF-003/V05",
+    "@REF-003/V06",
+    "@REF-003/V07",
+    "@REF-003/V08",
+    "@REF-003/V09"
+  ],
+  "sentRefs": [
+    "@CHR-010/V02",
+    "@CHR-014/V01",
+    "@CHR-013/V01",
+    "@CHR-009/V02",
+    "@CHR-012/V05",
+    "@LOC-014/V01",
+    "@PRP-007/V01",
+    "@REF-003/V05",
+    "@REF-003/V06",
+    "@REF-003/V07",
+    "@REF-003/V08",
+    "@REF-003/V09"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-04T12:02:37.057Z",
+  "createdAt": "2026-12-28T12:02:38.924Z",
+  "costCredits": null,
+  "costUsd": 1.177,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bc86-2de2-7076-9293-19c26f9fe066/1ced62e2-034e-45a0-a0b4-f2effc740715.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bc86-2de2-7076-9293-19c26f9fe066",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bc86-2de2-7076-9293-19c26f9fe066/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bc86-2de2-7076-9293-19c26f9fe066/cancel",
+    "expires_at": "2027-01-04T12:02:37.057272+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bc86-2de2-7076-9293-19c26f9fe066/1ced62e2-034e-45a0-a0b4-f2effc740715.mp4"
+    }
+  }
+}

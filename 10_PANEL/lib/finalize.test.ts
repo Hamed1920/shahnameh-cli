@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
-import { addAmounts, apiLimitsNotice, estimateText, finalizeProblem, foldPrices, newGenerationNote, priceText, providerConfig, recordProvider, totalsText } from './finalize.ts'
+import { addAmounts, apiLimitsNotice, estimateText, finalizeProblem, foldPrices, draftDeadline, newGenerationNote, priceText, providerConfig, recordProvider, totalsText } from './finalize.ts'
 
 test('only a draft with its record and no final can be sent to 1080p', () => {
   assert.equal(finalizeProblem({ stage: 'draft', hasSidecar: true }), null)
@@ -44,12 +44,33 @@ test('a price reads in its own unit, and a mixed total shows both', () => {
   assert.equal(addAmounts(cr(1), usd(2)), null)
 })
 
-test('a draft can only be finished when both it and the 1080p go through the CLI', () => {
+test('a draft is finished only by the provider that made it, as a real draft, in time and once', () => {
   assert.equal(newGenerationNote('cli', 'cli'), null)
   assert.match(newGenerationNote('api', 'cli') ?? '', /new generation and may differ/)
+  const now = Date.parse('2026-12-28T12:00:00Z')
+  const real = { hfDraft: true, expiresAt: '2027-01-04T12:00:00Z' }
+  assert.equal(newGenerationNote('api', 'api', real, 0, now), null)
+  assert.match(newGenerationNote('api', 'api') ?? '', /ordinary 480p/)
+  assert.match(newGenerationNote('api', 'api', { hfDraft: false, expiresAt: null }, 0, now) ?? '', /ordinary 480p/)
+  assert.match(newGenerationNote('api', 'api', { ...real, expiresAt: '2026-12-28T11:59:00Z' }, 0, now) ?? '', /seven days/)
+  assert.match(newGenerationNote('api', 'api', real, 1, now) ?? '', /finished once/)
+  assert.match(newGenerationNote('cli', 'api', real, 0, now) ?? '', /through the CLI/)
   assert.match(newGenerationNote('cli', 'api') ?? '', /draft was made through the Higgsfield API/)
   assert.equal(recordProvider({}), 'cli')
   assert.equal(recordProvider({ provider: 'api' }), 'api')
+})
+
+test('the seven-day deadline is stated on a real, unfinished API draft only', () => {
+  const now = Date.parse('2026-12-28T12:00:00Z')
+  const at = (iso: string) => ({ hfDraft: true, expiresAt: iso })
+  const fresh = draftDeadline('api', at('2027-01-04T12:00:00Z'), 0, now)!
+  assert.match(fresh.text, /7 days left.*exact video.*from scratch/)
+  assert.equal(fresh.urgent, false)
+  assert.deepEqual([draftDeadline('api', at('2026-12-29T12:00:00Z'), 0, now)!.urgent, /24 hours left/.test(draftDeadline('api', at('2026-12-29T12:00:00Z'), 0, now)!.text)], [true, true])
+  assert.match(draftDeadline('api', at('2026-12-28T11:00:00Z'), 0, now)!.text, /ended on/)
+  assert.equal(draftDeadline('api', at('2027-01-04T12:00:00Z'), 1, now), null)
+  assert.equal(draftDeadline('api', { hfDraft: false, expiresAt: null }, 0, now), null)
+  assert.equal(draftDeadline('cli', at('2027-01-04T12:00:00Z'), 0, now), null)
 })
 
 test('a credit price is never offered as a dollar estimate, or the reverse', () => {

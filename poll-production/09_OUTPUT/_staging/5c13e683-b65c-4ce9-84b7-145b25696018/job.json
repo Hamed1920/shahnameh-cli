@@ -1,0 +1,94 @@
+{
+  "jobId": "J-20261228-WNB",
+  "parentJobId": null,
+  "hfJobId": "5c13e683-b65c-4ce9-84b7-145b25696018",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Revision Plates",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my7d3mcs9a894",
+    "genId": "gmy7dqc86p4o",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Revision Plates"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Edit the first picture. Keep its composition exactly: inside a parked car at night, an old man with white hair in a dark coat in the back seat on frame left, seen from behind in three-quarter, face hidden, dark roof on top, door panel at the bottom, raindrops on the side window at upper right. Change only what is seen THROUGH the window: it is the narrow alley of the second picture seen from its right curb at eye level, diagonal, running into depth: the grey plaster apartment house across the alley at an angle with the dark red awning over a closed shutter and the iron-grille street door with one small warm lamp above it, two warm lit windows above, then a row of parked cars and street lamps going away into the dark, wet asphalt. Slightly out of focus but clearly recognizable. The house is in perspective, never flat. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+  "basePrompt": "Edit the first picture. Keep its composition exactly: inside a parked car at night, an old man with white hair in a dark coat in the back seat on frame left, seen from behind in three-quarter, face hidden, dark roof on top, door panel at the bottom, raindrops on the side window at upper right. Change only what is seen THROUGH the window: it is the narrow alley of the second picture seen from its right curb at eye level, diagonal, running into depth: the grey plaster apartment house across the alley at an angle with the dark red awning over a closed shutter and the iron-grille street door with one small warm lamp above it, two warm lit windows above, then a row of parked cars and street lamps going away into the dark, wet asphalt. Slightly out of focus but clearly recognizable. The house is in perspective, never flat. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_my7d3mcs9a894/u72",
+    "studio:ss_my7d3mcs9a894/u73",
+    "studio:ss_my7d3mcs9a894/u74"
+  ],
+  "sentRefs": [
+    "studio:ss_my7d3mcs9a894/u72",
+    "studio:ss_my7d3mcs9a894/u73",
+    "studio:ss_my7d3mcs9a894/u74"
+  ],
+  "createdAt": "2026-12-28T14:37:04.872Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261228_143634_5c13e683-b65c-4ce9-84b7-145b25696018.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-28T14:36:34.53343Z",
+      "display_name": "Seedream 5.5",
+      "id": "5c13e683-b65c-4ce9-84b7-145b25696018",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/0ced8bb8-6ed2-4a7d-8096-66a6ef395076.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "a3738257-36bd-4935-87a7-cf28a0b4e83a",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/a3738257-36bd-4935-87a7-cf28a0b4e83a.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "4d00de4d-27ab-430b-969e-e784a942a6a7",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/4d00de4d-27ab-430b-969e-e784a942a6a7.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "c46f97ff-5d8e-46bd-8570-62cc59c73021",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/c46f97ff-5d8e-46bd-8570-62cc59c73021.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Edit the first picture. Keep its composition exactly: inside a parked car at night, an old man with white hair in a dark coat in the back seat on frame left, seen from behind in three-quarter, face hidden, dark roof on top, door panel at the bottom, raindrops on the side window at upper right. Change only what is seen THROUGH the window: it is the narrow alley of the second picture seen from its right curb at eye level, diagonal, running into depth: the grey plaster apartment house across the alley at an angle with the dark red awning over a closed shutter and the iron-grille street door with one small warm lamp above it, two warm lit windows above, then a row of parked cars and street lamps going away into the dark, wet asphalt. Slightly out of focus but clearly recognizable. The house is in perspective, never flat. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261228_143634_5c13e683-b65c-4ce9-84b7-145b25696018.png",
+      "status": "completed"
+    }
+  ]
+}

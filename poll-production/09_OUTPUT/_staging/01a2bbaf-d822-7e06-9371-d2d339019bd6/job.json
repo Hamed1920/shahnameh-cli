@@ -1,0 +1,53 @@
+{
+  "jobId": "J-20261228-0WF",
+  "parentJobId": null,
+  "hfJobId": "01a2bbaf-d822-7e06-9371-d2d339019bd6",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 13A V2",
+  "target": "PP-EP001-SC014-SH0030",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP001/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 13A V2 | THE NEXT FILE\nDURATION 8 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCES\nThe lead analyst; only his hand and forearm — <<<image_1>>>\nThe second analyst; only her hand and forearm — <<<image_2>>>\n\nLOCATION REFERENCES\nThe control center at dawn — <<<image_3>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe control center at dawn: the large dark room with the wall of screens, the rows of desks with computers and the glass offices above. The case is closed and the next one begins. The lead analyst and the second analyst sit at their desk in the middle of this room. We see mainly their hands and arms: her olive sleeve, his navy sleeve with a blue shirt cuff.\nOn the desk: a keyboard, the lower edges of two monitors, a small tulip-shaped glass of tea on a saucer and one flat brown cardboard office folder with loose printed sheets. The folder is not a box and not a notebook. Every object stands on the desk, nothing floats.\nThe location images show the real place where this happens. Its doors, walls, shutters, floor, stairs and colors must be recognizable in every shot, built as one real three-dimensional space around the people and filmed from the angle each shot describes. Do not put anyone in front of a flat picture and do not repeat the framing of a reference image. People stand on the ground, throw shadows and take the light of the place. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nFirst grey-blue daylight in the glass offices above, the light of the many screens, a few desk lamps still on. This building has its own electricity and has nothing to do with the dark apartment building.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field. Neutral, almost colorless night grade: no blue wash, no teal. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Exposure and color follow this section, not the reference images.\n\nCAMERA RHYTHM\n4 shots, 3 hard cuts. Quiet, locked. The room first, then the hands.\n\nSHOT 13A V2-01 | 00–02s | THE ROOM IN THE MORNING\nREFS: <<<image_3>>>, <<<image_1>>>, <<<image_2>>>\nFrom behind their two backs, low over the desk: tired shoulders, monitors in front of them, the wall of screens and the rows of desks deep behind. Some screens switch off one after the other. She stands a glass of tea beside his arm.\nLIGHT: Cold light of the screens from the front, pale daylight above.\n\nSHOT 13A V2-02 | 02–04s | TEA\nREFS: <<<image_3>>>, <<<image_2>>>, <<<image_1>>>\nClose-up at desk height: the glass of dark red tea settles on its saucer next to his hand and the keyboard, the wall of screens as soft lights far behind. His fingers turn the glass a quarter turn and let go.\nLIGHT: The tea is the only warm color.\n\nSHOT 13A V2-03 | 04–06s | THE NEXT FILE\nREFS: <<<image_3>>>, <<<image_1>>>\nOver his shoulder down to the desk. He pulls the flat brown folder between the keyboard and the tea and opens its cover like a page.\nLIGHT: Screen light from the front slides over the cardboard.\n\nSHOT 13A V2-04 | 06–08s | A NEW FACELESS MAN\nREFS: <<<image_3>>>, <<<image_1>>>\nClose down on the open folder: on top of typed sheets, held by a paper clip, a black-and-white surveillance photograph of an unknown person from behind in a street, too small to recognize. The text is out of focus. Beside it the untouched tea and the lower edge of a glowing monitor. Hold.\nLIGHT: The photograph is the brightest surface.\n\nEND STATE AND EDIT\nThe next case is open, the tea is untouched. End on the photograph.\n\nSOUND\nA low hum of machines, distant keyboards, a glass on a saucer, cardboard, one sheet of paper. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 13A V2 | THE NEXT FILE\nDURATION 8 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCES\nThe lead analyst; only his hand and forearm — @CHR-006/V01\nThe second analyst; only her hand and forearm — @CHR-007/V01\n\nLOCATION REFERENCES\nThe control center at dawn — @LOC-016/V02\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe control center at dawn: the large dark room with the wall of screens, the rows of desks with computers and the glass offices above. The case is closed and the next one begins. The lead analyst and the second analyst sit at their desk in the middle of this room. We see mainly their hands and arms: her olive sleeve, his navy sleeve with a blue shirt cuff.\nOn the desk: a keyboard, the lower edges of two monitors, a small tulip-shaped glass of tea on a saucer and one flat brown cardboard office folder with loose printed sheets. The folder is not a box and not a notebook. Every object stands on the desk, nothing floats.\nThe location images show the real place where this happens. Its doors, walls, shutters, floor, stairs and colors must be recognizable in every shot, built as one real three-dimensional space around the people and filmed from the angle each shot describes. Do not put anyone in front of a flat picture and do not repeat the framing of a reference image. People stand on the ground, throw shadows and take the light of the place. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nFirst grey-blue daylight in the glass offices above, the light of the many screens, a few desk lamps still on. This building has its own electricity and has nothing to do with the dark apartment building.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field. Neutral, almost colorless night grade: no blue wash, no teal. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Exposure and color follow this section, not the reference images.\n\nCAMERA RHYTHM\n4 shots, 3 hard cuts. Quiet, locked. The room first, then the hands.\n\nSHOT 13A V2-01 | 00–02s | THE ROOM IN THE MORNING\nREFS: @LOC-016/V02, @CHR-006/V01, @CHR-007/V01\nFrom behind their two backs, low over the desk: tired shoulders, monitors in front of them, the wall of screens and the rows of desks deep behind. Some screens switch off one after the other. She stands a glass of tea beside his arm.\nLIGHT: Cold light of the screens from the front, pale daylight above.\n\nSHOT 13A V2-02 | 02–04s | TEA\nREFS: @LOC-016/V02, @CHR-007/V01, @CHR-006/V01\nClose-up at desk height: the glass of dark red tea settles on its saucer next to his hand and the keyboard, the wall of screens as soft lights far behind. His fingers turn the glass a quarter turn and let go.\nLIGHT: The tea is the only warm color.\n\nSHOT 13A V2-03 | 04–06s | THE NEXT FILE\nREFS: @LOC-016/V02, @CHR-006/V01\nOver his shoulder down to the desk. He pulls the flat brown folder between the keyboard and the tea and opens its cover like a page.\nLIGHT: Screen light from the front slides over the cardboard.\n\nSHOT 13A V2-04 | 06–08s | A NEW FACELESS MAN\nREFS: @LOC-016/V02, @CHR-006/V01\nClose down on the open folder: on top of typed sheets, held by a paper clip, a black-and-white surveillance photograph of an unknown person from behind in a street, too small to recognize. The text is out of focus. Beside it the untouched tea and the lower edge of a glowing monitor. Hold.\nLIGHT: The photograph is the brightest surface.\n\nEND STATE AND EDIT\nThe next case is open, the tea is untouched. End on the photograph.\n\nSOUND\nA low hum of machines, distant keyboards, a glass on a saucer, cardboard, one sheet of paper. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 8,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-006/V01",
+    "@CHR-007/V01",
+    "@LOC-016/V02"
+  ],
+  "sentRefs": [
+    "@CHR-006/V01",
+    "@CHR-007/V01",
+    "@LOC-016/V02"
+  ],
+  "createdAt": "2026-12-28T08:09:09.639Z",
+  "costCredits": null,
+  "costUsd": 0.9416,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bbaf-d822-7e06-9371-d2d339019bd6/dc3e9ead-303a-432d-a515-9cdda297afdb.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bbaf-d822-7e06-9371-d2d339019bd6",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bbaf-d822-7e06-9371-d2d339019bd6/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bbaf-d822-7e06-9371-d2d339019bd6/cancel",
+    "expires_at": "2027-01-04T08:09:03.721713+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bbaf-d822-7e06-9371-d2d339019bd6/dc3e9ead-303a-432d-a515-9cdda297afdb.mp4"
+    }
+  }
+}

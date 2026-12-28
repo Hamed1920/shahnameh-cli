@@ -1,0 +1,65 @@
+{
+  "jobId": "J-20261228-RZQ",
+  "parentJobId": null,
+  "hfJobId": "01a2bc8c-370e-7bb6-8efb-b06ab3aca52c",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 10_v1",
+  "target": "PP-EP002-SC030-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 10_v1 | THE HAND\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 10-04 — <<<image_8>>> (the last seconds of the take)\n\nCHARACTER REFERENCES\nThe agent, in her field look — <<<image_1>>>\nThe eight-year-old girl — <<<image_2>>>\nThe eight-year-old girl's mother — <<<image_3>>>\n\nLOCATION REFERENCES\nThe entrance hall without electricity — <<<image_4>>>\nThe front of the building without electricity — <<<image_5>>>\nThe narrow street of the building at night — <<<image_6>>>\n\nVEHICLE REFERENCES\nThe ambulance, outside — <<<image_7>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe agent carries the eight-year-old girl on her left arm, the girl's cheek against hers, the girl's face toward us. The mother walks close behind them on frame left. They walk with real steps, their bodies rise and sink with the weight.\nThe electricity of the whole building is cut: every lamp in the entrance hall, the lamp above the door and every window are dead and black. The doorway behind them is a black rectangle, no lamp, no lit ceiling, no bright wall inside.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nNight. The hall behind them is black, a little smoke stays in the doorway. Outside the air is clear and cold, with weak street light from the front and the blue light of the ambulance turning slowly on frame right. The only colored light in the whole take is blue. Skin, hair and clothes never turn red or pink.\nVery wide-angle lens kept physically close, straight lines stay straight, deep focus. Natural color, true blacks, fine film grain. No glow filter, no stylized grade.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\nOne shot, no cuts.\n\nSHOT 10-04 | 00–10s | ONE TAKE TO THE STREET\nREFS: <<<image_8>>>, <<<image_1>>>, <<<image_2>>>, <<<image_3>>>, <<<image_7>>>\nOne continuous take. The camera walks backward ahead of them at their pace, very close to the two faces, and never stops being close.\n00–03s: They come out of the black entrance hall through the iron-grille street door onto the pavement. The door frame passes behind them.\n03–07s: They walk along the closed shutter and the barred ground-floor window toward the street. On frame right the white ambulance with red stripes comes into the picture, parked at the curb. Its blue light crosses their faces.\n07–10s: The agent stops and the camera stops. The girl breathes out, her breath white in the cold, and does not let go. Hold on the three faces: the mother on frame left, the agent in the center, the girl beside her.\nLIGHT: Faces read by soft grey street light, one slow blue edge from the ambulance.\n\nSOUND\nA muffled alarm behind them, steps on stone, then open quiet air and one breath. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 10_v1 | THE HAND\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 10-04 — @REF-003/V01 (the last seconds of the take)\n\nCHARACTER REFERENCES\nThe agent, in her field look — @CHR-002/V02\nThe eight-year-old girl — @CHR-003/V01\nThe eight-year-old girl's mother — @CHR-004/V01\n\nLOCATION REFERENCES\nThe entrance hall without electricity — @LOC-020/V01\nThe front of the building without electricity — @LOC-002/V06\nThe narrow street of the building at night — @LOC-018/V01\n\nVEHICLE REFERENCES\nThe ambulance, outside — @VEH-004/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe agent carries the eight-year-old girl on her left arm, the girl's cheek against hers, the girl's face toward us. The mother walks close behind them on frame left. They walk with real steps, their bodies rise and sink with the weight.\nThe electricity of the whole building is cut: every lamp in the entrance hall, the lamp above the door and every window are dead and black. The doorway behind them is a black rectangle, no lamp, no lit ceiling, no bright wall inside.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nNight. The hall behind them is black, a little smoke stays in the doorway. Outside the air is clear and cold, with weak street light from the front and the blue light of the ambulance turning slowly on frame right. The only colored light in the whole take is blue. Skin, hair and clothes never turn red or pink.\nVery wide-angle lens kept physically close, straight lines stay straight, deep focus. Natural color, true blacks, fine film grain. No glow filter, no stylized grade.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\nOne shot, no cuts.\n\nSHOT 10-04 | 00–10s | ONE TAKE TO THE STREET\nREFS: @REF-003/V01, @CHR-002/V02, @CHR-003/V01, @CHR-004/V01, @VEH-004/V01\nOne continuous take. The camera walks backward ahead of them at their pace, very close to the two faces, and never stops being close.\n00–03s: They come out of the black entrance hall through the iron-grille street door onto the pavement. The door frame passes behind them.\n03–07s: They walk along the closed shutter and the barred ground-floor window toward the street. On frame right the white ambulance with red stripes comes into the picture, parked at the curb. Its blue light crosses their faces.\n07–10s: The agent stops and the camera stops. The girl breathes out, her breath white in the cold, and does not let go. Hold on the three faces: the mother on frame left, the agent in the center, the girl beside her.\nLIGHT: Faces read by soft grey street light, one slow blue edge from the ambulance.\n\nSOUND\nA muffled alarm behind them, steps on stone, then open quiet air and one breath. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 10,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-002/V02",
+    "@CHR-003/V01",
+    "@CHR-004/V01",
+    "@LOC-020/V01",
+    "@LOC-002/V06",
+    "@LOC-018/V01",
+    "@VEH-004/V01",
+    "@REF-003/V01"
+  ],
+  "sentRefs": [
+    "@CHR-002/V02",
+    "@CHR-003/V01",
+    "@CHR-004/V01",
+    "@LOC-020/V01",
+    "@LOC-002/V06",
+    "@LOC-018/V01",
+    "@VEH-004/V01",
+    "@REF-003/V01"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-04T12:08:37.593Z",
+  "createdAt": "2026-12-28T12:08:41.631Z",
+  "costCredits": null,
+  "costUsd": 1.177,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bc8c-370e-7bb6-8efb-b06ab3aca52c/334d6a51-987c-426e-ad54-509c82335aac.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bc8c-370e-7bb6-8efb-b06ab3aca52c",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bc8c-370e-7bb6-8efb-b06ab3aca52c/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bc8c-370e-7bb6-8efb-b06ab3aca52c/cancel",
+    "expires_at": "2027-01-04T12:08:37.593037+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bc8c-370e-7bb6-8efb-b06ab3aca52c/334d6a51-987c-426e-ad54-509c82335aac.mp4"
+    }
+  }
+}

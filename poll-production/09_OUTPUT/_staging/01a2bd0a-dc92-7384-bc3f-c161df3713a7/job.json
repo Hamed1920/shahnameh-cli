@@ -1,0 +1,62 @@
+{
+  "jobId": "J-20261228-JXY",
+  "parentJobId": null,
+  "hfJobId": "01a2bd0a-dc92-7384-bc3f-c161df3713a7",
+  "provider": "api",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Revision Plates",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my7d3mcs9a894",
+    "genId": "gmy7dc6gyavz",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Revision Plates"
+    }
+  },
+  "model": "muse_image_2_0",
+  "prompt": "Photorealistic film still, night, upper-floor landing of an old apartment building exactly as in the first picture: yellowish wall, brown apartment door, window, marble floor, stairs with metal railing, weak ceiling lamp. The woman of the character sheets, same face, dark hair tied back, is changing: she is pulling the black courier jacket off her shoulders, one arm already free, underneath she wears the graphite knitted sweater and a small earpiece. On the marble floor beside the door frame a closed plain pizza box with the black helmet standing on it. Medium shot at chest height, her face clearly visible, concentrated, alert, kind. Fine grain, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.\n<<<image_4>>> is an attached reference picture; follow it.",
+  "basePrompt": "Photorealistic film still, night, upper-floor landing of an old apartment building exactly as in the first picture: yellowish wall, brown apartment door, window, marble floor, stairs with metal railing, weak ceiling lamp. The woman of the character sheets, same face, dark hair tied back, is changing: she is pulling the black courier jacket off her shoulders, one arm already free, underneath she wears the graphite knitted sweater and a small earpiece. On the marble floor beside the door frame a closed plain pizza box with the black helmet standing on it. Medium shot at chest height, her face clearly visible, concentrated, alert, kind. Fine grain, no text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_my7d3mcs9a894/u43",
+    "studio:ss_my7d3mcs9a894/u44",
+    "studio:ss_my7d3mcs9a894/u45",
+    "studio:ss_my7d3mcs9a894/u46"
+  ],
+  "sentRefs": [
+    "studio:ss_my7d3mcs9a894/u43",
+    "studio:ss_my7d3mcs9a894/u44",
+    "studio:ss_my7d3mcs9a894/u45",
+    "studio:ss_my7d3mcs9a894/u46"
+  ],
+  "createdAt": "2026-12-28T14:26:05.075Z",
+  "costCredits": null,
+  "costUsd": 0.01,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd0a-dc92-7384-bc3f-c161df3713a7/95623e06-e039-4657-a133-99057f9b7831.png"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bd0a-dc92-7384-bc3f-c161df3713a7",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bd0a-dc92-7384-bc3f-c161df3713a7/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bd0a-dc92-7384-bc3f-c161df3713a7/cancel",
+    "expires_at": "2027-01-04T14:25:55.443533+00:00",
+    "images": [
+      {
+        "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd0a-dc92-7384-bc3f-c161df3713a7/95623e06-e039-4657-a133-99057f9b7831.png"
+      }
+    ]
+  }
+}

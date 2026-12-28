@@ -1,0 +1,60 @@
+{
+  "jobId": "J-20261228-DLQ",
+  "parentJobId": null,
+  "hfJobId": "01a2bd0a-8ac2-7625-ae9c-5bb06a3ac829",
+  "provider": "api",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Revision Plates",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my7d3mcs9a894",
+    "genId": "gmy7dc0jjcvj",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Revision Plates"
+    }
+  },
+  "model": "muse_image_2_0",
+  "prompt": "Photorealistic film still, bright warm morning. Keep the room, desk and light of the first picture. The eight-year-old girl of the character sheet, same face, dark hair to the shoulders, cream floral pajamas, sits at the desk under the window with the sun on her face. The drawing is finished and complete: a big round yellow sun with a full circle of rays and NO gap. She has just lifted the yellow pencil from the paper and smiles, a wide, proud, real child's smile with bright eyes. Three-quarter view at her eye level, medium close, the finished drawing readable in front of her. Fine grain, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+  "basePrompt": "Photorealistic film still, bright warm morning. Keep the room, desk and light of the first picture. The eight-year-old girl of the character sheet, same face, dark hair to the shoulders, cream floral pajamas, sits at the desk under the window with the sun on her face. The drawing is finished and complete: a big round yellow sun with a full circle of rays and NO gap. She has just lifted the yellow pencil from the paper and smiles, a wide, proud, real child's smile with bright eyes. Three-quarter view at her eye level, medium close, the finished drawing readable in front of her. Fine grain, no text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_my7d3mcs9a894/u40",
+    "studio:ss_my7d3mcs9a894/u41",
+    "studio:ss_my7d3mcs9a894/u42"
+  ],
+  "sentRefs": [
+    "studio:ss_my7d3mcs9a894/u40",
+    "studio:ss_my7d3mcs9a894/u41",
+    "studio:ss_my7d3mcs9a894/u42"
+  ],
+  "createdAt": "2026-12-28T14:25:33.162Z",
+  "costCredits": null,
+  "costUsd": 0.01,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd0a-8ac2-7625-ae9c-5bb06a3ac829/50749a8e-bee7-4cba-9a17-3a9314d4670e.png"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bd0a-8ac2-7625-ae9c-5bb06a3ac829",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bd0a-8ac2-7625-ae9c-5bb06a3ac829/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bd0a-8ac2-7625-ae9c-5bb06a3ac829/cancel",
+    "expires_at": "2027-01-04T14:25:29.235280+00:00",
+    "images": [
+      {
+        "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd0a-8ac2-7625-ae9c-5bb06a3ac829/50749a8e-bee7-4cba-9a17-3a9314d4670e.png"
+      }
+    ]
+  }
+}

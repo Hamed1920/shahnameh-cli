@@ -1,0 +1,51 @@
+{
+  "jobId": "J-20261228-1N7",
+  "parentJobId": null,
+  "hfJobId": "01a2bbae-b053-728d-9042-41196b27744f",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 11B V2",
+  "target": "PP-EP001-SC012-SH0050",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP001/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 11B V2 | THE BROKEN ONE ROLLS\nDURATION 5 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nLOCATION REFERENCES\nThe girl's desk under the window — <<<image_1>>>\n\nPROP REFERENCES\nThe unfinished sun drawing, one ray missing — <<<image_2>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nNobody is present. On the desk under the window lies the sun drawing with one empty gap between the rays. On the paper lies one single object: a yellow painted round wooden stick, as long as a hand, the remains of a coloring pencil. BOTH of its ends are flat and blunt. One end is cut straight. The other end is broken off: torn, splintered bare wood, as wide as the stick itself. There is no cone, no sharpened tip, no lead and no point at either end.\nIt is a real object with weight: it stays on the paper and only rolls on its side.\nThe location images show the real place where this happens. Its doors, walls, shutters, floor, stairs and colors must be recognizable in every shot, built as one real three-dimensional space around the people and filmed from the angle each shot describes. Do not put anyone in front of a flat picture and do not repeat the framing of a reference image. People stand on the ground, throw shadows and take the light of the place. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nNight. The building has no electricity: the table lamp in the reference image is off and dark. Very weak street light through the window and the curtain.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field. Neutral, almost colorless night grade: no blue wash, no teal. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Exposure and color follow this section, not the reference images.\n\nCAMERA RHYTHM\nOne shot, no cuts. The camera is locked.\n\nSHOT 11B V2-01 | 00–05s | IT ROLLS\nREFS: <<<image_1>>>, <<<image_2>>>\nClose view from above the desk at an angle, the paper filling the lower two thirds of the picture, the dark lamp and the edge of the curtain behind. The splintered blunt end of the yellow stick is nearest to the lens and clearly visible. At 01s one heavy impact somewhere in the building: paper and stick tremble. The stick rolls slowly on its side across the paper, always touching it, turns a few times around its own axis, slows down and stops beside the empty gap. Nothing moves any more.\nLIGHT: Dim grey paper, the yellow just alive, a soft shadow rolling along under the stick.\n\nEND STATE AND EDIT\nThe broken yellow stick lies still beside the empty gap.\n\nSOUND\nOne heavy thud through a wall, wood rolling on paper, silence. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 11B V2 | THE BROKEN ONE ROLLS\nDURATION 5 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nLOCATION REFERENCES\nThe girl's desk under the window — @LOC-009/V01\n\nPROP REFERENCES\nThe unfinished sun drawing, one ray missing — @PRP-002/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nNobody is present. On the desk under the window lies the sun drawing with one empty gap between the rays. On the paper lies one single object: a yellow painted round wooden stick, as long as a hand, the remains of a coloring pencil. BOTH of its ends are flat and blunt. One end is cut straight. The other end is broken off: torn, splintered bare wood, as wide as the stick itself. There is no cone, no sharpened tip, no lead and no point at either end.\nIt is a real object with weight: it stays on the paper and only rolls on its side.\nThe location images show the real place where this happens. Its doors, walls, shutters, floor, stairs and colors must be recognizable in every shot, built as one real three-dimensional space around the people and filmed from the angle each shot describes. Do not put anyone in front of a flat picture and do not repeat the framing of a reference image. People stand on the ground, throw shadows and take the light of the place. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nNight. The building has no electricity: the table lamp in the reference image is off and dark. Very weak street light through the window and the curtain.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field. Neutral, almost colorless night grade: no blue wash, no teal. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Exposure and color follow this section, not the reference images.\n\nCAMERA RHYTHM\nOne shot, no cuts. The camera is locked.\n\nSHOT 11B V2-01 | 00–05s | IT ROLLS\nREFS: @LOC-009/V01, @PRP-002/V01\nClose view from above the desk at an angle, the paper filling the lower two thirds of the picture, the dark lamp and the edge of the curtain behind. The splintered blunt end of the yellow stick is nearest to the lens and clearly visible. At 01s one heavy impact somewhere in the building: paper and stick tremble. The stick rolls slowly on its side across the paper, always touching it, turns a few times around its own axis, slows down and stops beside the empty gap. Nothing moves any more.\nLIGHT: Dim grey paper, the yellow just alive, a soft shadow rolling along under the stick.\n\nEND STATE AND EDIT\nThe broken yellow stick lies still beside the empty gap.\n\nSOUND\nOne heavy thud through a wall, wood rolling on paper, silence. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 5,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@LOC-009/V01",
+    "@PRP-002/V01"
+  ],
+  "sentRefs": [
+    "@LOC-009/V01",
+    "@PRP-002/V01"
+  ],
+  "createdAt": "2026-12-28T08:08:02.068Z",
+  "costCredits": null,
+  "costUsd": 0.5885,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bbae-b053-728d-9042-41196b27744f/5a295e0b-a760-4bab-aebc-a90d339ec50a.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bbae-b053-728d-9042-41196b27744f",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bbae-b053-728d-9042-41196b27744f/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bbae-b053-728d-9042-41196b27744f/cancel",
+    "expires_at": "2027-01-04T08:07:58.338992+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bbae-b053-728d-9042-41196b27744f/5a295e0b-a760-4bab-aebc-a90d339ec50a.mp4"
+    }
+  }
+}

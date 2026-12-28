@@ -1,7 +1,7 @@
 {
  "_comment": "Written by scripts/build-api-catalog.mjs from the public Higgsfield API docs. Do not edit by hand; run the script again. The worker never writes it.",
  "provider": "api",
- "fetchedAt": "2026-12-25T08:53:15.657Z",
+ "fetchedAt": "2026-12-28T11:16:47.306Z",
  "index": "https://docs.higgsfield.ai/docs/llms.txt",
  "models": {
   "grok_image_2_0": {
@@ -398,6 +398,18 @@
      ]
     },
     {
+     "name": "draft",
+     "type": "boolean",
+     "default": false,
+     "required": false
+    },
+    {
+     "name": "draft_job_id",
+     "type": "string",
+     "default": null,
+     "required": false
+    },
+    {
      "name": "duration",
      "type": "integer",
      "default": 5,
@@ -495,6 +507,7 @@
       "params": [
        "aspect_ratio",
        "bitrate_mode",
+       "draft",
        "duration",
        "generate_audio",
        "output_format",
@@ -508,6 +521,7 @@
        "aspect_ratio",
        "audio_references",
        "bitrate_mode",
+       "draft",
        "duration",
        "generate_audio",
        "image_references",
@@ -516,6 +530,10 @@
        "video_references"
       ]
      }
+    },
+    "finalize": {
+     "path": "/bytedance/seedance-2.5/finalize-draft",
+     "idField": "draft_id"
     },
     "fields": {
      "image_references": "image_urls",
@@ -530,7 +548,8 @@
     },
     "sources": [
      "https://docs.higgsfield.ai/docs/models/seedance-2-5/text-to-video.md",
-     "https://docs.higgsfield.ai/docs/models/seedance-2-5/reference-to-video.md"
+     "https://docs.higgsfield.ai/docs/models/seedance-2-5/reference-to-video.md",
+     "https://open.higgsfield.ai/models/bytedance/seedance-2.5/finalize-draft/api-reference"
     ]
    }
   }

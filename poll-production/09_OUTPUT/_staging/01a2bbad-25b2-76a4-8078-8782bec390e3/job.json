@@ -1,0 +1,49 @@
+{
+  "jobId": "J-20261228-AD9",
+  "parentJobId": null,
+  "hfJobId": "01a2bbad-25b2-76a4-8078-8782bec390e3",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 09B",
+  "target": "PP-EP001-SC011-SH0040",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP001/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 09B | THE WIRE\nDURATION 5 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nLOCATION REFERENCES\nThe inside of the electrical cabinet, exactly as already filmed — <<<image_1>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe open grey electrical cabinet of the location image: two groups of white circuit breakers, terminal strips, bundles of red, yellow and black wires and, below the breakers, one thick grey cable hanging in a free loose curve in front of everything.\nThe cutter goes ONLY to the thick grey cable, at a place where it hangs free in the air, a hand's width below the breakers. The jaws never touch a circuit breaker, a switch or a terminal. The breakers stay untouched and whole.\nThe location images show the real place where this happens. Its doors, walls, shutters, floor, stairs and colors must be recognizable in every shot, built as one real three-dimensional space around the people and filmed from the angle each shot describes. Do not put anyone in front of a flat picture and do not repeat the framing of a reference image. People stand on the ground, throw shadows and take the light of the place. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nOne small work lamp from above on the metal and the wires. When the cable is cut the lamp dies and the picture is completely black.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field. Neutral, almost colorless night grade: no blue wash, no teal. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Exposure and color follow this section, not the reference images.\n\nCAMERA RHYTHM\n2 shots, 1 hard cut. Close and exact. One clear action.\n\nSHOT 09B-01 | 00–02s | HE FINDS IT\nREFS: <<<image_1>>>\nClose view into the cabinet as in the location image. A black gloved hand comes in from frame right, passes the breakers without touching them, takes the thick grey cable between two fingers and pulls it a little forward, away from the other wires.\nLIGHT: The lamp shows the glove, the cable and dust.\n\nSHOT 09B-02 | 02–05s | THE CUT\nREFS: <<<image_1>>>\nMacro on the free hanging grey cable, the breakers only soft shapes above and behind it. A cable cutter with orange handles comes in from the right, its open jaws go around the grey cable and close. The cable parts in two with a clean cut, bare copper shining at both ends, the ends spring apart. In the same instant a tiny spark and full darkness. Black until the end.\nLIGHT: A line of light on the blades and on the copper, then nothing.\n\nEND STATE AND EDIT\nThe thick grey cable is cut, the breakers are untouched, the whole building is dark. End on black.\n\nSOUND\nA glove on metal, a cable pulled free, one hard snap, a short electric crack, then absolute silence. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 09B | THE WIRE\nDURATION 5 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nLOCATION REFERENCES\nThe inside of the electrical cabinet, exactly as already filmed — @LOC-019/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe open grey electrical cabinet of the location image: two groups of white circuit breakers, terminal strips, bundles of red, yellow and black wires and, below the breakers, one thick grey cable hanging in a free loose curve in front of everything.\nThe cutter goes ONLY to the thick grey cable, at a place where it hangs free in the air, a hand's width below the breakers. The jaws never touch a circuit breaker, a switch or a terminal. The breakers stay untouched and whole.\nThe location images show the real place where this happens. Its doors, walls, shutters, floor, stairs and colors must be recognizable in every shot, built as one real three-dimensional space around the people and filmed from the angle each shot describes. Do not put anyone in front of a flat picture and do not repeat the framing of a reference image. People stand on the ground, throw shadows and take the light of the place. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nOne small work lamp from above on the metal and the wires. When the cable is cut the lamp dies and the picture is completely black.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field. Neutral, almost colorless night grade: no blue wash, no teal. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Exposure and color follow this section, not the reference images.\n\nCAMERA RHYTHM\n2 shots, 1 hard cut. Close and exact. One clear action.\n\nSHOT 09B-01 | 00–02s | HE FINDS IT\nREFS: @LOC-019/V01\nClose view into the cabinet as in the location image. A black gloved hand comes in from frame right, passes the breakers without touching them, takes the thick grey cable between two fingers and pulls it a little forward, away from the other wires.\nLIGHT: The lamp shows the glove, the cable and dust.\n\nSHOT 09B-02 | 02–05s | THE CUT\nREFS: @LOC-019/V01\nMacro on the free hanging grey cable, the breakers only soft shapes above and behind it. A cable cutter with orange handles comes in from the right, its open jaws go around the grey cable and close. The cable parts in two with a clean cut, bare copper shining at both ends, the ends spring apart. In the same instant a tiny spark and full darkness. Black until the end.\nLIGHT: A line of light on the blades and on the copper, then nothing.\n\nEND STATE AND EDIT\nThe thick grey cable is cut, the breakers are untouched, the whole building is dark. End on black.\n\nSOUND\nA glove on metal, a cable pulled free, one hard snap, a short electric crack, then absolute silence. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 5,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@LOC-019/V01"
+  ],
+  "sentRefs": [
+    "@LOC-019/V01"
+  ],
+  "createdAt": "2026-12-28T08:05:14.989Z",
+  "costCredits": null,
+  "costUsd": 0.5885,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bbad-25b2-76a4-8078-8782bec390e3/ef673bd4-e49d-4bae-8d4f-e8524f2e8ff1.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bbad-25b2-76a4-8078-8782bec390e3",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bbad-25b2-76a4-8078-8782bec390e3/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bbad-25b2-76a4-8078-8782bec390e3/cancel",
+    "expires_at": "2027-01-04T08:05:04.597616+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bbad-25b2-76a4-8078-8782bec390e3/ef673bd4-e49d-4bae-8d4f-e8524f2e8ff1.mp4"
+    }
+  }
+}

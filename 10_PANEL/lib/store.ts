@@ -7,7 +7,7 @@ import { gatherAttempts, type GatheredAttempt } from './attempts'
 import { lockIsStale, readLock } from '../worker/lib/locks.mjs'
 import { STATE_FILE_RX, mergeStates } from './worker-state'
 import { listProjects, type Project } from './projects'
-import { foldPrices, recordProvider } from './finalize'
+import { draftInfo, foldPrices, recordProvider } from './finalize'
 import { amountOf, type Amount, type Provider } from './money'
 import { parseLedger } from '../worker/lib/spend.mjs'
 import { panelProvider } from './job-requests'
@@ -511,6 +511,13 @@ export async function getReviewContexts(
     const asked = finalizeRequests.filter((r) => r.jobId === jobId && !processedRequests.has(r.id))
     return [...made, ...asked.map((_, i): FinalOf => ({ jobId: null, version: made.length + i + 1, state: 'requested' }))]
   }
+  /** An attempt's staging record: a waiting take's is in hand, a decided one's job.json never left _staging. */
+  const sidecarOf = async (jobId: string, hfJobId?: string | null): Promise<StagingSidecar | null> => {
+    const waiting = candidates.find((x) => x.sidecar.jobId === jobId)
+    if (waiting) return waiting.sidecar
+    if (!hfJobId) return null
+    try { return JSON.parse(await fs.readFile(path.join(pr.P.staging, path.basename(hfJobId), 'job.json'), 'utf8')) as StagingSidecar } catch { return null }
+  }
   const standing = decisions.filter((d) => !failed[d.id])
   const decisionById = new Map(standing.map((d) => [d.id, d]))
 
@@ -562,6 +569,7 @@ export async function getReviewContexts(
         canFinalize: !u.failed && job?.stage === 'draft',
         finalizeCost: job ? (prices.get(priceKey(job.model, { ...job.params, resolution: cfg.videoFinalResolution })) ?? null) : null,
         provider: recordProvider(job as { provider?: string } | undefined),
+        draftInfo: draftInfo(job?.stage === 'draft' ? await sidecarOf(u.jobId, d?.hfJobId) : null),
       }
     }
 

@@ -1,0 +1,58 @@
+{
+  "jobId": "J-20261228-N47",
+  "parentJobId": null,
+  "hfJobId": "01a2bd09-68ce-7b29-85a9-4152374526eb",
+  "provider": "api",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Revision Plates",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my7d3mcs9a894",
+    "genId": "gmy7d9sdueaa",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Revision Plates"
+    }
+  },
+  "model": "muse_image_2_0",
+  "prompt": "Keep this picture exactly as it is: same camera, same alley, same house, same scooter at the left curb, same garbage truck and collectors, same parked black sedan, same lamps, light and grade. Add only this: the dark grey minivan of the second picture has just stopped at the left curb in front of the house, right behind the scooter, on the near side of it, parallel to the curb, headlights still on, its sliding side door facing the pavement and the lamp-lit iron door. True to scale. Photorealistic night film still, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.",
+  "basePrompt": "Keep this picture exactly as it is: same camera, same alley, same house, same scooter at the left curb, same garbage truck and collectors, same parked black sedan, same lamps, light and grade. Add only this: the dark grey minivan of the second picture has just stopped at the left curb in front of the house, right behind the scooter, on the near side of it, parallel to the curb, headlights still on, its sliding side door facing the pavement and the lamp-lit iron door. True to scale. Photorealistic night film still, no text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_my7d3mcs9a894/u28",
+    "studio:ss_my7d3mcs9a894/u29"
+  ],
+  "sentRefs": [
+    "studio:ss_my7d3mcs9a894/u28",
+    "studio:ss_my7d3mcs9a894/u29"
+  ],
+  "createdAt": "2026-12-28T14:24:19.888Z",
+  "costCredits": null,
+  "costUsd": 0.01,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd09-68ce-7b29-85a9-4152374526eb/fc9b6eb9-2f4e-403b-9627-cc58af8545e6.png"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bd09-68ce-7b29-85a9-4152374526eb",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bd09-68ce-7b29-85a9-4152374526eb/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bd09-68ce-7b29-85a9-4152374526eb/cancel",
+    "expires_at": "2027-01-04T14:24:19.155089+00:00",
+    "images": [
+      {
+        "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd09-68ce-7b29-85a9-4152374526eb/fc9b6eb9-2f4e-403b-9627-cc58af8545e6.png"
+      }
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "jobId": "J-20261228-YUD",
+  "parentJobId": null,
+  "hfJobId": "01a2bd09-ce52-74e6-be43-63f881c41566",
+  "provider": "api",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Revision Plates",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my7d3mcs9a894",
+    "genId": "gmy7da70uhi4",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Revision Plates"
+    }
+  },
+  "model": "muse_image_2_0",
+  "prompt": "Keep the same camera and the same alley: same grey apartment house with red awning and iron door on the left, same row of houses, same street lamps, same trees, and the same long black sedan parked at exactly the same place at the right curb. Change the time and the life: it is now a clear calm early morning after rain, low warm sun, lamps off, asphalt drying. The garbage truck, the scooter and the van are gone. All shops along the ground floors are open: metal shutters rolled up, a greengrocer with crates of oranges, tomatoes and greens under the red awning, a bakery with a warm window full of bread, a tea house with small tables. A white bread van is being unloaded, a small truck with vegetable crates stands behind it, two or three neighbors with shopping bags, a cat, laundry on a balcony. Peaceful, ordinary. Photorealistic film still, natural color, fine grain, no readable text.\n\n<<<image_1>>> is an attached reference picture; follow it.",
+  "basePrompt": "Keep the same camera and the same alley: same grey apartment house with red awning and iron door on the left, same row of houses, same street lamps, same trees, and the same long black sedan parked at exactly the same place at the right curb. Change the time and the life: it is now a clear calm early morning after rain, low warm sun, lamps off, asphalt drying. The garbage truck, the scooter and the van are gone. All shops along the ground floors are open: metal shutters rolled up, a greengrocer with crates of oranges, tomatoes and greens under the red awning, a bakery with a warm window full of bread, a tea house with small tables. A white bread van is being unloaded, a small truck with vegetable crates stands behind it, two or three neighbors with shopping bags, a cat, laundry on a balcony. Peaceful, ordinary. Photorealistic film still, natural color, fine grain, no readable text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_my7d3mcs9a894/u34"
+  ],
+  "sentRefs": [
+    "studio:ss_my7d3mcs9a894/u34"
+  ],
+  "createdAt": "2026-12-28T14:24:55.184Z",
+  "costCredits": null,
+  "costUsd": 0.01,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd09-ce52-74e6-be43-63f881c41566/7e41270a-db20-4117-a03e-7179a4db84f9.png"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bd09-ce52-74e6-be43-63f881c41566",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bd09-ce52-74e6-be43-63f881c41566/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bd09-ce52-74e6-be43-63f881c41566/cancel",
+    "expires_at": "2027-01-04T14:24:46.225715+00:00",
+    "images": [
+      {
+        "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd09-ce52-74e6-be43-63f881c41566/7e41270a-db20-4117-a03e-7179a4db84f9.png"
+      }
+    ]
+  }
+}

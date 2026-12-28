@@ -1,0 +1,65 @@
+{
+  "jobId": "J-20261228-I2O",
+  "parentJobId": null,
+  "hfJobId": "01a2bc7c-f65a-7722-afe0-d784275458d4",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 03A_v1",
+  "target": "PP-EP002-SC008-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 03A_v1 | THE CORRIDOR FROM THE FRONT\nDURATION 8 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 03A-02 — <<<image_6>>>\nSHOT 03A-03 — <<<image_7>>>\nSHOT 03A-04 — <<<image_8>>>\n\nCHARACTER REFERENCES\nThe main suspect, tan jacket — <<<image_1>>>\nThe second suspect — <<<image_2>>>\n\nLOCATION REFERENCES\nThe middle-floor corridor with two doors facing each other — <<<image_3>>>\n\nPROP REFERENCES\nOne pair of pink child shoes — <<<image_4>>>\nThe black bag — <<<image_5>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe main suspect climbs the last stairs and goes into the right apartment with the black bag. The bag is in his right hand all the time, never on the floor, and it goes into the apartment with him.\nThe corridor: the left door and the right door face each other in the two side walls. Each door is hinged on its own frame and opens inward, into its apartment, never into the corridor. Exactly one pair of pink child shoes, two shoes, stands on the floor close in front of the closed left door, side by side, toes pointing at that door.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nNight. One weak ceiling lamp in the corridor, almost black stairs, a thin line of warm light under the left door. The suspects' apartment is nearly dark.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Neutral, almost colorless night grade: no blue wash, no teal. Light falls from above and drops quickly into black, eyes mostly in shadow. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\n3 shots, 2 hard cuts, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 03A-02 | 00–03s | PAST THE SHOES\nREFS: <<<image_6>>>, <<<image_1>>>, <<<image_3>>>, <<<image_4>>>, <<<image_5>>>\nLow in the corridor, the camera on the floor close to the left door, looking along the corridor toward the stairs. In the near foreground, large and sharp, the one pair of pink shoes. Behind them his legs and the black bag come out of the dark, grow, and pass on the far side of the shoes without slowing down. He does not look at them.\nLIGHT: The warm line under the door touches the shoes. His legs are dark shapes.\n\nSHOT 03A-03 | 03–06s | FROM INSIDE\nREFS: <<<image_7>>>, <<<image_1>>>, <<<image_2>>>, <<<image_3>>>, <<<image_4>>>, <<<image_5>>>\nInside the dark suspects' apartment, camera one step back from the closed door. One knock. The second suspect, seen only as a dark back and an arm at the edge of frame, pulls the door inward, toward us. The main suspect stands in the open doorway, frontal, the bag in his right hand. Behind him, across the corridor, we see the closed left door and the small pink shoes in front of it. He walks in past the camera with the bag. The door is pushed shut and the picture goes nearly black.\nLIGHT: The corridor lamp behind him makes him a dark figure with a lit outline. The only color is the pink of the shoes behind his legs.\n\nSHOT 03A-04 | 06–08s | THE OTHER DOOR\nREFS: <<<image_8>>>, <<<image_3>>>, <<<image_4>>>\nThe corridor is empty. Close and low, side view of the foot of the left door: door, frame, a piece of wall, the warm line of light, and the one pair of pink shoes, toes to the door. The camera moves in very slowly and stops. Hold.\nLIGHT: The warm line under the door is the brightest thing.\n\nSOUND\nHeavy steps, tired breathing, bag straps, one knock, a door, a lock. Then nothing, and in the nothing a pencil scratching on paper behind the left door. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 03A_v1 | THE CORRIDOR FROM THE FRONT\nDURATION 8 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 03A-02 — @REF-001/V18\nSHOT 03A-03 — @REF-001/V19\nSHOT 03A-04 — @REF-001/V20\n\nCHARACTER REFERENCES\nThe main suspect, tan jacket — @CHR-012/V05\nThe second suspect — @CHR-013/V01\n\nLOCATION REFERENCES\nThe middle-floor corridor with two doors facing each other — @LOC-005/V01\n\nPROP REFERENCES\nOne pair of pink child shoes — @PRP-001/V01\nThe black bag — @PRP-007/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe main suspect climbs the last stairs and goes into the right apartment with the black bag. The bag is in his right hand all the time, never on the floor, and it goes into the apartment with him.\nThe corridor: the left door and the right door face each other in the two side walls. Each door is hinged on its own frame and opens inward, into its apartment, never into the corridor. Exactly one pair of pink child shoes, two shoes, stands on the floor close in front of the closed left door, side by side, toes pointing at that door.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nNight. One weak ceiling lamp in the corridor, almost black stairs, a thin line of warm light under the left door. The suspects' apartment is nearly dark.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Neutral, almost colorless night grade: no blue wash, no teal. Light falls from above and drops quickly into black, eyes mostly in shadow. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\n3 shots, 2 hard cuts, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 03A-02 | 00–03s | PAST THE SHOES\nREFS: @REF-001/V18, @CHR-012/V05, @LOC-005/V01, @PRP-001/V01, @PRP-007/V01\nLow in the corridor, the camera on the floor close to the left door, looking along the corridor toward the stairs. In the near foreground, large and sharp, the one pair of pink shoes. Behind them his legs and the black bag come out of the dark, grow, and pass on the far side of the shoes without slowing down. He does not look at them.\nLIGHT: The warm line under the door touches the shoes. His legs are dark shapes.\n\nSHOT 03A-03 | 03–06s | FROM INSIDE\nREFS: @REF-001/V19, @CHR-012/V05, @CHR-013/V01, @LOC-005/V01, @PRP-001/V01, @PRP-007/V01\nInside the dark suspects' apartment, camera one step back from the closed door. One knock. The second suspect, seen only as a dark back and an arm at the edge of frame, pulls the door inward, toward us. The main suspect stands in the open doorway, frontal, the bag in his right hand. Behind him, across the corridor, we see the closed left door and the small pink shoes in front of it. He walks in past the camera with the bag. The door is pushed shut and the picture goes nearly black.\nLIGHT: The corridor lamp behind him makes him a dark figure with a lit outline. The only color is the pink of the shoes behind his legs.\n\nSHOT 03A-04 | 06–08s | THE OTHER DOOR\nREFS: @REF-001/V20, @LOC-005/V01, @PRP-001/V01\nThe corridor is empty. Close and low, side view of the foot of the left door: door, frame, a piece of wall, the warm line of light, and the one pair of pink shoes, toes to the door. The camera moves in very slowly and stops. Hold.\nLIGHT: The warm line under the door is the brightest thing.\n\nSOUND\nHeavy steps, tired breathing, bag straps, one knock, a door, a lock. Then nothing, and in the nothing a pencil scratching on paper behind the left door. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 8,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-012/V05",
+    "@CHR-013/V01",
+    "@LOC-005/V01",
+    "@PRP-001/V01",
+    "@PRP-007/V01",
+    "@REF-001/V18",
+    "@REF-001/V19",
+    "@REF-001/V20"
+  ],
+  "sentRefs": [
+    "@CHR-012/V05",
+    "@CHR-013/V01",
+    "@LOC-005/V01",
+    "@PRP-001/V01",
+    "@PRP-007/V01",
+    "@REF-001/V18",
+    "@REF-001/V19",
+    "@REF-001/V20"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-04T11:51:59.380Z",
+  "createdAt": "2026-12-28T11:52:11.116Z",
+  "costCredits": null,
+  "costUsd": 0.9416,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bc7c-f65a-7722-afe0-d784275458d4/bdd6afc6-b67e-4ece-b282-f322ef2572a6.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bc7c-f65a-7722-afe0-d784275458d4",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bc7c-f65a-7722-afe0-d784275458d4/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bc7c-f65a-7722-afe0-d784275458d4/cancel",
+    "expires_at": "2027-01-04T11:51:59.380577+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bc7c-f65a-7722-afe0-d784275458d4/bdd6afc6-b67e-4ece-b282-f322ef2572a6.mp4"
+    }
+  }
+}

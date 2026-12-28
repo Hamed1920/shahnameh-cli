@@ -39,7 +39,7 @@ All under `https://docs.higgsfield.ai/docs/`; add `.md` to a page for its plain 
 | Price before spending | `generate cost` | `POST /estimate/<endpoint>`, same body, answers `{"usd":"0.094"}` |
 | Models | fetched from `model list` into `MODEL_CATALOG.json` | the committed `API_CATALOG.json`; no model-list endpoint is used |
 | Seedance 2.5 | up to 4k | 480p, 720p, 1080p |
-| Seedance 2.5 draft finished at 1080p | yes | not documented: the final is a new generation and can look different |
+| Seedance 2.5 draft finished at 1080p | yes | yes, within seven days (see **Seedance 2.5 drafts**) |
 | Nano Banana, Seedream, Veo, Gemini | yes | no page in the public docs |
 | Balance | `account status` | no balance endpoint documented; `GET /models/usage` gives estimated usage only |
 | Local reference files | the CLI uploads them | upload first, send the URL |
@@ -180,7 +180,22 @@ Seedance 2.5 takes at most 50 reference items in all; its text endpoint also has
 `image-to-video` (`image_url`, `end_image_url`), 2.5 `video-edit` and `video-extend`, and many
 other video and image families. Adding one is data in the catalogue plus its schema check.
 
-No draft parameter exists for Seedance, so approving a draft makes a new 1080p generation.
+### Seedance 2.5 drafts
+
+Read on 2026-12-28 from `https://open.higgsfield.ai/models/bytedance/seedance-2.5/finalize-draft/api-reference`.
+The `docs.higgsfield.ai` pages did not mention it that day, so check both before saying the API lacks something.
+
+- `draft: true` on a generation endpoint makes a real draft: always 480p, mp4, standard bitrate. Same
+  price per second as an ordinary 480p. **Without it a 480p is an ordinary video and can never be finished.**
+- `POST /bytedance/seedance-2.5/finalize-draft` with `{ draft_id, resolution }` renders that same draft
+  (`draft_id` is the draft's `request_id`; `1080p` or `4k`; the worker asks for 1080p). Prompt,
+  references, sound, aspect ratio and length are the draft's. Priced like a 1080p generation of that length.
+- Same account, a completed draft, and within seven days or before its `expires_at`, whichever is first
+  (`draftExpiresAt` in the take's `job.json`). Later than that, a 1080p is a new generation.
+- Not for US accounts, according to Higgsfield's changelog.
+- API takes made before 2026-12-28 were sent without `draft`: their 1080p is always a new generation.
+
+Seedance 2.0 has no drafts on the API: approving one makes a new 1080p generation.
 
 ## Setting it up
 

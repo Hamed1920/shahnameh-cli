@@ -1,0 +1,56 @@
+{
+  "jobId": "J-20261228-EVB",
+  "parentJobId": null,
+  "hfJobId": "01a2bd06-d880-7589-8688-d7cb0ffdb575",
+  "provider": "api",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Revision Plates",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my7d3mcs9a894",
+    "genId": "gmy7d6xqz9j4",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Revision Plates"
+    }
+  },
+  "model": "muse_image_2_0",
+  "prompt": "Photorealistic secret surveillance photograph, long telephoto lens from the other side of the street, slightly grainy. Paris at blue dusk, unmistakable at first glance: the Eiffel Tower stands large at the end of the street behind him, its lights just on, Haussmann facades with zinc roofs, a corner cafe terrace with round tables, wicker chairs and a red awning. The man of the character sheet, same face, in his brown jacket and beige sweater, sits at an outside table bent toward somebody we do not see, an unlit cigarette between his fingers, eyes turned sideways, off center, partly covered by a blurred passer-by. Same light on him as on the place. Natural skin, no studio look, no readable text, no captions.\n\n<<<image_1>>> is an attached reference picture; follow it.",
+  "basePrompt": "Photorealistic secret surveillance photograph, long telephoto lens from the other side of the street, slightly grainy. Paris at blue dusk, unmistakable at first glance: the Eiffel Tower stands large at the end of the street behind him, its lights just on, Haussmann facades with zinc roofs, a corner cafe terrace with round tables, wicker chairs and a red awning. The man of the character sheet, same face, in his brown jacket and beige sweater, sits at an outside table bent toward somebody we do not see, an unlit cigarette between his fingers, eyes turned sideways, off center, partly covered by a blurred passer-by. Same light on him as on the place. Natural skin, no studio look, no readable text, no captions.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_my7d3mcs9a894/u10"
+  ],
+  "sentRefs": [
+    "studio:ss_my7d3mcs9a894/u10"
+  ],
+  "createdAt": "2026-12-28T14:21:31.063Z",
+  "costCredits": null,
+  "costUsd": 0.01,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd06-d880-7589-8688-d7cb0ffdb575/52b65ec3-d814-4543-9219-9d554a142236.png"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bd06-d880-7589-8688-d7cb0ffdb575",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bd06-d880-7589-8688-d7cb0ffdb575/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bd06-d880-7589-8688-d7cb0ffdb575/cancel",
+    "expires_at": "2027-01-04T14:21:27.973417+00:00",
+    "images": [
+      {
+        "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd06-d880-7589-8688-d7cb0ffdb575/52b65ec3-d814-4543-9219-9d554a142236.png"
+      }
+    ]
+  }
+}

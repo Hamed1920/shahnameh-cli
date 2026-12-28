@@ -1,0 +1,84 @@
+{
+  "jobId": "J-20261228-H2J",
+  "parentJobId": null,
+  "hfJobId": "d60b4d65-b8f4-4787-8fbf-5541895e848b",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Revision Plates",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my7d3mcs9a894",
+    "genId": "gmy7dp43dq0k",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Revision Plates"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Edit the first picture. Keep everything exactly: camera, room, desk, objects, pose, hands, clothes, light and grade. Replace only the girl's head and hair: she is now the twelve-year-old girl of the character sheet in the second picture, same face with freckles, thick curly ginger red hair to the shoulders with a fringe. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.",
+  "basePrompt": "Edit the first picture. Keep everything exactly: camera, room, desk, objects, pose, hands, clothes, light and grade. Replace only the girl's head and hair: she is now the twelve-year-old girl of the character sheet in the second picture, same face with freckles, thick curly ginger red hair to the shoulders with a fringe. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_my7d3mcs9a894/u65",
+    "studio:ss_my7d3mcs9a894/u66"
+  ],
+  "sentRefs": [
+    "studio:ss_my7d3mcs9a894/u65",
+    "studio:ss_my7d3mcs9a894/u66"
+  ],
+  "createdAt": "2026-12-28T14:35:49.118Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261228_143513_d60b4d65-b8f4-4787-8fbf-5541895e848b.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-28T14:35:13.829119Z",
+      "display_name": "Seedream 5.5",
+      "id": "d60b4d65-b8f4-4787-8fbf-5541895e848b",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/c53bccf9-d864-4c18-b5ce-9869a53a1707.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "b997b3a1-18be-430b-a164-5c53b8cc36c8",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/b997b3a1-18be-430b-a164-5c53b8cc36c8.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "a0d451a8-5b1e-4569-9718-a369357fac8c",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/a0d451a8-5b1e-4569-9718-a369357fac8c.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Edit the first picture. Keep everything exactly: camera, room, desk, objects, pose, hands, clothes, light and grade. Replace only the girl's head and hair: she is now the twelve-year-old girl of the character sheet in the second picture, same face with freckles, thick curly ginger red hair to the shoulders with a fringe. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261228_143513_d60b4d65-b8f4-4787-8fbf-5541895e848b.png",
+      "status": "completed"
+    }
+  ]
+}

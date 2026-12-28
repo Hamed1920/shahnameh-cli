@@ -1,0 +1,60 @@
+{
+  "jobId": "J-20261228-DGO",
+  "parentJobId": null,
+  "hfJobId": "01a2bd0b-2e56-79ff-8c82-728af8daaf22",
+  "provider": "api",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Revision Plates",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my7d3mcs9a894",
+    "genId": "gmy7dcfwd0ei",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Revision Plates"
+    }
+  },
+  "model": "muse_image_2_0",
+  "prompt": "Photorealistic film still, early dawn after rain. View from inside the back seat of the parked black sedan, looking out through the open rear door at eye level of a sitting man, his dark blurred shoulder at the right edge of frame. The woman of the character sheet, same face, dark hair tied back, dark jacket over a sweater, stands in the door opening, one hand on the door, slightly off center, facing us, tired and relieved. Behind her, soft but clearly recognizable, exactly the alley of the first picture in dawn light: the grey plaster house with the dark red awning over the shutter, the iron-grille door, balconies, the row of parked cars and the wet asphalt. Exposure holds the background, no white sky. Natural color, fine grain, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+  "basePrompt": "Photorealistic film still, early dawn after rain. View from inside the back seat of the parked black sedan, looking out through the open rear door at eye level of a sitting man, his dark blurred shoulder at the right edge of frame. The woman of the character sheet, same face, dark hair tied back, dark jacket over a sweater, stands in the door opening, one hand on the door, slightly off center, facing us, tired and relieved. Behind her, soft but clearly recognizable, exactly the alley of the first picture in dawn light: the grey plaster house with the dark red awning over the shutter, the iron-grille door, balconies, the row of parked cars and the wet asphalt. Exposure holds the background, no white sky. Natural color, fine grain, no text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_my7d3mcs9a894/u47",
+    "studio:ss_my7d3mcs9a894/u48",
+    "studio:ss_my7d3mcs9a894/u49"
+  ],
+  "sentRefs": [
+    "studio:ss_my7d3mcs9a894/u47",
+    "studio:ss_my7d3mcs9a894/u48",
+    "studio:ss_my7d3mcs9a894/u49"
+  ],
+  "createdAt": "2026-12-28T14:26:26.736Z",
+  "costCredits": null,
+  "costUsd": 0.01,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd0b-2e56-79ff-8c82-728af8daaf22/2ac6ac1a-b18b-4d72-aafa-8dc136e0b399.png"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bd0b-2e56-79ff-8c82-728af8daaf22",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bd0b-2e56-79ff-8c82-728af8daaf22/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bd0b-2e56-79ff-8c82-728af8daaf22/cancel",
+    "expires_at": "2027-01-04T14:26:17.771340+00:00",
+    "images": [
+      {
+        "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd0b-2e56-79ff-8c82-728af8daaf22/2ac6ac1a-b18b-4d72-aafa-8dc136e0b399.png"
+      }
+    ]
+  }
+}

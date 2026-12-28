@@ -1,0 +1,61 @@
+{
+  "jobId": "J-20261228-JOV",
+  "parentJobId": null,
+  "hfJobId": "01a2bc7e-8384-76b0-bbf2-8b28628512a1",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 04_v2",
+  "target": "PP-EP002-SC011-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 04_v2 | THE LAST RAY IS MISSING\nDURATION 5 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 04-02 — <<<image_5>>>, then <<<image_6>>>\n\nCHARACTER REFERENCES\nThe eight-year-old girl — <<<image_1>>>\nThe eight-year-old girl's mother — <<<image_2>>>\n\nLOCATION REFERENCES\nThe eight-year-old girl's living room at night, looking back from the window toward the front door — <<<image_3>>>\n\nPROP REFERENCES\nThe unfinished sun drawing, one ray missing — <<<image_4>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe desk stands under the window, in an apartment high above the street. The girl sits at the desk, the drawing of the sun flat in front of her, one yellow wooden pencil lying on the paper. Its point is broken off. Her mother stands directly behind her chair.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nNight. The only light is a table lamp on a small side table at the left of the desk. It lights the paper, the girl's hands and the left side of her face. The room behind her is dark. The street outside is darker than the room.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Brown-amber grade with chocolate-brown shadows. Sixty percent of the frame is dark brown shadow, thirty percent warm midtones, ten percent the brightest spot of lamp light on the paper. The lamp is the only key and nothing fills the dark side of a face. The clean yellow of the drawing stays pure. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\nOne shot, no cuts.\n\nSHOT 04-02 | 00–05s | THE PROMISE\nREFS: <<<image_5>>>, <<<image_6>>>, <<<image_1>>>, <<<image_2>>>, <<<image_3>>>, <<<image_4>>>\nMedium close-up in three-quarter view, camera on the window side of the desk, looking back into the room at the girl's eye level. The girl faces us and looks down at the paper. She does not write. Her mother stands behind her, visible from the chest down to the hands. The mother's right hand comes down and strokes the girl's hair once. The girl speaks without looking up. After the line nobody moves for one second. Cut at the end of that second.\nLIGHT: The left side of the girl's face and the mother's hand are in warm light. The mother above them and the room behind sink into dark brown.\n\nSOUND\nPencil on paper, close and loud. One dry snap, then silence for a second. A chair creak, a hand on hair. NO MUSIC. NO DIALOGUE EXCEPT ONE LINE, in SHOT 04-02: the girl says softly in Turkish: {Sabah bitiririm.}\n\nEND BLOCK",
+  "basePrompt": "PLAN 04_v2 | THE LAST RAY IS MISSING\nDURATION 5 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 04-02 — @REF-001/V27, then @REF-001/V28\n\nCHARACTER REFERENCES\nThe eight-year-old girl — @CHR-003/V01\nThe eight-year-old girl's mother — @CHR-004/V01\n\nLOCATION REFERENCES\nThe eight-year-old girl's living room at night, looking back from the window toward the front door — @LOC-008/V05\n\nPROP REFERENCES\nThe unfinished sun drawing, one ray missing — @PRP-002/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe desk stands under the window, in an apartment high above the street. The girl sits at the desk, the drawing of the sun flat in front of her, one yellow wooden pencil lying on the paper. Its point is broken off. Her mother stands directly behind her chair.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nNight. The only light is a table lamp on a small side table at the left of the desk. It lights the paper, the girl's hands and the left side of her face. The room behind her is dark. The street outside is darker than the room.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Brown-amber grade with chocolate-brown shadows. Sixty percent of the frame is dark brown shadow, thirty percent warm midtones, ten percent the brightest spot of lamp light on the paper. The lamp is the only key and nothing fills the dark side of a face. The clean yellow of the drawing stays pure. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\nOne shot, no cuts.\n\nSHOT 04-02 | 00–05s | THE PROMISE\nREFS: @REF-001/V27, @REF-001/V28, @CHR-003/V01, @CHR-004/V01, @LOC-008/V05, @PRP-002/V01\nMedium close-up in three-quarter view, camera on the window side of the desk, looking back into the room at the girl's eye level. The girl faces us and looks down at the paper. She does not write. Her mother stands behind her, visible from the chest down to the hands. The mother's right hand comes down and strokes the girl's hair once. The girl speaks without looking up. After the line nobody moves for one second. Cut at the end of that second.\nLIGHT: The left side of the girl's face and the mother's hand are in warm light. The mother above them and the room behind sink into dark brown.\n\nSOUND\nPencil on paper, close and loud. One dry snap, then silence for a second. A chair creak, a hand on hair. NO MUSIC. NO DIALOGUE EXCEPT ONE LINE, in SHOT 04-02: the girl says softly in Turkish: {Sabah bitiririm.}\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 5,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-003/V01",
+    "@CHR-004/V01",
+    "@LOC-008/V05",
+    "@PRP-002/V01",
+    "@REF-001/V27",
+    "@REF-001/V28"
+  ],
+  "sentRefs": [
+    "@CHR-003/V01",
+    "@CHR-004/V01",
+    "@LOC-008/V05",
+    "@PRP-002/V01",
+    "@REF-001/V27",
+    "@REF-001/V28"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-04T11:53:28.160Z",
+  "createdAt": "2026-12-28T11:53:30.261Z",
+  "costCredits": null,
+  "costUsd": 0.5885,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bc7e-8384-76b0-bbf2-8b28628512a1/abb9db56-6c1d-45a8-b079-1ba38ca3f80e.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bc7e-8384-76b0-bbf2-8b28628512a1",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bc7e-8384-76b0-bbf2-8b28628512a1/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bc7e-8384-76b0-bbf2-8b28628512a1/cancel",
+    "expires_at": "2027-01-04T11:53:28.160634+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bc7e-8384-76b0-bbf2-8b28628512a1/abb9db56-6c1d-45a8-b079-1ba38ca3f80e.mp4"
+    }
+  }
+}

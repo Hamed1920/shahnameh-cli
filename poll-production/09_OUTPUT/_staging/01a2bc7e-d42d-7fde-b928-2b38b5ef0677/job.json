@@ -1,0 +1,65 @@
+{
+  "jobId": "J-20261228-B3A",
+  "parentJobId": null,
+  "hfJobId": "01a2bc7e-d42d-7fde-b928-2b38b5ef0677",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 05_v2",
+  "target": "PP-EP002-SC012-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 05_v2 | THE SAME MAN, FOUR CITIES\nDURATION 6 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 05-01 — <<<image_6>>>, then <<<image_7>>>\nSHOT 05-05A — <<<image_8>>>\n\nCHARACTER REFERENCES\nThe lead analyst — <<<image_1>>>\nThe second analyst — <<<image_2>>>\nThe main suspect, in the street camera footage — <<<image_3>>>\n\nLOCATION REFERENCES\nThe control center at night — <<<image_4>>>\n\nVEHICLE REFERENCES\nThe dark van — <<<image_5>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe lead analyst and the second analyst sit side by side at one desk, facing the main monitor. The lead analyst is on frame left, right hand on the keyboard. The second analyst is on frame right, leaning in, both hands on the desk. The monitor stands between them in the center of frame. Seen from behind, their shoulders crowd the picture.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nNight. The control center is lit by its screens. Light from the main monitor falls on the front of both faces. The rows of desks behind them stay dark.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Cold, neutral, almost colorless grade. The monitor is the only key light and the only accent. Sixty percent black, thirty percent cool grey midtones on faces and desk edges. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\n2 shots, 1 hard cut, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 05-01 | 00–04s | FREEZE\nREFS: <<<image_6>>>, <<<image_7>>>, <<<image_1>>>, <<<image_2>>>, <<<image_3>>>, <<<image_4>>>, <<<image_5>>>\nFrom behind and between their shoulders. Street surveillance footage plays inside the monitor bezel, grey, noisy, filmed from a lamp post steeply down onto the pavement: the main suspect in his tan jacket walks away from the open door of the dark van with a bag in his right hand. No building facade in the footage, only pavement, van and man. The camera rushes forward between them to the screen. At 02.5s the lead analyst's finger hits one key, the footage freezes and enlarges to the main suspect's grainy face, and the camera stops hard on it. Cut as the camera stops.\nLIGHT: The two backs are black shapes. The screen is bright but readable.\n\nSHOT 05-05A | 04–06s | THEY KNOW\nREFS: <<<image_8>>>, <<<image_1>>>, <<<image_2>>>, <<<image_4>>>\nReverse angle from beside the monitor, medium close-up in three-quarter view, both faces in one crowded frame, the lead analyst nearer. The faces overlap slightly and fill the frame from forehead to collar. His eyes stop moving. The second analyst turns her head and looks at him. Nobody speaks. Cut on her look, before anyone reacts.\nLIGHT: The monitor lights the front planes of both faces. Half of the second analyst's face stays dark until she turns.\n\nSOUND\nOne loud key hit, then only the quiet hum of machines. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 05_v2 | THE SAME MAN, FOUR CITIES\nDURATION 6 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 05-01 — @REF-001/V29, then @REF-001/V30\nSHOT 05-05A — @REF-001/V31\n\nCHARACTER REFERENCES\nThe lead analyst — @CHR-006/V01\nThe second analyst — @CHR-007/V01\nThe main suspect, in the street camera footage — @CHR-012/V05\n\nLOCATION REFERENCES\nThe control center at night — @LOC-016/V01\n\nVEHICLE REFERENCES\nThe dark van — @VEH-002/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe lead analyst and the second analyst sit side by side at one desk, facing the main monitor. The lead analyst is on frame left, right hand on the keyboard. The second analyst is on frame right, leaning in, both hands on the desk. The monitor stands between them in the center of frame. Seen from behind, their shoulders crowd the picture.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nNight. The control center is lit by its screens. Light from the main monitor falls on the front of both faces. The rows of desks behind them stay dark.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Cold, neutral, almost colorless grade. The monitor is the only key light and the only accent. Sixty percent black, thirty percent cool grey midtones on faces and desk edges. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\n2 shots, 1 hard cut, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 05-01 | 00–04s | FREEZE\nREFS: @REF-001/V29, @REF-001/V30, @CHR-006/V01, @CHR-007/V01, @CHR-012/V05, @LOC-016/V01, @VEH-002/V01\nFrom behind and between their shoulders. Street surveillance footage plays inside the monitor bezel, grey, noisy, filmed from a lamp post steeply down onto the pavement: the main suspect in his tan jacket walks away from the open door of the dark van with a bag in his right hand. No building facade in the footage, only pavement, van and man. The camera rushes forward between them to the screen. At 02.5s the lead analyst's finger hits one key, the footage freezes and enlarges to the main suspect's grainy face, and the camera stops hard on it. Cut as the camera stops.\nLIGHT: The two backs are black shapes. The screen is bright but readable.\n\nSHOT 05-05A | 04–06s | THEY KNOW\nREFS: @REF-001/V31, @CHR-006/V01, @CHR-007/V01, @LOC-016/V01\nReverse angle from beside the monitor, medium close-up in three-quarter view, both faces in one crowded frame, the lead analyst nearer. The faces overlap slightly and fill the frame from forehead to collar. His eyes stop moving. The second analyst turns her head and looks at him. Nobody speaks. Cut on her look, before anyone reacts.\nLIGHT: The monitor lights the front planes of both faces. Half of the second analyst's face stays dark until she turns.\n\nSOUND\nOne loud key hit, then only the quiet hum of machines. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 6,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-006/V01",
+    "@CHR-007/V01",
+    "@CHR-012/V05",
+    "@LOC-016/V01",
+    "@VEH-002/V01",
+    "@REF-001/V29",
+    "@REF-001/V30",
+    "@REF-001/V31"
+  ],
+  "sentRefs": [
+    "@CHR-006/V01",
+    "@CHR-007/V01",
+    "@CHR-012/V05",
+    "@LOC-016/V01",
+    "@VEH-002/V01",
+    "@REF-001/V29",
+    "@REF-001/V30",
+    "@REF-001/V31"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-04T11:54:10.012Z",
+  "createdAt": "2026-12-28T11:54:14.083Z",
+  "costCredits": null,
+  "costUsd": 0.7062,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bc7e-d42d-7fde-b928-2b38b5ef0677/8ec50118-5df6-40ec-a304-99ee0c2cdb35.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bc7e-d42d-7fde-b928-2b38b5ef0677",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bc7e-d42d-7fde-b928-2b38b5ef0677/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bc7e-d42d-7fde-b928-2b38b5ef0677/cancel",
+    "expires_at": "2027-01-04T11:54:10.012283+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bc7e-d42d-7fde-b928-2b38b5ef0677/8ec50118-5df6-40ec-a304-99ee0c2cdb35.mp4"
+    }
+  }
+}

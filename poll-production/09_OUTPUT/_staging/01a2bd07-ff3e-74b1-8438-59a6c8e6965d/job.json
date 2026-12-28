@@ -1,0 +1,58 @@
+{
+  "jobId": "J-20261228-115",
+  "parentJobId": null,
+  "hfJobId": "01a2bd07-ff3e-74b1-8438-59a6c8e6965d",
+  "provider": "api",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Revision Plates",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my7d3mcs9a894",
+    "genId": "gmy7d8nwk9ac",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Revision Plates"
+    }
+  },
+  "model": "muse_image_2_0",
+  "prompt": "Keep the first picture exactly: same camera, room, desk, objects, pose, hands, light and grade. Replace only the girl: she is now the twelve-year-old girl of the character sheet in the second picture, same face with freckles, thick curly ginger red hair to the shoulders with a fringe, same dark cherry sweater. Her hair catches the light of the room naturally. Photorealistic film still, fine grain, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.",
+  "basePrompt": "Keep the first picture exactly: same camera, room, desk, objects, pose, hands, light and grade. Replace only the girl: she is now the twelve-year-old girl of the character sheet in the second picture, same face with freckles, thick curly ginger red hair to the shoulders with a fringe, same dark cherry sweater. Her hair catches the light of the room naturally. Photorealistic film still, fine grain, no text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_my7d3mcs9a894/u18",
+    "studio:ss_my7d3mcs9a894/u19"
+  ],
+  "sentRefs": [
+    "studio:ss_my7d3mcs9a894/u18",
+    "studio:ss_my7d3mcs9a894/u19"
+  ],
+  "createdAt": "2026-12-28T14:22:46.608Z",
+  "costCredits": null,
+  "costUsd": 0.01,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd07-ff3e-74b1-8438-59a6c8e6965d/16ab1792-9b08-4269-9278-0e59ad05d8a4.png"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bd07-ff3e-74b1-8438-59a6c8e6965d",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bd07-ff3e-74b1-8438-59a6c8e6965d/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bd07-ff3e-74b1-8438-59a6c8e6965d/cancel",
+    "expires_at": "2027-01-04T14:22:46.690228+00:00",
+    "images": [
+      {
+        "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd07-ff3e-74b1-8438-59a6c8e6965d/16ab1792-9b08-4269-9278-0e59ad05d8a4.png"
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "jobId": "J-20261228-RDQ",
+  "parentJobId": null,
+  "hfJobId": "01a2bc88-0aea-731a-a493-9cf948235d4e",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 13_v2",
+  "target": "PP-EP002-SC037-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 13_v2 | AFTER THE NIGHT\nDURATION 8 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 13-03 — <<<image_7>>>, then <<<image_8>>>, then <<<image_9>>>\n\nCHARACTER REFERENCES\nThe agent, in her dawn look — <<<image_1>>>\nThe eight-year-old girl — <<<image_2>>>\nThe eight-year-old girl's mother — <<<image_3>>>\n\nLOCATION REFERENCES\nThe street at dawn — <<<image_4>>>\n\nVEHICLE REFERENCES\nThe ambulance, outside — <<<image_5>>>\nThe ambulance, inside, seen through its open rear doors — <<<image_6>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nStreet: the eight-year-old sits on the rear step of the ambulance, facing camera. Her mother sits beside her on frame right, an arm around her. The agent stands in front of them on frame left, her back to camera, hands empty.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nFirst light of dawn. The control center is lit only by soft cold light from screens that are outside the frame. The daughter's room has a small desk lamp that is losing against grey daylight from the window behind the desk. On the street, low sunlight comes from behind the ambulance.\nIn shots 13-01, 13-01A and 13-01B: Normal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Night is still in this room: dim, neutral, monitor light only. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nIn shots 13-02 and 13-03: Very wide-angle lens kept physically close, straight lines stay straight, deep focus. Dawn light from behind the people, soft bounced light on the near side. Natural color, true blacks, detail held in highlights and shadows, fine film grain. No glow filter, no stylized grade.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\nOne shot, no cuts.\n\nSHOT 13-03 | 00–08s | THE SMILE\nREFS: <<<image_7>>>, <<<image_8>>>, <<<image_9>>>, <<<image_1>>>, <<<image_2>>>, <<<image_3>>>, <<<image_4>>>, <<<image_5>>>, <<<image_6>>>\nAt the eight-year-old's eye level, three steps from the ambulance. The agent bends down and strokes the girl's head with her right hand. The girl looks up at her and smiles a little. The agent straightens, turns around and walks toward camera. The camera moves backward at exactly her pace and keeps her the same size in frame. She stops close to the lens on frame left and takes a phone from her right pocket. The camera stops with her. Behind her, the girl and the mother stay where they are. Hold as her thumb touches the screen.\nLIGHT: Low sun behind the ambulance rims the hair of all three. Faces are filled only by soft bounced light. As the agent comes close, the rim stays on her and the street opens wide behind her.\n\nSOUND\nBirds, footsteps on a quiet street. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 13_v2 | AFTER THE NIGHT\nDURATION 8 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 13-03 — @REF-003/V23, then @REF-003/V24, then @REF-003/V25\n\nCHARACTER REFERENCES\nThe agent, in her dawn look — @CHR-002/V03\nThe eight-year-old girl — @CHR-003/V01\nThe eight-year-old girl's mother — @CHR-004/V01\n\nLOCATION REFERENCES\nThe street at dawn — @LOC-001/V03\n\nVEHICLE REFERENCES\nThe ambulance, outside — @VEH-004/V01\nThe ambulance, inside, seen through its open rear doors — @VEH-004/V02\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nStreet: the eight-year-old sits on the rear step of the ambulance, facing camera. Her mother sits beside her on frame right, an arm around her. The agent stands in front of them on frame left, her back to camera, hands empty.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nFirst light of dawn. The control center is lit only by soft cold light from screens that are outside the frame. The daughter's room has a small desk lamp that is losing against grey daylight from the window behind the desk. On the street, low sunlight comes from behind the ambulance.\nIn shots 13-01, 13-01A and 13-01B: Normal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Night is still in this room: dim, neutral, monitor light only. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nIn shots 13-02 and 13-03: Very wide-angle lens kept physically close, straight lines stay straight, deep focus. Dawn light from behind the people, soft bounced light on the near side. Natural color, true blacks, detail held in highlights and shadows, fine film grain. No glow filter, no stylized grade.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\nOne shot, no cuts.\n\nSHOT 13-03 | 00–08s | THE SMILE\nREFS: @REF-003/V23, @REF-003/V24, @REF-003/V25, @CHR-002/V03, @CHR-003/V01, @CHR-004/V01, @LOC-001/V03, @VEH-004/V01, @VEH-004/V02\nAt the eight-year-old's eye level, three steps from the ambulance. The agent bends down and strokes the girl's head with her right hand. The girl looks up at her and smiles a little. The agent straightens, turns around and walks toward camera. The camera moves backward at exactly her pace and keeps her the same size in frame. She stops close to the lens on frame left and takes a phone from her right pocket. The camera stops with her. Behind her, the girl and the mother stay where they are. Hold as her thumb touches the screen.\nLIGHT: Low sun behind the ambulance rims the hair of all three. Faces are filled only by soft bounced light. As the agent comes close, the rim stays on her and the street opens wide behind her.\n\nSOUND\nBirds, footsteps on a quiet street. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 8,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-002/V03",
+    "@CHR-003/V01",
+    "@CHR-004/V01",
+    "@LOC-001/V03",
+    "@VEH-004/V01",
+    "@VEH-004/V02",
+    "@REF-003/V23",
+    "@REF-003/V24",
+    "@REF-003/V25"
+  ],
+  "sentRefs": [
+    "@CHR-002/V03",
+    "@CHR-003/V01",
+    "@CHR-004/V01",
+    "@LOC-001/V03",
+    "@VEH-004/V01",
+    "@VEH-004/V02",
+    "@REF-003/V23",
+    "@REF-003/V24",
+    "@REF-003/V25"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-04T12:04:04.218Z",
+  "createdAt": "2026-12-28T12:04:04.944Z",
+  "costCredits": null,
+  "costUsd": 0.9416,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bc88-0aea-731a-a493-9cf948235d4e/2875806b-0068-42bb-ac0c-1b21f6dc674b.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bc88-0aea-731a-a493-9cf948235d4e",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bc88-0aea-731a-a493-9cf948235d4e/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bc88-0aea-731a-a493-9cf948235d4e/cancel",
+    "expires_at": "2027-01-04T12:04:04.218992+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bc88-0aea-731a-a493-9cf948235d4e/2875806b-0068-42bb-ac0c-1b21f6dc674b.mp4"
+    }
+  }
+}

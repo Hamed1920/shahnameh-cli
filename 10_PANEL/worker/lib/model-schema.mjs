@@ -44,8 +44,11 @@ export function hasHiggsfieldDrafts(entry) {
  * added upload, a different sound setting, or the reviewer unticking "Finish this exact draft"
  * (`decision.convert === false`). `reuse` is the approved draft's exact prompt and images being
  * available (refs unchanged, prompt and sentRefs on the sidecar); finishing needs it.
+ *
+ * A draft is only known to the provider that made it (`entry.api` marks the API's catalogue), and the
+ * API's can be finished until `draftExpiresAt`. The panel says the same (newGenerationNote, lib/finalize.ts).
  */
-export function finishesDraft({ decision, sidecar, refs, entry, cfg }) {
+export function finishesDraft({ decision, sidecar, refs, entry, cfg, now = Date.now() }) {
   const refsSame = JSON.stringify(refs ?? sidecar.refs ?? []) === JSON.stringify(sidecar.refs ?? [])
   const reuse = Boolean(refsSame && typeof sidecar.prompt === 'string' && sidecar.prompt.trim() && Array.isArray(sidecar.sentRefs))
   const wasSound = sidecar.params?.generate_audio === undefined ? true : String(sidecar.params.generate_audio) !== 'false'
@@ -54,7 +57,9 @@ export function finishesDraft({ decision, sidecar, refs, entry, cfg }) {
     (typeof decision.sound !== 'boolean' || decision.sound === wasSound)
   const convert = Boolean(
     cfg?.useHiggsfieldDrafts !== false && decision.convert !== false && untouched && reuse &&
-    sidecar.hfDraft === true && sidecar.hfJobId && hasHiggsfieldDrafts(entry),
+    sidecar.hfDraft === true && sidecar.hfJobId && hasHiggsfieldDrafts(entry) &&
+    (sidecar.provider ?? 'cli') === (entry.api ? 'api' : 'cli') &&
+    !(sidecar.draftExpiresAt && Date.parse(sidecar.draftExpiresAt) <= now),
   )
   return { convert, reuse }
 }

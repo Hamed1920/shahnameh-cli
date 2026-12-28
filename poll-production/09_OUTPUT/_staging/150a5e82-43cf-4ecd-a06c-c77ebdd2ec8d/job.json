@@ -1,0 +1,94 @@
+{
+  "jobId": "J-20261228-BBD",
+  "parentJobId": null,
+  "hfJobId": "150a5e82-43cf-4ecd-a06c-c77ebdd2ec8d",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Revision Plates",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my7d3mcs9a894",
+    "genId": "gmy7dpsircju",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Revision Plates"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Edit the first picture. Keep everything exactly: camera, alley, house with red awning and lamp-lit iron door, garbage truck with the two collectors, parked black sedan, lamps, light and grade. Add only this: the dark delivery scooter with the orange box of the second picture has just stopped at the left curb directly in front of the lamp-lit iron door. The courier of the third picture, black jacket and black helmet, sits on it, true to scale. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+  "basePrompt": "Edit the first picture. Keep everything exactly: camera, alley, house with red awning and lamp-lit iron door, garbage truck with the two collectors, parked black sedan, lamps, light and grade. Add only this: the dark delivery scooter with the orange box of the second picture has just stopped at the left curb directly in front of the lamp-lit iron door. The courier of the third picture, black jacket and black helmet, sits on it, true to scale. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_my7d3mcs9a894/u69",
+    "studio:ss_my7d3mcs9a894/u70",
+    "studio:ss_my7d3mcs9a894/u71"
+  ],
+  "sentRefs": [
+    "studio:ss_my7d3mcs9a894/u69",
+    "studio:ss_my7d3mcs9a894/u70",
+    "studio:ss_my7d3mcs9a894/u71"
+  ],
+  "createdAt": "2026-12-28T14:36:47.604Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261228_143622_150a5e82-43cf-4ecd-a06c-c77ebdd2ec8d.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-28T14:36:22.097707Z",
+      "display_name": "Seedream 5.5",
+      "id": "150a5e82-43cf-4ecd-a06c-c77ebdd2ec8d",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/93e12902-904a-4b03-8a2d-48f72eb7a223.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "7089adb6-c4dd-44d7-8f3d-307cb92c308b",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/7089adb6-c4dd-44d7-8f3d-307cb92c308b.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "318c0cc6-d958-4211-9d9d-3cd7fdeccd32",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/318c0cc6-d958-4211-9d9d-3cd7fdeccd32.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "01bd183a-d551-44ad-a8b7-f39032352d19",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/01bd183a-d551-44ad-a8b7-f39032352d19.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Edit the first picture. Keep everything exactly: camera, alley, house with red awning and lamp-lit iron door, garbage truck with the two collectors, parked black sedan, lamps, light and grade. Add only this: the dark delivery scooter with the orange box of the second picture has just stopped at the left curb directly in front of the lamp-lit iron door. The courier of the third picture, black jacket and black helmet, sits on it, true to scale. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261228_143622_150a5e82-43cf-4ecd-a06c-c77ebdd2ec8d.png",
+      "status": "completed"
+    }
+  ]
+}

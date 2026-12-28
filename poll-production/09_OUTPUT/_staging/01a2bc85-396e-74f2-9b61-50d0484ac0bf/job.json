@@ -1,0 +1,59 @@
+{
+  "jobId": "J-20261228-HTQ",
+  "parentJobId": null,
+  "hfJobId": "01a2bc85-396e-74f2-9b61-50d0484ac0bf",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 10B_v1",
+  "target": "PP-EP002-SC029-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 10B_v1 | THE WAY OUT\nDURATION 4 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 10B-05 — <<<image_5>>>\n\nCHARACTER REFERENCES\nThe agent, graphite sweater, hair tied back, bareheaded — <<<image_1>>>\nThe eight-year-old girl — <<<image_2>>>\nThe eight-year-old girl's mother — <<<image_3>>>\n\nLOCATION REFERENCES\nThe entrance hall without electricity — <<<image_4>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe agent carries the eight-year-old girl on her left arm, the girl's arms around her neck. The mother walks close beside them and lights the way with one white hand torch. They walk with real steps: every foot lands on a step, bodies rise and sink with the weight, the girl's hair moves. Nobody floats and nobody stands still while the background moves. The camera has a different place in every shot and stays fixed in the building while the three pass through it.\nThe way is always the same: corridor, stairs down, entrance hall with the mailboxes, street door, pavement.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nThe building has NO ELECTRICITY in this block. In the reference images some lamps are on; here every ceiling lamp, wall lamp and window of the building is dead and black. There is no red light and no emergency light. The only light sources are the ones named in the shots: small white hand torches of the officers and weak street light from outside. Outside, the street lamp and the blue light of the waiting ambulance.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field. Neutral, almost colorless night grade: no blue wash, no teal. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\nOne shot, no cuts.\n\nSHOT 10B-05 | 00–04s | THE HALL\nREFS: <<<image_5>>>, <<<image_1>>>, <<<image_2>>>, <<<image_3>>>\nIn the black entrance hall, camera close to the wall opposite the mailboxes. The metal mailboxes hang on the right wall, the iron-grille street door with dim grey glass closes the hall on frame left. The three have just crossed the hall: the agent with the girl on her arm and the mother beside her stand close together at the street door, seen from behind. The girl hides her face in the agent's neck. The mother's torch glides over the mailboxes and the door. The agent pushes the door open and cold grey street light falls in. They go out.\nLIGHT: The ceiling lamps are off. Only the torch beam on metal and glass, then a little grey light from the street.\n\nSOUND\nA muffled alarm getting weaker floor by floor, boots and house shoes on marble, breathing, a hand on a rail, the iron street door. Outside: open quiet air, one breath. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 10B_v1 | THE WAY OUT\nDURATION 4 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 10B-05 — @REF-002/V38\n\nCHARACTER REFERENCES\nThe agent, graphite sweater, hair tied back, bareheaded — @CHR-002/V02\nThe eight-year-old girl — @CHR-003/V01\nThe eight-year-old girl's mother — @CHR-004/V01\n\nLOCATION REFERENCES\nThe entrance hall without electricity — @LOC-020/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe agent carries the eight-year-old girl on her left arm, the girl's arms around her neck. The mother walks close beside them and lights the way with one white hand torch. They walk with real steps: every foot lands on a step, bodies rise and sink with the weight, the girl's hair moves. Nobody floats and nobody stands still while the background moves. The camera has a different place in every shot and stays fixed in the building while the three pass through it.\nThe way is always the same: corridor, stairs down, entrance hall with the mailboxes, street door, pavement.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nThe building has NO ELECTRICITY in this block. In the reference images some lamps are on; here every ceiling lamp, wall lamp and window of the building is dead and black. There is no red light and no emergency light. The only light sources are the ones named in the shots: small white hand torches of the officers and weak street light from outside. Outside, the street lamp and the blue light of the waiting ambulance.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field. Neutral, almost colorless night grade: no blue wash, no teal. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\nOne shot, no cuts.\n\nSHOT 10B-05 | 00–04s | THE HALL\nREFS: @REF-002/V38, @CHR-002/V02, @CHR-003/V01, @CHR-004/V01\nIn the black entrance hall, camera close to the wall opposite the mailboxes. The metal mailboxes hang on the right wall, the iron-grille street door with dim grey glass closes the hall on frame left. The three have just crossed the hall: the agent with the girl on her arm and the mother beside her stand close together at the street door, seen from behind. The girl hides her face in the agent's neck. The mother's torch glides over the mailboxes and the door. The agent pushes the door open and cold grey street light falls in. They go out.\nLIGHT: The ceiling lamps are off. Only the torch beam on metal and glass, then a little grey light from the street.\n\nSOUND\nA muffled alarm getting weaker floor by floor, boots and house shoes on marble, breathing, a hand on a rail, the iron street door. Outside: open quiet air, one breath. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 4,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-002/V02",
+    "@CHR-003/V01",
+    "@CHR-004/V01",
+    "@LOC-020/V01",
+    "@REF-002/V38"
+  ],
+  "sentRefs": [
+    "@CHR-002/V02",
+    "@CHR-003/V01",
+    "@CHR-004/V01",
+    "@LOC-020/V01",
+    "@REF-002/V38"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-04T12:00:36.646Z",
+  "createdAt": "2026-12-28T12:00:42.666Z",
+  "costCredits": null,
+  "costUsd": 0.4708,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bc85-396e-74f2-9b61-50d0484ac0bf/bc38f89e-e0ed-4bb4-8cbf-9c2ed18ffe6f.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bc85-396e-74f2-9b61-50d0484ac0bf",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bc85-396e-74f2-9b61-50d0484ac0bf/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bc85-396e-74f2-9b61-50d0484ac0bf/cancel",
+    "expires_at": "2027-01-04T12:00:36.646097+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bc85-396e-74f2-9b61-50d0484ac0bf/bc38f89e-e0ed-4bb4-8cbf-9c2ed18ffe6f.mp4"
+    }
+  }
+}

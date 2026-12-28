@@ -1,0 +1,69 @@
+{
+  "jobId": "J-20261228-V4F",
+  "parentJobId": null,
+  "hfJobId": "01a2bc83-33da-7836-8034-456dd98b767b",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 09A_v2",
+  "target": "PP-EP002-SC023-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 09A_v2 | FROM OUTSIDE THE FRAME\nDURATION 8 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 09A V2-03 — <<<image_8>>>\nSHOT 09A V2-04 — <<<image_9>>>\nSHOT 09A V2-06 — <<<image_10>>>\n\nCHARACTER REFERENCES\nThe door guard — <<<image_1>>>\nField officer A, navy field jacket — <<<image_2>>>\nField officer B, charcoal field jacket — <<<image_3>>>\nThe eight-year-old girl — <<<image_4>>>\nThe eight-year-old girl's mother — <<<image_5>>>\n\nLOCATION REFERENCES\nThe middle-floor corridor with two doors facing each other — <<<image_6>>>\nThe girl's front door, seen from inside — <<<image_7>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe electricity is still on. The guard stands alone in the corridor with his back to the right door. Nobody else is visible: until the hand appears no second person, no shadow, no shoulder and no shape is in any picture. Field officer A and field officer B come from outside the frame. The guard sees nothing and we see nothing.\nThe girl's apartment door opens INWARD, toward the mother and the girl.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nNight. One weak ceiling lamp in the corridor, the stairwell beside it dark. Warm ceiling lamp in the girl's hallway.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field. Neutral, almost colorless night grade: no blue wash, no teal. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\n3 shots, 2 hard cuts, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 09A V2-03 | 00–03s | HE HEARS SOMETHING\nREFS: <<<image_8>>>, <<<image_1>>>, <<<image_6>>>\nTight profile, his face on frame right looking left, the empty bright wall of the corridor on frame left. The lighter stops. He holds his breath and listens. Only he is in frame.\nLIGHT: Forehead and nose lit from above, the eye a dark hollow.\n\nSHOT 09A V2-04 | 03–05s | THE HAND\nREFS: <<<image_9>>>, <<<image_1>>>, <<<image_2>>>, <<<image_3>>>, <<<image_6>>>\nThe same tight profile, tighter. From behind the edge of the frame on the right a black glove shoots in and closes over his mouth. His eye opens wide in shock. A second glove takes his collar from below. In one pull he is torn out of the frame to the right. The frame is left with the empty wall. For an instant a navy sleeve and a charcoal sleeve are seen, no faces.\nLIGHT: His wide eye fully lit for one moment.\n\nSHOT 09A V2-06 | 05–08s | THE DOOR OPENS TOWARD THEM\nREFS: <<<image_10>>>, <<<image_4>>>, <<<image_5>>>, <<<image_7>>>\nInside the hallway, side view close to the wall beside the door, the mother's hand on the handle in the foreground, the girl behind her. The mother pulls. The door swings inward, toward her, its edge passes close to the lens and she steps back to let it. White smoke stands in the doorway and rolls over the threshold. The girl grabs her mother's sweater with both hands. They do not go out. Hold.\nLIGHT: Warm lamp from behind, the smoke white, both faces half lit.\n\nSOUND\nA humming lamp, a lighter clicking. The click stops. A breath cut off, cloth, one lighter falling on stone. A door handle, hinges, the hiss of smoke. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 09A_v2 | FROM OUTSIDE THE FRAME\nDURATION 8 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 09A V2-03 — @REF-002/V17\nSHOT 09A V2-04 — @REF-002/V18\nSHOT 09A V2-06 — @REF-002/V19\n\nCHARACTER REFERENCES\nThe door guard — @CHR-014/V01\nField officer A, navy field jacket — @CHR-009/V02\nField officer B, charcoal field jacket — @CHR-010/V02\nThe eight-year-old girl — @CHR-003/V01\nThe eight-year-old girl's mother — @CHR-004/V01\n\nLOCATION REFERENCES\nThe middle-floor corridor with two doors facing each other — @LOC-005/V01\nThe girl's front door, seen from inside — @LOC-011/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe electricity is still on. The guard stands alone in the corridor with his back to the right door. Nobody else is visible: until the hand appears no second person, no shadow, no shoulder and no shape is in any picture. Field officer A and field officer B come from outside the frame. The guard sees nothing and we see nothing.\nThe girl's apartment door opens INWARD, toward the mother and the girl.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nNight. One weak ceiling lamp in the corridor, the stairwell beside it dark. Warm ceiling lamp in the girl's hallway.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field. Neutral, almost colorless night grade: no blue wash, no teal. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\n3 shots, 2 hard cuts, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 09A V2-03 | 00–03s | HE HEARS SOMETHING\nREFS: @REF-002/V17, @CHR-014/V01, @LOC-005/V01\nTight profile, his face on frame right looking left, the empty bright wall of the corridor on frame left. The lighter stops. He holds his breath and listens. Only he is in frame.\nLIGHT: Forehead and nose lit from above, the eye a dark hollow.\n\nSHOT 09A V2-04 | 03–05s | THE HAND\nREFS: @REF-002/V18, @CHR-014/V01, @CHR-009/V02, @CHR-010/V02, @LOC-005/V01\nThe same tight profile, tighter. From behind the edge of the frame on the right a black glove shoots in and closes over his mouth. His eye opens wide in shock. A second glove takes his collar from below. In one pull he is torn out of the frame to the right. The frame is left with the empty wall. For an instant a navy sleeve and a charcoal sleeve are seen, no faces.\nLIGHT: His wide eye fully lit for one moment.\n\nSHOT 09A V2-06 | 05–08s | THE DOOR OPENS TOWARD THEM\nREFS: @REF-002/V19, @CHR-003/V01, @CHR-004/V01, @LOC-011/V01\nInside the hallway, side view close to the wall beside the door, the mother's hand on the handle in the foreground, the girl behind her. The mother pulls. The door swings inward, toward her, its edge passes close to the lens and she steps back to let it. White smoke stands in the doorway and rolls over the threshold. The girl grabs her mother's sweater with both hands. They do not go out. Hold.\nLIGHT: Warm lamp from behind, the smoke white, both faces half lit.\n\nSOUND\nA humming lamp, a lighter clicking. The click stops. A breath cut off, cloth, one lighter falling on stone. A door handle, hinges, the hiss of smoke. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 8,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-014/V01",
+    "@CHR-009/V02",
+    "@CHR-010/V02",
+    "@CHR-003/V01",
+    "@CHR-004/V01",
+    "@LOC-005/V01",
+    "@LOC-011/V01",
+    "@REF-002/V17",
+    "@REF-002/V18",
+    "@REF-002/V19"
+  ],
+  "sentRefs": [
+    "@CHR-014/V01",
+    "@CHR-009/V02",
+    "@CHR-010/V02",
+    "@CHR-003/V01",
+    "@CHR-004/V01",
+    "@LOC-005/V01",
+    "@LOC-011/V01",
+    "@REF-002/V17",
+    "@REF-002/V18",
+    "@REF-002/V19"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-04T11:58:58.275Z",
+  "createdAt": "2026-12-28T11:59:01.709Z",
+  "costCredits": null,
+  "costUsd": 0.9416,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bc83-33da-7836-8034-456dd98b767b/f4338af5-7c3d-43bc-946a-87d3f43ed652.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bc83-33da-7836-8034-456dd98b767b",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bc83-33da-7836-8034-456dd98b767b/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bc83-33da-7836-8034-456dd98b767b/cancel",
+    "expires_at": "2027-01-04T11:58:58.275966+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bc83-33da-7836-8034-456dd98b767b/f4338af5-7c3d-43bc-946a-87d3f43ed652.mp4"
+    }
+  }
+}

@@ -370,6 +370,40 @@ test('estimate: a price list in words is rate x seconds, and never a guess', asy
   plan.estimateBody = null
 })
 
+const DRAFTS = JSON.parse(fs.readFileSync(new URL('./API_CATALOG.json', import.meta.url), 'utf8')).models.seedance_2_5
+const FINISH = { prompt: 'a lake', duration: 10, resolution: '1080p', aspect_ratio: '16:9', generate_audio: true, draft: false, draft_job_id: '01a2bc3a-faa8-7031-aaf9-7a2fabe23bc2', image_references: [png] }
+
+test('a draft says draft: true; finishing one sends only its id and the resolution, and uploads nothing', async () => {
+  await provider.create({ jobId: 'J-D1', model: 'seedance_2_5', params: { prompt: 'a lake', duration: 10, resolution: '480p', draft: true }, entry: DRAFTS, cfg: CFG })
+  await provider.create({ jobId: 'J-D2', model: 'seedance_2_5', params: FINISH, entry: DRAFTS, cfg: CFG })
+  const sent = calls.filter((c) => c.method === 'POST' && c.route.startsWith('bytedance/'))
+  assert.equal(sent[0].route, 'bytedance/seedance-2.5/text-to-video')
+  assert.equal(sent[0].body.draft, true)
+  assert.equal(sent[1].route, 'bytedance/seedance-2.5/finalize-draft')
+  assert.deepEqual(sent[1].body, { draft_id: FINISH.draft_job_id, resolution: '1080p' })
+  assert.equal(calls.filter((c) => c.route.startsWith('files/')).length, 0)
+})
+
+test('a finish is never turned into a generation by a catalogue without the endpoint', async () => {
+  const r = await provider.create({ jobId: 'J-D3', model: 'seedance_2_5', params: FINISH, entry: { ...DRAFTS, api: { ...DRAFTS.api, finalize: undefined } }, cfg: CFG })
+  assert.equal(r.outcome, 'failed')
+  assert.equal(calls.filter((c) => c.method === 'POST').length, 0)
+})
+
+test('pricing a finish: its own answer in either wording, else the documented same rate; a refused draft has no price', async () => {
+  plan.estimateBody = { type: 'description', pricing_description: 'Rate in USD per second of the draft: $0.6518 (1080p).' }
+  assert.equal((await provider.estimate('seedance_2_5', FINISH, { entry: DRAFTS })).amount.value, 6.518)
+  assert.equal(calls.at(-1).route, 'estimate/bytedance/seedance-2.5/finalize-draft')
+  plan.estimateBody = { type: 'description', pricing_description: 'See the pricing page.' }
+  assert.equal((await provider.estimate('seedance_2_5', FINISH, { entry: DRAFTS })).amount, null)
+  assert.equal(calls.at(-1).route, 'estimate/bytedance/seedance-2.5/reference-to-video')
+  plan.estimateBody = null
+  plan.estimate = [{ status: 400, detail: 'Completed Seedance 2.5 draft not found' }]
+  const gone = await provider.estimate('seedance_2_5', FINISH, { entry: DRAFTS })
+  assert.equal(gone.amount, null)
+  assert.match(gone.error, /draft not found/)
+})
+
 test('priceFromDescription: video input uses the dearer list; audio and images do not', () => {
   assert.equal(priceFromDescription(LIST_WITH_VIDEO, { duration: 10, resolution: '1080p', video_references: ['v.mp4'] }), 7.858)
   assert.equal(priceFromDescription(LIST_WITH_VIDEO, { duration: 10, resolution: '1080p', audio_references: ['a.wav'] }), 6.518)

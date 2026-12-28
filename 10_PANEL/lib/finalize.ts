@@ -73,15 +73,44 @@ export function addAmounts(a: Amount | null, b: Amount | null): Amount | null {
   return { unit: a.unit, value: a.unit === 'usd' ? roundUsd(a.value + b.value) : a.value + b.value }
 }
 
+/** What a take's own record says about finishing it: a real Higgsfield draft or an ordinary 480p, and until when. */
+export interface DraftInfo { hfDraft: boolean; expiresAt: string | null }
+
+export const draftInfo = (s: { hfDraft?: boolean; draftExpiresAt?: string } | null | undefined): DraftInfo =>
+  ({ hfDraft: s?.hfDraft === true, expiresAt: s?.draftExpiresAt ?? null })
+
 /**
- * Why a 1080p of this draft is a new generation because of how it is made, or null
- * when both the draft and the 1080p go through the CLI (the only way a draft itself
- * can be finished). `next` is the switch as it stands, `draft` the draft's own record.
+ * Why a 1080p of this draft is a new generation because of how it is made, or null when
+ * the draft itself can be finished: made by the provider switched on now, as a real draft,
+ * not past Higgsfield's seven days on the API, and not finished before. `next` is the switch
+ * as it stands, `draft` the draft's own record. The worker decides the same (finishesDraft).
  */
-export function newGenerationNote(next: Provider, draft: Provider): string | null {
-  if (next === 'api') return 'The 1080p runs through the Higgsfield API: it is a new generation and may differ from the draft.'
-  if (draft === 'api') return 'This draft was made through the Higgsfield API, so the 1080p is a new generation and may differ from it.'
+export function newGenerationNote(next: Provider, draft: Provider, info: DraftInfo | null = null, made = 0, now = Date.now()): string | null {
+  if (next !== draft) {
+    return next === 'api'
+      ? 'This draft was made through the CLI, so through the Higgsfield API the 1080p is a new generation and may differ from it.'
+      : 'This draft was made through the Higgsfield API, so through the CLI the 1080p is a new generation and may differ from it.'
+  }
+  if (next === 'api' && !info?.hfDraft) return 'This take is an ordinary 480p video, not a Higgsfield draft, so the 1080p is a new generation and may differ from it.'
+  if (next === 'api' && info?.expiresAt && Date.parse(info.expiresAt) <= now) return 'Higgsfield keeps an API draft for seven days and this one is past that, so the 1080p is a new generation and may differ from it.'
+  if (made > 0) return 'A draft is finished once and this one already has a 1080p, so another is a new generation and may differ from it.'
   return null
+}
+
+/**
+ * The deadline on a real API draft, for people to read beside it: until when its 1080p is this very
+ * video. Null when there is none to state (a CLI draft, an ordinary 480p, one already finished);
+ * those say why through newGenerationNote. `urgent` in the last two days and once it has passed.
+ */
+export function draftDeadline(draft: Provider, info: DraftInfo | null, made = 0, now = Date.now()): { text: string; urgent: boolean } | null {
+  if (draft !== 'api' || !info?.hfDraft || !info.expiresAt || made > 0) return null
+  const end = Date.parse(info.expiresAt)
+  if (!Number.isFinite(end)) return null
+  const on = new Date(end).toLocaleString('en-GB', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' })
+  if (end <= now) return { text: `The 7 days to finish this draft ended on ${on}. A 1080p is now made from scratch and may look different.`, urgent: true }
+  const hours = Math.floor((end - now) / 3600_000)
+  const left = hours >= 48 ? `${Math.floor(hours / 24)} days left` : hours >= 1 ? `${hours} hour${hours === 1 ? '' : 's'} left` : 'less than an hour left'
+  return { text: `Send to 1080p by ${on} (${left}) to get this exact video. After that a 1080p is made from scratch and may look different.`, urgent: hours < 48 }
 }
 
 /** What a Retry has to say when it will not run the way it did: null when it will. */

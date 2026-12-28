@@ -1,0 +1,52 @@
+{
+  "jobId": "J-20261228-GTE",
+  "parentJobId": null,
+  "hfJobId": "01a2bd0a-ddcd-7de6-a7de-996847c888fb",
+  "provider": "api",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Revision Plates",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my7d3mcs9a894",
+    "genId": "gmy7dcbo01te",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Revision Plates"
+    }
+  },
+  "model": "muse_image_2_0",
+  "prompt": "Photorealistic film still, night after rain, the narrow alley of the first picture, on the pavement at the rear corner of the orange garbage truck. The two men of the character sheets, same faces, are taking off their orange garbage collector clothes: the older one with stubble pulls the orange jacket off his arms, under it his navy field jacket is already visible; the younger one with black hair throws his orange vest into the open side compartment of the truck, under it he wears a charcoal field jacket. A pile of orange clothes and gloves lies inside the compartment. Both faces clearly visible in the light of the street lamp, quiet, fast, professional. Behind them, across the alley, the grey house with the red awning and the lamp-lit iron door. Medium shot at chest height. Fine grain, no text, no weapons.",
+  "basePrompt": "Photorealistic film still, night after rain, the narrow alley of the first picture, on the pavement at the rear corner of the orange garbage truck. The two men of the character sheets, same faces, are taking off their orange garbage collector clothes: the older one with stubble pulls the orange jacket off his arms, under it his navy field jacket is already visible; the younger one with black hair throws his orange vest into the open side compartment of the truck, under it he wears a charcoal field jacket. A pile of orange clothes and gloves lies inside the compartment. Both faces clearly visible in the light of the street lamp, quiet, fast, professional. Behind them, across the alley, the grey house with the red awning and the lamp-lit iron door. Medium shot at chest height. Fine grain, no text, no weapons.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [],
+  "sentRefs": [],
+  "createdAt": "2026-12-28T14:25:53.850Z",
+  "costCredits": null,
+  "costUsd": 0.01,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd0a-ddcd-7de6-a7de-996847c888fb/abb51881-4039-40a7-9df1-2b67e47a1517.png"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bd0a-ddcd-7de6-a7de-996847c888fb",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bd0a-ddcd-7de6-a7de-996847c888fb/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bd0a-ddcd-7de6-a7de-996847c888fb/cancel",
+    "expires_at": "2027-01-04T14:25:47.022637+00:00",
+    "images": [
+      {
+        "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd0a-ddcd-7de6-a7de-996847c888fb/abb51881-4039-40a7-9df1-2b67e47a1517.png"
+      }
+    ]
+  }
+}

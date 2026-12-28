@@ -1,0 +1,60 @@
+{
+  "jobId": "J-20261228-T51",
+  "parentJobId": null,
+  "hfJobId": "01a2bd0c-4984-7fd0-9d34-4206f76a4b41",
+  "provider": "api",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Revision Plates",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my7d3mcs9a894",
+    "genId": "gmy7df9ghpvc",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Revision Plates"
+    }
+  },
+  "model": "muse_image_2_0",
+  "prompt": "Photorealistic film still, early dawn after rain. Inside the back seat of the parked black sedan. The old man of the character sheet, same face, white hair, dark tweed overcoat over a black turtleneck, sits in the back seat; the camera is close in front of him and slightly to his left, his face in three-quarter view, tired, heavy, eyes looking to the open door on frame right. A small handheld radio in his left hand low in frame. Through the car windows behind and beside him, soft but clearly recognizable, the same alley as in the first picture in pale dawn light: the grey plaster house with the red awning and the iron-grille door at an angle, parked cars, wet asphalt. Exposure holds the background. Natural color, soft shadow inside the car, fine grain, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+  "basePrompt": "Photorealistic film still, early dawn after rain. Inside the back seat of the parked black sedan. The old man of the character sheet, same face, white hair, dark tweed overcoat over a black turtleneck, sits in the back seat; the camera is close in front of him and slightly to his left, his face in three-quarter view, tired, heavy, eyes looking to the open door on frame right. A small handheld radio in his left hand low in frame. Through the car windows behind and beside him, soft but clearly recognizable, the same alley as in the first picture in pale dawn light: the grey plaster house with the red awning and the iron-grille door at an angle, parked cars, wet asphalt. Exposure holds the background. Natural color, soft shadow inside the car, fine grain, no text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_my7d3mcs9a894/u50",
+    "studio:ss_my7d3mcs9a894/u51",
+    "studio:ss_my7d3mcs9a894/u52"
+  ],
+  "sentRefs": [
+    "studio:ss_my7d3mcs9a894/u50",
+    "studio:ss_my7d3mcs9a894/u51",
+    "studio:ss_my7d3mcs9a894/u52"
+  ],
+  "createdAt": "2026-12-28T14:27:38.187Z",
+  "costCredits": null,
+  "costUsd": 0.01,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd0c-4984-7fd0-9d34-4206f76a4b41/100beb38-6c62-4771-aba2-0c6a67db89bc.png"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bd0c-4984-7fd0-9d34-4206f76a4b41",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bd0c-4984-7fd0-9d34-4206f76a4b41/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bd0c-4984-7fd0-9d34-4206f76a4b41/cancel",
+    "expires_at": "2027-01-04T14:27:30.070169+00:00",
+    "images": [
+      {
+        "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd0c-4984-7fd0-9d34-4206f76a4b41/100beb38-6c62-4771-aba2-0c6a67db89bc.png"
+      }
+    ]
+  }
+}

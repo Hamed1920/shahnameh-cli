@@ -1,0 +1,55 @@
+{
+  "jobId": "J-20261228-TV2",
+  "parentJobId": null,
+  "hfJobId": "01a2bc80-b27d-7ec3-97ed-3a7c1347885c",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 06_v1",
+  "target": "PP-EP002-SC017-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 06_v1 | A MESSAGE SHE CANNOT ANSWER\nDURATION 4 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 06-02 — <<<image_3>>>\n\nCHARACTER REFERENCES\nThe agent, in her courier look, helmet off — <<<image_1>>>\n\nLOCATION REFERENCES\nThe upper-floor landing — <<<image_2>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nUpper-floor landing: the agent stands with her back against the left wall, beside a closed apartment door, facing the stairs on the right. The helmet hangs from her left hand, her right hand is free.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nNight in all three places. The daughter's room is lit by one small desk lamp. The upper-floor landing is unlit, with weak street light from a window at its far end. Outside, the sky is black and only two windows of the building glow, side by side on the same middle floor, on the right half of the facade.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Two temperatures: brown-amber in the daughter's room, neutral and almost colorless on the landing and the street. In every picture one small light is the accent and most of the frame is dark. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\nOne shot, no cuts.\n\nSHOT 06-02 | 00–04s | HALF A SMILE\nREFS: <<<image_3>>>, <<<image_1>>>, <<<image_2>>>\nClose-up on the landing in three-quarter view, camera locked. The agent raises a modern thin touchscreen smartphone with her right hand. Its light reaches only the lower half of her face. She reads and smiles for one breath. Her thumb stays above the screen and does not type. The smile closes like a door. She turns the phone off, her face falls into darkness and she turns her head toward the stairs. Cut hard as she turns.\nLIGHT: The phone is the only light on her, dim and neutral, eyes barely readable. When it goes off, only a grey outline from the far window remains.\n\nSOUND\nA quiet landing, one phone vibration, cloth. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 06_v1 | A MESSAGE SHE CANNOT ANSWER\nDURATION 4 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 06-02 — @REF-002/V02\n\nCHARACTER REFERENCES\nThe agent, in her courier look, helmet off — @CHR-002/V01\n\nLOCATION REFERENCES\nThe upper-floor landing — @LOC-006/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nUpper-floor landing: the agent stands with her back against the left wall, beside a closed apartment door, facing the stairs on the right. The helmet hangs from her left hand, her right hand is free.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nNight in all three places. The daughter's room is lit by one small desk lamp. The upper-floor landing is unlit, with weak street light from a window at its far end. Outside, the sky is black and only two windows of the building glow, side by side on the same middle floor, on the right half of the facade.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Two temperatures: brown-amber in the daughter's room, neutral and almost colorless on the landing and the street. In every picture one small light is the accent and most of the frame is dark. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\nOne shot, no cuts.\n\nSHOT 06-02 | 00–04s | HALF A SMILE\nREFS: @REF-002/V02, @CHR-002/V01, @LOC-006/V01\nClose-up on the landing in three-quarter view, camera locked. The agent raises a modern thin touchscreen smartphone with her right hand. Its light reaches only the lower half of her face. She reads and smiles for one breath. Her thumb stays above the screen and does not type. The smile closes like a door. She turns the phone off, her face falls into darkness and she turns her head toward the stairs. Cut hard as she turns.\nLIGHT: The phone is the only light on her, dim and neutral, eyes barely readable. When it goes off, only a grey outline from the far window remains.\n\nSOUND\nA quiet landing, one phone vibration, cloth. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 4,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-002/V01",
+    "@LOC-006/V01",
+    "@REF-002/V02"
+  ],
+  "sentRefs": [
+    "@CHR-002/V01",
+    "@LOC-006/V01",
+    "@REF-002/V02"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-04T11:55:43.795Z",
+  "createdAt": "2026-12-28T11:55:55.090Z",
+  "costCredits": null,
+  "costUsd": 0.4708,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bc80-b27d-7ec3-97ed-3a7c1347885c/e259167a-6649-458b-881b-9ad7dea76217.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bc80-b27d-7ec3-97ed-3a7c1347885c",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bc80-b27d-7ec3-97ed-3a7c1347885c/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bc80-b27d-7ec3-97ed-3a7c1347885c/cancel",
+    "expires_at": "2027-01-04T11:55:43.795011+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bc80-b27d-7ec3-97ed-3a7c1347885c/e259167a-6649-458b-881b-9ad7dea76217.mp4"
+    }
+  }
+}

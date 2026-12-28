@@ -1,0 +1,56 @@
+{
+  "jobId": "J-20261228-4HM",
+  "parentJobId": null,
+  "hfJobId": "01a2bd06-0ceb-7cc2-b668-d51cca5934ff",
+  "provider": "api",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Revision Plates",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my7d3mcs9a894",
+    "genId": "gmy7d6ip29eb",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Revision Plates"
+    }
+  },
+  "model": "muse_image_2_0",
+  "prompt": "Photorealistic secret surveillance photograph, long telephoto lens, slightly grainy, taken from across the street. London, unmistakable at first glance: the Elizabeth Tower with Big Ben and the Houses of Parliament stand large behind, in soft focus but clearly readable, a red double-decker bus and a black London cab pass close behind him, a red telephone box at the frame edge, grey rain, wet pavement, people with umbrellas. The man of the character sheet, same face, in his beige coat, wet hair, a newspaper under his arm, walks across the pavement off center, partly covered by a blurred passer-by in the foreground, not looking at the camera. He really stands in this place: rain on his coat, the same light, contact with the ground. Natural skin, no studio look, no readable text, no captions.\n\n<<<image_1>>> is an attached reference picture; follow it.",
+  "basePrompt": "Photorealistic secret surveillance photograph, long telephoto lens, slightly grainy, taken from across the street. London, unmistakable at first glance: the Elizabeth Tower with Big Ben and the Houses of Parliament stand large behind, in soft focus but clearly readable, a red double-decker bus and a black London cab pass close behind him, a red telephone box at the frame edge, grey rain, wet pavement, people with umbrellas. The man of the character sheet, same face, in his beige coat, wet hair, a newspaper under his arm, walks across the pavement off center, partly covered by a blurred passer-by in the foreground, not looking at the camera. He really stands in this place: rain on his coat, the same light, contact with the ground. Natural skin, no studio look, no readable text, no captions.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_my7d3mcs9a894/u7"
+  ],
+  "sentRefs": [
+    "studio:ss_my7d3mcs9a894/u7"
+  ],
+  "createdAt": "2026-12-28T14:20:38.198Z",
+  "costCredits": null,
+  "costUsd": 0.01,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd06-0ceb-7cc2-b668-d51cca5934ff/af569ac2-22eb-4229-8515-3c8c99daf09a.png"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bd06-0ceb-7cc2-b668-d51cca5934ff",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bd06-0ceb-7cc2-b668-d51cca5934ff/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bd06-0ceb-7cc2-b668-d51cca5934ff/cancel",
+    "expires_at": "2027-01-04T14:20:34.928328+00:00",
+    "images": [
+      {
+        "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd06-0ceb-7cc2-b668-d51cca5934ff/af569ac2-22eb-4229-8515-3c8c99daf09a.png"
+      }
+    ]
+  }
+}

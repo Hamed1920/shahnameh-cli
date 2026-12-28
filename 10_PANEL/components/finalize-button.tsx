@@ -8,7 +8,7 @@ import { useProject } from '@/components/project-context'
 import { useToast } from '@/components/toast'
 import { Button } from '@/components/ui/button'
 import { Badge } from '@/components/ui/text'
-import { addAmounts, estimateText, finalLabel, makeAnotherLabel, newGenerationNote, priceText } from '@/lib/finalize'
+import { addAmounts, draftDeadline, estimateText, finalLabel, makeAnotherLabel, newGenerationNote, priceText, type DraftInfo } from '@/lib/finalize'
 import type { Amount, Provider } from '@/lib/money'
 import type { FinalOf } from '@/lib/types'
 
@@ -44,21 +44,21 @@ function useSendFinal(jobId: string, decisionId: string, resolution: string, mad
 /**
  * Send an earlier draft take to 1080p (Decided page). One click is the approval, as with Regenerate: the
  * worker prices it and holds it under the spend ceiling. The draft is finished as itself where the model
- * allows, else generated again from its exact prompt and images. Through the API, or from a draft made
- * there, it is always a new generation, and says so.
+ * allows, else generated again from its exact prompt and images, and says so (newGenerationNote).
  */
-export function FinalizeButton({ jobId, decisionId, cost, made = 0, resolution = '1080p', draft = 'cli' }: {
+export function FinalizeButton({ jobId, decisionId, cost, made = 0, resolution = '1080p', draft = 'cli', info = null }: {
   jobId: string
   decisionId: string
   cost: Amount | null
   /** What the draft was made with. */
   draft?: Provider
+  info?: DraftInfo | null
   /** 1080p versions of this draft that exist already. */
   made?: number
   resolution?: string
 }) {
   const [sent, setSent] = useState(false)
-  const note = newGenerationNote(useShownProvider(), draft)
+  const note = newGenerationNote(useShownProvider(), draft, info, made)
   const { busy, error, send } = useSendFinal(jobId, decisionId, resolution, made, null, () => setSent(true))
   return (
     <div className="flex flex-wrap items-center gap-2.5">
@@ -71,14 +71,23 @@ export function FinalizeButton({ jobId, decisionId, cost, made = 0, resolution =
           {estimateText(cost)}
         </span>
       )}
+      {!sent && <DraftDeadline draft={draft} info={info} made={made} className="basis-full" />}
       {!sent && note && <p className="basis-full text-xs leading-relaxed text-faint">{note}</p>}
       {error && <span className="text-xs text-bad" dir="auto">{error}</span>}
     </div>
   )
 }
 
+/** Until when an API draft's 1080p is this very video. Nothing for any other take. */
+export function DraftDeadline({ draft, info, made = 0, className }: { draft: Provider; info: DraftInfo | null; made?: number; className?: string }) {
+  const d = draftDeadline(draft, info, made)
+  if (!d) return null
+  // The time left is counted where it is shown, so the server's figure may be a moment older.
+  return <p suppressHydrationWarning className={`text-xs leading-relaxed ${d.urgent ? 'text-bad' : 'text-muted'} ${className ?? ''}`}>{d.text}</p>
+}
+
 /** The attempt chosen for 1080p on Review, until it is confirmed or dropped. */
-export interface FinalPick { number: number; jobId: string; decisionId: string; cost: Amount | null; /** What the draft was made with. */ draft: Provider; /** 1080p versions of this attempt that exist already. */ made: number }
+export interface FinalPick { number: number; jobId: string; decisionId: string; cost: Amount | null; /** What the draft was made with. */ draft: Provider; info: DraftInfo; /** 1080p versions of this attempt that exist already. */ made: number }
 
 /**
  * "Attempt 6 selected -> will be generated at 1080p": the unmistakable statement of what Confirm does,
@@ -91,7 +100,7 @@ export function FinalPickBanner({ pick, resolution = '1080p', onCancel, onSent, 
   onSent: (jobId: string, f: FinalOf) => void
   compact?: boolean
 }) {
-  const note = newGenerationNote(useShownProvider(), pick.draft)
+  const note = newGenerationNote(useShownProvider(), pick.draft, pick.info, pick.made)
   const { busy, error, send } = useSendFinal(pick.jobId, pick.decisionId, resolution, pick.made, pick.number, (f) => onSent(pick.jobId, f))
   return (
     <div className="space-y-2 rounded-lg border border-accent/50 bg-accent/[0.08] px-3.5 py-2.5 text-[13px]" role="status">
@@ -100,6 +109,7 @@ export function FinalPickBanner({ pick, resolution = '1080p', onCancel, onSent, 
         <ArrowRight aria-hidden className="size-3.5 text-muted" />
         <span>will be generated at {resolution} v{pick.made + 1} · {estimateText(pick.cost)}</span>
       </p>
+      <DraftDeadline draft={pick.draft} info={pick.info} made={pick.made} />
       {note && <p className="text-xs leading-relaxed text-muted">{note}</p>}
       {!compact && (
         <div className="flex flex-wrap items-center gap-2">
@@ -132,11 +142,12 @@ export function FinalBadge({ final, resolution = '1080p' }: { final: FinalOf; re
  * (Accept makes it the 1080p), another attempt selected but not yet sent, another attempt sent. When Accept
  * would ALSO generate this attempt, it says so with the total.
  */
-export function FinalTarget({ thisNumber, thisCost, thisDraft = 'cli', thisMade = 0, queuesThis, pick, other, resolution = '1080p', onCancel, onSent }: {
+export function FinalTarget({ thisNumber, thisCost, thisDraft = 'cli', thisInfo = null, thisMade = 0, queuesThis, pick, other, resolution = '1080p', onCancel, onSent }: {
   thisNumber: number
   thisCost: Amount | null
   /** What this attempt's draft was made with. */
   thisDraft?: Provider
+  thisInfo?: DraftInfo | null
   /** 1080p versions of this attempt that exist already. */
   thisMade?: number
   /** Accepting this attempt will generate its own 1080p (the finish tick is on). */
@@ -150,7 +161,7 @@ export function FinalTarget({ thisNumber, thisCost, thisDraft = 'cli', thisMade 
   onSent: (jobId: string, f: FinalOf) => void
 }) {
   const next = useShownProvider()
-  const note = newGenerationNote(next, pick?.draft ?? thisDraft)
+  const note = pick ? newGenerationNote(next, pick.draft, pick.info, pick.made) : newGenerationNote(next, thisDraft, thisInfo, thisMade)
   const { busy, error, send } = useSendFinal(pick?.jobId ?? '', pick?.decisionId ?? '', resolution, pick?.made ?? 0, pick?.number ?? null, (f) => pick && onSent(pick.jobId, f))
   const otherNumber = other?.number ?? pick?.number ?? null
   const total = addAmounts(pick?.cost ?? thisCost, thisCost)

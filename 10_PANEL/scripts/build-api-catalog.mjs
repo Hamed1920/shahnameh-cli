@@ -29,7 +29,7 @@ const DOCS = 'https://docs.higgsfield.ai/docs'
 // Which page describes which workflow. The ids are the CLI's, so a job's model means the same on both.
 // Grok has one endpoint for both: it edits when images are attached.
 const MODELS = [
-  { id: 'seedance_2_5', name: 'Seedance 2.5', type: 'video', text: 'seedance-2-5/text-to-video', refs: 'seedance-2-5/reference-to-video' },
+  { id: 'seedance_2_5', name: 'Seedance 2.5', type: 'video', text: 'seedance-2-5/text-to-video', refs: 'seedance-2-5/reference-to-video', finalize: 'bytedance/seedance-2.5/finalize-draft' },
   { id: 'seedance_2_0', name: 'Seedance 2.0', type: 'video', text: 'seedance-2/text-to-video', refs: 'seedance-2/reference-to-video' },
   { id: 'grok_image_2_0', name: 'Grok Image 2.0', type: 'image', text: 'grok-image-2/generate-and-edit', refs: 'grok-image-2/generate-and-edit' },
   { id: 'muse_image_2_0', name: 'Muse Image 2.0', type: 'image', text: 'muse-image-2-0/text-to-image', refs: 'muse-image-2-0/edit' },
@@ -61,6 +61,26 @@ async function fetchPage(slug) {
   return { url, ...parsePage(await res.text(), url) }
 }
 
+/**
+ * The draft workflow of a model. docs.higgsfield.ai does not describe Seedance's (seen 2026-12-28); the
+ * model's own page on open.higgsfield.ai does, as prose rather than a schema. So the page only confirms
+ * what is relied on here, and the build stops if it no longer says it.
+ */
+async function fetchFinalize(id, endpoints) {
+  const url = `https://open.higgsfield.ai/models/${id}/api-reference`
+  const res = await fetch(url, { signal: AbortSignal.timeout(30_000) })
+  if (!res.ok) throw new Error(`${url} answered ${res.status}`)
+  const text = (await res.text()).replace(/<script[\s\S]*?<\/script>/g, ' ').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ')
+  const drafts = text.slice(text.lastIndexOf('Supported draft endpoints'))
+  for (const [what, ok] of [
+    ['the finalize endpoint', text.includes(`https://api.higgsfield.ai/${id}`)],
+    ['draft_id', /\bdraft_id string/.test(text)],
+    ['draft: true', text.includes('draft: true')],
+    ...endpoints.map((p) => [`drafts on ${p}`, drafts.includes(p.replace(/^\//, ''))]),
+  ]) if (!ok) throw new Error(`${url} no longer states ${what}`)
+  return { url, path: `/${id}`, idField: 'draft_id' }
+}
+
 /** Names any branch of an if/else chain requires: what can satisfy "attach at least one of these". */
 function branchRequired(node) {
   if (!node) return []
@@ -85,7 +105,7 @@ function mergeParam(name, props, required) {
   }
 }
 
-function buildEntry(model, text, refs, cliName) {
+function buildEntry(model, text, refs, cliName, finalize = null) {
   const textProps = text.schema.properties
   const refProps = refs.schema.properties
   const apiNames = [...new Set([...Object.keys(textProps), ...Object.keys(refProps)])]
@@ -94,6 +114,11 @@ function buildEntry(model, text, refs, cliName) {
   const required = new Set(text.schema.required ?? [])
   const params = apiNames
     .map((n) => mergeParam(catalogName(n), [textProps[n], refProps[n]].filter(Boolean), required.has(n)))
+    // Under the CLI's names, so hasHiggsfieldDrafts reads both catalogues alike.
+    .concat(finalize ? [
+      { name: 'draft', type: 'boolean', default: false, required: false },
+      { name: 'draft_job_id', type: 'string', default: null, required: false },
+    ] : [])
     .sort((a, b) => a.name.localeCompare(b.name))
 
   // The limits as rules, in the CLI catalogue's own form, so summarizeModel reads them the same way.
@@ -120,18 +145,20 @@ function buildEntry(model, text, refs, cliName) {
     text: { path: text.path, params: textNames.filter((n) => !REFERENCE_PARAMS.has(n)).sort() },
     refs: { path: refs.path, params: Object.keys(refProps).map(catalogName).sort() },
   }
+  if (finalize) for (const e of Object.values(endpoints)) e.params = [...new Set([...e.params, 'draft'])].sort()
   const either = branchRequired(refs.schema.if ? refs.schema : null)
   return {
     ...entry,
     api: {
       endpoints,
+      ...(finalize && { finalize: { path: finalize.path, idField: finalize.idField } }),
       fields: Object.fromEntries(Object.entries(RENAMED).filter(([apiName]) => apiName in refProps).map(([apiName, name]) => [name, apiName])),
       // How a prompt points at the nth image. The docs do not say for Seedance; to be confirmed by a live run.
       imageToken: '@Image{n}',
       limits,
       // Some reference endpoints take audio only beside a picture or a video.
       ...(either.length && 'audio_urls' in refProps && !either.includes('audio_urls') && { audioNeedsVisual: true }),
-      sources: [...new Set([text.url, refs.url])],
+      sources: [...new Set([text.url, refs.url, ...(finalize ? [finalize.url] : [])])],
     },
   }
 }
@@ -141,7 +168,8 @@ async function main() {
   const models = {}
   for (const m of [...MODELS].sort((a, b) => a.id.localeCompare(b.id))) {
     const [text, refs] = await Promise.all([fetchPage(m.text), fetchPage(m.refs)])
-    const entry = buildEntry(m, text, refs, cli.models?.[m.id]?.display_name)
+    const finalize = m.finalize ? await fetchFinalize(m.finalize, [text.path, refs.path]) : null
+    const entry = buildEntry(m, text, refs, cli.models?.[m.id]?.display_name, finalize)
     if (!entry.usable) throw new Error(`${m.id} came out unusable: ${entry.why}`)
     models[m.id] = entry
   }

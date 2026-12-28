@@ -1,0 +1,69 @@
+{
+  "jobId": "J-20261228-W7R",
+  "parentJobId": null,
+  "hfJobId": "01a2bc84-d8dd-7522-bdb2-bdde86b19b00",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 10B_v2",
+  "target": "PP-EP002-SC028-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 10B_v2 | THE WAY OUT IN THE DARK\nDURATION 9 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 10B V2-01 — <<<image_7>>>\nSHOT 10B V2-02 — <<<image_8>>>, then <<<image_9>>>\nSHOT 10B V2-04 — <<<image_10>>>\n\nCHARACTER REFERENCES\nThe agent, graphite sweater, hair tied back, bareheaded — <<<image_1>>>\nThe eight-year-old girl — <<<image_2>>>\nThe eight-year-old girl's mother — <<<image_3>>>\n\nLOCATION REFERENCES\nThe middle-floor corridor during the power cut — <<<image_4>>>\nThe stairwell during the power cut — <<<image_5>>>\nThe entrance hall during the power cut — <<<image_6>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe agent carries the eight-year-old girl on her left arm, the girl's arms around her neck. The mother walks close beside them and lights the way with one white hand torch. They walk with real steps, every foot lands on a step, bodies rise and sink with the weight. The camera has a different place in every shot and stays fixed in the building while the three pass through it.\nEvery ceiling lamp in the picture is dead and dark, its glass grey. Only the torch gives light.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nThe building has NO ELECTRICITY. Every ceiling lamp, wall lamp, the lamp above the street door and every window of the building is dead and black, in every shot, from the first to the last frame. No red light, no emergency light. Wherever no torch points it is black. The only light sources are white hand torches and, outside, the street lamp and the blue light of the ambulance.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field. Neutral, almost colorless night grade. Deep blacks, restrained color, fine-to-medium film grain, underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\n3 shots, 2 hard cuts, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 10B V2-01 | 00–03s | THE BLACK CORRIDOR\nREFS: <<<image_7>>>, <<<image_1>>>, <<<image_2>>>, <<<image_3>>>, <<<image_4>>>\nFrom the far end of the corridor. At first only black and one torch beam. The three come out of the left apartment door and walk away from us toward the stairs, dark outlines in front of the moving circle of light on the marble. Over the agent's shoulder the girl looks back at us.\nLIGHT: Only the torch in the mother's hand. The walls appear for a moment where the beam touches them and vanish again. The two ceiling lamps are off.\n\nSHOT 10B V2-02 | 03–07s | DOWN\nREFS: <<<image_8>>>, <<<image_9>>>, <<<image_1>>>, <<<image_2>>>, <<<image_3>>>, <<<image_5>>>\nCamera on the landing below, looking up the dark stairs. The beam comes round the corner first, sweeps over wall and wooden handrail, then they come down toward us step by step, the agent's free hand on the rail. They pass the camera close.\nLIGHT: The beam comes toward us and slides past, the rail throws long moving shadows. The ceiling lamp is off.\n\nSHOT 10B V2-04 | 07–09s | THE HALL\nREFS: <<<image_10>>>, <<<image_1>>>, <<<image_2>>>, <<<image_3>>>, <<<image_6>>>\nSide view in the black entrance hall. The beam glides over the metal mailboxes. The three cross the frame quickly toward the street door, black shapes in front of the dim grey glass.\nLIGHT: Torch and a trace of street light through the door glass. The ceiling lamp is off.\n\nSOUND\nA muffled alarm getting weaker floor by floor, boots and house shoes on marble, breathing, a hand on a rail, the iron street door. Outside: open quiet air, one breath. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 10B_v2 | THE WAY OUT IN THE DARK\nDURATION 9 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 10B V2-01 — @REF-002/V34\nSHOT 10B V2-02 — @REF-002/V35, then @REF-002/V36\nSHOT 10B V2-04 — @REF-002/V37\n\nCHARACTER REFERENCES\nThe agent, graphite sweater, hair tied back, bareheaded — @CHR-002/V02\nThe eight-year-old girl — @CHR-003/V01\nThe eight-year-old girl's mother — @CHR-004/V01\n\nLOCATION REFERENCES\nThe middle-floor corridor during the power cut — @LOC-005/V02\nThe stairwell during the power cut — @LOC-004/V03\nThe entrance hall during the power cut — @LOC-020/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe agent carries the eight-year-old girl on her left arm, the girl's arms around her neck. The mother walks close beside them and lights the way with one white hand torch. They walk with real steps, every foot lands on a step, bodies rise and sink with the weight. The camera has a different place in every shot and stays fixed in the building while the three pass through it.\nEvery ceiling lamp in the picture is dead and dark, its glass grey. Only the torch gives light.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nThe building has NO ELECTRICITY. Every ceiling lamp, wall lamp, the lamp above the street door and every window of the building is dead and black, in every shot, from the first to the last frame. No red light, no emergency light. Wherever no torch points it is black. The only light sources are white hand torches and, outside, the street lamp and the blue light of the ambulance.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field. Neutral, almost colorless night grade. Deep blacks, restrained color, fine-to-medium film grain, underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\n3 shots, 2 hard cuts, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 10B V2-01 | 00–03s | THE BLACK CORRIDOR\nREFS: @REF-002/V34, @CHR-002/V02, @CHR-003/V01, @CHR-004/V01, @LOC-005/V02\nFrom the far end of the corridor. At first only black and one torch beam. The three come out of the left apartment door and walk away from us toward the stairs, dark outlines in front of the moving circle of light on the marble. Over the agent's shoulder the girl looks back at us.\nLIGHT: Only the torch in the mother's hand. The walls appear for a moment where the beam touches them and vanish again. The two ceiling lamps are off.\n\nSHOT 10B V2-02 | 03–07s | DOWN\nREFS: @REF-002/V35, @REF-002/V36, @CHR-002/V02, @CHR-003/V01, @CHR-004/V01, @LOC-004/V03\nCamera on the landing below, looking up the dark stairs. The beam comes round the corner first, sweeps over wall and wooden handrail, then they come down toward us step by step, the agent's free hand on the rail. They pass the camera close.\nLIGHT: The beam comes toward us and slides past, the rail throws long moving shadows. The ceiling lamp is off.\n\nSHOT 10B V2-04 | 07–09s | THE HALL\nREFS: @REF-002/V37, @CHR-002/V02, @CHR-003/V01, @CHR-004/V01, @LOC-020/V01\nSide view in the black entrance hall. The beam glides over the metal mailboxes. The three cross the frame quickly toward the street door, black shapes in front of the dim grey glass.\nLIGHT: Torch and a trace of street light through the door glass. The ceiling lamp is off.\n\nSOUND\nA muffled alarm getting weaker floor by floor, boots and house shoes on marble, breathing, a hand on a rail, the iron street door. Outside: open quiet air, one breath. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 9,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-002/V02",
+    "@CHR-003/V01",
+    "@CHR-004/V01",
+    "@LOC-005/V02",
+    "@LOC-004/V03",
+    "@LOC-020/V01",
+    "@REF-002/V34",
+    "@REF-002/V35",
+    "@REF-002/V36",
+    "@REF-002/V37"
+  ],
+  "sentRefs": [
+    "@CHR-002/V02",
+    "@CHR-003/V01",
+    "@CHR-004/V01",
+    "@LOC-005/V02",
+    "@LOC-004/V03",
+    "@LOC-020/V01",
+    "@REF-002/V34",
+    "@REF-002/V35",
+    "@REF-002/V36",
+    "@REF-002/V37"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-04T12:00:35.783Z",
+  "createdAt": "2026-12-28T12:00:36.891Z",
+  "costCredits": null,
+  "costUsd": 1.0593,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bc84-d8dd-7522-bdb2-bdde86b19b00/24ad5980-47c9-4168-8ad1-16d1fd72bbf7.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bc84-d8dd-7522-bdb2-bdde86b19b00",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bc84-d8dd-7522-bdb2-bdde86b19b00/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bc84-d8dd-7522-bdb2-bdde86b19b00/cancel",
+    "expires_at": "2027-01-04T12:00:35.783070+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bc84-d8dd-7522-bdb2-bdde86b19b00/24ad5980-47c9-4168-8ad1-16d1fd72bbf7.mp4"
+    }
+  }
+}

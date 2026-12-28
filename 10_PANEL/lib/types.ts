@@ -45,6 +45,8 @@ export interface StagingSidecar {
   fromAttempt?: number
   /** Made as a Higgsfield draft, so that approving it untouched can finish this very draft at full quality. */
   hfDraft?: boolean
+  /** An API draft can be finished until then; after it, a 1080p is a new generation. */
+  draftExpiresAt?: string
   /** draft = cheap preview; approving it queues the final. null for stills. */
   stage: 'draft' | 'final' | null
   label: string | null
@@ -345,6 +347,8 @@ export interface AttemptEntry {
   finalizeCost: Amount | null
   /** What this attempt was made with. */
   provider: Provider
+  /** Whether its 1080p can be this very draft (lib/finalize.ts newGenerationNote). */
+  draftInfo: import('./finalize').DraftInfo
 }
 
 /** Everything the review page shows about a candidate beyond the file itself. */

@@ -1,0 +1,61 @@
+{
+  "jobId": "J-20261228-GWM",
+  "parentJobId": null,
+  "hfJobId": "01a2bc7f-eba4-7008-bee7-f83a587a8e57",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN R2_v1",
+  "target": "PP-EP002-SC015-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN R2_v1 | WAITING FOR AN ANSWER\nDURATION 5 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT R2-01 — <<<image_5>>>\nSHOT R2-02 — <<<image_6>>>\n\nCHARACTER REFERENCES\nThe agent's twelve-year-old daughter — <<<image_1>>>\nCardigan on the back of the empty chair — <<<image_4>>>\n\nLOCATION REFERENCES\nThe daughter's desk, for the night and the dawn shot — <<<image_2>>>\n\nPROP REFERENCES\nThe open notebook — <<<image_3>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe girl sits at the right end of the desk, facing left. At the left end, facing her, is an empty chair with a cardigan on its back. Her open notebook lies in front of her. Her phone is in her right hand.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nThe desk runs across the frame with the window behind it. A small desk lamp stands in the middle of the desk. The light changes from shot to shot: night, grey dawn, morning sun.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Lens and frame are identical in all three shots, only the light changes: brown-amber night, soft grey dawn, warm morning sun from the window. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\n2 shots, 1 hard cut, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT R2-01 | 00–02s | NIGHT\nREFS: <<<image_5>>>, <<<image_1>>>, <<<image_2>>>, <<<image_4>>>, <<<image_3>>>\nThe window is black, the lamp is the only light. She types with her thumb, sends the message, lifts her head and looks at the empty chair. Cut while she is still looking.\nLIGHT: Lamp light only, the chair half in the dark.\n\nSHOT R2-02 | 02–05s | BEFORE SUNRISE\nREFS: <<<image_6>>>, <<<image_1>>>, <<<image_2>>>, <<<image_4>>>, <<<image_3>>>\nSame tripod position and frame. Grey light in the window, the lamp still on. She sleeps with her head on the notebook, facing left. The phone lies dark beside her right hand. Only her back moves with her breathing. Cut on the end of one breath.\nLIGHT: Soft grey light from the window, the lamp now weak.\n\nSOUND\nA message being sent, slow breathing, one phone vibration. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN R2_v1 | WAITING FOR AN ANSWER\nDURATION 5 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT R2-01 — @REF-001/V37\nSHOT R2-02 — @REF-001/V38\n\nCHARACTER REFERENCES\nThe agent's twelve-year-old daughter — @CHR-005/V01\nCardigan on the back of the empty chair — @COS-001/V01\n\nLOCATION REFERENCES\nThe daughter's desk, for the night and the dawn shot — @LOC-013/V01\n\nPROP REFERENCES\nThe open notebook — @PRP-004/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe girl sits at the right end of the desk, facing left. At the left end, facing her, is an empty chair with a cardigan on its back. Her open notebook lies in front of her. Her phone is in her right hand.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nThe desk runs across the frame with the window behind it. A small desk lamp stands in the middle of the desk. The light changes from shot to shot: night, grey dawn, morning sun.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Lens and frame are identical in all three shots, only the light changes: brown-amber night, soft grey dawn, warm morning sun from the window. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\n2 shots, 1 hard cut, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT R2-01 | 00–02s | NIGHT\nREFS: @REF-001/V37, @CHR-005/V01, @LOC-013/V01, @COS-001/V01, @PRP-004/V01\nThe window is black, the lamp is the only light. She types with her thumb, sends the message, lifts her head and looks at the empty chair. Cut while she is still looking.\nLIGHT: Lamp light only, the chair half in the dark.\n\nSHOT R2-02 | 02–05s | BEFORE SUNRISE\nREFS: @REF-001/V38, @CHR-005/V01, @LOC-013/V01, @COS-001/V01, @PRP-004/V01\nSame tripod position and frame. Grey light in the window, the lamp still on. She sleeps with her head on the notebook, facing left. The phone lies dark beside her right hand. Only her back moves with her breathing. Cut on the end of one breath.\nLIGHT: Soft grey light from the window, the lamp now weak.\n\nSOUND\nA message being sent, slow breathing, one phone vibration. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 5,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-005/V01",
+    "@LOC-013/V01",
+    "@PRP-004/V01",
+    "@COS-001/V01",
+    "@REF-001/V37",
+    "@REF-001/V38"
+  ],
+  "sentRefs": [
+    "@CHR-005/V01",
+    "@LOC-013/V01",
+    "@PRP-004/V01",
+    "@COS-001/V01",
+    "@REF-001/V37",
+    "@REF-001/V38"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-04T11:55:22.479Z",
+  "createdAt": "2026-12-28T11:55:27.676Z",
+  "costCredits": null,
+  "costUsd": 0.5885,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bc7f-eba4-7008-bee7-f83a587a8e57/d156418e-f343-4d18-a9c7-2a478ed3295d.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bc7f-eba4-7008-bee7-f83a587a8e57",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bc7f-eba4-7008-bee7-f83a587a8e57/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bc7f-eba4-7008-bee7-f83a587a8e57/cancel",
+    "expires_at": "2027-01-04T11:55:22.479213+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bc7f-eba4-7008-bee7-f83a587a8e57/d156418e-f343-4d18-a9c7-2a478ed3295d.mp4"
+    }
+  }
+}

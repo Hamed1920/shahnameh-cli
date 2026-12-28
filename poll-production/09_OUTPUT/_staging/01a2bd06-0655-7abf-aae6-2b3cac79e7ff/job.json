@@ -1,0 +1,58 @@
+{
+  "jobId": "J-20261228-OF5",
+  "parentJobId": null,
+  "hfJobId": "01a2bd06-0655-7abf-aae6-2b3cac79e7ff",
+  "provider": "api",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Revision Plates",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my7d3mcs9a894",
+    "genId": "gmy7d6cocxva",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Revision Plates"
+    }
+  },
+  "model": "muse_image_2_0",
+  "prompt": "Keep this picture exactly as it is: same camera, same alley, same grey apartment house with red awning and lamp-lit iron door on the left, same orange garbage truck with the two collectors on the right, same lamps, light and grade. Change only one thing: the black sedan. It is now parked straight and parallel to the RIGHT curb, tight against the pavement, a few meters beyond the front of the garbage truck, under the street lamp, seen fully and clearly from its front three-quarter, lights off, dark windows, exactly the long black sedan of the second picture. The road between it and the house on the left stays free and wet. The curb in front of the iron door stays empty. Photorealistic night film still, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.",
+  "basePrompt": "Keep this picture exactly as it is: same camera, same alley, same grey apartment house with red awning and lamp-lit iron door on the left, same orange garbage truck with the two collectors on the right, same lamps, light and grade. Change only one thing: the black sedan. It is now parked straight and parallel to the RIGHT curb, tight against the pavement, a few meters beyond the front of the garbage truck, under the street lamp, seen fully and clearly from its front three-quarter, lights off, dark windows, exactly the long black sedan of the second picture. The road between it and the house on the left stays free and wet. The curb in front of the iron door stays empty. Photorealistic night film still, no text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_my7d3mcs9a894/u5",
+    "studio:ss_my7d3mcs9a894/u6"
+  ],
+  "sentRefs": [
+    "studio:ss_my7d3mcs9a894/u5",
+    "studio:ss_my7d3mcs9a894/u6"
+  ],
+  "createdAt": "2026-12-28T14:20:49.343Z",
+  "costCredits": null,
+  "costUsd": 0.01,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd06-0655-7abf-aae6-2b3cac79e7ff/e70b0f75-c63e-4536-b86b-ba512c396cb0.png"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bd06-0655-7abf-aae6-2b3cac79e7ff",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bd06-0655-7abf-aae6-2b3cac79e7ff/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bd06-0655-7abf-aae6-2b3cac79e7ff/cancel",
+    "expires_at": "2027-01-04T14:20:39.978560+00:00",
+    "images": [
+      {
+        "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd06-0655-7abf-aae6-2b3cac79e7ff/e70b0f75-c63e-4536-b86b-ba512c396cb0.png"
+      }
+    ]
+  }
+}

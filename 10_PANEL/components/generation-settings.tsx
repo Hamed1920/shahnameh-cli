@@ -12,7 +12,7 @@ import { priceKey } from '@/lib/batch-rules'
 import { cn } from '@/lib/cn'
 import { formatAmount, type Amount } from '@/lib/money'
 import {
-  aspectRatiosFor, clampDuration, durationOptions, extraParams, hasDraft, hasSound, isVideoModel, stageResolutionFor, type ModelParam,
+  aspectRatiosFor, clampDuration, durationOptions, extraParams, hasDraft, hasSound, isVideoModel, modelInfo, stageResolutionFor, type ModelParam,
 } from '@/lib/models'
 import type { CatalogEntity } from '@/lib/types'
 
@@ -159,6 +159,8 @@ function QualityToggle({
   prices?: Record<string, Amount>
 }) {
   const shown = useShownProvider()
+  // Higgsfield's own draft mode: the accepted draft itself becomes the final.
+  const hasDrafts = Boolean(modelInfo(model)?.params.some((p) => p.name === 'draft_job_id'))
   const options = [
     { stage: 'draft' as const, label: 'Draft', resolution: stageResolutionFor(model, 'draft', cfg) ?? cfg.videoDraftResolution },
     { stage: 'final' as const, label: 'Final', resolution: stageResolutionFor(model, 'final', cfg) ?? cfg.videoFinalResolution },
@@ -194,7 +196,8 @@ function QualityToggle({
       </div>
       <p className="text-[11.5px] leading-relaxed text-faint">
         A draft you accept is re-run at {options[1].resolution} on its own, so the final is only paid for once it is
-        worth having.{shown === 'api' && ' Through the API the final is a new generation and may differ from the draft.'}
+        worth having.{shown === 'api' && !hasDrafts && ' Through the API the final is a new generation and may differ from the draft.'}
+        {shown === 'api' && hasDrafts && ' The final is this same draft at full quality if you send it within 7 days of making it. After 7 days, or for a second final of the same draft, it is made from scratch and may look different.'}
       </p>
     </div>
   )

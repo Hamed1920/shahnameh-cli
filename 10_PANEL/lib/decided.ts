@@ -7,7 +7,7 @@ import {
   getAssets, getDecisions, getWorkerConfig, getFilings, getGeneratingJobIds, getPriceTable, getQueue, getRegenerations, getShotMoves,
   getWorkerState, panelProvider, priceKey, readText as readStoreText, referenceResolver,
 } from './store'
-import { finalizeProblem, recordProvider } from './finalize'
+import { draftInfo, finalizeProblem, recordProvider, type DraftInfo } from './finalize'
 import { amountOf, type Amount, type Provider } from './money'
 import type { Filing, QueueItem, RegenerateSource, RegenerationView, ReviewDecision, StagingSidecar } from './types'
 
@@ -71,6 +71,8 @@ export interface DecidedEntry {
   finalizeCost: Amount | null
   /** How many 1080p versions of this draft exist already (Accept's and Send to 1080p's). */
   finalsMade: number
+  /** Whether its 1080p can be this very draft (lib/finalize.ts newGenerationNote). */
+  draftInfo: DraftInfo
   /** When this take IS a 1080p: which version, and from which attempt of the plan (when it was sent from Review). */
   finalOrigin: { version: number | null; fromAttempt: number | null; draftJobId: string | null } | null
   /** The accepted job as queued, for the Regenerate dialog. Null when the queue record is gone. */
@@ -315,6 +317,7 @@ export async function getDecidedEntries(pr: Project): Promise<DecidedEntry[]> {
           stage, hasSidecar: Boolean(s || q),
         }) === null,
         finalsMade,
+        draftInfo: draftInfo(s),
         finalOrigin: q && q.stage === 'final' ? { version: q.finalVersion ?? null, fromAttempt: q.fromAttempt ?? null, draftJobId: q.parentJobId ?? null } : null,
         finalizeCost: q ? prices.get(priceKey(q.model, { ...q.params, resolution: finalResolution })) ?? null : null,
         source,

@@ -1,0 +1,83 @@
+{
+  "jobId": "J-20261228-JUK",
+  "parentJobId": null,
+  "hfJobId": "01a2bc88-0e14-7b91-812f-a1ec82412b63",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 14_v1",
+  "target": "PP-EP002-SC038-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 14_v1 | THE LAST RAY\nDURATION 18 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 14-01 — <<<image_12>>>, then <<<image_13>>>\nSHOT 14-02 — <<<image_14>>>, then <<<image_15>>>\nSHOT 14-03 — <<<image_16>>>\nSHOT 14-03A — <<<image_17>>>\n\nCHARACTER REFERENCES\nThe agent's twelve-year-old daughter — <<<image_1>>>\nCardigan on the back of the empty chair — <<<image_11>>>\nThe eight-year-old girl — <<<image_2>>>\nThe eight-year-old girl's mother — <<<image_3>>>\n\nLOCATION REFERENCES\nThe daughter's desk in the morning — <<<image_4>>>\nThe eight-year-old girl's living room in the morning — <<<image_5>>>\nThe eight-year-old girl's desk in the morning — <<<image_6>>>\n\nPROP REFERENCES\nThe open notebook — <<<image_7>>>\nThe unfinished sun drawing, one ray missing — <<<image_8>>>\nThe yellow pencils: the broken one lies on the desk, the new intact one is in the cup — <<<image_9>>>\nThe same sun drawing, finished — <<<image_10>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nDaughter's room: she sleeps at the right end of the desk, head on her notebook, facing left, the phone beside her right hand. The empty chair is at the left end, the window behind the desk.\nEight-year-old's room: the room has two tall windows side by side, and the desk is under the left one. The drawing lies flat on it with a broken pencil beside it. A cup of pencils stands on the right end of the desk, the lamp on the small side table at its left is off. The mother stands at the right window. The girl stands in the middle of the room, facing the windows.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nClear morning. Sunlight enters both rooms through their windows and falls on the desks. In the street it is the same clear morning in every shot: the sun comes from behind the buildings and shines on the wet ground.\nVery wide-angle lens kept physically close, straight lines stay straight, deep focus. Sun from behind or from the side, never flat from the front. In the rooms a warm natural grade, soft shadow, sunlight as the accent. In the street plain, honest daylight with slightly lower color. Natural color, true blacks, detail held in highlights and shadows, fine film grain. No glow filter, no stylized grade.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\n4 shots, 3 hard cuts, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 14-01 | 00–05s | THE ANSWER\nREFS: <<<image_12>>>, <<<image_13>>>, <<<image_1>>>, <<<image_4>>>, <<<image_11>>>, <<<image_7>>>\nMedium close side view at desk height, camera locked, the bright window above the desk. The phone lights up and vibrates against the wood. The daughter lifts her head, takes it with her right hand and reads it, the screen turned away from us. She smiles, puts it down and closes the notebook with her palm. Cut on the notebook closing.\nLIGHT: Morning sun from the window behind the desk, on the edge of her hair and across the notebook. Face in soft shadow with full detail.\n\nSHOT 14-02 | 05–11s | THE WINDOW OPENS\nREFS: <<<image_14>>>, <<<image_15>>>, <<<image_2>>>, <<<image_3>>>, <<<image_5>>>, <<<image_6>>>, <<<image_8>>>, <<<image_9>>>\nThe camera follows the eight-year-old from behind at her height as she walks toward the windows. On frame right the mother pulls the right window open and wind lifts the curtain toward us. The left window, above the desk, stays closed. The girl sits down at the desk facing it. The camera stops behind her shoulder. Cut as she reaches for the pencil cup.\nLIGHT: Straight into the light: the windows are bright but keep detail, the curtain glows, the girl is a small backlit figure until she sits in the sun.\n\nSHOT 14-03 | 11–15s | FINISHED\nREFS: <<<image_16>>>, <<<image_2>>>, <<<image_6>>>, <<<image_8>>>, <<<image_10>>>, <<<image_9>>>\nExtreme close-up straight down from above the desk, camera locked. The sun fills the frame. The girl's right hand enters from the bottom with a new yellow pencil, goes to the empty gap at the upper right of the sun and draws the missing ray to its end. She lifts the pencil out of frame. Direct sunlight slides across the paper until it covers the whole drawing. Cut when the light has covered the sun.\nLIGHT: Sun rakes across the paper from the window side. When it covers the drawing, the yellow is warm and clean, not burned out.\n\nSHOT 14-03A | 15–18s | SHE LOOKS AT IT\nREFS: <<<image_17>>>, <<<image_2>>>, <<<image_6>>>\nClose-up of the girl in three-quarter view at her eye level, camera locked. She looks down at the paper. She is calm. Nobody moves. Cut hard on the noise of the shutter.\nLIGHT: Window light on one side of her face, the other side in soft shadow, light bouncing up from the paper.\n\nSOUND\nOne phone vibration on wood, a notebook closing, a window latch, curtain in the wind, pencil on paper, close and loud. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 14_v1 | THE LAST RAY\nDURATION 18 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 14-01 — @REF-003/V26, then @REF-003/V27\nSHOT 14-02 — @REF-003/V28, then @REF-003/V29\nSHOT 14-03 — @REF-003/V30\nSHOT 14-03A — @REF-003/V31\n\nCHARACTER REFERENCES\nThe agent's twelve-year-old daughter — @CHR-005/V01\nCardigan on the back of the empty chair — @COS-001/V01\nThe eight-year-old girl — @CHR-003/V01\nThe eight-year-old girl's mother — @CHR-004/V01\n\nLOCATION REFERENCES\nThe daughter's desk in the morning — @LOC-013/V02\nThe eight-year-old girl's living room in the morning — @LOC-008/V04\nThe eight-year-old girl's desk in the morning — @LOC-009/V02\n\nPROP REFERENCES\nThe open notebook — @PRP-004/V01\nThe unfinished sun drawing, one ray missing — @PRP-002/V01\nThe yellow pencils: the broken one lies on the desk, the new intact one is in the cup — @PRP-003/V01\nThe same sun drawing, finished — @PRP-002/V02\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nDaughter's room: she sleeps at the right end of the desk, head on her notebook, facing left, the phone beside her right hand. The empty chair is at the left end, the window behind the desk.\nEight-year-old's room: the room has two tall windows side by side, and the desk is under the left one. The drawing lies flat on it with a broken pencil beside it. A cup of pencils stands on the right end of the desk, the lamp on the small side table at its left is off. The mother stands at the right window. The girl stands in the middle of the room, facing the windows.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nClear morning. Sunlight enters both rooms through their windows and falls on the desks. In the street it is the same clear morning in every shot: the sun comes from behind the buildings and shines on the wet ground.\nVery wide-angle lens kept physically close, straight lines stay straight, deep focus. Sun from behind or from the side, never flat from the front. In the rooms a warm natural grade, soft shadow, sunlight as the accent. In the street plain, honest daylight with slightly lower color. Natural color, true blacks, detail held in highlights and shadows, fine film grain. No glow filter, no stylized grade.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\n4 shots, 3 hard cuts, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 14-01 | 00–05s | THE ANSWER\nREFS: @REF-003/V26, @REF-003/V27, @CHR-005/V01, @LOC-013/V02, @COS-001/V01, @PRP-004/V01\nMedium close side view at desk height, camera locked, the bright window above the desk. The phone lights up and vibrates against the wood. The daughter lifts her head, takes it with her right hand and reads it, the screen turned away from us. She smiles, puts it down and closes the notebook with her palm. Cut on the notebook closing.\nLIGHT: Morning sun from the window behind the desk, on the edge of her hair and across the notebook. Face in soft shadow with full detail.\n\nSHOT 14-02 | 05–11s | THE WINDOW OPENS\nREFS: @REF-003/V28, @REF-003/V29, @CHR-003/V01, @CHR-004/V01, @LOC-008/V04, @LOC-009/V02, @PRP-002/V01, @PRP-003/V01\nThe camera follows the eight-year-old from behind at her height as she walks toward the windows. On frame right the mother pulls the right window open and wind lifts the curtain toward us. The left window, above the desk, stays closed. The girl sits down at the desk facing it. The camera stops behind her shoulder. Cut as she reaches for the pencil cup.\nLIGHT: Straight into the light: the windows are bright but keep detail, the curtain glows, the girl is a small backlit figure until she sits in the sun.\n\nSHOT 14-03 | 11–15s | FINISHED\nREFS: @REF-003/V30, @CHR-003/V01, @LOC-009/V02, @PRP-002/V01, @PRP-002/V02, @PRP-003/V01\nExtreme close-up straight down from above the desk, camera locked. The sun fills the frame. The girl's right hand enters from the bottom with a new yellow pencil, goes to the empty gap at the upper right of the sun and draws the missing ray to its end. She lifts the pencil out of frame. Direct sunlight slides across the paper until it covers the whole drawing. Cut when the light has covered the sun.\nLIGHT: Sun rakes across the paper from the window side. When it covers the drawing, the yellow is warm and clean, not burned out.\n\nSHOT 14-03A | 15–18s | SHE LOOKS AT IT\nREFS: @REF-003/V31, @CHR-003/V01, @LOC-009/V02\nClose-up of the girl in three-quarter view at her eye level, camera locked. She looks down at the paper. She is calm. Nobody moves. Cut hard on the noise of the shutter.\nLIGHT: Window light on one side of her face, the other side in soft shadow, light bouncing up from the paper.\n\nSOUND\nOne phone vibration on wood, a notebook closing, a window latch, curtain in the wind, pencil on paper, close and loud. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 18,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-005/V01",
+    "@CHR-003/V01",
+    "@CHR-004/V01",
+    "@LOC-013/V02",
+    "@LOC-008/V04",
+    "@LOC-009/V02",
+    "@PRP-004/V01",
+    "@PRP-002/V01",
+    "@PRP-003/V01",
+    "@PRP-002/V02",
+    "@COS-001/V01",
+    "@REF-003/V26",
+    "@REF-003/V27",
+    "@REF-003/V28",
+    "@REF-003/V29",
+    "@REF-003/V30",
+    "@REF-003/V31"
+  ],
+  "sentRefs": [
+    "@CHR-005/V01",
+    "@CHR-003/V01",
+    "@CHR-004/V01",
+    "@LOC-013/V02",
+    "@LOC-008/V04",
+    "@LOC-009/V02",
+    "@PRP-004/V01",
+    "@PRP-002/V01",
+    "@PRP-003/V01",
+    "@PRP-002/V02",
+    "@COS-001/V01",
+    "@REF-003/V26",
+    "@REF-003/V27",
+    "@REF-003/V28",
+    "@REF-003/V29",
+    "@REF-003/V30",
+    "@REF-003/V31"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-04T12:04:51.618Z",
+  "createdAt": "2026-12-28T12:04:53.218Z",
+  "costCredits": null,
+  "costUsd": 2.1186,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bc88-0e14-7b91-812f-a1ec82412b63/303cd157-e712-4d3b-91b4-df327d4b1857.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bc88-0e14-7b91-812f-a1ec82412b63",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bc88-0e14-7b91-812f-a1ec82412b63/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bc88-0e14-7b91-812f-a1ec82412b63/cancel",
+    "expires_at": "2027-01-04T12:04:51.618013+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bc88-0e14-7b91-812f-a1ec82412b63/303cd157-e712-4d3b-91b4-df327d4b1857.mp4"
+    }
+  }
+}

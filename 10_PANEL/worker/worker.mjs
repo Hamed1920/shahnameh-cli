@@ -871,6 +871,8 @@ async function runGeneration(state, job, plan, { provider, amount, sound, adopti
     sentRefs,
     // Made as a Higgsfield draft: approving it untouched finishes this very draft at full quality.
     ...(hfDraft && { hfDraft: true }),
+    // The API finishes a draft for seven days, or until the request itself expires if that is sooner.
+    ...(hfDraft && api && { draftExpiresAt: draftExpiry(res.raw?.expires_at) }),
     // A final that is a draft finished, not generated again.
     ...(job.draftJobId && { convertedFrom: job.draftJobId }),
     // Which 1080p of its draft this is, and (sent from Review) which attempt of the plan it came from.
@@ -1121,6 +1123,13 @@ function paramsFor(decision, sidecar) {
   const params = { ...(sidecar.params ?? {}) }
   if (isVideoModel(sidecar.model, providerOf(decision)) && typeof decision.sound === 'boolean') params.generate_audio = decision.sound
   return params
+}
+
+/** Until when an API draft made now can be finished (Higgsfield: seven days, or its own expiry if sooner). */
+function draftExpiry(expiresAt) {
+  const week = Date.now() + 7 * 24 * 3600_000
+  const own = Date.parse(expiresAt ?? '')
+  return new Date(Number.isFinite(own) ? Math.min(own, week) : week).toISOString()
 }
 
 /**

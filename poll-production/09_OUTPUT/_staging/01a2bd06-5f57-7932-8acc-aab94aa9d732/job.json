@@ -1,0 +1,56 @@
+{
+  "jobId": "J-20261228-Y39",
+  "parentJobId": null,
+  "hfJobId": "01a2bd06-5f57-7932-8acc-aab94aa9d732",
+  "provider": "api",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Revision Plates",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my7d3mcs9a894",
+    "genId": "gmy7d6t9x6kz",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Revision Plates"
+    }
+  },
+  "model": "muse_image_2_0",
+  "prompt": "Photorealistic secret surveillance photograph, long telephoto lens from inside a parked car, the dark edge of the car window at the frame border, slightly grainy. Berlin on a cold grey day, unmistakable at first glance: the Brandenburg Gate with its columns and the horse chariot on top stands large behind him, readable although slightly soft, a yellow Berlin double-decker bus passes at the side, cyclists. The man of the character sheet, same face, in his dark long coat and scarf, collar turned up against the wind, stands at the curb in three-quarter profile looking left for traffic, off center. Same light on him as on the place. Natural skin, no studio look, no readable text, no captions.\n\n<<<image_1>>> is an attached reference picture; follow it.",
+  "basePrompt": "Photorealistic secret surveillance photograph, long telephoto lens from inside a parked car, the dark edge of the car window at the frame border, slightly grainy. Berlin on a cold grey day, unmistakable at first glance: the Brandenburg Gate with its columns and the horse chariot on top stands large behind him, readable although slightly soft, a yellow Berlin double-decker bus passes at the side, cyclists. The man of the character sheet, same face, in his dark long coat and scarf, collar turned up against the wind, stands at the curb in three-quarter profile looking left for traffic, off center. Same light on him as on the place. Natural skin, no studio look, no readable text, no captions.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_my7d3mcs9a894/u9"
+  ],
+  "sentRefs": [
+    "studio:ss_my7d3mcs9a894/u9"
+  ],
+  "createdAt": "2026-12-28T14:23:46.952Z",
+  "costCredits": null,
+  "costUsd": 0.01,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd06-5f57-7932-8acc-aab94aa9d732/69a740b5-c286-4590-be93-842d39e7d7f8.png"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bd06-5f57-7932-8acc-aab94aa9d732",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bd06-5f57-7932-8acc-aab94aa9d732/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bd06-5f57-7932-8acc-aab94aa9d732/cancel",
+    "expires_at": "2027-01-04T14:23:35.049192+00:00",
+    "images": [
+      {
+        "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd06-5f57-7932-8acc-aab94aa9d732/69a740b5-c286-4590-be93-842d39e7d7f8.png"
+      }
+    ]
+  }
+}

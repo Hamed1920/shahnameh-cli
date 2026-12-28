@@ -1,0 +1,74 @@
+{
+  "jobId": "J-20261228-8YC",
+  "parentJobId": null,
+  "hfJobId": "e7e08e2a-95d4-4844-8c2c-03d7303d4c7c",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Revision Plates",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my7d3mcs9a894",
+    "genId": "gmy7ds0zmnmz",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Revision Plates"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Berlin on a cold grey day, unmistakable at first glance: the Brandenburg Gate with its columns and the horse chariot on top large behind him, a yellow Berlin double-decker bus at the side, cyclists. Seen from inside a parked car, its dark window frame at the edge. The man of the character sheet, same face, dark long coat and scarf, collar turned up against the wind, stands at the curb in three-quarter profile looking left for traffic, framed from the knees up. Secret surveillance photograph, long telephoto lens, slightly grainy, he is off center and does not look at the camera. He really stands in this place: same light on him as on the place, same sharpness, damp creased clothes. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.",
+  "basePrompt": "Berlin on a cold grey day, unmistakable at first glance: the Brandenburg Gate with its columns and the horse chariot on top large behind him, a yellow Berlin double-decker bus at the side, cyclists. Seen from inside a parked car, its dark window frame at the edge. The man of the character sheet, same face, dark long coat and scarf, collar turned up against the wind, stands at the curb in three-quarter profile looking left for traffic, framed from the knees up. Secret surveillance photograph, long telephoto lens, slightly grainy, he is off center and does not look at the camera. He really stands in this place: same light on him as on the place, same sharpness, damp creased clothes. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_my7d3mcs9a894/u77"
+  ],
+  "sentRefs": [
+    "studio:ss_my7d3mcs9a894/u77"
+  ],
+  "createdAt": "2026-12-28T14:38:09.933Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261228_143734_e7e08e2a-95d4-4844-8c2c-03d7303d4c7c.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-28T14:37:34.58381Z",
+      "display_name": "Seedream 5.5",
+      "id": "e7e08e2a-95d4-4844-8c2c-03d7303d4c7c",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/ce0dd0de-aa1a-4822-b844-584dd1f99548.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "280ee87b-28cc-417e-908d-ab8cb67fc91e",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/280ee87b-28cc-417e-908d-ab8cb67fc91e.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Berlin on a cold grey day, unmistakable at first glance: the Brandenburg Gate with its columns and the horse chariot on top large behind him, a yellow Berlin double-decker bus at the side, cyclists. Seen from inside a parked car, its dark window frame at the edge. The man of the character sheet, same face, dark long coat and scarf, collar turned up against the wind, stands at the curb in three-quarter profile looking left for traffic, framed from the knees up. Secret surveillance photograph, long telephoto lens, slightly grainy, he is off center and does not look at the camera. He really stands in this place: same light on him as on the place, same sharpness, damp creased clothes. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261228_143734_e7e08e2a-95d4-4844-8c2c-03d7303d4c7c.png",
+      "status": "completed"
+    }
+  ]
+}

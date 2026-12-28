@@ -98,7 +98,11 @@ const muse = (required, extra = {}) => ({
 })
 
 export const ENDPOINTS = {
-  ...seedance('2.5', { maxSeconds: 30, resolutions: '480p 720p 1080p', images: 30, clips: 10, audios: 10, total: 50, extra: { bitrate_mode: BITRATE } }),
+  ...seedance('2.5', { maxSeconds: 30, resolutions: '480p 720p 1080p', images: 30, clips: 10, audios: 10, total: 50, extra: { bitrate_mode: BITRATE, draft: bool } }),
+  '/bytedance/seedance-2.5/finalize-draft': {
+    output: 'video', required: ['draft_id'], finishes: true, price: () => 0,
+    fields: { draft_id: str({ min: 36, max: 36 }), resolution: oneOf('1080p 4k', '1080p'), bitrate_mode: BITRATE },
+  },
   ...seedance('2.0', { maxSeconds: 15, resolutions: '480p 720p 1080p 4k', images: 9, clips: 3, audios: 3 }),
   '/xai/grok-imagine-image-2.0': {
     output: 'images', required: ['prompt'],
@@ -402,6 +406,10 @@ export async function startStubApi({
     const route = isEstimate ? pathname.slice('/estimate'.length) : pathname
     const endpoint = Object.hasOwn(ENDPOINTS, route) ? ENDPOINTS[route] : null
     if (!endpoint) return fail(404, 'Model not found')
+    // Only a draft made here with draft: true can be finished, as at Higgsfield.
+    const draftOf = endpoint.finishes ? requests.get(body?.draft_id) : null
+    if (endpoint.finishes && draftOf?.body?.draft !== true) return fail(400, 'Completed Seedance 2.5 draft not found')
+    if (isEstimate && endpoint.finishes) return send(200, { usd: ((draftOf.body.duration ?? 5) * RATES['seedance-2.5']['1080p']).toFixed(3) })
 
     if (isEstimate) {
       const errors = needsJson() ?? validate(endpoint, body, ownUpload)

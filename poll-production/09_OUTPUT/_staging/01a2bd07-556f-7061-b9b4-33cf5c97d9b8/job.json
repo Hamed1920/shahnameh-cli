@@ -1,0 +1,52 @@
+{
+  "jobId": "J-20261228-I27",
+  "parentJobId": null,
+  "hfJobId": "01a2bd07-556f-7061-b9b4-33cf5c97d9b8",
+  "provider": "api",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Revision Plates",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my7d3mcs9a894",
+    "genId": "gmy7d7ywdq04",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Revision Plates"
+    }
+  },
+  "model": "muse_image_2_0",
+  "prompt": "Photorealistic aerial still filmed by a drone on a clear early morning, live-action film. High view over a dense old hilly district of Istanbul: tiled roofs, old apartment blocks, morning sun from the side, light haze, the Bosphorus shining behind. On the hill above the city, in the middle distance and slightly right of center, one enormous Turkish flag flies from a very tall white flagpole that rises high above all roofs: plain red, one white crescent and one white five-pointed star with correct proportions, the cloth as large as a building, waving slowly. The flag dominates the skyline against the pale blue sky. Honest natural color, fine grain. No text.",
+  "basePrompt": "Photorealistic aerial still filmed by a drone on a clear early morning, live-action film. High view over a dense old hilly district of Istanbul: tiled roofs, old apartment blocks, morning sun from the side, light haze, the Bosphorus shining behind. On the hill above the city, in the middle distance and slightly right of center, one enormous Turkish flag flies from a very tall white flagpole that rises high above all roofs: plain red, one white crescent and one white five-pointed star with correct proportions, the cloth as large as a building, waving slowly. The flag dominates the skyline against the pale blue sky. Honest natural color, fine grain. No text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [],
+  "sentRefs": [],
+  "createdAt": "2026-12-28T14:22:14.766Z",
+  "costCredits": null,
+  "costUsd": 0.01,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd07-556f-7061-b9b4-33cf5c97d9b8/29b82cfb-d261-4206-87f9-84f47a8be9c1.png"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bd07-556f-7061-b9b4-33cf5c97d9b8",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bd07-556f-7061-b9b4-33cf5c97d9b8/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bd07-556f-7061-b9b4-33cf5c97d9b8/cancel",
+    "expires_at": "2027-01-04T14:22:08.922786+00:00",
+    "images": [
+      {
+        "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd07-556f-7061-b9b4-33cf5c97d9b8/29b82cfb-d261-4206-87f9-84f47a8be9c1.png"
+      }
+    ]
+  }
+}

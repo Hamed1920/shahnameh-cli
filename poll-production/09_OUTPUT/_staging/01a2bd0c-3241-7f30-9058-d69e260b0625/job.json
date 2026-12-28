@@ -1,0 +1,52 @@
+{
+  "jobId": "J-20261228-N06",
+  "parentJobId": null,
+  "hfJobId": "01a2bd0c-3241-7f30-9058-d69e260b0625",
+  "provider": "api",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Revision Plates",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my7d3mcs9a894",
+    "genId": "gmy7df3xufe3",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Revision Plates"
+    }
+  },
+  "model": "muse_image_2_0",
+  "prompt": "Photorealistic night film still, camera of a drone hovering high above the alley, long zoom lens, steep high-angle view down (about sixty degrees), slightly compressed and grainy. The same place as in the first picture, seen closer from the air: the dark grey minivan stands at the curb in front of the grey house with the red awning and the lamp-lit iron door, its side door open. The man of the character sheet, tan jacket, brown trousers, grey swept-back hair, has just stepped out onto the wet pavement, a heavy black duffel bag in his right hand. He is in the center of the picture, small but clearly recognizable from above, long shadow from the door lamp. Behind the van the scooter with the orange box. Wet pavement and asphalt shine. No interface, no crosshair, no text, no frame.",
+  "basePrompt": "Photorealistic night film still, camera of a drone hovering high above the alley, long zoom lens, steep high-angle view down (about sixty degrees), slightly compressed and grainy. The same place as in the first picture, seen closer from the air: the dark grey minivan stands at the curb in front of the grey house with the red awning and the lamp-lit iron door, its side door open. The man of the character sheet, tan jacket, brown trousers, grey swept-back hair, has just stepped out onto the wet pavement, a heavy black duffel bag in his right hand. He is in the center of the picture, small but clearly recognizable from above, long shadow from the door lamp. Behind the van the scooter with the orange box. Wet pavement and asphalt shine. No interface, no crosshair, no text, no frame.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [],
+  "sentRefs": [],
+  "createdAt": "2026-12-28T14:27:13.976Z",
+  "costCredits": null,
+  "costUsd": 0.01,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd0c-3241-7f30-9058-d69e260b0625/3714839b-9e92-47ff-a399-14071ab0fb64.png"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bd0c-3241-7f30-9058-d69e260b0625",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bd0c-3241-7f30-9058-d69e260b0625/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bd0c-3241-7f30-9058-d69e260b0625/cancel",
+    "expires_at": "2027-01-04T14:27:11.498455+00:00",
+    "images": [
+      {
+        "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd0c-3241-7f30-9058-d69e260b0625/3714839b-9e92-47ff-a399-14071ab0fb64.png"
+      }
+    ]
+  }
+}

@@ -6,7 +6,7 @@ import { Coins, Pause, Play, RotateCcw, Sparkles, Trash2, X } from 'lucide-react
 import { decide, type ActionResult } from '../actions'
 import { AttemptHistory } from '@/components/attempt-history'
 import { useShownProvider } from '@/components/catalog-sync'
-import { FinalBadges, FinalPickBanner, FinalTarget, type FinalPick } from '@/components/finalize-button'
+import { DraftDeadline, FinalBadges, FinalPickBanner, FinalTarget, type FinalPick } from '@/components/finalize-button'
 import type { RegenerateConfig } from '@/components/regenerate-button'
 import { MentionTextarea } from '@/components/mention-textarea'
 import { ReferenceEditor, useMentionOptions, sameRefFor, useReferenceEdits } from '@/components/reference-editor'
@@ -23,7 +23,7 @@ import { hasSound } from '@/lib/models'
 import { looksLikeWholePrompt } from '@/lib/note-shape'
 import { useAssetUrls, useProject } from '@/components/project-context'
 import { cn } from '@/lib/cn'
-import { estimateText, finalLabel, finalsSummary, makeAnotherLabel, newGenerationNote, recordProvider } from '@/lib/finalize'
+import { draftInfo, estimateText, finalLabel, finalsSummary, makeAnotherLabel, newGenerationNote, recordProvider } from '@/lib/finalize'
 import type { Amount } from '@/lib/money'
 import type { AttemptEntry, CatalogEntity, FinalOf, ReviewItem, Verdict } from '@/lib/types'
 
@@ -160,9 +160,9 @@ export function ReviewStage({
     ...sent.filter((x) => x.jobId === jobId && x.base >= server.length).map((x): FinalOf => ({ jobId: null, version: x.base + 1, state: 'requested' })),
   ]
   const markSent = (jobId: string, number: number, base: number) => setSent((x) => [...x, { jobId, number, base }])
-  const pickEntry = (e: AttemptEntry) => setPick({ number: e.number, jobId: e.jobId, decisionId: e.decisionId, cost: e.finalizeCost, draft: e.provider, made: finalsFor(e.jobId, e.finals).length })
+  const pickEntry = (e: AttemptEntry) => setPick({ number: e.number, jobId: e.jobId, decisionId: e.decisionId, cost: e.finalizeCost, draft: e.provider, info: e.draftInfo, made: finalsFor(e.jobId, e.finals).length })
   const ownFinals = finalsFor(s.jobId, ctx.ownFinals)
-  const pickOwn = () => setPick({ number: ctx.attemptNumber, jobId: s.jobId, decisionId: '', cost: ctx.cost.final, draft: recordProvider(s), made: ownFinals.length })
+  const pickOwn = () => setPick({ number: ctx.attemptNumber, jobId: s.jobId, decisionId: '', cost: ctx.cost.final, draft: recordProvider(s), info: draftInfo(s), made: ownFinals.length })
   // Another attempt of this plan is the one going to 1080p: selected here, sent from here, or sent before.
   const pickOther = pick && pick.jobId !== s.jobId ? pick : null
   const sentOther = sent.filter((x) => x.jobId !== s.jobId).at(-1)
@@ -276,8 +276,8 @@ export function ReviewStage({
       : edits.uploads.length > 0 ? 'An image was added'
         : isVideoJob && sound !== !wasSilent ? 'The sound setting changed'
           : null
-  // Set when the 1080p cannot be this exact draft: it runs through the API, or the draft was made there.
-  const newNote = s.stage === 'draft' ? newGenerationNote(shown, recordProvider(s)) : null
+  // Set when the 1080p cannot be this exact draft (another provider, an ordinary 480p, expired, finished before).
+  const newNote = s.stage === 'draft' ? newGenerationNote(shown, recordProvider(s), draftInfo(s), ownFinals.length) : null
   const canFinish = verdict === 'accepted' && s.stage === 'draft' && Boolean(s.hfDraft) && !newNote
   const finishTick = finishTouched ? finish : !hasOther
   const queuesDraft = verdict === 'accepted' && s.stage === 'draft'
@@ -329,9 +329,10 @@ export function ReviewStage({
               </p>
             )}
           </div>
+          {s.stage === 'draft' && <DraftDeadline draft={recordProvider(s)} info={draftInfo(s)} made={ownFinals.length} className="mt-4" />}
           <div className="mt-5 flex flex-wrap items-center gap-2 text-xs text-muted">
             {s.stage && (
-              <Badge tone={s.stage === 'draft' ? 'accent' : 'good'}>{s.stage === 'draft' ? 'draft' : 'final'}</Badge>
+              <Badge tone={s.stage === 'draft' ? 'accent' : 'good'}>{s.stage !== 'draft' ? 'final' : recordProvider(s) === 'api' && !s.hfDraft ? '480p, not a Higgsfield draft' : 'draft'}</Badge>
             )}
             {ctx.attemptNumber > 1 && <Badge>attempt {ctx.attemptNumber}</Badge>}
             {ctx.attemptFrom !== null && <Badge tone="accent">branched from attempt {ctx.attemptFrom}</Badge>}
@@ -645,6 +646,7 @@ export function ReviewStage({
                         thisNumber={ctx.attemptNumber}
                         thisCost={ctx.cost.final}
                         thisDraft={recordProvider(s)}
+                        thisInfo={draftInfo(s)}
                         thisMade={ownFinals.length}
                         queuesThis={queuesThis}
                         pick={pickOther}

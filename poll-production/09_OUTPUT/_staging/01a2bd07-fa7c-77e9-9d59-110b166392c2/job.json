@@ -1,0 +1,60 @@
+{
+  "jobId": "J-20261228-XE7",
+  "parentJobId": null,
+  "hfJobId": "01a2bd07-fa7c-77e9-9d59-110b166392c2",
+  "provider": "api",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Revision Plates",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my7d3mcs9a894",
+    "genId": "gmy7d88z2669",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Revision Plates"
+    }
+  },
+  "model": "muse_image_2_0",
+  "prompt": "Photorealistic night film still. Keep the composition of the first picture exactly: inside a parked car, an old man with white hair in a dark coat sits in the back seat on frame left, seen from behind in three-quarter, face hidden, dark car roof on top, door panel at the bottom, raindrops on the side window at upper right. Change only what is seen THROUGH the window: it is the narrow old alley of the second picture seen from its right curb at eye level, diagonal, running into depth: on the left side of the window the grey plaster apartment house across the alley with the dark red awning over a closed shutter and the iron-grille street door with one small warm lamp above it, two warm lit windows above, then a row of parked cars and street lamps going away into the dark, wet asphalt. Slightly out of focus but clearly recognizable. The house is seen at an angle in perspective, not flat. True blacks, fine grain, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+  "basePrompt": "Photorealistic night film still. Keep the composition of the first picture exactly: inside a parked car, an old man with white hair in a dark coat sits in the back seat on frame left, seen from behind in three-quarter, face hidden, dark car roof on top, door panel at the bottom, raindrops on the side window at upper right. Change only what is seen THROUGH the window: it is the narrow old alley of the second picture seen from its right curb at eye level, diagonal, running into depth: on the left side of the window the grey plaster apartment house across the alley with the dark red awning over a closed shutter and the iron-grille street door with one small warm lamp above it, two warm lit windows above, then a row of parked cars and street lamps going away into the dark, wet asphalt. Slightly out of focus but clearly recognizable. The house is seen at an angle in perspective, not flat. True blacks, fine grain, no text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_my7d3mcs9a894/u15",
+    "studio:ss_my7d3mcs9a894/u16",
+    "studio:ss_my7d3mcs9a894/u17"
+  ],
+  "sentRefs": [
+    "studio:ss_my7d3mcs9a894/u15",
+    "studio:ss_my7d3mcs9a894/u16",
+    "studio:ss_my7d3mcs9a894/u17"
+  ],
+  "createdAt": "2026-12-28T14:22:44.962Z",
+  "costCredits": null,
+  "costUsd": 0.01,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd07-fa7c-77e9-9d59-110b166392c2/a5620b01-8d39-4a2b-9167-5b9c9318b4ac.png"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bd07-fa7c-77e9-9d59-110b166392c2",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bd07-fa7c-77e9-9d59-110b166392c2/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bd07-fa7c-77e9-9d59-110b166392c2/cancel",
+    "expires_at": "2027-01-04T14:22:43.157510+00:00",
+    "images": [
+      {
+        "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd07-fa7c-77e9-9d59-110b166392c2/a5620b01-8d39-4a2b-9167-5b9c9318b4ac.png"
+      }
+    ]
+  }
+}

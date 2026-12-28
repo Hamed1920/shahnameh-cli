@@ -1,0 +1,53 @@
+{
+  "jobId": "J-20261228-OO7",
+  "parentJobId": "J-20261228-GIM",
+  "hfJobId": "01a2bc3a-faa8-7031-aaf9-7a2fabe23bc2",
+  "provider": "api",
+  "attempt": 2,
+  "stage": "draft",
+  "label": "PLAN 05B",
+  "target": "PP-EP001-SC007-SH0030",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP001/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 05B | THE HOME NEXT DOOR\r\nDURATION 4 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nLOCATION REFERENCES\r\nLayout guide for this shot: who stands where, sizes, the wall, the grey tones — @Upload 1\r\n\r\nCHARACTER REFERENCES\r\nThe mother, only her body shape, hair and sweater, no color — @8 Year Old Girls Mother (look 1)\r\nHer eight-year-old daughter, only her body shape and hair, no color — @8 Year Old Girl (look 1)\r\n\r\nSTART BLOCK\r\n\r\nCONTINUITY AND BLOCKING\r\nOne full-frame image from a real thermal camera that looks through the outer wall of one floor of an apartment building. Two apartments side by side. A solid grey wall stands from the top to the bottom of the frame, in the middle, and separates them completely. Take the positions and sizes from the layout guide, but film living people with round bodies, natural hair and natural movement. The guide is a rough sketch; do not copy its hard cut-out edges.\r\nLEFT of the wall, close and large: an ordinary family home in the evening. A little girl sits at a desk at the lower left, her face in profile to the left, and draws on a sheet of paper. Her straight dark hair falls loose to her shoulders. Her mother stands close behind her, a slim woman with a gently bent head, dark curly hair pinned up in a messy bun with loose strands, and a thick cable-knit sweater. The mother's hand rests on her daughter's hair and strokes it slowly. It is a tender, calm, everyday gesture between a mother and her child. Bare heads with visible hair strands. No hood, no scarf, no hat, no cap.\r\nRIGHT of the wall, a little farther away: a bare room with a table and a bottle on it. Exactly three men stand around the table, each clearly separate from the others, seen as pale body-heat shapes without faces. They keep their places. Their bodies never overlap or melt together, and each man always has his head.\r\nThe two groups never look at each other and never cross the wall. Nobody on the left is a man. Nobody threatens anybody.\r\n\r\nLIGHTING\r\nReal thermal imaging, black and grey only, no color palette. Skin is the warmest and light grey to white, with soft natural shading on the faces, eyes and mouth only faintly visible. Hair is dark grey and soft at the edges, clothes are middle grey with soft folds, the desk and the paper are dark grey, the rooms are almost black. Every edge is slightly soft, with gentle heat bloom, fine moving sensor noise and low contrast in the background. No text, no numbers, no crosshair, no frame, no logo.\r\n\r\nCAMERA RHYTHM\r\n1 shot. Camera completely locked. The picture is clear and readable from the very first frame.\r\n\r\nSHOT 05-06B | 00–04s | THE HOME NEXT DOOR\r\nREFS: @Upload 1, @8 Year Old Girls Mother (look 1), @8 Year Old Girl (look 1)\r\nOn the left the girl's hand draws small strokes and her mother's hand strokes her hair, slowly, from the top of the head down. On the right the three men stand around the table; the man on the left of the table moves his hand a little, the other two only breathe and shift their weight slightly. Hold to the end.\r\nLIGHT: The faces and hands of the girl and her mother are the brightest points of the picture.\r\n\r\nSOUND\r\nOnly a low electronic hum. NO MUSIC. NO DIALOGUE.\r\n\r\nEND BLOCK\n\n<<<image_1>>> is 8 Year Old Girls Mother (CHR-004 V01); match it wherever 8 Year Old Girls Mother appears.\n<<<image_2>>> is 8 Year Old Girl (CHR-003 V01); match it wherever 8 Year Old Girl appears.\n<<<image_3>>> is Thermal Two Homes (LOC-023 V02); match it wherever Thermal Two Homes appears.",
+  "basePrompt": "PLAN 05B | THE HOME NEXT DOOR\r\nDURATION 4 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\r\n\r\nLOCATION REFERENCES\r\nLayout guide for this shot: who stands where, sizes, the wall, the grey tones — @Upload 1\r\n\r\nCHARACTER REFERENCES\r\nThe mother, only her body shape, hair and sweater, no color — @8 Year Old Girls Mother (look 1)\r\nHer eight-year-old daughter, only her body shape and hair, no color — @8 Year Old Girl (look 1)\r\n\r\nSTART BLOCK\r\n\r\nCONTINUITY AND BLOCKING\r\nOne full-frame image from a real thermal camera that looks through the outer wall of one floor of an apartment building. Two apartments side by side. A solid grey wall stands from the top to the bottom of the frame, in the middle, and separates them completely. Take the positions and sizes from the layout guide, but film living people with round bodies, natural hair and natural movement. The guide is a rough sketch; do not copy its hard cut-out edges.\r\nLEFT of the wall, close and large: an ordinary family home in the evening. A little girl sits at a desk at the lower left, her face in profile to the left, and draws on a sheet of paper. Her straight dark hair falls loose to her shoulders. Her mother stands close behind her, a slim woman with a gently bent head, dark curly hair pinned up in a messy bun with loose strands, and a thick cable-knit sweater. The mother's hand rests on her daughter's hair and strokes it slowly. It is a tender, calm, everyday gesture between a mother and her child. Bare heads with visible hair strands. No hood, no scarf, no hat, no cap.\r\nRIGHT of the wall, a little farther away: a bare room with a table and a bottle on it. Exactly three men stand around the table, each clearly separate from the others, seen as pale body-heat shapes without faces. They keep their places. Their bodies never overlap or melt together, and each man always has his head.\r\nThe two groups never look at each other and never cross the wall. Nobody on the left is a man. Nobody threatens anybody.\r\n\r\nLIGHTING\r\nReal thermal imaging, black and grey only, no color palette. Skin is the warmest and light grey to white, with soft natural shading on the faces, eyes and mouth only faintly visible. Hair is dark grey and soft at the edges, clothes are middle grey with soft folds, the desk and the paper are dark grey, the rooms are almost black. Every edge is slightly soft, with gentle heat bloom, fine moving sensor noise and low contrast in the background. No text, no numbers, no crosshair, no frame, no logo.\r\n\r\nCAMERA RHYTHM\r\n1 shot. Camera completely locked. The picture is clear and readable from the very first frame.\r\n\r\nSHOT 05-06B | 00–04s | THE HOME NEXT DOOR\r\nREFS: @Upload 1, @8 Year Old Girls Mother (look 1), @8 Year Old Girl (look 1)\r\nOn the left the girl's hand draws small strokes and her mother's hand strokes her hair, slowly, from the top of the head down. On the right the three men stand around the table; the man on the left of the table moves his hand a little, the other two only breathe and shift their weight slightly. Hold to the end.\r\nLIGHT: The faces and hands of the girl and her mother are the brightest points of the picture.\r\n\r\nSOUND\r\nOnly a low electronic hum. NO MUSIC. NO DIALOGUE.\r\n\r\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 4,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-004/V01",
+    "@CHR-003/V01",
+    "@LOC-023/V02"
+  ],
+  "sentRefs": [
+    "@CHR-004/V01",
+    "@CHR-003/V01",
+    "@LOC-023/V02"
+  ],
+  "createdAt": "2026-12-28T11:02:15.447Z",
+  "costCredits": null,
+  "costUsd": 0.4708,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bc3a-faa8-7031-aaf9-7a2fabe23bc2/5e4f3efe-18df-42ef-b611-69d7351407bf.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bc3a-faa8-7031-aaf9-7a2fabe23bc2",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bc3a-faa8-7031-aaf9-7a2fabe23bc2/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bc3a-faa8-7031-aaf9-7a2fabe23bc2/cancel",
+    "expires_at": "2027-01-04T11:02:11.615737+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bc3a-faa8-7031-aaf9-7a2fabe23bc2/5e4f3efe-18df-42ef-b611-69d7351407bf.mp4"
+    }
+  }
+}

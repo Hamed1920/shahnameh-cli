@@ -1,0 +1,63 @@
+{
+  "jobId": "J-20261228-VTI",
+  "parentJobId": null,
+  "hfJobId": "01a2bc7e-836e-7cec-a630-0bf49f399d38",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 04_v3",
+  "target": "PP-EP002-SC009-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 04_v3 | THE LAST RAY IS MISSING\nDURATION 8 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 04-01 — <<<image_5>>>\nSHOT 04-03 — <<<image_6>>>, then <<<image_7>>>\n\nCHARACTER REFERENCES\nThe eight-year-old girl — <<<image_1>>>\n\nLOCATION REFERENCES\nThe eight-year-old girl's desk at night — <<<image_2>>>\n\nPROP REFERENCES\nThe unfinished sun drawing, one ray missing — <<<image_3>>>\n\nVEHICLE REFERENCES\nThe black sedan, outside — <<<image_4>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe desk stands under the window, in an apartment on the fourth floor, high above the street. The girl sits at the desk facing the window, with the room behind her. The drawing lies flat in front of her. Her mother stands directly behind her chair.\nThe pencil is a yellow coloring pencil: a plain yellow painted wooden barrel with a YELLOW coloring lead that draws yellow. It is not a graphite pencil: no black or grey lead, no eraser, no metal band. Its yellow point breaks off once, at 02.5s, and is gone for good. After the break we never see the writing end of the pencil again: it leaves the frame, then it is hidden inside the girl's closed hand, and in the last shot there is no pencil at all.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nNight. The only light is a table lamp on a small side table at the left of the desk. It lights the paper, the girl's hands and the left side of her face. The room behind her is dark. The street outside is darker than the room.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Brown-amber grade with chocolate-brown shadows. Sixty percent of the frame is dark brown shadow, thirty percent warm midtones, ten percent the brightest spot of lamp light on the paper. The lamp is the only key and nothing fills the dark side of a face. The clean yellow of the drawing stays pure. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\n2 shots, 1 hard cut, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 04-01 | 00–03s | THE PENCIL BREAKS\nREFS: <<<image_5>>>, <<<image_1>>>, <<<image_2>>>, <<<image_3>>>\nExtreme close-up straight down from above the desk, camera locked. The sun fills the frame. The girl's right hand enters from the bottom with the yellow coloring pencil and puts its yellow point on the paper, in the one empty gap between the rays at the upper right of the sun. At 02.5s she presses and the yellow point snaps off. The small yellow piece rolls a few centimeters and stays lying on the white paper. At once the hand pulls the pencil back and out of the bottom of the frame. Only the broken yellow point and the empty gap remain. Cut.\nLIGHT: Lamp light rakes across the paper from the left, so the paper grain and the small yellow piece throw shadows. The corners fall into brown darkness.\n\nSHOT 04-03 | 03–08s | WHAT IS OUTSIDE\nREFS: <<<image_6>>>, <<<image_7>>>, <<<image_3>>>, <<<image_4>>>\nThe camera is close to the window glass, tilted steeply DOWN, a bird's-eye view into the street four floors below. In the lower left corner, soft and close, a corner of the paper with part of the yellow sun on the window sill. No pencil. Far below on the wet asphalt, under one street lamp, the black sedan is parked at the curb. We look onto its roof, its hood and its windshield from high above. It is small, like a toy, the pavement and the painted road edge around it. The horizon, the sky and the houses opposite are not in frame. At 05s the focus moves from the paper to the car. Hold.\nLIGHT: The paper is warm from the lamp inside, the street cold and dark with one pool of lamp light. One thin highlight along the roof of the car.\n\nSOUND\nPencil on paper, close and loud. One dry snap, then silence. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 04_v3 | THE LAST RAY IS MISSING\nDURATION 8 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 04-01 — @REF-001/V21\nSHOT 04-03 — @REF-001/V22, then @REF-001/V23\n\nCHARACTER REFERENCES\nThe eight-year-old girl — @CHR-003/V01\n\nLOCATION REFERENCES\nThe eight-year-old girl's desk at night — @LOC-009/V01\n\nPROP REFERENCES\nThe unfinished sun drawing, one ray missing — @PRP-002/V01\n\nVEHICLE REFERENCES\nThe black sedan, outside — @VEH-001/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe desk stands under the window, in an apartment on the fourth floor, high above the street. The girl sits at the desk facing the window, with the room behind her. The drawing lies flat in front of her. Her mother stands directly behind her chair.\nThe pencil is a yellow coloring pencil: a plain yellow painted wooden barrel with a YELLOW coloring lead that draws yellow. It is not a graphite pencil: no black or grey lead, no eraser, no metal band. Its yellow point breaks off once, at 02.5s, and is gone for good. After the break we never see the writing end of the pencil again: it leaves the frame, then it is hidden inside the girl's closed hand, and in the last shot there is no pencil at all.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nNight. The only light is a table lamp on a small side table at the left of the desk. It lights the paper, the girl's hands and the left side of her face. The room behind her is dark. The street outside is darker than the room.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Brown-amber grade with chocolate-brown shadows. Sixty percent of the frame is dark brown shadow, thirty percent warm midtones, ten percent the brightest spot of lamp light on the paper. The lamp is the only key and nothing fills the dark side of a face. The clean yellow of the drawing stays pure. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\n2 shots, 1 hard cut, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 04-01 | 00–03s | THE PENCIL BREAKS\nREFS: @REF-001/V21, @CHR-003/V01, @LOC-009/V01, @PRP-002/V01\nExtreme close-up straight down from above the desk, camera locked. The sun fills the frame. The girl's right hand enters from the bottom with the yellow coloring pencil and puts its yellow point on the paper, in the one empty gap between the rays at the upper right of the sun. At 02.5s she presses and the yellow point snaps off. The small yellow piece rolls a few centimeters and stays lying on the white paper. At once the hand pulls the pencil back and out of the bottom of the frame. Only the broken yellow point and the empty gap remain. Cut.\nLIGHT: Lamp light rakes across the paper from the left, so the paper grain and the small yellow piece throw shadows. The corners fall into brown darkness.\n\nSHOT 04-03 | 03–08s | WHAT IS OUTSIDE\nREFS: @REF-001/V22, @REF-001/V23, @PRP-002/V01, @VEH-001/V01\nThe camera is close to the window glass, tilted steeply DOWN, a bird's-eye view into the street four floors below. In the lower left corner, soft and close, a corner of the paper with part of the yellow sun on the window sill. No pencil. Far below on the wet asphalt, under one street lamp, the black sedan is parked at the curb. We look onto its roof, its hood and its windshield from high above. It is small, like a toy, the pavement and the painted road edge around it. The horizon, the sky and the houses opposite are not in frame. At 05s the focus moves from the paper to the car. Hold.\nLIGHT: The paper is warm from the lamp inside, the street cold and dark with one pool of lamp light. One thin highlight along the roof of the car.\n\nSOUND\nPencil on paper, close and loud. One dry snap, then silence. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 8,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-003/V01",
+    "@LOC-009/V01",
+    "@PRP-002/V01",
+    "@VEH-001/V01",
+    "@REF-001/V21",
+    "@REF-001/V22",
+    "@REF-001/V23"
+  ],
+  "sentRefs": [
+    "@CHR-003/V01",
+    "@LOC-009/V01",
+    "@PRP-002/V01",
+    "@VEH-001/V01",
+    "@REF-001/V21",
+    "@REF-001/V22",
+    "@REF-001/V23"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-04T11:53:38.694Z",
+  "createdAt": "2026-12-28T11:53:43.395Z",
+  "costCredits": null,
+  "costUsd": 0.9416,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bc7e-836e-7cec-a630-0bf49f399d38/ee8f8f62-bcf3-47bd-9a1f-b8162c56652a.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bc7e-836e-7cec-a630-0bf49f399d38",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bc7e-836e-7cec-a630-0bf49f399d38/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bc7e-836e-7cec-a630-0bf49f399d38/cancel",
+    "expires_at": "2027-01-04T11:53:38.694550+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bc7e-836e-7cec-a630-0bf49f399d38/ee8f8f62-bcf3-47bd-9a1f-b8162c56652a.mp4"
+    }
+  }
+}

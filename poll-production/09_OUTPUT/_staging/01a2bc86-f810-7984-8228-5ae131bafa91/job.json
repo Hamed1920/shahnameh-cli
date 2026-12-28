@@ -1,0 +1,71 @@
+{
+  "jobId": "J-20261228-5ZQ",
+  "parentJobId": null,
+  "hfJobId": "01a2bc86-f810-7984-8228-5ae131bafa91",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 12_v1",
+  "target": "PP-EP002-SC035-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 12_v1 | IS EVERYONE SAFE\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 12-01 — <<<image_5>>>, then <<<image_6>>>, then <<<image_7>>>\nSHOT 12-02 — <<<image_8>>>, then <<<image_9>>>\nSHOT 12-03 — <<<image_10>>>, then <<<image_11>>>\n\nCHARACTER REFERENCES\nThe old man — <<<image_1>>>\nThe agent, in her dawn look — <<<image_2>>>\n\nLOCATION REFERENCES\nThe street at dawn — <<<image_3>>>\n\nVEHICLE REFERENCES\nInside the parked car — <<<image_4>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe old man sits in the back seat, facing forward, his head turned right toward the window and the building across the street. The camera is behind his left shoulder, so we see the back of his head on frame left and the closed car door with its window on frame right. He holds a small handheld radio in his left hand on his lap. The agent stands outside that door, one hand on the handle, facing him, the building behind her. Her hands are otherwise empty.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nDawn, no rain. Low sunlight comes from outside, through the side window and door on the old man's right. It lights the right side of his face and leaves the far side of the car in shadow. The street behind the agent is bright and quiet.\nVery wide-angle lens kept physically close, straight lines stay straight, deep focus. Low warm sun from the side, soft bounced light on the near side, the far side of every face falls gently into shadow. A natural warm grade dominates, soft neutral shadow is second, the sun on skin is the one small accent. Natural color, true blacks, detail held in highlights and shadows, fine film grain. No glow filter, no stylized grade.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\n3 shots, 2 hard cuts, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 12-01 | 00–07s | HIS FACE\nREFS: <<<image_5>>>, <<<image_6>>>, <<<image_7>>>, <<<image_1>>>, <<<image_2>>>, <<<image_4>>>, <<<image_3>>>\nOne slow continuous move. The agent opens the door and daylight enters. The camera travels forward past his left shoulder, around the front of him, and stops close on his face in three-quarter view, with the open door and the agent at the edge of frame. The radio in his left hand passes through the bottom of frame. This is the first time we see his whole face. He looks up at her, lets a second pass, and asks his question. Cut one beat after the question.\nLIGHT: The camera passes from the dark side of the car to the lit side, and his face comes out of shadow as we reach it. Lines and skin are fully readable, the shadow side stays soft.\n\nSHOT 12-02 | 07–10s | HER ANSWER\nREFS: <<<image_8>>>, <<<image_9>>>, <<<image_2>>>, <<<image_4>>>, <<<image_3>>>\nClose-up from inside the car at his eye level, looking up at the agent, camera locked. She stands in the door opening, slightly off center, facing us. She holds his look, answers with one word, and lets her shoulders drop. Cut as the shoulders drop.\nLIGHT: The sun stands behind her and to frame right and draws a warm rim along her outline. Soft light from the car interior side keeps her face readable. Bright street behind her, not burned out.\n\nSHOT 12-03 | 10–15s | HE LETS THE BREATH GO\nREFS: <<<image_10>>>, <<<image_11>>>, <<<image_1>>>, <<<image_4>>>, <<<image_3>>>\nClose on the old man, camera in front of him and slightly to his left, locked. He breathes in, holds it, breathes out. The radio lowers onto the seat. He turns his head right and looks past the agent, up toward the middle floor. Then he stops moving completely. Hold on his face.\nLIGHT: Side light through the open door on the right side of his face. The street stays visible, slightly soft, behind the glass.\n\nSOUND\nA car door, birds, cloth. Silence around each line, one long breath. NO MUSIC. NO DIALOGUE EXCEPT TWO LINES, both in Turkish. In SHOT 12-01 the old man asks, low and tired: {Herkes sağ salim mi?} In SHOT 12-02 the agent answers quietly: {Herkes.}\n\nEND BLOCK",
+  "basePrompt": "PLAN 12_v1 | IS EVERYONE SAFE\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 12-01 — @REF-003/V13, then @REF-003/V14, then @REF-003/V15\nSHOT 12-02 — @REF-003/V16, then @REF-003/V17\nSHOT 12-03 — @REF-003/V18, then @REF-003/V19\n\nCHARACTER REFERENCES\nThe old man — @CHR-001/V01\nThe agent, in her dawn look — @CHR-002/V03\n\nLOCATION REFERENCES\nThe street at dawn — @LOC-001/V03\n\nVEHICLE REFERENCES\nInside the parked car — @VEH-001/V03\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe old man sits in the back seat, facing forward, his head turned right toward the window and the building across the street. The camera is behind his left shoulder, so we see the back of his head on frame left and the closed car door with its window on frame right. He holds a small handheld radio in his left hand on his lap. The agent stands outside that door, one hand on the handle, facing him, the building behind her. Her hands are otherwise empty.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nDawn, no rain. Low sunlight comes from outside, through the side window and door on the old man's right. It lights the right side of his face and leaves the far side of the car in shadow. The street behind the agent is bright and quiet.\nVery wide-angle lens kept physically close, straight lines stay straight, deep focus. Low warm sun from the side, soft bounced light on the near side, the far side of every face falls gently into shadow. A natural warm grade dominates, soft neutral shadow is second, the sun on skin is the one small accent. Natural color, true blacks, detail held in highlights and shadows, fine film grain. No glow filter, no stylized grade.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\n3 shots, 2 hard cuts, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 12-01 | 00–07s | HIS FACE\nREFS: @REF-003/V13, @REF-003/V14, @REF-003/V15, @CHR-001/V01, @CHR-002/V03, @VEH-001/V03, @LOC-001/V03\nOne slow continuous move. The agent opens the door and daylight enters. The camera travels forward past his left shoulder, around the front of him, and stops close on his face in three-quarter view, with the open door and the agent at the edge of frame. The radio in his left hand passes through the bottom of frame. This is the first time we see his whole face. He looks up at her, lets a second pass, and asks his question. Cut one beat after the question.\nLIGHT: The camera passes from the dark side of the car to the lit side, and his face comes out of shadow as we reach it. Lines and skin are fully readable, the shadow side stays soft.\n\nSHOT 12-02 | 07–10s | HER ANSWER\nREFS: @REF-003/V16, @REF-003/V17, @CHR-002/V03, @VEH-001/V03, @LOC-001/V03\nClose-up from inside the car at his eye level, looking up at the agent, camera locked. She stands in the door opening, slightly off center, facing us. She holds his look, answers with one word, and lets her shoulders drop. Cut as the shoulders drop.\nLIGHT: The sun stands behind her and to frame right and draws a warm rim along her outline. Soft light from the car interior side keeps her face readable. Bright street behind her, not burned out.\n\nSHOT 12-03 | 10–15s | HE LETS THE BREATH GO\nREFS: @REF-003/V18, @REF-003/V19, @CHR-001/V01, @VEH-001/V03, @LOC-001/V03\nClose on the old man, camera in front of him and slightly to his left, locked. He breathes in, holds it, breathes out. The radio lowers onto the seat. He turns his head right and looks past the agent, up toward the middle floor. Then he stops moving completely. Hold on his face.\nLIGHT: Side light through the open door on the right side of his face. The street stays visible, slightly soft, behind the glass.\n\nSOUND\nA car door, birds, cloth. Silence around each line, one long breath. NO MUSIC. NO DIALOGUE EXCEPT TWO LINES, both in Turkish. In SHOT 12-01 the old man asks, low and tired: {Herkes sağ salim mi?} In SHOT 12-02 the agent answers quietly: {Herkes.}\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-001/V01",
+    "@CHR-002/V03",
+    "@LOC-001/V03",
+    "@VEH-001/V03",
+    "@REF-003/V13",
+    "@REF-003/V14",
+    "@REF-003/V15",
+    "@REF-003/V16",
+    "@REF-003/V17",
+    "@REF-003/V18",
+    "@REF-003/V19"
+  ],
+  "sentRefs": [
+    "@CHR-001/V01",
+    "@CHR-002/V03",
+    "@LOC-001/V03",
+    "@VEH-001/V03",
+    "@REF-003/V13",
+    "@REF-003/V14",
+    "@REF-003/V15",
+    "@REF-003/V16",
+    "@REF-003/V17",
+    "@REF-003/V18",
+    "@REF-003/V19"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-04T12:03:14.308Z",
+  "createdAt": "2026-12-28T12:03:18.834Z",
+  "costCredits": null,
+  "costUsd": 1.7655,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bc86-f810-7984-8228-5ae131bafa91/980957dd-8e84-44b5-9efa-c0c918da79ca.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bc86-f810-7984-8228-5ae131bafa91",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bc86-f810-7984-8228-5ae131bafa91/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bc86-f810-7984-8228-5ae131bafa91/cancel",
+    "expires_at": "2027-01-04T12:03:14.308247+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bc86-f810-7984-8228-5ae131bafa91/980957dd-8e84-44b5-9efa-c0c918da79ca.mp4"
+    }
+  }
+}

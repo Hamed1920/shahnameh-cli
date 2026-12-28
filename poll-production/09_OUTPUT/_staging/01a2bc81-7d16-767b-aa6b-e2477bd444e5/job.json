@@ -1,0 +1,75 @@
+{
+  "jobId": "J-20261228-OOR",
+  "parentJobId": null,
+  "hfJobId": "01a2bc81-7d16-767b-aa6b-e2477bd444e5",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 07A_v1",
+  "target": "PP-EP002-SC019-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 07A_v1 | GET THEM OUT\nDURATION 9 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 07A-01 — <<<image_10>>>\nSHOT 07A-02 — <<<image_11>>>\nSHOT 07A-03 — <<<image_12>>>\nSHOT 07A-04 — <<<image_13>>>\n\nCHARACTER REFERENCES\nThe agent, in her graphite sweater, hair tied back — <<<image_1>>>\nThe husband of the upstairs couple — <<<image_2>>>\nThe wife of the upstairs couple — <<<image_3>>>\nField officer A, navy field jacket — <<<image_4>>>\nField officer B, charcoal field jacket — <<<image_5>>>\n\nLOCATION REFERENCES\nThe upper-floor landing — <<<image_6>>>\nThe stairwell — <<<image_7>>>\nThe narrow street of the building at night — <<<image_8>>>\n\nVEHICLE REFERENCES\nThe garbage truck — <<<image_9>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe people in this block are afraid, and they show it with small real actions: they whisper without a voice, look back, stumble, hold on to a sleeve. Nobody stands still, nobody stands in a row, nobody looks into the camera.\nUpstairs: exactly two residents, one husband and one wife. The wife understands first and leads her husband. The agent is bareheaded, dark hair tied back, in her graphite sweater. No helmet and no courier jacket anywhere.\nGround floor: exactly two old people, one husband and one wife. The old wife understands first and pulls her husband along.\nField officer A wears only his navy jacket, field officer B only his charcoal jacket. No orange clothes, no safety vests.\nEverything is filmed close and from the side, in narrow real places. No empty square, no parking lot, no wide view of the building.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nNight. Weak light from open doors and one lamp in each place. On the street one lamp.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Neutral, almost colorless night grade: no blue wash, no teal. Light falls from above and drops quickly into black, eyes mostly in shadow. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\n4 shots, 3 hard cuts, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 07A-01 | 00–03s | THE DOOR UPSTAIRS\nREFS: <<<image_10>>>, <<<image_1>>>, <<<image_2>>>, <<<image_3>>>, <<<image_6>>>\nTight over the agent's shoulder. The apartment door opens a hand's width. The husband's confused face appears, he draws breath to ask something. The agent puts one finger on her own lips and shakes her head once. His mouth closes, his eyes widen and jump to the opposite end of the stairs. Behind him his wife already pushes forward to see. Cut on her eyes.\nLIGHT: Light from inside the apartment on the edge of the agent's cheek and on his glasses.\n\nSHOT 07A-02 | 03–05s | SHE LEADS\nREFS: <<<image_11>>>, <<<image_1>>>, <<<image_2>>>, <<<image_3>>>, <<<image_6>>>\nClose side view in the doorway. The wife understands. She grabs her husband's sleeve with one hand, holds her headscarf with the other, and pulls him out past the agent. He turns back for something inside, she pulls harder. The agent's hand on the wife's back pushes them on toward the stairs. The camera swings with them.\nLIGHT: They leave the warm light and go into the dark.\n\nSHOT 07A-03 | 05–07s | DOWN\nREFS: <<<image_12>>>, <<<image_2>>>, <<<image_3>>>, <<<image_7>>>\nBeside the stairs, close, at the height of the handrail. Her hand pulls his. House slippers hurry down the marble steps. He slips on one step, catches the rail, she turns and holds him by the arm, a finger on her lips now too. They go on. Cut.\nLIGHT: One weak light from above on hands and on the edges of the steps.\n\nSHOT 07A-04 | 07–09s | THE TRUCK\nREFS: <<<image_13>>>, <<<image_4>>>, <<<image_5>>>, <<<image_9>>>\nClose along the steel side of the garbage truck, at chest height. Field officer A in profile pulls a hidden panel open and hands a black equipment case backward without looking. Field officer B takes it while already moving, checks the building over his shoulder and runs out of frame. Cut on his first step.\nLIGHT: The street lamp rakes along the steel. Hands lit, faces half dark.\n\nSOUND\nA door opening, a breath held, slippers, a hand sliding on a rail, a steel panel, running steps, a walking stick on stone, short frightened breathing. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 07A_v1 | GET THEM OUT\nDURATION 9 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 07A-01 — @REF-002/V06\nSHOT 07A-02 — @REF-002/V07\nSHOT 07A-03 — @REF-002/V08\nSHOT 07A-04 — @REF-002/V09\n\nCHARACTER REFERENCES\nThe agent, in her graphite sweater, hair tied back — @CHR-002/V02\nThe husband of the upstairs couple — @CHR-015/V01\nThe wife of the upstairs couple — @CHR-016/V01\nField officer A, navy field jacket — @CHR-009/V02\nField officer B, charcoal field jacket — @CHR-010/V02\n\nLOCATION REFERENCES\nThe upper-floor landing — @LOC-006/V01\nThe stairwell — @LOC-004/V01\nThe narrow street of the building at night — @LOC-018/V01\n\nVEHICLE REFERENCES\nThe garbage truck — @VEH-003/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe people in this block are afraid, and they show it with small real actions: they whisper without a voice, look back, stumble, hold on to a sleeve. Nobody stands still, nobody stands in a row, nobody looks into the camera.\nUpstairs: exactly two residents, one husband and one wife. The wife understands first and leads her husband. The agent is bareheaded, dark hair tied back, in her graphite sweater. No helmet and no courier jacket anywhere.\nGround floor: exactly two old people, one husband and one wife. The old wife understands first and pulls her husband along.\nField officer A wears only his navy jacket, field officer B only his charcoal jacket. No orange clothes, no safety vests.\nEverything is filmed close and from the side, in narrow real places. No empty square, no parking lot, no wide view of the building.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nNight. Weak light from open doors and one lamp in each place. On the street one lamp.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Neutral, almost colorless night grade: no blue wash, no teal. Light falls from above and drops quickly into black, eyes mostly in shadow. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\n4 shots, 3 hard cuts, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 07A-01 | 00–03s | THE DOOR UPSTAIRS\nREFS: @REF-002/V06, @CHR-002/V02, @CHR-015/V01, @CHR-016/V01, @LOC-006/V01\nTight over the agent's shoulder. The apartment door opens a hand's width. The husband's confused face appears, he draws breath to ask something. The agent puts one finger on her own lips and shakes her head once. His mouth closes, his eyes widen and jump to the opposite end of the stairs. Behind him his wife already pushes forward to see. Cut on her eyes.\nLIGHT: Light from inside the apartment on the edge of the agent's cheek and on his glasses.\n\nSHOT 07A-02 | 03–05s | SHE LEADS\nREFS: @REF-002/V07, @CHR-002/V02, @CHR-015/V01, @CHR-016/V01, @LOC-006/V01\nClose side view in the doorway. The wife understands. She grabs her husband's sleeve with one hand, holds her headscarf with the other, and pulls him out past the agent. He turns back for something inside, she pulls harder. The agent's hand on the wife's back pushes them on toward the stairs. The camera swings with them.\nLIGHT: They leave the warm light and go into the dark.\n\nSHOT 07A-03 | 05–07s | DOWN\nREFS: @REF-002/V08, @CHR-015/V01, @CHR-016/V01, @LOC-004/V01\nBeside the stairs, close, at the height of the handrail. Her hand pulls his. House slippers hurry down the marble steps. He slips on one step, catches the rail, she turns and holds him by the arm, a finger on her lips now too. They go on. Cut.\nLIGHT: One weak light from above on hands and on the edges of the steps.\n\nSHOT 07A-04 | 07–09s | THE TRUCK\nREFS: @REF-002/V09, @CHR-009/V02, @CHR-010/V02, @VEH-003/V01\nClose along the steel side of the garbage truck, at chest height. Field officer A in profile pulls a hidden panel open and hands a black equipment case backward without looking. Field officer B takes it while already moving, checks the building over his shoulder and runs out of frame. Cut on his first step.\nLIGHT: The street lamp rakes along the steel. Hands lit, faces half dark.\n\nSOUND\nA door opening, a breath held, slippers, a hand sliding on a rail, a steel panel, running steps, a walking stick on stone, short frightened breathing. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 9,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-002/V02",
+    "@CHR-015/V01",
+    "@CHR-016/V01",
+    "@CHR-009/V02",
+    "@CHR-010/V02",
+    "@LOC-006/V01",
+    "@LOC-004/V01",
+    "@LOC-018/V01",
+    "@VEH-003/V01",
+    "@REF-002/V06",
+    "@REF-002/V07",
+    "@REF-002/V08",
+    "@REF-002/V09"
+  ],
+  "sentRefs": [
+    "@CHR-002/V02",
+    "@CHR-015/V01",
+    "@CHR-016/V01",
+    "@CHR-009/V02",
+    "@CHR-010/V02",
+    "@LOC-006/V01",
+    "@LOC-004/V01",
+    "@LOC-018/V01",
+    "@VEH-003/V01",
+    "@REF-002/V06",
+    "@REF-002/V07",
+    "@REF-002/V08",
+    "@REF-002/V09"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-04T11:57:26.979Z",
+  "createdAt": "2026-12-28T11:57:30.333Z",
+  "costCredits": null,
+  "costUsd": 1.0593,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bc81-7d16-767b-aa6b-e2477bd444e5/9f0a1929-2301-4ee0-802b-4aad44049b14.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bc81-7d16-767b-aa6b-e2477bd444e5",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bc81-7d16-767b-aa6b-e2477bd444e5/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bc81-7d16-767b-aa6b-e2477bd444e5/cancel",
+    "expires_at": "2027-01-04T11:57:26.979719+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bc81-7d16-767b-aa6b-e2477bd444e5/9f0a1929-2301-4ee0-802b-4aad44049b14.mp4"
+    }
+  }
+}

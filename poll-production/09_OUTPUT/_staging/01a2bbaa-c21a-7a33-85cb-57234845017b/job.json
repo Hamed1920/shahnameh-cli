@@ -1,0 +1,59 @@
+{
+  "jobId": "J-20261228-I20",
+  "parentJobId": null,
+  "hfJobId": "01a2bbaa-c21a-7a33-85cb-57234845017b",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 02A V2",
+  "target": "PP-EP001-SC004-SH0030",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP001/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 02A V2 | HE ARRIVES AT THE BUILDING\nDURATION 12 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCES\nThe main suspect, tan jacket — <<<image_1>>>\n\nLOCATION REFERENCES\nThe building at street level, seen at an angle: shutter, entrance, barred windows — <<<image_2>>>\nThe street door of the building, from the front — <<<image_3>>>\nThe street outside the building, as already filmed: wet asphalt, parked cars along the curb, closed shutters, one street lamp — <<<image_4>>>\n\nPROP REFERENCES\nThe black bag — <<<image_5>>>\n\nVEHICLE REFERENCES\nThe dark van — <<<image_6>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe main suspect gets out of the dark van and walks to the entrance of the building. The van stands at the curb directly in front of the entrance, its side door already open toward the rear. The distance from the van to the entrance is only a few steps. The black bag is in his right hand all the time and never touches the ground. He never stops and never hesitates beside the van.\nThe whole block happens in front of this one building on this one narrow street.\nThe location images show the real place where this happens. Its doors, walls, shutters, floor, stairs and colors must be recognizable in every shot, built as one real three-dimensional space around the people and filmed from the angle each shot describes. Do not put anyone in front of a flat picture and do not repeat the framing of a reference image. People stand on the ground, throw shadows and take the light of the place. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nLate night, wet street, black sky. The small lamp above the entrance and one street lamp.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field. Neutral, almost colorless night grade: no blue wash, no teal. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Exposure and color follow this section, not the reference images.\n\nCAMERA RHYTHM\n4 shots, 3 hard cuts. Calm and exact. The camera moves only with him.\n\nSHOT 02A V2-01 | 00–03s | INSIDE THE VAN\nREFS: <<<image_1>>>, <<<image_5>>>, <<<image_6>>>, <<<image_2>>>, <<<image_4>>>\nInside the dark van, camera behind his shoulder, looking out through the open side door. He sits as a black shape with the bag on his knees. Outside, framed by the door, close and in focus: the wet pavement, the metal shutter and the lamp-lit iron-grille entrance of the building. He looks at it, breathes out, takes the handles and rises into the light.\nLIGHT: Black inside. The entrance lamp outside is the only light and draws the outline of his head and shoulder.\n\nSHOT 02A V2-02 | 03–06s | HE STEPS OUT\nREFS: <<<image_1>>>, <<<image_5>>>, <<<image_6>>>, <<<image_2>>>, <<<image_4>>>\nFrom the pavement beside the entrance, close to the wall, three-quarter view of the van. He is already stepping down with the bag hanging from his right hand, straightens his back and walks on at once toward camera, past the shutter of the closed shop. The dark van and the parked cars of the street behind him.\nLIGHT: Street lamp behind him, entrance lamp from the side: half of his face lit, eyes in shadow.\n\nSHOT 02A V2-03 | 06–09s | THE WINDOWS ABOVE\nREFS: <<<image_1>>>, <<<image_2>>>, <<<image_4>>>\nMedium close-up, frontal, slightly from below, the camera moving backward ahead of him along the wall of the building. Without slowing down he lifts his eyes once to the floors above, then lowers them again. Plaster, a barred window and a balcony edge pass behind his head.\nLIGHT: He comes into the light of the entrance lamp: forehead and cheekbones, then the shadow again.\n\nSHOT 02A V2-04 | 09–12s | THROUGH THE DOOR\nREFS: <<<image_1>>>, <<<image_5>>>, <<<image_3>>>, <<<image_4>>>\nFrom behind him at the height of the bag, two steps from the entrance. He pushes the glazed iron-grille door inward with his left hand and goes in with the bag. The door falls shut behind him, its glass shaking. The lamp above it burns on. Hold.\nLIGHT: The lamp above the door on his shoulders, then only on the closed door.\n\nEND STATE AND EDIT\nThe main suspect is inside the building with the bag, the entrance door is closed.\n\nSOUND\nDrops on the roof of the van, bag straps, shoes on wet stone, tired breathing, an iron door falling shut. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 02A V2 | HE ARRIVES AT THE BUILDING\nDURATION 12 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCES\nThe main suspect, tan jacket — @CHR-012/V05\n\nLOCATION REFERENCES\nThe building at street level, seen at an angle: shutter, entrance, barred windows — @LOC-002/V03\nThe street door of the building, from the front — @LOC-002/V01\nThe street outside the building, as already filmed: wet asphalt, parked cars along the curb, closed shutters, one street lamp — @LOC-018/V01\n\nPROP REFERENCES\nThe black bag — @PRP-007/V01\n\nVEHICLE REFERENCES\nThe dark van — @VEH-002/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe main suspect gets out of the dark van and walks to the entrance of the building. The van stands at the curb directly in front of the entrance, its side door already open toward the rear. The distance from the van to the entrance is only a few steps. The black bag is in his right hand all the time and never touches the ground. He never stops and never hesitates beside the van.\nThe whole block happens in front of this one building on this one narrow street.\nThe location images show the real place where this happens. Its doors, walls, shutters, floor, stairs and colors must be recognizable in every shot, built as one real three-dimensional space around the people and filmed from the angle each shot describes. Do not put anyone in front of a flat picture and do not repeat the framing of a reference image. People stand on the ground, throw shadows and take the light of the place. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nLate night, wet street, black sky. The small lamp above the entrance and one street lamp.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field. Neutral, almost colorless night grade: no blue wash, no teal. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Exposure and color follow this section, not the reference images.\n\nCAMERA RHYTHM\n4 shots, 3 hard cuts. Calm and exact. The camera moves only with him.\n\nSHOT 02A V2-01 | 00–03s | INSIDE THE VAN\nREFS: @CHR-012/V05, @PRP-007/V01, @VEH-002/V01, @LOC-002/V03, @LOC-018/V01\nInside the dark van, camera behind his shoulder, looking out through the open side door. He sits as a black shape with the bag on his knees. Outside, framed by the door, close and in focus: the wet pavement, the metal shutter and the lamp-lit iron-grille entrance of the building. He looks at it, breathes out, takes the handles and rises into the light.\nLIGHT: Black inside. The entrance lamp outside is the only light and draws the outline of his head and shoulder.\n\nSHOT 02A V2-02 | 03–06s | HE STEPS OUT\nREFS: @CHR-012/V05, @PRP-007/V01, @VEH-002/V01, @LOC-002/V03, @LOC-018/V01\nFrom the pavement beside the entrance, close to the wall, three-quarter view of the van. He is already stepping down with the bag hanging from his right hand, straightens his back and walks on at once toward camera, past the shutter of the closed shop. The dark van and the parked cars of the street behind him.\nLIGHT: Street lamp behind him, entrance lamp from the side: half of his face lit, eyes in shadow.\n\nSHOT 02A V2-03 | 06–09s | THE WINDOWS ABOVE\nREFS: @CHR-012/V05, @LOC-002/V03, @LOC-018/V01\nMedium close-up, frontal, slightly from below, the camera moving backward ahead of him along the wall of the building. Without slowing down he lifts his eyes once to the floors above, then lowers them again. Plaster, a barred window and a balcony edge pass behind his head.\nLIGHT: He comes into the light of the entrance lamp: forehead and cheekbones, then the shadow again.\n\nSHOT 02A V2-04 | 09–12s | THROUGH THE DOOR\nREFS: @CHR-012/V05, @PRP-007/V01, @LOC-002/V01, @LOC-018/V01\nFrom behind him at the height of the bag, two steps from the entrance. He pushes the glazed iron-grille door inward with his left hand and goes in with the bag. The door falls shut behind him, its glass shaking. The lamp above it burns on. Hold.\nLIGHT: The lamp above the door on his shoulders, then only on the closed door.\n\nEND STATE AND EDIT\nThe main suspect is inside the building with the bag, the entrance door is closed.\n\nSOUND\nDrops on the roof of the van, bag straps, shoes on wet stone, tired breathing, an iron door falling shut. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 12,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-012/V05",
+    "@LOC-002/V03",
+    "@LOC-002/V01",
+    "@LOC-018/V01",
+    "@PRP-007/V01",
+    "@VEH-002/V01"
+  ],
+  "sentRefs": [
+    "@CHR-012/V05",
+    "@LOC-002/V03",
+    "@LOC-002/V01",
+    "@LOC-018/V01",
+    "@PRP-007/V01",
+    "@VEH-002/V01"
+  ],
+  "createdAt": "2026-12-28T08:04:26.131Z",
+  "costCredits": null,
+  "costUsd": 1.4124,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bbaa-c21a-7a33-85cb-57234845017b/b03b6f80-81bc-4293-99ae-27a05519b8ff.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bbaa-c21a-7a33-85cb-57234845017b",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bbaa-c21a-7a33-85cb-57234845017b/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bbaa-c21a-7a33-85cb-57234845017b/cancel",
+    "expires_at": "2027-01-04T08:04:17.343643+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bbaa-c21a-7a33-85cb-57234845017b/b03b6f80-81bc-4293-99ae-27a05519b8ff.mp4"
+    }
+  }
+}

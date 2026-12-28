@@ -1,0 +1,74 @@
+{
+  "jobId": "J-20261228-1WL",
+  "parentJobId": null,
+  "hfJobId": "dea0f173-baa3-45d1-be4d-67872b902c34",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Revision Plates",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my7d3mcs9a894",
+    "genId": "gmy7drsf4dtt",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Revision Plates"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Moscow in falling snow, unmistakable at first glance: the colorful onion domes of Saint Basil's Cathedral and a red brick Kremlin tower large behind him. The man of the character sheet, same face, green parka, hood down, snow in his hair, stands at a snowy street kiosk with a paper cup in his bare hands, breath visible, seen between two dark blurred people in fur hats in the foreground. Secret surveillance photograph, long telephoto lens, slightly grainy, he is off center and does not look at the camera. He really stands in this place: same light on him as on the place, same sharpness, damp creased clothes. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.",
+  "basePrompt": "Moscow in falling snow, unmistakable at first glance: the colorful onion domes of Saint Basil's Cathedral and a red brick Kremlin tower large behind him. The man of the character sheet, same face, green parka, hood down, snow in his hair, stands at a snowy street kiosk with a paper cup in his bare hands, breath visible, seen between two dark blurred people in fur hats in the foreground. Secret surveillance photograph, long telephoto lens, slightly grainy, he is off center and does not look at the camera. He really stands in this place: same light on him as on the place, same sharpness, damp creased clothes. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_my7d3mcs9a894/u76"
+  ],
+  "sentRefs": [
+    "studio:ss_my7d3mcs9a894/u76"
+  ],
+  "createdAt": "2026-12-28T14:37:54.862Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261228_143723_dea0f173-baa3-45d1-be4d-67872b902c34.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-28T14:37:23.987197Z",
+      "display_name": "Seedream 5.5",
+      "id": "dea0f173-baa3-45d1-be4d-67872b902c34",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/58a3051e-b046-411e-9f72-e4d35706d9f1.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "c8e5868a-e4e0-4265-b1e7-8ef465581656",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/c8e5868a-e4e0-4265-b1e7-8ef465581656.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Moscow in falling snow, unmistakable at first glance: the colorful onion domes of Saint Basil's Cathedral and a red brick Kremlin tower large behind him. The man of the character sheet, same face, green parka, hood down, snow in his hair, stands at a snowy street kiosk with a paper cup in his bare hands, breath visible, seen between two dark blurred people in fur hats in the foreground. Secret surveillance photograph, long telephoto lens, slightly grainy, he is off center and does not look at the camera. He really stands in this place: same light on him as on the place, same sharpness, damp creased clothes. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261228_143723_dea0f173-baa3-45d1-be4d-67872b902c34.png",
+      "status": "completed"
+    }
+  ]
+}
