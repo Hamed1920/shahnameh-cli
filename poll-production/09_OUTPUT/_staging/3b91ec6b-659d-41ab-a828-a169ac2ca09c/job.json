@@ -1,0 +1,74 @@
+{
+  "jobId": "J-20261228-PNF",
+  "parentJobId": null,
+  "hfJobId": "3b91ec6b-659d-41ab-a828-a169ac2ca09c",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Revision Plates",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my7d3mcs9a894",
+    "genId": "gmy7dsyflr1m",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Revision Plates"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Edit the picture. Keep everything exactly: same car, same old man, same alley, same parked cars, same street lamps far away. Change only one thing: the electricity of the house is cut. Every window of the house and the lamp above its iron door are dark and black. The street lamps in the distance still burn. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.",
+  "basePrompt": "Edit the picture. Keep everything exactly: same car, same old man, same alley, same parked cars, same street lamps far away. Change only one thing: the electricity of the house is cut. Every window of the house and the lamp above its iron door are dark and black. The street lamps in the distance still burn. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_my7d3mcs9a894/u81"
+  ],
+  "sentRefs": [
+    "studio:ss_my7d3mcs9a894/u81"
+  ],
+  "createdAt": "2026-12-28T14:45:07.747Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261228_144322_3b91ec6b-659d-41ab-a828-a169ac2ca09c.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-28T14:43:22.226077Z",
+      "display_name": "Seedream 5.5",
+      "id": "3b91ec6b-659d-41ab-a828-a169ac2ca09c",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/8abd8e3a-02a7-4929-aec7-8db78f3b5177.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "ffc1026a-4689-4dba-a574-f7d23752b40f",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/ffc1026a-4689-4dba-a574-f7d23752b40f.png"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Edit the picture. Keep everything exactly: same car, same old man, same alley, same parked cars, same street lamps far away. Change only one thing: the electricity of the house is cut. Every window of the house and the lamp above its iron door are dark and black. The street lamps in the distance still burn. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261228_144322_3b91ec6b-659d-41ab-a828-a169ac2ca09c.png",
+      "status": "completed"
+    }
+  ]
+}

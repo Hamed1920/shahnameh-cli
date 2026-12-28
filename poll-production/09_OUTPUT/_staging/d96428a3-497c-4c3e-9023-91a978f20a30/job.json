@@ -1,0 +1,74 @@
+{
+  "jobId": "J-20261228-EWQ",
+  "parentJobId": null,
+  "hfJobId": "d96428a3-497c-4c3e-9023-91a978f20a30",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Revision Plates",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my7d3mcs9a894",
+    "genId": "gmy7dtfhfkdr",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Revision Plates"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Edit the picture. Keep everything exactly: the car stands at the same place, same old man in the same pose, same camera, and through the window the same alley, the same grey house with the red awning and the iron door, the same row of parked cars. Change only the time: early dawn after the rain, soft pale daylight, first low sun touching the upper floors, all lamps off, dry marks of raindrops on the glass. The inside of the car stays in soft shadow, his white hair and shoulder catch the daylight. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.",
+  "basePrompt": "Edit the picture. Keep everything exactly: the car stands at the same place, same old man in the same pose, same camera, and through the window the same alley, the same grey house with the red awning and the iron door, the same row of parked cars. Change only the time: early dawn after the rain, soft pale daylight, first low sun touching the upper floors, all lamps off, dry marks of raindrops on the glass. The inside of the car stays in soft shadow, his white hair and shoulder catch the daylight. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_my7d3mcs9a894/u82"
+  ],
+  "sentRefs": [
+    "studio:ss_my7d3mcs9a894/u82"
+  ],
+  "createdAt": "2026-12-28T14:44:15.552Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261228_144334_d96428a3-497c-4c3e-9023-91a978f20a30.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-28T14:43:34.633857Z",
+      "display_name": "Seedream 5.5",
+      "id": "d96428a3-497c-4c3e-9023-91a978f20a30",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/a26595e6-7058-4731-8dd9-7ecf8ca2448c.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "50d26bdc-b267-45fc-8b8d-1fa43a929f2a",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/50d26bdc-b267-45fc-8b8d-1fa43a929f2a.png"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Edit the picture. Keep everything exactly: the car stands at the same place, same old man in the same pose, same camera, and through the window the same alley, the same grey house with the red awning and the iron door, the same row of parked cars. Change only the time: early dawn after the rain, soft pale daylight, first low sun touching the upper floors, all lamps off, dry marks of raindrops on the glass. The inside of the car stays in soft shadow, his white hair and shoulder catch the daylight. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261228_144334_d96428a3-497c-4c3e-9023-91a978f20a30.png",
+      "status": "completed"
+    }
+  ]
+}

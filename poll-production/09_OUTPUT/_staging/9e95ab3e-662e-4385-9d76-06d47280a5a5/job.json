@@ -1,0 +1,94 @@
+{
+  "jobId": "J-20261228-DBK",
+  "parentJobId": null,
+  "hfJobId": "9e95ab3e-662e-4385-9d76-06d47280a5a5",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Revision Plates",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my7d3mcs9a894",
+    "genId": "gmy7e3e329yz",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Revision Plates"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Warm evening at home. The room, the desk and the glowing lamp of the first picture. The eight-year-old girl of the character sheet, same face, dark hair to the shoulders, cream floral pajamas, sits alone at the desk and is really drawing: she leans over the paper on her left forearm, holds a yellow coloring pencil in her right hand low near the tip and presses it on the big sun she is filling in, the tip of her tongue at the corner of her mouth, a small private smile, completely absorbed and content. Three-quarter view from the window side at her eye level, medium close. On the paper a big round yellow sun drawn by a child, rays around it. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+  "basePrompt": "Warm evening at home. The room, the desk and the glowing lamp of the first picture. The eight-year-old girl of the character sheet, same face, dark hair to the shoulders, cream floral pajamas, sits alone at the desk and is really drawing: she leans over the paper on her left forearm, holds a yellow coloring pencil in her right hand low near the tip and presses it on the big sun she is filling in, the tip of her tongue at the corner of her mouth, a small private smile, completely absorbed and content. Three-quarter view from the window side at her eye level, medium close. On the paper a big round yellow sun drawn by a child, rays around it. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_my7d3mcs9a894/u108",
+    "studio:ss_my7d3mcs9a894/u109",
+    "studio:ss_my7d3mcs9a894/u110"
+  ],
+  "sentRefs": [
+    "studio:ss_my7d3mcs9a894/u108",
+    "studio:ss_my7d3mcs9a894/u109",
+    "studio:ss_my7d3mcs9a894/u110"
+  ],
+  "createdAt": "2026-12-28T14:47:20.778Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261228_144645_9e95ab3e-662e-4385-9d76-06d47280a5a5.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-28T14:46:45.008249Z",
+      "display_name": "Seedream 5.5",
+      "id": "9e95ab3e-662e-4385-9d76-06d47280a5a5",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/8ef0dc93-0994-47f8-9533-9c3935e69754.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "70715e2f-31ad-4830-840b-eeea4cfa4109",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/70715e2f-31ad-4830-840b-eeea4cfa4109.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "4c848cc9-3e44-4621-b722-a160240aadd1",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/4c848cc9-3e44-4621-b722-a160240aadd1.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "4d5c687b-ce84-4d0e-b9b0-f97829b9e2c6",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/4d5c687b-ce84-4d0e-b9b0-f97829b9e2c6.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Warm evening at home. The room, the desk and the glowing lamp of the first picture. The eight-year-old girl of the character sheet, same face, dark hair to the shoulders, cream floral pajamas, sits alone at the desk and is really drawing: she leans over the paper on her left forearm, holds a yellow coloring pencil in her right hand low near the tip and presses it on the big sun she is filling in, the tip of her tongue at the corner of her mouth, a small private smile, completely absorbed and content. Three-quarter view from the window side at her eye level, medium close. On the paper a big round yellow sun drawn by a child, rays around it. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261228_144645_9e95ab3e-662e-4385-9d76-06d47280a5a5.png",
+      "status": "completed"
+    }
+  ]
+}

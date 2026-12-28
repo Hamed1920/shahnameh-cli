@@ -1,0 +1,84 @@
+{
+  "jobId": "J-20261228-S4Q",
+  "parentJobId": null,
+  "hfJobId": "7e8b4b7e-92ca-46c4-abcc-eef2b63ccd0b",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Revision Plates",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my7d3mcs9a894",
+    "genId": "gmy7dsieyq7p",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Revision Plates"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Edit the first picture. Keep everything exactly: camera, alley, house, scooter with the courier, garbage truck with the collectors, parked black sedan, lamps, light and grade. Add only this: the dark grey minivan of the second picture has just stopped at the left curb in front of the house, right behind the scooter and nearer to us, parallel to the curb, headlights on, its sliding side door toward the pavement and the lamp-lit iron door. True to scale. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.",
+  "basePrompt": "Edit the first picture. Keep everything exactly: camera, alley, house, scooter with the courier, garbage truck with the collectors, parked black sedan, lamps, light and grade. Add only this: the dark grey minivan of the second picture has just stopped at the left curb in front of the house, right behind the scooter and nearer to us, parallel to the curb, headlights on, its sliding side door toward the pavement and the lamp-lit iron door. True to scale. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_my7d3mcs9a894/u79",
+    "studio:ss_my7d3mcs9a894/u80"
+  ],
+  "sentRefs": [
+    "studio:ss_my7d3mcs9a894/u79",
+    "studio:ss_my7d3mcs9a894/u80"
+  ],
+  "createdAt": "2026-12-28T14:46:15.227Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261228_144259_7e8b4b7e-92ca-46c4-abcc-eef2b63ccd0b.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-28T14:42:59.494737Z",
+      "display_name": "Seedream 5.5",
+      "id": "7e8b4b7e-92ca-46c4-abcc-eef2b63ccd0b",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/33012a4e-3b5a-4b41-8370-9f93ff5857c3.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "243cce49-c892-44c7-aa36-c9cf9da62d14",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/243cce49-c892-44c7-aa36-c9cf9da62d14.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "cfebe02f-35a8-4619-a10a-83cf202a8590",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/cfebe02f-35a8-4619-a10a-83cf202a8590.png"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Edit the first picture. Keep everything exactly: camera, alley, house, scooter with the courier, garbage truck with the collectors, parked black sedan, lamps, light and grade. Add only this: the dark grey minivan of the second picture has just stopped at the left curb in front of the house, right behind the scooter and nearer to us, parallel to the curb, headlights on, its sliding side door toward the pavement and the lamp-lit iron door. True to scale. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261228_144259_7e8b4b7e-92ca-46c4-abcc-eef2b63ccd0b.png",
+      "status": "completed"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "jobId": "J-20261228-BRR",
+  "parentJobId": null,
+  "hfJobId": "eccc3ee1-6711-46dd-995a-bfdab2aec833",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Revision Plates",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my7d3mcs9a894",
+    "genId": "gmy7e31nhfhi",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Revision Plates"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Brussels on a damp grey evening, unmistakable at first glance: the Grand Place with the tall gothic tower of the Town Hall and the ornate golden guild houses large behind him, and at the corner a Belgian waffle stand with a small Belgian black-yellow-red flag, wet cobblestones, people with umbrellas. The man of the character sheet, same face, brown jacket and beige sweater, sits at an outside cafe table bent toward somebody we do not see, an unlit cigarette between his fingers, eyes turned sideways, partly covered by a blurred passer-by. Secret surveillance photograph, long telephoto lens, slightly grainy, he is off center and does not look at the camera. He really stands in this place: same light on him as on the place, same sharpness, damp creased clothes. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.",
+  "basePrompt": "Brussels on a damp grey evening, unmistakable at first glance: the Grand Place with the tall gothic tower of the Town Hall and the ornate golden guild houses large behind him, and at the corner a Belgian waffle stand with a small Belgian black-yellow-red flag, wet cobblestones, people with umbrellas. The man of the character sheet, same face, brown jacket and beige sweater, sits at an outside cafe table bent toward somebody we do not see, an unlit cigarette between his fingers, eyes turned sideways, partly covered by a blurred passer-by. Secret surveillance photograph, long telephoto lens, slightly grainy, he is off center and does not look at the camera. He really stands in this place: same light on him as on the place, same sharpness, damp creased clothes. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_my7d3mcs9a894/u107"
+  ],
+  "sentRefs": [
+    "studio:ss_my7d3mcs9a894/u107"
+  ],
+  "createdAt": "2026-12-28T14:46:32.747Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261228_144602_eccc3ee1-6711-46dd-995a-bfdab2aec833.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-28T14:46:02.203265Z",
+      "display_name": "Seedream 5.5",
+      "id": "eccc3ee1-6711-46dd-995a-bfdab2aec833",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/2594601f-9ea8-4441-867b-7b44cbc8a982.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "ee8ebb6e-30ed-494d-8ca6-32974f3cccd5",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/ee8ebb6e-30ed-494d-8ca6-32974f3cccd5.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Brussels on a damp grey evening, unmistakable at first glance: the Grand Place with the tall gothic tower of the Town Hall and the ornate golden guild houses large behind him, and at the corner a Belgian waffle stand with a small Belgian black-yellow-red flag, wet cobblestones, people with umbrellas. The man of the character sheet, same face, brown jacket and beige sweater, sits at an outside cafe table bent toward somebody we do not see, an unlit cigarette between his fingers, eyes turned sideways, partly covered by a blurred passer-by. Secret surveillance photograph, long telephoto lens, slightly grainy, he is off center and does not look at the camera. He really stands in this place: same light on him as on the place, same sharpness, damp creased clothes. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261228_144602_eccc3ee1-6711-46dd-995a-bfdab2aec833.png",
+      "status": "completed"
+    }
+  ]
+}
