@@ -1,6 +1,6 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { finishInstead, foldUpscales, upscaleProblem } from './upscale.ts'
+import { decidedUpscale, finishInstead, foldUpscales, upscaleProblem } from './upscale.ts'
 
 const ask = (id: string) => ({ id, type: 'upscale.price', hfJobId: 'hf1234', take: 'T01' })
 const fold = (p: Partial<Parameters<typeof foldUpscales>[0]>) => foldUpscales({
@@ -44,4 +44,18 @@ test('a draft that can still be finished is finished, not upscaled; any other vi
   assert.equal(finishInstead({ ...draft, hfDraft: false }, now), false, 'an ordinary 480p')
   assert.equal(finishInstead({ ...draft, finals: 1 }, now), false, 'finished before')
   assert.equal(finishInstead({ ...draft, expiresAt: '2026-12-31T12:00:00Z' }, now), false, 'past its seven days')
+})
+
+test('Decided offers an upscale of an accepted, finished video and of nothing else', () => {
+  const now = Date.parse('2027-01-01T12:00:00Z')
+  const e = {
+    decision: { verdict: 'accepted', candidate: '09_OUTPUT/_staging/hf1/T02.mp4', hfJobId: 'hf1', jobId: 'J1' },
+    status: 'applied', file: '07_EPISODES/a.mp4', stage: 'final' as 'final' | 'draft' | null, upscaled: false, finalsMade: 0, draftInfo: { hfDraft: false, expiresAt: null as string | null },
+  }
+  assert.deepEqual(decidedUpscale(e, now), { hfJobId: 'hf1', take: 'T02', jobId: 'J1', file: '07_EPISODES/a.mp4' })
+  for (const no of [
+    { upscaled: true }, { file: null }, { file: '04_PROPS/a.png' }, { status: 'waiting' }, { decision: { ...e.decision, verdict: 'denied' } },
+    { stage: 'draft' as const, draftInfo: { hfDraft: true, expiresAt: null } }, { stage: 'draft' as const, finalsMade: 1 },
+  ]) assert.equal(decidedUpscale({ ...e, ...no }, now), null, JSON.stringify(no))
+  assert.ok(decidedUpscale({ ...e, stage: 'draft', draftInfo: { hfDraft: true, expiresAt: '2026-12-31T12:00:00Z' } }, now), 'past its seven days')
 })

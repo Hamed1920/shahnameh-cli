@@ -77,7 +77,7 @@ Three ways to a better-looking video, and never the same thing. **Finish** is fo
 and Seedance renders that same draft in 1080p or 4K. **Make a new one** is what happens when the
 draft can no longer be finished (or you untick it): a new generation that can look different.
 
-**Upscale** is for a finished video: the blue box under it on Review has another tool enlarge the
+**Upscale** is for a finished video: the blue box under it on Review, or on its card on Decided once it is accepted, has another tool enlarge the
 file, through Higgsfield in CLI mode (credits) and through BytePlus in API mode (dollars). API mode
 needs `BYTEPLUS_MEDIAKIT_API_KEY` in `.env.local`. A draft that can still be finished has no Upscale.
 

@@ -131,6 +131,44 @@ test('a draft that can still be finished is refused, with what to do instead; on
   assert.ok(of(await ask('hf-plain'), 'upscale.received'), 'an ordinary 480p has no finish')
 })
 
+test('an accepted video is upscaled from where it was filed, which stays as it is', async () => {
+  const file = '07_EPISODES/TST-EP001/shots/TST-EP001-SC009-SH0010_V01.mp4'
+  const at = path.join(ROOT, file)
+  const bytes = video(1920, 1080, 24, true)
+  take('hf-filed', bytes)
+  fs.mkdirSync(path.dirname(at), { recursive: true })
+  fs.renameSync(path.join(ROOT, '09_OUTPUT/_staging/hf-filed/T01.mp4'), at)
+  const priced = await ask('hf-filed', { jobId: 'J-hf-filed', file })
+  await lib.requests.priceUpscaleAsks(state)
+  assert.equal(of(priced, 'upscale.priced').credits, 12.08)
+  await send({ type: 'upscale.approve', priceId: priced.id, expectedTotal: 12.08 })
+  const job = queue().at(-1)
+  assert.deepEqual([job.parentJobId, job.upscale.hfJobId, job.upscale.from], ['J-hf-filed', 'hf-filed', '1080p'])
+  assert.deepEqual(fs.readFileSync(path.join(ROOT, job.upscale.file)), bytes)
+  assert.deepEqual(fs.readFileSync(at), bytes)
+
+  // Made on another machine: no sidecar here, so its queue line says what it is.
+  await lib.project.appendJsonl(lib.project.P.queue, { jobId: 'J-far', target: 'TST-EP001-SC009-SH0010', variant: 'V01', stage: 'final', params: { resolution: '1080p' }, prompt: 'x' })
+  assert.ok(of(await ask('hf-far-away', { jobId: 'J-far', file }), 'upscale.received'))
+  assert.match(of(await ask('hf-nobody', { jobId: 'J-none', file }), 'rejected').reason, /not where it was filed/)
+})
+
+test('a filed video is only ever one of this project\'s own, here, and no draft that can be finished', async () => {
+  take('hf-any', video(1920, 1080, 24, true))
+  fs.writeFileSync(path.join(TMP, 'outside.mp4'), video(1920, 1080, 24, true))
+  for (const file of ['../outside.mp4', path.join(TMP, 'outside.mp4'), '07_EPISODES/../../outside.mp4', '09_OUTPUT/_staging/hf-any/T01.mp4', '07_EPISODES/gone.mp4']) {
+    assert.match(of(await ask('hf-any', { file }), 'rejected').reason, /not where it was filed/, file)
+  }
+  const pointer = '07_EPISODES/TST-EP001/shots/pointer.mp4'
+  fs.writeFileSync(path.join(ROOT, pointer), 'version https://git-lfs.github.com/spec/v1\noid sha256:0\nsize 9\n')
+  assert.match(of(await ask('hf-any', { file: pointer }), 'rejected').reason, /pointer.mp4 has not been downloaded on this computer: run git lfs pull/)
+  take('hf-kept', video(854, 480, 24, true), { stage: 'draft', hfDraft: true, params: { resolution: '480p' } })
+  const draft = '09_OUTPUT/_drafts/hf-kept/T01.mp4'
+  fs.mkdirSync(path.dirname(path.join(ROOT, draft)), { recursive: true })
+  fs.renameSync(path.join(ROOT, '09_OUTPUT/_staging/hf-kept/T01.mp4'), path.join(ROOT, draft))
+  assert.match(of(await ask('hf-kept', { file: draft }), 'rejected').reason, /finished, not upscaled: make its final/)
+})
+
 // ---- "Upload a video" on Review (worker/lib/video-upload.mjs)
 async function upload(bytes, target, extra = {}, name = 'source.mp4') {
   const id = `jr_up${String(++n).padStart(4, '0')}`

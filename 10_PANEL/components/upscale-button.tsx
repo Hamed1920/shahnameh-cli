@@ -15,13 +15,15 @@ import { upscaleProblem, type UpscaleView } from '@/lib/upscale'
  * Upscale the video on screen to 4K: press, see the price, press again. It is always this very
  * video made larger, never a new one; where that cannot be done the button is off and says why.
  */
-export function UpscaleButton({ hfJobId, take, resolution, view, finishFirst, byteplusKey }: {
+export function UpscaleButton({ hfJobId, take, resolution, view, finishFirst, byteplusKey, decisionId }: {
   hfJobId: string
   take: string
   /** What the video was made at. */
   resolution: string | null
   /** A draft that Accept can still finish: then there is no upscale to offer, only the way to go. */
   finishFirst: boolean
+  /** On Decided: the decision that accepted this video. Without it, the take is one waiting on Review. */
+  decisionId?: string
   /** Whether this computer has the key API mode upscales with. */
   byteplusKey: boolean
   /** Where its upscale stands, from the worker. */
@@ -41,7 +43,7 @@ export function UpscaleButton({ hfJobId, take, resolution, view, finishFirst, by
 
   async function ask() {
     setBusy(true); setError(null)
-    const r = await priceUpscale(project.slug, hfJobId, take, shown).catch((e: Error) => ({ ok: false, error: e.message, priceId: undefined }))
+    const r = await priceUpscale(project.slug, hfJobId, take, shown, decisionId).catch((e: Error) => ({ ok: false, error: e.message, priceId: undefined }))
     setBusy(false)
     if (r.ok && r.priceId) setAsked(r.priceId)
     else setError(r.error ?? 'Could not ask for the price.')

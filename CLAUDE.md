@@ -134,18 +134,18 @@ Run `/project-log` at the start of a session, or read directly:
   |---|---|---|---|---|
   | **Finish** | a draft, once | Seedance renders that same draft in 1080p or 4K: the video that was approved, with real detail | Review: **Accept**, then "Accept and finish in 4K" | decision `accepted` (`finalResolution`), or request `finalize`; the job has `draftJobId` |
   | **Make new** | a draft that cannot be finished | a new generation from the same prompt; it can look different | the same place, worded "Make a new 4K" | the same, with no `draftJobId` |
-  | **Upscale** | a finished video | another tool enlarges the file; Seedance is not involved | Review: the blue **Upscale** box under the video | requests `upscale.price`, `upscale.approve`; the job has `upscale` |
+  | **Upscale** | a finished video | another tool enlarges the file; Seedance is not involved | Review, or Decided once it is accepted: the blue **Upscale** box under the video | requests `upscale.price`, `upscale.approve`; the job has `upscale` |
 
   "Make this draft 4K" means finish. "Make this 1080p video 4K" means upscale. Asked only for "4K",
   look at the take: a draft is finished, a finished video is upscaled. A draft that can still be
   finished is refused by the upscaler (`draftToFinish`). Say which of the three you did.
-- **Upscale never generates.** The Upscale button on Review sends the take's own video to
+- **Upscale never generates.** The Upscale button on Review and Decided sends the take's own video to
   ByteDance's upscaler: through Higgsfield in CLI mode (credits), through BytePlus in API mode
   (dollars, its own key `BYTEPLUS_MEDIAKIT_API_KEY`; `docs/reference/BYTEPLUS-UPSCALE.md`).
   `worker/lib/upscale.mjs`: `upscale.price`, then `upscale.approve` at the price shown. The result is a job with `upscale` on it and its own take on
   Review. It is not a final of its draft, and it is never regenerated: regenerate the take it came from.
-- **A video from outside is uploaded on Review** ("Upload a video"), which is also how one that is no
-  longer waiting there gets upscaled. The panel stages it in `_uploads/<request id>/` and asks
+- **A video from outside is uploaded on Review** ("Upload a video") and can be
+  upscaled there. (A video accepted in the panel needs no upload: its card on Decided has the Upscale box.) The panel stages it in `_uploads/<request id>/` and asks
   (`video.upload`); the worker makes it a take of an existing shot, or of the next free scene
   (`worker/lib/video-upload.mjs`). Its queue record carries `uploaded` and `model: "upload"`, holds the
   shot number and is never run, priced or regenerated. Not for blocks projects yet.

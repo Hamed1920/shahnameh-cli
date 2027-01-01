@@ -73,6 +73,20 @@ export function finishInstead(p: { stage: string | null; hfDraft: boolean; expir
   return p.stage === 'draft' && p.hfDraft && p.finals === 0 && !(p.expiresAt && Date.parse(p.expiresAt) <= now)
 }
 
+/**
+ * The accepted video a Decided card can upscale, or null when its card has no Upscale box: an enlarged copy,
+ * a picture, a take that is not there, or a draft that has its final (that has its own card) or can still be finished.
+ */
+export function decidedUpscale(e: {
+  decision: { verdict: string; candidate: string; hfJobId: string; jobId: string }
+  status: string; file: string | null; stage: 'draft' | 'final' | null; upscaled: boolean; finalsMade: number; draftInfo: { hfDraft: boolean; expiresAt: string | null }
+}, now = Date.now()): { hfJobId: string; take: string; jobId: string; file: string } | null {
+  const take = e.decision.candidate.match(/\/(T\d{2})\.\w+$/)?.[1]
+  if (e.decision.verdict !== 'accepted' || e.status !== 'applied' || e.upscaled || !take || !e.file || !/\.(mp4|mov|m4v|webm)$/i.test(e.file)) return null
+  if (e.stage === 'draft' && (e.finalsMade > 0 || finishInstead({ stage: e.stage, ...e.draftInfo, finals: 0 }, now))) return null
+  return { hfJobId: e.decision.hfJobId, take, jobId: e.decision.jobId, file: e.file }
+}
+
 /** Why there is no upscale of this take, or null when there can be one. The worker checks the file itself again. */
 export function upscaleProblem(p: { resolution?: string | null; provider: 'cli' | 'api'; byteplusKey: boolean }): string | null {
   if (/^(4k|2160p)$/i.test(p.resolution ?? '')) return 'This video is already 4K.'

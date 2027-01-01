@@ -650,7 +650,7 @@ export type JobRequest =
   /** An earlier draft take sent to 1080p (worker/lib/job-requests.mjs 'finalize'). */
   | (JobRequestBase & { type: 'finalize'; jobId: string; decisionId?: string; /** The attempt's number on Review, for naming its 1080p. */ attemptNumber?: number; /** Confirmed as "another 1080p" of a draft that already has one waiting. */ again?: boolean; /** Another resolution than the usual final (4k). */ resolution?: string })
   /** The Upscale button on Review (worker/lib/upscale.mjs): what it costs, then yes. */
-  | (JobRequestBase & { type: 'upscale.price'; hfJobId: string; take: string })
+  | (JobRequestBase & { type: 'upscale.price'; hfJobId: string; take: string; /** An accepted take (Decided): its job, and where it is filed. */ jobId?: string; file?: string })
   | (JobRequestBase & { type: 'upscale.approve'; priceId: string; expectedTotal: number | null; expectedTotalUsd?: number | null })
   /** "Upload a video" on Review (worker/lib/video-upload.mjs). `target` is a shot in use, or NEXT/EPnnn. */
   | (JobRequestBase & { type: 'video.upload'; file: string; originalName: string; target: string; label?: string })

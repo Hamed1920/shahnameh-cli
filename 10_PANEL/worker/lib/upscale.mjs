@@ -12,7 +12,7 @@ import { providerForJob } from './providers/index.mjs'
 import { fourK } from './providers/mediakit.mjs'
 
 /**
- * The Upscale button on Review: the take on screen, enlarged to 4k by ByteDance's upscaler, through
+ * The Upscale button on Review, and on Decided for an accepted video: the take on screen, enlarged to 4k by ByteDance's upscaler, through
  * Higgsfield in CLI mode (credits) and through BytePlus in API mode (dollars; Higgsfield's API has no
  * upscaler). Which one is the stamp of the request, and an approval runs where it was priced. The video itself goes in and comes back larger; nothing is ever generated from a
  * prompt here, so a take that cannot be upscaled is refused with the reason, never made again.
@@ -21,7 +21,7 @@ import { fourK } from './providers/mediakit.mjs'
  *   upscale.approve  the priced button, clicked: queues it. It passes the same ceilings, lock
  *                    and slots as every other job (worker.mjs).
  *
- * The result comes back to Review as its own take.
+ * The result comes back to Review as its own take; the video it was made from stays where it is.
  */
 
 const HF_RX = /^[A-Za-z0-9_-]{4,80}$/
@@ -93,18 +93,44 @@ export function draftToFinish(sidecar, queue, now = Date.now()) {
     && !queue.some((q) => q.parentJobId === sidecar.jobId && q.stage === 'final' && !q.upscale)
 }
 
-/** The take a request names, still waiting on Review: { dir, file, sidecar }, or a refusal. */
+/**
+ * An accepted take, where it was filed (`file`, worked out by the panel's server): { file, sidecar }, or null.
+ * Its record is the one it was made with; a take from another machine has only its queue line here.
+ */
+async function filedTake(req, sidecar) {
+  const at = path.posix.normalize(String(req.file))
+  const parts = at.split('/')
+  // Only where accepted takes live: never outside the project, nor in another working folder.
+  if (at !== req.file || path.isAbsolute(at) || at.includes('\\') || parts[0] === '..' || parts.some((s, i) => s.startsWith('_') && !(i === 1 && s === '_drafts'))) return null
+  const record = sidecar ?? (await readJsonl(P.queue)).find((q) => q.jobId === req.jobId)
+  const file = path.join(ROOT, at)
+  return record && (await fs.access(file).then(() => true, () => false)) ? { file, sidecar: record } : null
+}
+
+/** In git, but its video was never fetched: what is on disk is a few lines of text about it. */
+async function notDownloaded(file) {
+  const fh = await fs.open(file, 'r')
+  try {
+    const head = Buffer.alloc(40)
+    await fh.read(head, 0, 40, 0)
+    return head.toString('latin1').startsWith('version https://git-lfs')
+  } finally { await fh.close() }
+}
+
+/** The take a request names, waiting on Review or accepted and filed: { file, sidecar, info }, or a refusal. */
 async function takeOf(req, fail) {
   const hf = String(req.hfJobId ?? '')
   const take = String(req.take ?? '')
   if (!HF_RX.test(hf) || !TAKE_RX.test(take)) fail('bad take id')
   const dir = path.join(P.staging, hf)
-  const sidecar = JSON.parse((await fs.readFile(path.join(dir, 'job.json'), 'utf8').catch(() => 'null')).replace(/^\uFEFF/, ''))
+  const made = JSON.parse((await fs.readFile(path.join(dir, 'job.json'), 'utf8').catch(() => 'null')).replace(/^\uFEFF/, ''))
   const name = (await fs.readdir(dir).catch(() => [])).find((n) => n.startsWith(`${take}.`))
-  if (!sidecar || !name) fail('that take is no longer waiting on Review')
-  if (!VIDEO_RX.test(name)) fail('only a video can be upscaled')
-  if (draftToFinish(sidecar, await readJsonl(P.queue))) fail('this is a draft, so it is finished, not upscaled: accept it on Review and choose 1080p or 4K')
-  const file = path.join(dir, name)
+  const found = req.file ? await filedTake(req, made) : made && name ? { file: path.join(dir, name), sidecar: made } : null
+  if (!found) fail(req.file ? 'that video is not where it was filed any more; reload the page and press Upscale again' : 'that take is no longer waiting on Review')
+  const { file, sidecar } = found
+  if (!VIDEO_RX.test(file)) fail('only a video can be upscaled')
+  if (draftToFinish(sidecar, await readJsonl(P.queue))) fail(`this is a draft, so it is finished, not upscaled: ${req.file ? 'make its final from its card on Decided' : 'accept it on Review and choose 1080p or 4K'}`)
+  if (await notDownloaded(file)) fail(`${path.basename(file)} has not been downloaded on this computer: run git lfs pull`)
   const info = await mp4Info(file)
   if (alreadyLarge(info, sidecar.params?.resolution)) fail('this video is already 4k')
   return { file, sidecar, info }

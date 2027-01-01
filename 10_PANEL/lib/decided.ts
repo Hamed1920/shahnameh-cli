@@ -27,6 +27,8 @@ export interface FollowUp {
   resolution: string | null
   attempt: number
   stage: 'draft' | 'final' | null
+  /** The Upscale button's copy of this take, not another attempt or its final. */
+  upscaled: boolean
   state: 'queued' | 'generating' | 'not-generated' | 'to-review' | 'accepted' | 'denied' | 'discarded'
 }
 
@@ -79,6 +81,8 @@ export interface DecidedEntry {
   finalOrigin: { resolution: string | null; version: number | null; fromAttempt: number | null; draftJobId: string | null; /** This very draft was finished; false when the final was a new generation. */ finished: boolean } | null
   /** An enlarged copy of another take (the Upscale button). */
   upscaled: boolean
+  /** What it was made at, when its record says. */
+  resolution: string | null
   /** The accepted job as queued, for the Regenerate dialog. Null when the queue record is gone. */
   source: RegenerateSource | null
 }
@@ -251,6 +255,7 @@ export async function getDecidedEntries(pr: Project): Promise<DecidedEntry[]> {
           jobId: child.jobId,
           attempt: child.attempt ?? cs?.attempt ?? 1,
           stage: child.stage ?? null,
+          upscaled: Boolean(child.upscale),
           resolution: child.params?.resolution ?? null,
           state: !processedJobs.has(child.jobId)
             ? generating.has(child.jobId) ? 'generating' : 'queued'
@@ -324,7 +329,8 @@ export async function getDecidedEntries(pr: Project): Promise<DecidedEntry[]> {
         finalsMade,
         draftInfo: draftInfo(s),
         finalOrigin: q && q.stage === 'final' && !q.upscale && !q.uploaded ? { resolution: q.params?.resolution ?? null, version: q.finalVersion ?? null, fromAttempt: q.fromAttempt ?? null, draftJobId: q.parentJobId ?? null, finished: Boolean(q.draftJobId) } : null,
-        upscaled: Boolean(q?.upscale),
+        upscaled: Boolean(q?.upscale ?? s?.upscale),
+        resolution: s?.params?.resolution ?? q?.params?.resolution ?? null,
         finalizeCost: q ? prices.get(priceKey(q.model, { ...q.params, resolution: finalResolution })) ?? null : null,
         source,
       }

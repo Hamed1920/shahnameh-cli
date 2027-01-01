@@ -4,12 +4,15 @@ import { ItemMenu, type ItemAction } from '@/components/item-menu'
 import { MoveErrors } from '@/components/move-errors'
 import { FinalizeButton } from '@/components/finalize-button'
 import { RegenerateButton } from '@/components/regenerate-button'
+import { UpscaleButton } from '@/components/upscale-button'
 import { ShowInFolder } from '@/components/show-in-folder'
 import { Card, EmptyState } from '@/components/ui/card'
 import { Reveal } from '@/components/ui/reveal'
 import { Badge, PageHeader, SectionHeading } from '@/components/ui/text'
 import { TakeMedia } from '@/components/take-media'
 import { assetUrl, isFiledShot } from '@/lib/asset'
+import { hasUpscaleKey } from '@/lib/api-key'
+import { decidedUpscale, upscaleKey } from '@/lib/upscale'
 import { getDecidedEntries, type DecidedEntry, type FollowUp } from '@/lib/decided'
 import { requireProject } from '@/lib/projects'
 import { authEnabled } from '@/lib/actor-core'
@@ -21,7 +24,7 @@ import { episodeLabel, episodesIn, shortEpisode, NO_EPISODE_LABEL, type EpisodeO
 import { providerConfig, sizeText } from '@/lib/finalize'
 import { finalResolutionsFor } from '@/lib/models'
 import { priceKey } from '@/lib/batch-rules'
-import { getCatalog, getEpisodes, getPriceTable, getShotMoveRequests, getWorkerConfig, panelProvider } from '@/lib/store'
+import { getCatalog, getEpisodes, getPriceTable, getShotMoveRequests, getUpscales, getWorkerConfig, panelProvider } from '@/lib/store'
 import type { RegenerateConfig } from '@/components/regenerate-button'
 
 export const dynamic = 'force-dynamic'
@@ -105,7 +108,7 @@ function FollowUpLine({ entry }: { entry: DecidedEntry }) {
     <>
       {origin}
       <p className="flex flex-wrap items-center gap-2 text-xs text-muted">
-        <span>{f.stage === 'final' && entry.stage === 'draft' ? (entry.finalsMade > 1 ? `${sizeText(f.resolution ?? '1080p')} v${entry.finalsMade} (latest of ${entry.finalsMade})` : `${sizeText(f.resolution ?? '1080p')} final`) : `Attempt ${f.attempt}`}</span>
+        <span>{f.upscaled ? `Upscaled copy in ${sizeText(f.resolution ?? '4k')}` : f.stage === 'final' && entry.stage === 'draft' ? (entry.finalsMade > 1 ? `${sizeText(f.resolution ?? '1080p')} v${entry.finalsMade} (latest of ${entry.finalsMade})` : `${sizeText(f.resolution ?? '1080p')} final`) : `Attempt ${f.attempt}`}</span>
         <Badge tone={s.tone}>{s.text}</Badge>
         <span className="font-mono text-[11px] text-faint">{f.jobId}</span>
       </p>
@@ -213,9 +216,10 @@ export default async function DecidedPage({ params, searchParams }: PageProps<'/
     const g = await sequencePage(slug)
     return <BlocksDecided pr={g.pr} actor={g.actor} searchParams={await searchParams} />
   }
-  const [all, catalog, cfg, priceTable, episodeList, moves] = await Promise.all([
-    getDecidedEntries(pr), getCatalog(pr), getWorkerConfig(), getPriceTable(), getEpisodes(pr), getShotMoveRequests(pr),
+  const [all, catalog, cfg, priceTable, episodeList, moves, upscales] = await Promise.all([
+    getDecidedEntries(pr), getCatalog(pr), getWorkerConfig(), getPriceTable(), getEpisodes(pr), getShotMoveRequests(pr), getUpscales(pr),
   ])
+  const byteplusKey = hasUpscaleKey()
   const titles = Object.fromEntries(episodeList.filter((e) => e.title).map((e) => [e.id, e.title]))
   // getEpisodes ends with the next free number, which is not an episode yet.
   const allEpisodes: EpisodeOption[] = episodeList.slice(0, -1).map((e) => ({ id: e.id, title: e.title, shots: e.shots }))
@@ -308,7 +312,9 @@ export default async function DecidedPage({ params, searchParams }: PageProps<'/
           <EmptyState>Nothing accepted yet.</EmptyState>
         ) : (
           <div className="grid gap-5 lg:grid-cols-2">
-            {accepted.map((e, i) => (
+            {accepted.map((e, i) => {
+              const up = decidedUpscale(e)
+              return (
               <Reveal key={e.decision.id} id={`d-${e.decision.id}`} index={i}>
                 <ItemMenu actions={menuFor(e, pr.slug, ep, allEpisodes, nextEpisode, titles, moves.pending)}>
                 <Card interactive className="space-y-4 p-5">
@@ -322,6 +328,10 @@ export default async function DecidedPage({ params, searchParams }: PageProps<'/
                   <FollowUpLine entry={e} />
                   <DecisionDetails decision={e.decision} filings={e.filings} failed={e.failedReason ?? undefined} />
                   <Location entry={e} />
+                  {up && (
+                    <UpscaleButton hfJobId={up.hfJobId} take={up.take} decisionId={e.decision.id} resolution={e.resolution} finishFirst={false}
+                      byteplusKey={byteplusKey} view={upscales.get(upscaleKey(up.hfJobId, up.take)) ?? null} />
+                  )}
                   {e.canFinalize && (
                     <FinalizeButton jobId={e.decision.jobId} decisionId={e.decision.id} choices={finalChoices(e)} draft={e.provider} info={e.draftInfo} made={e.finalsMade} />
                   )}
@@ -340,7 +350,8 @@ export default async function DecidedPage({ params, searchParams }: PageProps<'/
                 </Card>
                 </ItemMenu>
               </Reveal>
-            ))}
+              )
+            })}
           </div>
         )}
       </section>
