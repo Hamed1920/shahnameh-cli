@@ -72,6 +72,35 @@ interface Unit {
   reason: string | null
 }
 
+/** The newest video or picture a plan has, and the size it was made at: what its row on Review says. */
+export interface LatestMade {
+  /** As the job recorded it ("480p", "1080p", "4k"); null when the record does not say. */
+  resolution: string | null
+  stage: 'draft' | 'final' | null
+  upscaled: boolean
+  number: number
+}
+
+/**
+ * The last of a plan's attempts that produced something. `line` is in the order they were made;
+ * a failed one has number 0 and is passed over. A final still queued or generating is not in the line.
+ */
+export function latestMade(
+  line: { jobId: string; number: number }[],
+  jobOf: (jobId: string) => { params?: object; stage?: string | null; upscale?: unknown } | undefined,
+): LatestMade | null {
+  const last = line.filter((e) => e.number > 0).at(-1)
+  if (!last) return null
+  const job = jobOf(last.jobId)
+  const resolution = (job?.params as { resolution?: unknown } | undefined)?.resolution
+  return {
+    resolution: typeof resolution === 'string' && resolution ? resolution : null,
+    stage: job?.stage === 'draft' || job?.stage === 'final' ? job.stage : null,
+    upscaled: Boolean(job?.upscale),
+    number: last.number,
+  }
+}
+
 const escapeRx = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
 
 /**

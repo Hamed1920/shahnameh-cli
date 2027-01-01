@@ -35,6 +35,9 @@ export interface AssetRow {
 }
 
 /** Written by the worker beside each downloaded batch: _staging/<hfJobId>/job.json */
+/** A video somebody uploaded (worker/lib/video-upload.mjs). */
+export interface UploadedVideo { requestId: string; originalName: string; width: number; height: number }
+
 export interface StagingSidecar {
   jobId: string
   parentJobId: string | null
@@ -70,6 +73,8 @@ export interface StagingSidecar {
   candidates: { file: string; take: string; resultUrl: string }[]
   /** An upscaled copy of another take: what it was made from, and whether its sound was lost on the way. */
   upscale?: { from: string | null; hfJobId: string; take: string; soundLost?: boolean }
+  /** Brought in with "Upload a video" on Review: never generated, so never regenerated. */
+  uploaded?: UploadedVideo
 }
 
 export interface Candidate {
@@ -286,6 +291,7 @@ export interface QueueItem {
   draftJobId?: string
   /** The Upscale button (worker/lib/upscale.mjs): the same video made larger. Never generated again from its prompt. */
   upscale?: { requestId: string; priceId: string; hfJobId: string; take: string; file: string; from: string | null; hasAudio?: boolean }
+  uploaded?: UploadedVideo
 }
 
 /** A prompt reference token paired with the asset it resolved to, if any. */
@@ -380,6 +386,8 @@ export interface ReviewContext {
   effectivePrompt: string
   /** This take's place among every attempt at the plan, history included: the number to show. */
   attemptNumber: number
+  /** The newest output of this plan, whichever take is open (lib/attempts.ts). */
+  latest: import('./attempts').LatestMade | null
   /** The attempt this take was continued from, when that is not simply the one before it. */
   attemptFrom: number | null
   /** The same three as on an AttemptEntry, for the take on screen. */
@@ -644,6 +652,8 @@ export type JobRequest =
   /** The Upscale button on Review (worker/lib/upscale.mjs): what it costs, then yes. */
   | (JobRequestBase & { type: 'upscale.price'; hfJobId: string; take: string })
   | (JobRequestBase & { type: 'upscale.approve'; priceId: string; expectedTotal: number | null; expectedTotalUsd?: number | null })
+  /** "Upload a video" on Review (worker/lib/video-upload.mjs). `target` is a shot in use, or NEXT/EPnnn. */
+  | (JobRequestBase & { type: 'video.upload'; file: string; originalName: string; target: string; label?: string })
   /** Fetch the Higgsfield model list again (worker/lib/models.mjs). */
   | (JobRequestBase & { type: 'models.refresh' })
   /** A generation that failed: run it again as queued, on the machine that asks... */
@@ -697,6 +707,7 @@ export type JobRequestEvent = { batchId?: string | null; reqId?: string; ts: str
   | { event: 'discarded' }
   | { event: 'error'; reason: string; sessionId?: string; genId?: string }
   | { event: 'models'; count: number; usable: number }
+  | { event: 'uploaded'; target: string; jobId: string }
   | { event: 'upscale.received' }
   | { event: 'upscale.priced'; credits?: number; usd?: number }
   | { event: 'upscale.error'; reason: string }

@@ -12,6 +12,7 @@ import { EASE } from '@/components/ui/motion-tokens'
 import type { ActivityItem } from '@/lib/activity'
 import { cn } from '@/lib/cn'
 import { plainReason } from '@/lib/plain'
+import { ago } from '@/lib/when'
 
 /**
  * The worker's outcomes, wherever Hamed is (lib/activity.ts).
@@ -63,6 +64,7 @@ export function useActivity(project: string, items: ActivityItem[], pathname: st
       toaster.show({
         id: `activity-${i.id}`,
         tone: 'bad',
+        at: i.ts,
         title: i.title,
         detail: i.detail ? plainReason(i.detail) : undefined,
         action: i.href && !here(i) ? { label: 'Open', onClick: () => router.push(navHref(project, i.href!)) } : undefined,
@@ -74,13 +76,14 @@ export function useActivity(project: string, items: ActivityItem[], pathname: st
       const [i] = rest
       toaster.show({
         tone: i.tone === 'good' ? 'good' : i.tone === 'new' ? 'new' : 'info',
+        at: i.ts,
         title: i.title,
         detail: i.detail,
         action: i.href && !here(i) ? { label: 'Open', onClick: () => router.push(navHref(project, i.href!)) } : undefined,
         duration: i.tone === 'new' ? 8000 : 5000,
       })
     } else if (rest.length > 1) {
-      toaster.show({ tone: 'info', title: `${rest.length} updates from the worker`, detail: rest.slice(0, 2).map((i) => i.title).join(' · '), duration: 6000 })
+      toaster.show({ tone: 'info', at: newest(rest), title: `${rest.length} updates from the worker`, detail: rest.slice(0, 2).map((i) => i.title).join(' · '), duration: 6000 })
     }
   }, [items, pathname, project, router, seenKey, readKey, toaster])
 
@@ -98,14 +101,6 @@ export function useActivity(project: string, items: ActivityItem[], pathname: st
 }
 
 const TONE_DOT = { good: 'bg-good', bad: 'bg-bad', info: 'bg-faint', new: 'bg-fg' } as const
-
-function ago(iso: string): string {
-  const s = Math.max(0, (Date.now() - Date.parse(iso)) / 1000)
-  if (s < 60) return 'just now'
-  if (s < 3600) return `${Math.floor(s / 60)} min ago`
-  if (s < 86400) return `${Math.floor(s / 3600)} h ago`
-  return new Date(iso).toLocaleDateString('en-GB', { day: 'numeric', month: 'short' })
-}
 
 /** The list behind the sidebar's Activity row: the last fifty things the worker did or could not do. */
 export function ActivitySheet({ open, onClose, project, items }: { open: boolean; onClose: () => void; project: string; items: ActivityItem[] }) {

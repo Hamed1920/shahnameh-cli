@@ -33,6 +33,16 @@ export async function mp4Info(file) {
   }
 }
 
+/**
+ * What people call a picture this size: "480p", "1080p", "4k". A wide or a tall frame counts as the 16:9 one
+ * it was cut from, and a size a few lines off the usual one (864x496) is the usual one.
+ */
+export function sizeName({ width, height }) {
+  const lines = Math.max(Math.min(width, height), Math.round((Math.max(width, height) * 9) / 16))
+  const usual = [480, 720, 1080, 1440, 2160].find((n) => Math.abs(lines - n) <= n * 0.05) ?? lines
+  return usual >= 2160 ? '4k' : `${usual}p`
+}
+
 /** The payloads of the boxes called `name` directly inside `buf`, whose first `skip` bytes are its own header. */
 function boxes(buf, name, skip = 8) {
   const out = []

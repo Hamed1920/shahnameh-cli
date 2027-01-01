@@ -131,12 +131,15 @@ export function ReviewStage({
   const [tags, setTags] = useState('')
   // An upscaled copy is the same video made larger, so there is nothing to run again: Accept or Deny, no more.
   const upscaled = s.upscale ?? null
-  const [requeue, setRequeue] = useState(!upscaled)
+  // Nor is there for a video somebody uploaded: it was not made from a prompt here.
+  const uploaded = s.uploaded ?? null
+  const asIs = Boolean(upscaled || uploaded)
+  const [requeue, setRequeue] = useState(!asIs)
   // Deny + regenerate: a note on the old prompt, or the prompt replaced whole.
   const [promptMode, setPromptMode] = useState<'note' | 'replace'>('note')
   // On a 1080p final, sending it back is two different things: Modify runs the final again with the changes;
   // Deny falls back to a cheap draft, as for any rejected take.
-  const isFinal = s.stage === 'final' && !upscaled
+  const isFinal = s.stage === 'final' && !asIs
   const [redo, setRedo] = useState<'final' | 'draft'>('draft')
   // An accepted draft made as a Higgsfield draft is, by default, finished as itself at 1080p -- no new generation --
   // provided nothing about it changes. Switching this off asks for a new 1080p from scratch instead.
@@ -351,7 +354,8 @@ export function ReviewStage({
           </div>
           {s.stage === 'draft' && <DraftDeadline draft={recordProvider(s)} info={draftInfo(s)} made={ownFinals.length} className="mt-4" />}
           <div className="mt-5 flex flex-wrap items-center gap-2 text-xs text-muted">
-            {s.stage && !upscaled && (
+            {uploaded && <Badge>uploaded video · {uploaded.width}×{uploaded.height}</Badge>}
+            {s.stage && !asIs && (
               <Badge tone={s.stage === 'draft' ? 'accent' : 'good'}>{s.stage !== 'draft' ? 'final' : recordProvider(s) === 'api' && !s.hfDraft ? '480p, not a Higgsfield draft' : 'draft'}</Badge>
             )}
             {ctx.attemptNumber > 1 && <Badge>attempt {ctx.attemptNumber}</Badge>}
@@ -368,7 +372,7 @@ export function ReviewStage({
               </Button>
             )}
             {isVideoJob && wasSilent && <Badge tone="muted">silent</Badge>}
-            <span className="ml-1 font-mono text-muted">{s.model}</span>
+            <span className="ml-1 font-mono text-muted">{uploaded ? uploaded.originalName : s.model}</span>
             <span className="text-faint">·</span>
             <span className="font-mono text-faint">{s.jobId}</span>
           </div>
@@ -448,21 +452,21 @@ export function ReviewStage({
           <div className="aspect-video w-full rounded-xl border border-edge bg-black" />
         )}
 
-        <ReferenceEditor
+        {!uploaded && <ReferenceEditor
           edits={edits}
           catalog={catalog}
           refsEditable={refsEditable}
           lockedReason={lockedReason}
           plate={item.plate}
-        />
+        />}
 
         <AttemptHistory history={ctx.history} later={ctx.later} comparing={comparing?.key ?? null} onCompare={setComparing} catalog={catalog} cfg={regenCfg} prices={prices} finalsFor={(e) => finalsFor(e.jobId, e.finals)} pickedJobId={pick?.jobId ?? null} onPickFinal={pickEntry} />
 
-        <Disclosure summary="Full prompt sent to the model">
+        {!uploaded && <Disclosure summary="Full prompt sent to the model">
           <pre className="scroll-pane max-h-80 rounded-xl border border-edge bg-sunken p-5 font-mono text-xs leading-[1.7] whitespace-pre-wrap text-fg/80">
             {s.prompt}
           </pre>
-        </Disclosure>
+        </Disclosure>}
       </div>
 
       {/* ------------------------------------------------ the decision */}
@@ -470,7 +474,7 @@ export function ReviewStage({
         <Card className="p-6">
           <div className="mb-5 flex items-center justify-between">
             <span className="eyebrow text-muted">Verdict</span>
-            <span className="font-mono text-[11px] text-faint">{upscaled ? 'upscaled copy' : s.stage === 'final' ? 'final render' : 'draft'}</span>
+            <span className="font-mono text-[11px] text-faint">{upscaled ? 'upscaled copy' : uploaded ? 'uploaded video' : s.stage === 'final' ? 'final render' : 'draft'}</span>
           </div>
           <form
             ref={form}
@@ -607,7 +611,7 @@ export function ReviewStage({
                     )}
                     <Field label={
                       verdict !== 'denied' ? 'Why did this one work? (optional)'
-                        : upscaled ? 'What is wrong with it?'
+                        : asIs ? 'What is wrong with it?'
                         : replacing ? 'What was wrong? (optional, kept for Learnings)'
                           : isFinal && redo === 'final' ? 'What should change? This becomes the fix.'
                             : 'What is wrong? This becomes the fix.'
@@ -634,7 +638,7 @@ export function ReviewStage({
                     </Field>
                     </>)}
 
-                    {verdict === 'denied' && !upscaled && (
+                    {verdict === 'denied' && !asIs && (
                       <Checkbox name="requeue" checked={requeue} onChange={(e) => setRequeue(e.target.checked)} label={isFinal && redo === 'draft' ? (replacing ? 'Try again as a draft with the new prompt' : 'Try again as a draft with this note applied') : isFinal ? (replacing ? 'Run the 1080p again with the new prompt' : 'Run the 1080p again with this note applied') : replacing ? 'Regenerate with the new prompt' : 'Regenerate with this note applied'} />
                     )}
 
@@ -739,7 +743,7 @@ export function ReviewStage({
             {(verdict || notes || tags || edits.changed || edits.uploads.length > 0) && (
               <button
                 type="button"
-                onClick={() => { setVerdict(null); setNotes(''); setTags(''); setRequeue(!upscaled); setSound(true); setPromptMode('note'); setRedo('draft'); setFinish(true); setFinishTouched(false); setFinalRes(''); setDraftPrompt(startPrompt); setError(null); edits.reset() }}
+                onClick={() => { setVerdict(null); setNotes(''); setTags(''); setRequeue(!asIs); setSound(true); setPromptMode('note'); setRedo('draft'); setFinish(true); setFinishTouched(false); setFinalRes(''); setDraftPrompt(startPrompt); setError(null); edits.reset() }}
                 className="focus-ring mx-auto mt-4 flex cursor-pointer items-center gap-1.5 rounded text-xs text-faint transition-colors duration-150 hover:text-fg"
               >
                 <RotateCcw aria-hidden className="size-3" /> Start over

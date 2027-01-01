@@ -147,7 +147,8 @@ export async function decide(
   if (!candidate) return { ok: false, error: `Unknown candidate: ${candidatePath}` }
   if (candidate.decided) return { ok: true } // idempotent: already reviewed
   // An upscaled copy has no prompt of its own to run again: a denial only puts it away.
-  if (candidate.sidecar.upscale) requeue = false
+  // Nor has a video somebody uploaded.
+  if (candidate.sidecar.upscale || candidate.sidecar.uploaded) requeue = false
 
   const id = newId('rev')
   const regenerates = discarding ? false : verdict === 'denied' ? requeue : candidate.sidecar.stage === 'draft'

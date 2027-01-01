@@ -144,6 +144,11 @@ Run `/project-log` at the start of a session, or read directly:
   (dollars, its own key `BYTEPLUS_MEDIAKIT_API_KEY`; `docs/reference/BYTEPLUS-UPSCALE.md`).
   `worker/lib/upscale.mjs`: `upscale.price`, then `upscale.approve` at the price shown. The result is a job with `upscale` on it and its own take on
   Review. It is not a final of its draft, and it is never regenerated: regenerate the take it came from.
+- **A video from outside is uploaded on Review** ("Upload a video"), which is also how one that is no
+  longer waiting there gets upscaled. The panel stages it in `_uploads/<request id>/` and asks
+  (`video.upload`); the worker makes it a take of an existing shot, or of the next free scene
+  (`worker/lib/video-upload.mjs`). Its queue record carries `uploaded` and `model: "upload"`, holds the
+  shot number and is never run, priced or regenerated. Not for blocks projects yet.
 - **Nothing is deleted from the index.** Retiring keeps an entity's number and files. Archiving a
   look moves it to `09_OUTPUT/_archive/` with its registry row saved, so it can be restored.
   Renaming changes the ID wording and the files, never the number.

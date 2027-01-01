@@ -281,7 +281,7 @@ export async function getDecidedEntries(pr: Project): Promise<DecidedEntry[]> {
             return token ? [token] : []
           })
         : (s?.refs ?? q?.refs ?? [])
-      const source: RegenerateSource | null = q && !q.upscale
+      const source: RegenerateSource | null = q && !q.upscale && !q.uploaded
         ? {
             prompt: q.basePrompt ?? q.prompt,
             refs: await Promise.all([...new Set(startRefs)].map(resolve)),
@@ -323,7 +323,7 @@ export async function getDecidedEntries(pr: Project): Promise<DecidedEntry[]> {
         }) === null,
         finalsMade,
         draftInfo: draftInfo(s),
-        finalOrigin: q && q.stage === 'final' && !q.upscale ? { resolution: q.params?.resolution ?? null, version: q.finalVersion ?? null, fromAttempt: q.fromAttempt ?? null, draftJobId: q.parentJobId ?? null, finished: Boolean(q.draftJobId) } : null,
+        finalOrigin: q && q.stage === 'final' && !q.upscale && !q.uploaded ? { resolution: q.params?.resolution ?? null, version: q.finalVersion ?? null, fromAttempt: q.fromAttempt ?? null, draftJobId: q.parentJobId ?? null, finished: Boolean(q.draftJobId) } : null,
         upscaled: Boolean(q?.upscale),
         finalizeCost: q ? prices.get(priceKey(q.model, { ...q.params, resolution: finalResolution })) ?? null : null,
         source,

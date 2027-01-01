@@ -209,7 +209,7 @@ export async function readUploads(
  * mp4 and mov both carry an `ftyp` box near the front. Not a full container
  * parse -- just enough that a renamed .exe cannot reach the shots folder.
  */
-function sniffVideo(buf: Buffer): boolean {
+export function sniffVideo(buf: Buffer): boolean {
   return buf.length >= 12 && buf.toString('ascii', 4, 8) === 'ftyp'
 }
 

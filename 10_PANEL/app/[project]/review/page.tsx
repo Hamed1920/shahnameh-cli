@@ -7,6 +7,7 @@ import { getCatalog, getEpisodes, getPending, getPriceTable, getReferenceFor, ge
 import type { RegenerateConfig } from '@/components/regenerate-button'
 import type { ReviewItem } from '@/lib/types'
 import { upscaleKey } from '@/lib/upscale'
+import { getUploadPlans } from '@/lib/video-upload'
 import { ReviewWorkspace } from './review-workspace'
 
 export const dynamic = 'force-dynamic'
@@ -66,6 +67,7 @@ export default async function ReviewPage({ params }: PageProps<'/[project]/revie
     <ReviewWorkspace
       items={items}
       catalog={catalog}
+      uploadPlans={pr.structure === 'blocks' ? null : await getUploadPlans(pr)}
       regenCfg={regenCfg}
       byteplusKey={hasUpscaleKey()}
       prices={Object.fromEntries(priceTable)}

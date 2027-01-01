@@ -3,7 +3,7 @@ import path from 'node:path'
 import { cache } from 'react'
 import { idRx } from '../worker/lib/ids.mjs'
 import { withRevisionNotes } from '../worker/lib/note-shape.mjs'
-import { gatherAttempts, type GatheredAttempt } from './attempts'
+import { gatherAttempts, latestMade, type GatheredAttempt } from './attempts'
 import { lockIsStale, readLock } from '../worker/lib/locks.mjs'
 import { STATE_FILE_RX, mergeStates } from './worker-state'
 import { listProjects, type Project } from './projects'
@@ -390,6 +390,7 @@ interface QueueJob {
   variant?: string
   revisionNotes?: string[]
   upscale?: QueueItem['upscale']
+  uploaded?: QueueItem['uploaded']
 }
 
 async function exists(pr: Project, rel: string): Promise<boolean> {
@@ -532,7 +533,7 @@ export async function getReviewContexts(
       const job = jobs.get(u.jobId)
       const d = decisionById.get(u.decisionId)
       const effectivePrompt = job ? withRevisionNotes(job.basePrompt ?? job.prompt ?? '', job.revisionNotes) : ''
-      const source: RegenerateSource | null = job && resolve && !job.upscale
+      const source: RegenerateSource | null = job && resolve && !job.upscale && !job.uploaded
         ? {
             // The prompt with its notes written in, so what the panel starts from is what the attempt was told.
             // The notes are not listed again: they are in the text, and a changed prompt drops them (job-requests.mjs).
@@ -622,6 +623,7 @@ export async function getReviewContexts(
       later,
       effectivePrompt: withRevisionNotes((s as StagingSidecar & { basePrompt?: string }).basePrompt ?? s.prompt, s.revisionNotes),
       attemptNumber,
+      latest: latestMade(line, (id) => (id === s.jobId ? s : jobs.get(id))),
       attemptFrom,
       ownFinals: finalsOf(s.jobId),
       canFinalize: s.stage === 'draft',
@@ -973,7 +975,7 @@ export async function getPromptLibrary(pr: Project): Promise<PromptLibraryItem[]
   const chains = new Map<string, Row[]>()
   for (const q of queue) {
     // Reference-studio tries live in their studio session, not in the prompt library.
-    if (!q?.jobId || (q as { studio?: unknown }).studio || q.upscale) continue
+    if (!q?.jobId || (q as { studio?: unknown }).studio || q.upscale || q.uploaded) continue
     const root = rootOf(q)
     chains.set(root, [...(chains.get(root) ?? []), q])
   }

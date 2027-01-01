@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
-import { gatherAttempts, type AttemptDecision, type AttemptJob, type AttemptResult, type AttemptSubject } from './attempts.ts'
+import { gatherAttempts, latestMade, type AttemptDecision, type AttemptJob, type AttemptResult, type AttemptSubject } from './attempts.ts'
 
 const job = (jobId: string, target: string | undefined, at: string, over: Partial<AttemptJob> = {}): AttemptJob =>
   ({ jobId, target, enqueuedAt: at, attempt: 1, label: 'PLAN 01', ...over })
@@ -111,4 +111,23 @@ test('a shot that moved episode is found under its new id, and a decision whose 
   })
   assert.deepEqual(r.attempts.map((a) => a.jobId), ['GONE', 'OLDJOB'])
   assert.equal(r.number, 3)
+})
+
+test('the latest output is the last attempt that made something, at the size its job recorded', () => {
+  const jobs: Record<string, { params?: object; stage?: string | null; upscale?: unknown }> = {
+    a: { params: { resolution: '480p' }, stage: 'draft' },
+    b: { params: { resolution: '1080p' }, stage: 'final' },
+    c: { params: { resolution: '4k' }, stage: 'final', upscale: { from: '1080p' } },
+    d: { params: {}, stage: 'final' },
+  }
+  const at = (...ids: string[]) => latestMade(ids.map((jobId, i) => ({ jobId, number: i + 1 })), (id) => jobs[id])
+  assert.deepEqual(at('b', 'a'), { resolution: '480p', stage: 'draft', upscaled: false, number: 2 })
+  assert.deepEqual(at('a', 'b'), { resolution: '1080p', stage: 'final', upscaled: false, number: 2 })
+  assert.deepEqual(at('a', 'b', 'c'), { resolution: '4k', stage: 'final', upscaled: true, number: 3 })
+  // A record with no size, and one the queue has lost, say nothing rather than guess.
+  assert.equal(at('a', 'd')?.resolution, null)
+  assert.deepEqual(at('gone'), { resolution: null, stage: null, upscaled: false, number: 1 })
+  // A failed job (number 0) after the last take is not an output.
+  assert.equal(latestMade([{ jobId: 'b', number: 1 }, { jobId: 'a', number: 0 }], (id) => jobs[id])?.resolution, '1080p')
+  assert.equal(latestMade([], () => undefined), null)
 })

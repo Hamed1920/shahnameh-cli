@@ -9,6 +9,7 @@ import { checkBatch, hasDraftStage, isVideoModel, makeJob, newJobId, stageResolu
 import { refreshCatalog } from './models.mjs'
 import { priceStudio, sameProblem, studioHandlers } from './studio.mjs'
 import { dropUpscaleSource, priceUpscales, upscaleHandlers } from './upscale.mjs'
+import { videoUploadHandlers } from './video-upload.mjs'
 import { FilingError, checkUploads, fileUpload, reserveEntity } from './promote.mjs'
 import { NEXT_SCENE_RX, assignScenes } from './scenes.mjs'
 import { stripCode } from './ids.mjs'
@@ -406,6 +407,9 @@ const HANDLERS = {
   // The Upscale button on Review (worker/lib/upscale.mjs).
   ...upscaleHandlers({ fail, emit: (e) => emit(e), getCfg: () => cfg }),
 
+  // "Upload a video" on Review (worker/lib/video-upload.mjs).
+  ...videoUploadHandlers({ fail, emit: (e) => emit(e) }),
+
   /** Fetch the Higgsfield model list again (Prompts page, "Refresh models"). */
   async 'models.refresh'(req, { dry }) {
     if (dry) { await log('DRY-RUN would refresh the model list'); return }
@@ -436,6 +440,7 @@ const HANDLERS = {
     const src = queue.find((q) => q.jobId === req.jobId)
     if (!src) fail(`job ${req.jobId} is not in the queue file`)
     if (src.upscale) fail(`${req.jobId} is an upscaled copy of ${src.parentJobId}; regenerate that one instead`)
+    if (src.uploaded) fail(`${req.jobId} is an uploaded video, not made from a prompt, so it cannot be regenerated`)
     if (!(await generatedAnywhere(req.jobId, state))) fail(`job ${req.jobId} has not generated yet`)
 
     const provider = providerFor(req)
@@ -838,7 +843,7 @@ export async function runJobRequests(state, { dry = false } = {}) {
       await handler(req, { state, dry })
       // In dry mode an approve or regenerate is only described; leave it for a real run.
       // A dry run only describes what spends or files; leave those for a real run.
-      const spendsOrFiles = ['batch.approve', 'regenerate', 'finalize', 'job.retry', 'job.adopt', 'job.import', 'studio.approve', 'studio.pick', 'studio.close', 'upscale.approve'].includes(req.type)
+      const spendsOrFiles = ['batch.approve', 'regenerate', 'finalize', 'job.retry', 'job.adopt', 'job.import', 'studio.approve', 'studio.pick', 'studio.close', 'upscale.approve', 'video.upload'].includes(req.type)
       if (dry && spendsOrFiles) continue
       state.processedRequests.push(req.id)
       retrying.delete(req.id)

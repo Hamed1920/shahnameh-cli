@@ -1,6 +1,6 @@
 {
  "_comment": "Written by the worker from `higgsfield model list` / `model get` (worker/lib/models.mjs). Do not edit by hand; refresh from the Prompts page or restart a worker once it is a day old.",
- "fetchedAt": "2026-12-27T19:03:54.594Z",
+ "fetchedAt": "2027-01-01T13:12:51.426Z",
  "models": {
   "3d_jutsu_angles": {
    "job_type": "3d_jutsu_angles",
@@ -3564,7 +3564,8 @@
    "job_type": "intone",
    "display_name": "Higgsfield Intone",
    "type": "video",
-   "usable": true,
+   "usable": false,
+   "why": "requires audio_references",
    "params": [
     {
      "name": "aspect_ratio",
@@ -3584,7 +3585,7 @@
      "name": "audio_references",
      "type": "array",
      "default": null,
-     "required": false
+     "required": true
     },
     {
      "name": "audio_speakers",
@@ -3609,12 +3610,6 @@
      "required": false
     },
     {
-     "name": "image_references",
-     "type": "array",
-     "default": null,
-     "required": false
-    },
-    {
      "name": "location_image",
      "type": "object|null",
      "default": null,
@@ -3625,17 +3620,6 @@
      "type": "string",
      "default": "",
      "required": false
-    },
-    {
-     "name": "render_model",
-     "type": "string|null",
-     "default": null,
-     "required": false,
-     "enum": [
-      "happy_wan",
-      "happy_wan_prime",
-      "seedance_2_6"
-     ]
     },
     {
      "name": "resolution",
@@ -3661,10 +3645,11 @@
     "params.video == null || (size(params.character_images) == 0 && params.location_image == null && size(params.image_references) == 0 && size(params.audio_references) == 1)",
     "params.video == null || !has(params.video.type_) || params.video.type_ == \"video_input\"",
     "size(params.audio_references) >= 1",
-    "size(params.audio_speakers) == 0 ? size(params.character_images) <= 2 : size(params.audio_speakers) == size(params.audio_references) && (size(params.character_images) > 2 || (size(params.character_images) == 2 && !(params.render_model == null)))",
-    "!(params.render_model == null) || size(params.character_images) <= 2",
-    "params.render_model == null || (params.video == null) == (params.render_model != \"seedance_2_6\")",
-    "params.render_model != \"seedance_2_6\" || params.resolution != \"480p\"",
+    "size(params.character_images) <= 2 || size(params.audio_speakers) > 0",
+    "size(params.audio_speakers) == 0 || size(params.character_images) >= 2",
+    "size(params.audio_speakers) == 0 || size(params.audio_speakers) == size(params.audio_references)",
+    "params.audio_speakers.all(number, number >= 1 && number <= size(params.character_images))",
+    "params.video == null || params.resolution != \"480p\"",
     "size(params.character_images) > 2 || size(params.audio_references) <= 6"
    ],
    "ruleDetails": [
@@ -3678,7 +3663,7 @@
     },
     {
      "cel": "params.video == null || (size(params.character_images) == 0 && params.location_image == null && size(params.image_references) == 0 && size(params.audio_references) == 1)",
-     "message": "a video takes exactly one audio_references item and no character_images, location_image or image_references"
+     "message": "a video takes exactly one audio_references item and no images"
     },
     {
      "cel": "params.video == null || !has(params.video.type_) || params.video.type_ == \"video_input\"",
@@ -3689,31 +3674,31 @@
      "message": "at least one audio_references item is required"
     },
     {
-     "cel": "size(params.audio_speakers) == 0 ? size(params.character_images) <= 2 : size(params.audio_speakers) == size(params.audio_references) && (size(params.character_images) > 2 || (size(params.character_images) == 2 && !(params.render_model == null)))",
-     "message": "audio_speakers has one number for every audio reference: required with three character_images or more, optional with two and render_model, not taken otherwise"
+     "cel": "size(params.character_images) <= 2 || size(params.audio_speakers) > 0",
+     "message": "three character_images or more need audio_speakers"
     },
     {
-     "cel": "!(params.render_model == null) || size(params.character_images) <= 2",
-     "message": "three character_images or more need a render_model"
+     "cel": "size(params.audio_speakers) == 0 || size(params.character_images) >= 2",
+     "message": "audio_speakers goes with two character_images or more"
     },
     {
-     "cel": "params.render_model == null || (params.video == null) == (params.render_model != \"seedance_2_6\")",
-     "message": "a video goes with render_model seedance_2_6, and character_images with happy_wan or happy_wan_prime"
+     "cel": "size(params.audio_speakers) == 0 || size(params.audio_speakers) == size(params.audio_references)",
+     "message": "audio_speakers needs one number for every audio_references item"
     },
     {
-     "cel": "params.render_model != \"seedance_2_6\" || params.resolution != \"480p\"",
-     "message": "render_model seedance_2_6 renders in 720p or 1080p"
+     "cel": "params.audio_speakers.all(number, number >= 1 && number <= size(params.character_images))",
+     "message": "audio_speakers numbers the character_images, 1 for the first"
+    },
+    {
+     "cel": "params.video == null || params.resolution != \"480p\"",
+     "message": "a video renders in 720p or 1080p"
     },
     {
      "cel": "size(params.character_images) > 2 || size(params.audio_references) <= 6",
      "message": "one or two characters take at most six audio_references"
     }
    ],
-   "refs": {
-    "param": "image_references",
-    "max": 12,
-    "min": 0
-   },
+   "refs": null,
    "sound": null,
    "stages": {
     "draft": "480p",
@@ -4834,6 +4819,176 @@
     {
      "cel": "(params.start_image == null && params.end_image == null) || size(params.image_references) + size(params.video_references) + size(params.audio_references) == 0",
      "message": "start_image and end_image cannot be combined with reference media"
+    }
+   ],
+   "refs": {
+    "param": "image_references",
+    "max": 12,
+    "min": 0
+   },
+   "sound": {
+    "param": "generate_audio",
+    "kind": "bool"
+   },
+   "stages": null
+  },
+  "magi_2_5": {
+   "job_type": "magi_2_5",
+   "display_name": "MAGI-2.5",
+   "type": "video",
+   "usable": true,
+   "params": [
+    {
+     "name": "aspect_ratio",
+     "type": "string",
+     "default": "16:9",
+     "required": false,
+     "enum": [
+      "auto",
+      "21:9",
+      "16:9",
+      "4:3",
+      "1:1",
+      "3:4",
+      "9:16"
+     ]
+    },
+    {
+     "name": "audio_references",
+     "type": "array",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "duration",
+     "type": "integer",
+     "default": 5,
+     "required": false,
+     "min": 4,
+     "max": 30
+    },
+    {
+     "name": "end_image",
+     "type": "object|null",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "enhance_prompt",
+     "type": "boolean",
+     "default": false,
+     "required": false
+    },
+    {
+     "name": "extension_mode",
+     "type": "string|null",
+     "default": null,
+     "required": false,
+     "enum": [
+      "forward",
+      "backward"
+     ]
+    },
+    {
+     "name": "generate_audio",
+     "type": "boolean",
+     "default": true,
+     "required": false
+    },
+    {
+     "name": "image_references",
+     "type": "array",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "mode",
+     "type": "string",
+     "default": "t2v",
+     "required": false,
+     "enum": [
+      "t2v",
+      "omni_reference",
+      "video_edit",
+      "video_extension"
+     ]
+    },
+    {
+     "name": "prompt",
+     "type": "string",
+     "default": null,
+     "required": true
+    },
+    {
+     "name": "resolution",
+     "type": "string",
+     "default": "1080p",
+     "required": false,
+     "enum": [
+      "1080p"
+     ]
+    },
+    {
+     "name": "seed",
+     "type": "integer",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "start_image",
+     "type": "object|null",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "video_references",
+     "type": "array",
+     "default": null,
+     "required": false
+    }
+   ],
+   "rules": [
+    "params.mode != \"t2v\" || size(params.image_references) + (params.start_image == null ? 0 : 1) + (params.end_image == null ? 0 : 1) + size(params.video_references) + size(params.audio_references) == 0",
+    "params.mode != \"omni_reference\" || size(params.image_references) + (params.start_image == null ? 0 : 1) + (params.end_image == null ? 0 : 1) + size(params.video_references) + size(params.audio_references) > 0",
+    "params.end_image == null || !(params.start_image == null)",
+    "(params.start_image == null && params.end_image == null) || size(params.image_references) + size(params.video_references) + size(params.audio_references) == 0",
+    "params.mode != \"video_edit\" || size(params.video_references) == 1",
+    "params.mode != \"video_extension\" || size(params.video_references) > 0",
+    "(params.mode == \"video_extension\") == (!(params.extension_mode == null))",
+    "params.mode == \"omni_reference\" || (params.start_image == null && params.end_image == null)"
+   ],
+   "ruleDetails": [
+    {
+     "cel": "params.mode != \"t2v\" || size(params.image_references) + (params.start_image == null ? 0 : 1) + (params.end_image == null ? 0 : 1) + size(params.video_references) + size(params.audio_references) == 0",
+     "message": "Text to video does not accept references"
+    },
+    {
+     "cel": "params.mode != \"omni_reference\" || size(params.image_references) + (params.start_image == null ? 0 : 1) + (params.end_image == null ? 0 : 1) + size(params.video_references) + size(params.audio_references) > 0",
+     "message": "Reference mode requires at least one reference"
+    },
+    {
+     "cel": "params.end_image == null || !(params.start_image == null)",
+     "message": "end_image requires start_image"
+    },
+    {
+     "cel": "(params.start_image == null && params.end_image == null) || size(params.image_references) + size(params.video_references) + size(params.audio_references) == 0",
+     "message": "start_image and end_image cannot be combined with reference media"
+    },
+    {
+     "cel": "params.mode != \"video_edit\" || size(params.video_references) == 1",
+     "message": "Video editing requires exactly one video"
+    },
+    {
+     "cel": "params.mode != \"video_extension\" || size(params.video_references) > 0",
+     "message": "Video extension requires a video"
+    },
+    {
+     "cel": "(params.mode == \"video_extension\") == (!(params.extension_mode == null))",
+     "message": "Set extension_mode only and always for video extension"
+    },
+    {
+     "cel": "params.mode == \"omni_reference\" || (params.start_image == null && params.end_image == null)",
+     "message": "First and last frames require reference mode"
     }
    ],
    "refs": {
@@ -7663,6 +7818,375 @@
      "720p",
      "1080p",
      "4k"
+    ]
+   }
+  },
+  "seedance_2_6": {
+   "job_type": "seedance_2_6",
+   "display_name": "Seedance 2.6",
+   "type": "video",
+   "usable": true,
+   "params": [
+    {
+     "name": "aspect_ratio",
+     "type": "string",
+     "default": "16:9",
+     "required": false,
+     "enum": [
+      "auto",
+      "21:9",
+      "16:9",
+      "4:3",
+      "1:1",
+      "3:4",
+      "9:16"
+     ]
+    },
+    {
+     "name": "audio_references",
+     "type": "array",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "bitrate_mode",
+     "type": "string",
+     "default": "standard",
+     "required": false,
+     "enum": [
+      "standard",
+      "high"
+     ]
+    },
+    {
+     "name": "duration",
+     "type": "integer",
+     "default": 5,
+     "required": false,
+     "min": 4,
+     "max": 30
+    },
+    {
+     "name": "end_image",
+     "type": "object|null",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "extension_mode",
+     "type": "string|null",
+     "default": null,
+     "required": false,
+     "enum": [
+      "backward",
+      "forward"
+     ]
+    },
+    {
+     "name": "generate_audio",
+     "type": "boolean",
+     "default": true,
+     "required": false
+    },
+    {
+     "name": "image_references",
+     "type": "array",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "mode",
+     "type": "string",
+     "default": "t2v",
+     "required": false,
+     "enum": [
+      "t2v",
+      "omni_reference",
+      "video_edit",
+      "video_extension"
+     ]
+    },
+    {
+     "name": "prompt",
+     "type": "string",
+     "default": null,
+     "required": true
+    },
+    {
+     "name": "resolution",
+     "type": "string",
+     "default": "720p",
+     "required": false,
+     "enum": [
+      "720p",
+      "1080p",
+      "4k"
+     ]
+    },
+    {
+     "name": "start_image",
+     "type": "object|null",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "video_references",
+     "type": "array",
+     "default": null,
+     "required": false
+    }
+   ],
+   "rules": [
+    "params.mode != \"t2v\" || size(params.image_references) + size(params.video_references) + size(params.audio_references) + (params.start_image == null ? 0 : 1) + (params.end_image == null ? 0 : 1) == 0",
+    "params.mode != \"omni_reference\" || size(params.image_references) + size(params.video_references) + size(params.audio_references) + (params.start_image == null ? 0 : 1) + (params.end_image == null ? 0 : 1) > 0",
+    "size(params.image_references) + size(params.video_references) + size(params.audio_references) + (params.start_image == null ? 0 : 1) + (params.end_image == null ? 0 : 1) <= 50",
+    "params.mode != \"video_edit\" || size(params.video_references) == 1",
+    "params.mode != \"video_extension\" || size(params.video_references) >= 1",
+    "params.mode != \"video_extension\" || !(params.extension_mode == null)",
+    "params.mode == \"video_extension\" || params.extension_mode == null",
+    "size(params.image_references) + (params.start_image == null ? 0 : 1) + (params.end_image == null ? 0 : 1) <= 30",
+    "params.mode == \"omni_reference\" || (params.start_image == null && params.end_image == null)"
+   ],
+   "ruleDetails": [
+    {
+     "cel": "params.mode != \"t2v\" || size(params.image_references) + size(params.video_references) + size(params.audio_references) + (params.start_image == null ? 0 : 1) + (params.end_image == null ? 0 : 1) == 0",
+     "message": "mode 't2v' does not accept reference media"
+    },
+    {
+     "cel": "params.mode != \"omni_reference\" || size(params.image_references) + size(params.video_references) + size(params.audio_references) + (params.start_image == null ? 0 : 1) + (params.end_image == null ? 0 : 1) > 0",
+     "message": "mode 'omni_reference' requires at least one reference media item"
+    },
+    {
+     "cel": "size(params.image_references) + size(params.video_references) + size(params.audio_references) + (params.start_image == null ? 0 : 1) + (params.end_image == null ? 0 : 1) <= 50",
+     "message": "at most 50 reference media items are allowed in total"
+    },
+    {
+     "cel": "params.mode != \"video_edit\" || size(params.video_references) == 1",
+     "message": "mode 'video_edit' requires exactly one video reference"
+    },
+    {
+     "cel": "params.mode != \"video_extension\" || size(params.video_references) >= 1",
+     "message": "mode 'video_extension' requires at least one video reference"
+    },
+    {
+     "cel": "params.mode != \"video_extension\" || !(params.extension_mode == null)",
+     "message": "'extension_mode' is required for mode 'video_extension'"
+    },
+    {
+     "cel": "params.mode == \"video_extension\" || params.extension_mode == null",
+     "message": "'extension_mode' is only allowed for mode 'video_extension'"
+    },
+    {
+     "cel": "size(params.image_references) + (params.start_image == null ? 0 : 1) + (params.end_image == null ? 0 : 1) <= 30",
+     "message": "at most 30 images are allowed (counting start_image and end_image)"
+    },
+    {
+     "cel": "params.mode == \"omni_reference\" || (params.start_image == null && params.end_image == null)",
+     "message": "start_image and end_image are only allowed for mode 'omni_reference'"
+    }
+   ],
+   "refs": {
+    "param": "image_references",
+    "max": 30,
+    "min": 0
+   },
+   "sound": {
+    "param": "generate_audio",
+    "kind": "bool"
+   },
+   "stages": {
+    "draft": "720p",
+    "final": "4k",
+    "options": [
+     "720p",
+     "1080p",
+     "4k"
+    ]
+   }
+  },
+  "seedance_2_6_flash": {
+   "job_type": "seedance_2_6_flash",
+   "display_name": "Seedance 2.6 Flash",
+   "type": "video",
+   "usable": true,
+   "params": [
+    {
+     "name": "aspect_ratio",
+     "type": "string",
+     "default": "16:9",
+     "required": false,
+     "enum": [
+      "auto",
+      "21:9",
+      "16:9",
+      "4:3",
+      "1:1",
+      "3:4",
+      "9:16"
+     ]
+    },
+    {
+     "name": "audio_references",
+     "type": "array",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "bitrate_mode",
+     "type": "string",
+     "default": "standard",
+     "required": false,
+     "enum": [
+      "standard",
+      "high"
+     ]
+    },
+    {
+     "name": "duration",
+     "type": "integer",
+     "default": 5,
+     "required": false,
+     "min": 4,
+     "max": 30
+    },
+    {
+     "name": "end_image",
+     "type": "object|null",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "extension_mode",
+     "type": "string|null",
+     "default": null,
+     "required": false,
+     "enum": [
+      "backward",
+      "forward"
+     ]
+    },
+    {
+     "name": "generate_audio",
+     "type": "boolean",
+     "default": true,
+     "required": false
+    },
+    {
+     "name": "image_references",
+     "type": "array",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "mode",
+     "type": "string",
+     "default": "t2v",
+     "required": false,
+     "enum": [
+      "t2v",
+      "omni_reference",
+      "video_edit",
+      "video_extension"
+     ]
+    },
+    {
+     "name": "prompt",
+     "type": "string",
+     "default": null,
+     "required": true
+    },
+    {
+     "name": "resolution",
+     "type": "string",
+     "default": "720p",
+     "required": false,
+     "enum": [
+      "720p",
+      "1080p"
+     ]
+    },
+    {
+     "name": "start_image",
+     "type": "object|null",
+     "default": null,
+     "required": false
+    },
+    {
+     "name": "video_references",
+     "type": "array",
+     "default": null,
+     "required": false
+    }
+   ],
+   "rules": [
+    "params.mode != \"t2v\" || size(params.image_references) + size(params.video_references) + size(params.audio_references) + (params.start_image == null ? 0 : 1) + (params.end_image == null ? 0 : 1) == 0",
+    "params.mode != \"omni_reference\" || size(params.image_references) + size(params.video_references) + size(params.audio_references) + (params.start_image == null ? 0 : 1) + (params.end_image == null ? 0 : 1) > 0",
+    "size(params.image_references) + size(params.video_references) + size(params.audio_references) + (params.start_image == null ? 0 : 1) + (params.end_image == null ? 0 : 1) <= 50",
+    "params.mode != \"video_edit\" || size(params.video_references) == 1",
+    "params.mode != \"video_extension\" || size(params.video_references) >= 1",
+    "params.mode != \"video_extension\" || !(params.extension_mode == null)",
+    "params.mode == \"video_extension\" || params.extension_mode == null",
+    "size(params.image_references) + (params.start_image == null ? 0 : 1) + (params.end_image == null ? 0 : 1) <= 30",
+    "params.mode == \"omni_reference\" || (params.start_image == null && params.end_image == null)",
+    "size(params.image_references) + (params.start_image == null ? 0 : 1) + (params.end_image == null ? 0 : 1) <= 10"
+   ],
+   "ruleDetails": [
+    {
+     "cel": "params.mode != \"t2v\" || size(params.image_references) + size(params.video_references) + size(params.audio_references) + (params.start_image == null ? 0 : 1) + (params.end_image == null ? 0 : 1) == 0",
+     "message": "mode 't2v' does not accept reference media"
+    },
+    {
+     "cel": "params.mode != \"omni_reference\" || size(params.image_references) + size(params.video_references) + size(params.audio_references) + (params.start_image == null ? 0 : 1) + (params.end_image == null ? 0 : 1) > 0",
+     "message": "mode 'omni_reference' requires at least one reference media item"
+    },
+    {
+     "cel": "size(params.image_references) + size(params.video_references) + size(params.audio_references) + (params.start_image == null ? 0 : 1) + (params.end_image == null ? 0 : 1) <= 50",
+     "message": "at most 50 reference media items are allowed in total"
+    },
+    {
+     "cel": "params.mode != \"video_edit\" || size(params.video_references) == 1",
+     "message": "mode 'video_edit' requires exactly one video reference"
+    },
+    {
+     "cel": "params.mode != \"video_extension\" || size(params.video_references) >= 1",
+     "message": "mode 'video_extension' requires at least one video reference"
+    },
+    {
+     "cel": "params.mode != \"video_extension\" || !(params.extension_mode == null)",
+     "message": "'extension_mode' is required for mode 'video_extension'"
+    },
+    {
+     "cel": "params.mode == \"video_extension\" || params.extension_mode == null",
+     "message": "'extension_mode' is only allowed for mode 'video_extension'"
+    },
+    {
+     "cel": "size(params.image_references) + (params.start_image == null ? 0 : 1) + (params.end_image == null ? 0 : 1) <= 30",
+     "message": "at most 30 images are allowed (counting start_image and end_image)"
+    },
+    {
+     "cel": "params.mode == \"omni_reference\" || (params.start_image == null && params.end_image == null)",
+     "message": "start_image and end_image are only allowed for mode 'omni_reference'"
+    },
+    {
+     "cel": "size(params.image_references) + (params.start_image == null ? 0 : 1) + (params.end_image == null ? 0 : 1) <= 10",
+     "message": "at most 10 images are allowed (counting start_image and end_image)"
+    }
+   ],
+   "refs": {
+    "param": "image_references",
+    "max": 10,
+    "min": 0
+   },
+   "sound": {
+    "param": "generate_audio",
+    "kind": "bool"
+   },
+   "stages": {
+    "draft": "720p",
+    "final": "1080p",
+    "options": [
+     "720p",
+     "1080p"
     ]
    }
   },

@@ -4,6 +4,7 @@ import { Fragment, useCallback, useEffect, useMemo, useRef, useState } from 'rea
 import { Copy, Film } from 'lucide-react'
 import { useHoldLiveRefresh } from '@/components/live-refresh'
 import { PlayThroughButton, usePlayOrder } from '@/components/play-through'
+import { UploadVideoButton } from '@/components/upload-video-button'
 import type { RegenerateConfig } from '@/components/regenerate-button'
 import { orderBy, reviewStops } from '@/lib/play-through'
 import { useProject } from '@/components/project-context'
@@ -14,8 +15,10 @@ import { MenuNote } from '@/components/item-menu'
 import { StickyHeader } from '@/components/ui/text'
 import { cn } from '@/lib/cn'
 import { episodeLabel, episodesIn, shortEpisode, NO_EPISODE_LABEL } from '@/lib/episodes'
+import { sizeText } from '@/lib/finalize'
 import type { Amount } from '@/lib/money'
 import type { CatalogEntity, ReviewItem } from '@/lib/types'
+import type { UploadPlans } from '@/lib/video-upload'
 import { Kbd, ReviewStage, isTyping, type QueuedDecision } from './review-stage'
 
 /** How long a decision can be taken back before it is actually recorded. */
@@ -40,9 +43,11 @@ const heldToast = (heldId: number) => `review-held-${heldId}`
  * then. Every stage stays mounted (hidden) so moving away and back, or undoing,
  * keeps what was typed and uploaded.
  */
-export function ReviewWorkspace({ items, catalog, episodeTitles, regenCfg, byteplusKey, prices }: {
+export function ReviewWorkspace({ items, catalog, episodeTitles, regenCfg, byteplusKey, prices, uploadPlans }: {
   items: ReviewItem[]
   catalog: CatalogEntity[]
+  /** Where an uploaded video can go; null when this project does not take one. */
+  uploadPlans: UploadPlans[] | null
   /** For the "Continue from here" panel on an earlier attempt. */
   regenCfg: RegenerateConfig
   byteplusKey: boolean
@@ -247,9 +252,19 @@ export function ReviewWorkspace({ items, catalog, episodeTitles, regenCfg, bytep
     const text =
       unseen.length > 1
         ? `${unseen.length} new videos to review`
-        : `New: ${name}${first.context.attemptNumber > 1 ? ` · attempt ${first.context.attemptNumber}` : ''}${s.upscale ? ' · upscaled copy' : s.stage === 'final' ? ' · final' : ''}`
+        : `New: ${name}${first.context.attemptNumber > 1 ? ` · attempt ${first.context.attemptNumber}` : ''}${s.upscale ? ' · upscaled copy' : s.uploaded ? ' · uploaded video' : s.stage === 'final' ? ' · final' : ''}`
     toaster.show({ tone: 'new', title: text, action: { label: 'Open', onClick: () => setCurrentPath(first.candidate.path) }, duration: 10000 })
   }, [items, toaster])
+
+  // A video uploaded from here opens by itself once the worker has put it on Review.
+  const [awaiting, setAwaiting] = useState<string | null>(null)
+  useEffect(() => {
+    const arrived = awaiting && items.find((i) => i.candidate.hfJobId === `upload-${awaiting}`)
+    if (!arrived) return
+    setEpisodeFilter('')
+    setCurrentPath(arrived.candidate.path)
+    setAwaiting(null)
+  }, [items, awaiting])
 
   // J / K move through the queue.
   useEffect(() => {
@@ -312,6 +327,7 @@ export function ReviewWorkspace({ items, catalog, episodeTitles, regenCfg, bytep
                 <Kbd>J</Kbd> <Kbd>K</Kbd> <span className="ml-1">to move</span>
               </span>
             )}
+            {uploadPlans && <UploadVideoButton plans={uploadPlans} current={current?.candidate.sidecar.target ?? null} onSent={setAwaiting} />}
             <PlayThroughButton stops={playStops} scope="review" />
           </div>
         </div>
@@ -341,7 +357,7 @@ export function ReviewWorkspace({ items, catalog, episodeTitles, regenCfg, bytep
         )}
       </StickyHeader>
 
-      <div className={cn('grid gap-6 lg:gap-8', queue.length > 0 && 'lg:grid-cols-[176px_minmax(0,1fr)]')}>
+      <div className={cn('grid gap-6 lg:gap-8', queue.length > 0 && 'lg:grid-cols-[264px_minmax(0,1fr)] xl:grid-cols-[300px_minmax(0,1fr)]')}>
         {/* ------------------------------------------------ plans, down the side */}
         {queue.length > 0 && (
           <nav
@@ -357,6 +373,9 @@ export function ReviewWorkspace({ items, catalog, episodeTitles, regenCfg, bytep
               const i = repOf(group)
               const on = group.includes(current as ReviewItem)
               const c = i.context
+              const latest = c.latest
+              // The newest output of the plan, by size: 480p, 1080p, 4K. The stage only where no size was recorded.
+              const size = latest?.resolution ? sizeText(latest.resolution) : latest?.stage ?? null
               return (
                 <Fragment key={i.candidate.sidecar.target}>
                 <button
@@ -364,10 +383,14 @@ export function ReviewWorkspace({ items, catalog, episodeTitles, regenCfg, bytep
                   onClick={() => setCurrentPath(i.candidate.path)}
                   onContextMenu={(ev) => { ev.preventDefault(); ev.stopPropagation(); setMenu({ at: { x: ev.clientX, y: ev.clientY }, entries: menuFor(i) }) }}
                   aria-current={on ? 'true' : undefined}
-                  title={c.beats.join(' → ')}
+                  title={[
+                    c.label,
+                    latest && size && `Latest output: attempt ${latest.number}, ${size}${latest.upscaled ? ' upscaled copy' : latest.stage && latest.stage !== size ? ` ${latest.stage}` : ''}`,
+                    c.beats.join(' → '),
+                  ].filter(Boolean).join('\n')}
                   ref={on ? (el) => el?.scrollIntoView({ block: 'nearest', inline: 'nearest' }) : undefined}
                   className={cn(
-                    'focus-ring flex h-8 shrink-0 cursor-pointer items-center gap-2 rounded-md border px-3 text-left transition-colors duration-150 lg:w-full',
+                    'focus-ring flex min-h-8 shrink-0 cursor-pointer items-center gap-2 rounded-md border px-3 py-1 text-left transition-colors duration-150 lg:w-full',
                     on ? 'border-fg bg-fg text-ink' : 'border-edge text-muted hover:border-edge-strong hover:text-fg',
                   )}
                 >
@@ -382,17 +405,17 @@ export function ReviewWorkspace({ items, catalog, episodeTitles, regenCfg, bytep
                           : on ? 'bg-ink/35' : 'bg-faint',
                     )}
                   />
-                  <span className="min-w-0 truncate font-mono text-xs font-medium">
+                  <span className="min-w-0 font-mono text-xs font-medium whitespace-nowrap lg:flex-1 lg:whitespace-normal lg:[overflow-wrap:anywhere]">
                     {c.label ?? c.scene ?? i.candidate.sidecar.target.slice(-12)}
                   </span>
-                  {i.candidate.sidecar.stage === 'final' && (
-                    <span className={cn('text-[11px] lg:ml-auto', on ? 'text-ink/60' : i.candidate.sidecar.upscale ? 'text-upscale' : 'text-good')}>{i.candidate.sidecar.upscale ? 'upscaled' : 'final'}</span>
+                  {size && (
+                    <span className={cn('shrink-0 font-mono text-[11px]', on ? 'text-ink/60' : latest?.upscaled ? 'text-upscale' : latest?.stage === 'final' ? 'text-good' : 'text-muted')}>{size}{latest?.upscaled ? ' upscaled' : ''}</span>
                   )}
                   {i.context.attemptNumber > 1 && (
-                    <span className={cn('font-mono text-[11px]', i.candidate.sidecar.stage === 'final' ? '' : 'lg:ml-auto', on ? 'text-ink/50' : 'text-faint')}>×{i.context.attemptNumber}</span>
+                    <span className={cn('shrink-0 font-mono text-[11px]', on ? 'text-ink/50' : 'text-faint')}>×{i.context.attemptNumber}</span>
                   )}
                   {group.length > 1 && (
-                    <span className={cn('rounded-full px-1.5 font-mono text-[10px] leading-[16px]', on ? 'bg-ink/15 text-ink' : 'bg-accent/15 text-accent')} title={`${group.length} takes of this plan are waiting`}>{group.length}</span>
+                    <span className={cn('shrink-0 rounded-full px-1.5 font-mono text-[10px] leading-[16px]', on ? 'bg-ink/15 text-ink' : 'bg-accent/15 text-accent')} title={`${group.length} takes of this plan are waiting`}>{group.length}</span>
                   )}
                 </button>
                 {on && group.length > 1 && (

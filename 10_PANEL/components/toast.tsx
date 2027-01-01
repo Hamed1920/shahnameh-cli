@@ -6,6 +6,7 @@ import { AnimatePresence, motion } from 'motion/react'
 import { Check, Film, LoaderCircle, TriangleAlert, X } from 'lucide-react'
 import { EASE } from '@/components/ui/motion-tokens'
 import { cn } from '@/lib/cn'
+import { stamp } from '@/lib/when'
 
 /**
  * The panel's one way of saying something happened: a request was sent, the
@@ -31,12 +32,15 @@ export interface ToastInput {
   duration?: number | null
   /** Draw a bar that runs down over this many milliseconds (an Undo window). */
   countdown?: number
+  /** When it happened (ISO), if that was before now: the worker's own time. Default: now. */
+  at?: string
 }
 
 interface Toast extends Required<Pick<ToastInput, 'id' | 'tone' | 'title'>> {
   detail?: string
   action?: ToastInput['action']
   countdown?: number
+  at: number
   /** Bumped on each replacement, so an in-place update restarts its timer. */
   rev: number
 }
@@ -66,7 +70,7 @@ export function ToastProvider({ children }: { children: React.ReactNode }) {
     const duration = input.duration !== undefined ? input.duration : tone === 'bad' ? null : 4500
     setToasts((all) => {
       const prev = all.find((t) => t.id === id)
-      const next: Toast = { id, tone, title: input.title, detail: input.detail, action: input.action, countdown: input.countdown, rev: (prev?.rev ?? 0) + 1 }
+      const next: Toast = { id, tone, title: input.title, detail: input.detail, action: input.action, countdown: input.countdown, at: (input.at && Date.parse(input.at)) || Date.now(), rev: (prev?.rev ?? 0) + 1 }
       const rest = all.filter((t) => t.id !== id)
       return [...rest, next].slice(-MAX)
     })
@@ -112,6 +116,20 @@ const ICON: Record<ToastTone, React.ReactNode> = {
   new: <Film aria-hidden className="size-4 shrink-0 text-fg" />,
 }
 
+/** When it happened, kept current while the toast stays up. Not re-announced as it ticks. */
+function ToastTime({ at }: { at: number }) {
+  const [now, setNow] = useState(() => Date.now())
+  useEffect(() => {
+    const t = setInterval(() => setNow(Date.now()), 15_000)
+    return () => clearInterval(t)
+  }, [])
+  return (
+    <time aria-live="off" dateTime={new Date(at).toISOString()} title={new Date(at).toLocaleString('en-GB')} className="mt-1 block font-mono text-[10.5px] text-faint tabular-nums">
+      {stamp(at, Math.max(now, at))}
+    </time>
+  )
+}
+
 function ToastCard({ toast: t, onDismiss }: { toast: Toast; onDismiss: () => void }) {
   return (
     <motion.div
@@ -131,6 +149,7 @@ function ToastCard({ toast: t, onDismiss }: { toast: Toast; onDismiss: () => voi
       <div className="min-w-0 flex-1 py-px">
         <div className="text-fg" dir="auto">{t.title}</div>
         {t.detail && <div className={cn('mt-0.5 line-clamp-2 text-[12px] leading-snug', t.tone === 'bad' ? 'text-bad/90' : 'text-muted')} dir="auto">{t.detail}</div>}
+        <ToastTime at={t.at} />
       </div>
       {t.action && (
         <button

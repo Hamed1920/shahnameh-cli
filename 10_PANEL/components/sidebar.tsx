@@ -230,7 +230,7 @@ export function Sidebar({
             const href = navHref(project.slug, path)
             const active = path === '' ? pathname === home : pathname.startsWith(href)
             const count = counts[path] ?? 0
-            const countText = count > 99 ? '99+' : String(count)
+            const countText = String(count)
             return (
               <li key={href} className="relative mx-2">
                 <Link

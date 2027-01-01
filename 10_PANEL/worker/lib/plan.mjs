@@ -53,6 +53,7 @@ export async function planJob(job, entities, assets, { cfg, dry = false, priceOn
   if (!shot && !isNew && !unfiled && !entity) return { skip: `unknown target ${job.target}` }
   const targetId = shot ?? entity?.id ?? job.target ?? `studio:${studio?.proposal?.kind ?? ''}`
 
+  if (job.uploaded) return { skip: 'an uploaded video is not generated' }
   // An upscale is sent its video alone: no prompt, no references, no approved rules.
   if (job.upscale) {
     const up = await planUpscale(job, cfg)

@@ -454,7 +454,8 @@ async function runQueue(state) {
  * requests, and the next pass starts more as slots free up.
  */
 async function drainQueue(state) {
-  const all = await readJsonl(P.queue)
+  // An uploaded video has a queue record but is never run (lib/video-upload.mjs).
+  const all = (await readJsonl(P.queue)).filter((q) => !q.uploaded)
   const done = new Set(state.processedJobs)
   // A job queued by an older panel, before jobs said which machine queued them, and
   // never generated: no machine may take it, since two could. Recorded, not run.
@@ -1023,6 +1024,7 @@ async function runDecisions(state) {
             ? `unknown provider '${d.provider}'`
             : providerOf(d) === 'api' ? modelProblem(loadCatalog('api'), sidecar.model) : null
           if (problem) throw new FilingError(problem)
+          if (sidecar.uploaded) throw new FilingError('an uploaded video was not made from a prompt here, so it cannot be regenerated; deny it without regenerating')
           if (sidecar.upscale) throw new FilingError('an upscaled video is not generated from its prompt, so it cannot be regenerated; deny it without regenerating, and regenerate the take it was made from')
         }
         const tokens = await fileDecisionUploads(d, uploads)

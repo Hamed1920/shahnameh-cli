@@ -76,9 +76,13 @@ enqueue ──> QUEUE.jsonl ──> worker ──> higgsfield (CLI or API) ─�
 Three ways to a better-looking video, and never the same thing. **Finish** is for a draft: Accept it
 and Seedance renders that same draft in 1080p or 4K. **Make a new one** is what happens when the
 draft can no longer be finished (or you untick it): a new generation that can look different.
+
 **Upscale** is for a finished video: the blue box under it on Review has another tool enlarge the
 file, through Higgsfield in CLI mode (credits) and through BytePlus in API mode (dollars). API mode
 needs `BYTEPLUS_MEDIAKIT_API_KEY` in `.env.local`. A draft that can still be finished has no Upscale.
+
+**Upload a video** (top of Review) brings in an MP4 or MOV from outside as a take of the plan you choose, or of a
+new one. It is free, and the Upscale box works on it like on any other take.
 
 ## Who writes what
 

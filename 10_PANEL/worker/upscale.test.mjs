@@ -130,3 +130,72 @@ test('a draft that can still be finished is refused, with what to do instead; on
   take('hf-plain', video(854, 480, 24, true), { ...draft, hfDraft: undefined })
   assert.ok(of(await ask('hf-plain'), 'upscale.received'), 'an ordinary 480p has no finish')
 })
+
+// ---- "Upload a video" on Review (worker/lib/video-upload.mjs)
+async function upload(bytes, target, extra = {}, name = 'source.mp4') {
+  const id = `jr_up${String(++n).padStart(4, '0')}`
+  const dir = path.join(ROOT, '09_OUTPUT/_uploads', id)
+  fs.mkdirSync(dir, { recursive: true })
+  if (bytes) fs.writeFileSync(path.join(dir, name), bytes)
+  return send({ id, type: 'video.upload', file: `09_OUTPUT/_uploads/${id}/${name}`, originalName: 'my clip.mp4', target, ...extra })
+}
+const sidecarOf = (req) => JSON.parse(fs.readFileSync(path.join(ROOT, '09_OUTPUT/_staging', `upload-${req.id}`, 'job.json'), 'utf8'))
+
+test('sizes are named the way people say them', () => {
+  const name = (width, height) => lib.mp4.sizeName({ width, height })
+  assert.deepEqual([name(1920, 1080), name(1080, 1920), name(1920, 804), name(864, 496), name(1280, 720), name(3840, 2160)], ['1080p', '1080p', '1080p', '480p', '720p', '4k'])
+})
+
+test('an uploaded video is a take of its plan, never run, and can be upscaled', async () => {
+  const before = queue().length
+  const a = await upload(video(1920, 1080, 24, true), 'NEXT/EP001', { label: 'PLAN 09', provider: 'api' })
+  const s = sidecarOf(a)
+  const job = queue().at(-1)
+  assert.equal(queue().length, before + 1)
+  assert.match(s.target, /^TST-EP001-SC\d{3}-SH0010$/)
+  assert.equal(s.label, 'PLAN 09')
+  assert.equal(s.params.resolution, '1080p')
+  assert.deepEqual(s.refs, [])
+  assert.ok(state.processedJobs.includes(job.jobId), 'it is settled, so no pass runs it')
+  assert.match((await lib.plan.planJob(job, [], [], { cfg })).skip, /not generated/)
+  assert.equal(fs.existsSync(path.join(ROOT, '09_OUTPUT/_uploads', a.id)), false)
+
+  // Another take of the same plan keeps its number and its name; the next new one gets the next number.
+  const b = sidecarOf(await upload(video(1280, 720, 24, true), s.target, { label: 'ignored' }))
+  assert.deepEqual([b.target, b.label], [s.target, 'PLAN 09'])
+  const c = sidecarOf(await upload(video(1280, 720, 24, true), 'NEXT/EP001'))
+  assert.equal(Number(c.target.slice(13, 16)), Number(s.target.slice(13, 16)) + 1)
+
+  const priced = await ask(`upload-${a.id}`)
+  await lib.requests.priceUpscaleAsks(state)
+  assert.equal(of(priced, 'upscale.priced').credits, 12.08)
+  await send({ type: 'upscale.approve', priceId: priced.id, expectedTotal: 12.08 })
+  const up = queue().at(-1)
+  assert.deepEqual([up.parentJobId, up.target, up.label, up.upscale.from], [job.jobId, s.target, 'PLAN 09', '1080p'])
+  assert.equal((await lib.plan.planJob(up, [], [], { cfg })).model, 'bytedance_video_upscale')
+  assert.match(of(await send({ type: 'regenerate', jobId: job.jobId, decisionId: '' }), 'rejected').reason, /uploaded video/)
+})
+
+test('an upload interrupted half way is finished with the number it took, not a second one', async () => {
+  const a = await upload(video(1920, 1080, 24, true), 'NEXT/EP001')
+  const count = queue().length
+  fs.rmSync(path.join(ROOT, '09_OUTPUT/_staging', `upload-${a.id}`, 'job.json'))
+  state.processedRequests = state.processedRequests.filter((id) => id !== a.id)
+  state.processedJobs = state.processedJobs.filter((id) => id !== queue().at(-1).jobId)
+  await lib.requests.runJobRequests(state)
+  assert.equal(queue().length, count)
+  assert.equal(sidecarOf(a).target, queue().at(-1).target)
+  assert.ok(state.processedJobs.includes(queue().at(-1).jobId))
+})
+
+test('an upload that cannot be used is refused, takes no number and leaves no file', async () => {
+  const before = queue().length
+  const bad = await upload(Buffer.from('not a video at all'), 'NEXT/EP001')
+  assert.match(of(bad, 'rejected').reason, /could not be read/)
+  assert.equal(fs.existsSync(path.join(ROOT, '09_OUTPUT/_uploads', bad.id)), false)
+  assert.match(of(await upload(video(1920, 1080, 24, true), 'TST-EP001-SC099-SH0010'), 'rejected').reason, /not a shot of this project/)
+  assert.match(of(await upload(video(1920, 1080, 24, true), 'NEXT/EP001', {}, 'source.webm'), 'rejected').reason, /MP4 or MOV/)
+  assert.match(of(await upload(null, 'NEXT/EP001'), 'rejected').reason, /not there any more/)
+  assert.match(of(await upload(video(1920, 1080, 24, true), 'NEXT/EP001', { file: '09_OUTPUT/_staging/hf-big/T01.mp4' }), 'rejected').reason, /not this request/)
+  assert.equal(queue().length, before)
+})
