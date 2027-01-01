@@ -72,7 +72,7 @@ const ask = (hfJobId, extra = {}) => send({ type: 'upscale.price', hfJobId, take
 test('size, frame rate and sound are read from the file; anything else is not known', async () => {
   const f = path.join(TMP, 'a.mp4')
   fs.writeFileSync(f, video(1920, 1080, 30, true))
-  assert.deepEqual(await lib.mp4.mp4Info(f), { width: 1920, height: 1080, fps: 30, hasAudio: true })
+  assert.deepEqual(await lib.mp4.mp4Info(f), { width: 1920, height: 1080, fps: 30, duration: 5, hasAudio: true })
   fs.writeFileSync(f, 'not a video at all')
   assert.equal(await lib.mp4.mp4Info(f), null)
 })
@@ -116,8 +116,8 @@ test('what cannot be upscaled is refused with the reason', async () => {
   take('hf-pic', 'x', {}, 'T01.png')
   assert.match(of(await ask('hf-pic'), 'rejected').reason, /only a video/)
   assert.match(of(await ask('hf-gone'), 'rejected').reason, /no longer waiting/)
-  take('hf-api', video(1280, 720, 24, false))
-  assert.match(of(await ask('hf-api', { provider: 'api' }), 'rejected').reason, /API has no upscaler/)
+  take('hf-wide', video(2880, 1620, 24, false))
+  assert.match(of(await ask('hf-wide', { provider: 'api' }), 'rejected').reason, /larger than 2K/)
   assert.equal(queue().length, 1)
 })
 

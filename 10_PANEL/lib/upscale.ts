@@ -4,11 +4,14 @@
  * Pure; getUpscales in lib/store.ts reads the files. The worker's side is worker/lib/upscale.mjs.
  */
 
+import { amountOf, type Amount } from './money.ts'
+
 export interface UpscaleView {
   /** The price request this stands on. */
   priceId: string
   state: 'pricing' | 'priced' | 'refused' | 'sending' | 'queued' | 'generating' | 'done' | 'failed'
-  credits: number | null
+  /** Credits in CLI mode, dollars in API mode: what it was priced in is what it is paid in. */
+  price: Amount | null
   /** Why it was refused, failed, or is waiting. */
   reason: string | null
 }
@@ -16,7 +19,7 @@ export interface UpscaleView {
 export const upscaleKey = (hfJobId: string, take: string) => `${hfJobId}/${take}`
 
 interface Ask { id: string; type: string; hfJobId?: string; take?: string; priceId?: string }
-interface Answer { reqId?: string; event: string; credits?: number | null; reason?: string | null }
+interface Answer { reqId?: string; event: string; credits?: number | null; usd?: number | null; reason?: string | null }
 interface Job { jobId: string; upscale?: { priceId: string } }
 
 export function foldUpscales(p: {
@@ -37,26 +40,26 @@ export function foldUpscales(p: {
     const before = out.get(key)
     // One under way or finished stands; only a price, a refusal or a failure is replaced by asking again.
     if (before && ['sending', 'queued', 'generating', 'done'].includes(before.state)) continue
-    const view = (state: UpscaleView['state'], credits: number | null, reason: string | null = null) => out.set(key, { priceId: ask.id, state, credits, reason })
+    const view = (state: UpscaleView['state'], price: Amount | null, reason: string | null = null) => out.set(key, { priceId: ask.id, state, price, reason })
     const own = answers.get(ask.id) ?? []
     const priced = own.find((e) => e.event === 'upscale.priced')
-    const credits = priced?.credits ?? null
+    const price = priced ? amountOf({ usd: priced.usd, credits: priced.credits }) : null
     // The newest job of it: a Retry from the Queue page is the same upscale again.
     const job = p.queue.filter((q) => q.upscale?.priceId === ask.id).at(-1)
     if (job) {
       const { jobId } = job
-      if (p.generating.has(jobId)) view('generating', credits)
-      else if (!p.processed.has(jobId)) view('queued', credits, p.held[jobId]?.reason ?? null)
-      else if (p.failed[jobId]) view('failed', credits, p.failed[jobId].reason ?? null)
-      else view('done', credits)
+      if (p.generating.has(jobId)) view('generating', price)
+      else if (!p.processed.has(jobId)) view('queued', price, p.held[jobId]?.reason ?? null)
+      else if (p.failed[jobId]) view('failed', price, p.failed[jobId].reason ?? null)
+      else view('done', price)
       continue
     }
     const approve = p.requests.filter((r) => r.type === 'upscale.approve' && r.priceId === ask.id).at(-1)
     const refusal = own.find((e) => e.event === 'rejected' || e.event === 'upscale.error')
       ?? (approve && answers.get(approve.id)?.find((e) => e.event === 'rejected'))
     if (refusal) view('refused', null, refusal.reason ?? null)
-    else if (approve) view('sending', credits)
-    else if (priced) view('priced', credits)
+    else if (approve) view('sending', price)
+    else if (priced) view('priced', price)
     else view('pricing', null, own.filter((e) => e.event === 'error').at(-1)?.reason ?? null)
   }
   return out
@@ -71,8 +74,8 @@ export function finishInstead(p: { stage: string | null; hfDraft: boolean; expir
 }
 
 /** Why there is no upscale of this take, or null when there can be one. The worker checks the file itself again. */
-export function upscaleProblem(p: { resolution?: string | null; provider: 'cli' | 'api' }): string | null {
+export function upscaleProblem(p: { resolution?: string | null; provider: 'cli' | 'api'; byteplusKey: boolean }): string | null {
   if (/^(4k|2160p)$/i.test(p.resolution ?? '')) return 'This video is already 4K.'
-  if (p.provider === 'api') return 'Higgsfield upscales through the CLI only. Switch to CLI in the sidebar to use it.'
+  if (p.provider === 'api' && !p.byteplusKey) return 'API mode upscales through BytePlus, and no BytePlus key is set on this computer. Add BYTEPLUS_MEDIAKIT_API_KEY to 10_PANEL/.env.local, then reload.'
   return null
 }

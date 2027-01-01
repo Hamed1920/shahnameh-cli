@@ -143,7 +143,7 @@ What the catalogue showed on 2026-09-24 (68 image/video models, 47 usable from a
   Gemini Omni Flash 1.1 requires `text-to-video` / `reference-to-video`. The worker sets these.
 - **Tools** (upscalers, background removers, relight, outpaint, video edit) are in the list but
   take no prompt or need a video; the catalogue marks them unusable and the pickers hide them.
-- **The one tool the worker does use is the upscaler**, for the Upscale button on Review
+- **The one tool the worker does use is the upscaler**, for the Upscale button on Review in CLI mode
   (`worker/lib/upscale.mjs`, settings in `worker/config.json` `upscale`): `bytedance_video_upscale`
   with `video_references` (the file), `resolution` 4k, `model_version` standard | pro, `preset`
   (`aigc` is the one for AI video) and `fps`, sent as the video's own because the default is 24.

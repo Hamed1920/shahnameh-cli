@@ -18,7 +18,7 @@ import { modelEntry, modelProblem } from './model-schema.mjs'
 import { loadCatalog } from './models.mjs'
 import { hfJson } from './hf.mjs'
 import { providerOf } from './provider-setting.mjs'
-import { getProvider } from './providers/index.mjs'
+import { getProvider, providerForJob } from './providers/index.mjs'
 import { amountOf, formatAmount, roundUsd, sameAmount, unitOf } from './money.mjs'
 import { OLD_PANEL, ownerOf, requestOwners } from './machine.mjs'
 import { PULL_FIRST, remoteChangedIndex } from './git-guard.mjs'
@@ -593,8 +593,9 @@ const HANDLERS = {
     const failures = await failedAnywhere(state)
     if (!failures.has(req.jobId)) fail(`job ${req.jobId} did not fail, so there is nothing to retry`)
     const sentBy = providerOf(src)
-    if (sentBy && await getProvider(sentBy).pending(req.jobId)) {
-      fail(`job ${req.jobId} may already have been bought: its Higgsfield API submission record is kept (queue/api/${req.jobId}.json). Check the Higgsfield console; to run it again anyway, delete that file and press Retry`)
+    if (sentBy && await providerForJob(src).pending(req.jobId)) {
+      const by = providerForJob(src).service ?? 'Higgsfield'
+      fail(`job ${req.jobId} may already have been bought: its ${by} API submission record is kept (queue/api/${req.jobId}.json). Check the ${by} console; to run it again anyway, delete that file and press Retry`)
     }
     // The record stays on the computer that sent it, so another one cannot see whether it is still there.
     if (ownerOf(src) !== 'mine' && String(failures.get(req.jobId)).startsWith('DO NOT RETRY BLINDLY')) {
@@ -604,7 +605,7 @@ const HANDLERS = {
     if (again) fail(`job ${req.jobId} was already retried as ${again.jobId}`)
     // An adoption only fetches what already exists, so it stays where that was made.
     const provider = providerFor(src.adoptHfJobId ? src : req)
-    if (!src.adoptHfJobId) requireModel(provider, src.model)
+    if (!src.adoptHfJobId && !src.upscale) requireModel(provider, src.model)
     if (dry) { await log(`DRY-RUN would retry ${req.jobId}`); return }
 
     const jobId = newJobId()
@@ -744,7 +745,7 @@ const HANDLERS = {
     if (isRunning(req.jobId)) fail(`job ${req.jobId} is generating now; it cannot be cancelled`)
     // An API submission is on record before it is sent: it may already be bought.
     const provider = providerOf(job)
-    if (provider && await getProvider(provider).pending(req.jobId)) fail(`job ${req.jobId} was already sent to the Higgsfield API (a submission record is kept for it); it cannot be cancelled`)
+    if (provider && await providerForJob(job).pending(req.jobId)) fail(`job ${req.jobId} was already sent to the ${providerForJob(job).service ?? 'Higgsfield'} API (a submission record is kept for it); it cannot be cancelled`)
     const { rows } = await readLedger()
     if (rows.some((r) => r.job_id === req.jobId)) fail(`job ${req.jobId} was already sent to Higgsfield (ledger)`)
     if (dry) { await log(`DRY-RUN would cancel ${req.jobId}`); return }

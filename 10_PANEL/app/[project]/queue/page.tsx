@@ -163,7 +163,7 @@ export default async function QueuePage({ params }: PageProps<'/[project]/queue'
                           project={pr.slug}
                           jobId={jobId}
                           cost={(retryVia === panelProvider() ? prices.get(priceKey(q.model, q.params)) : null) ?? null}
-                          note={retryNote(recordProvider(q), retryVia, retryVia === 'api' ? modelProblemOf(q.model, 'api') : null)}
+                          note={retryNote(recordProvider(q), retryVia, retryVia === 'api' && !q.upscale ? modelProblemOf(q.model, 'api') : null, Boolean(q.upscale))}
                           sent={retry?.sent ?? false}
                         />
                       ) : (

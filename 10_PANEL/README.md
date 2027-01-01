@@ -77,7 +77,8 @@ Three ways to a better-looking video, and never the same thing. **Finish** is fo
 and Seedance renders that same draft in 1080p or 4K. **Make a new one** is what happens when the
 draft can no longer be finished (or you untick it): a new generation that can look different.
 **Upscale** is for a finished video: the blue box under it on Review has another tool enlarge the
-file. A draft that can still be finished has no Upscale.
+file, through Higgsfield in CLI mode (credits) and through BytePlus in API mode (dollars). API mode
+needs `BYTEPLUS_MEDIAKIT_API_KEY` in `.env.local`. A draft that can still be finished has no Upscale.
 
 ## Who writes what
 
@@ -306,6 +307,8 @@ the reference limit and how references are sent all come from it (`worker/lib/mo
 | `SHM_REVIEWER` | `hamed` — recorded on every decision |
 | `SHM_HIGGSFIELD_JS` | the real CLI; point it at `scripts/stub-higgsfield.js` to spend nothing |
 | `HF_API_KEY` / `HF_API_SECRET` | none; the Higgsfield API key, from `.env.local` |
+| `BYTEPLUS_MEDIAKIT_API_KEY` | none; the BytePlus AI MediaKit key, from `.env.local`; only the Upscale button in API mode uses it |
+| `SHM_BYTEPLUS_API_BASE` | the real BytePlus; loopback addresses only, for `scripts/stub-mediakit.mjs` |
 | `SHM_HIGGSFIELD_API_BASE` | the real API; loopback addresses only, for `scripts/stub-api.mjs` |
 | `SHM_MODEL_CATALOG` | `worker/MODEL_CATALOG.json` (beside the sandbox when the stub is in use) |
 | `SHM_GIT_GUARD` | on; `off` skips the "pull first" check |

@@ -7,19 +7,23 @@ import { useShownProvider } from '@/components/catalog-sync'
 import { useProject } from '@/components/project-context'
 import { useToast } from '@/components/toast'
 import { Button } from '@/components/ui/button'
+import { formatAmount } from '@/lib/money'
+import { plainReason } from '@/lib/plain'
 import { upscaleProblem, type UpscaleView } from '@/lib/upscale'
 
 /**
  * Upscale the video on screen to 4K: press, see the price, press again. It is always this very
  * video made larger, never a new one; where that cannot be done the button is off and says why.
  */
-export function UpscaleButton({ hfJobId, take, resolution, view, finishFirst }: {
+export function UpscaleButton({ hfJobId, take, resolution, view, finishFirst, byteplusKey }: {
   hfJobId: string
   take: string
   /** What the video was made at. */
   resolution: string | null
   /** A draft that Accept can still finish: then there is no upscale to offer, only the way to go. */
   finishFirst: boolean
+  /** Whether this computer has the key API mode upscales with. */
+  byteplusKey: boolean
   /** Where its upscale stands, from the worker. */
   view: UpscaleView | null
 }) {
@@ -33,7 +37,7 @@ export function UpscaleButton({ hfJobId, take, resolution, view, finishFirst }: 
 
   const mine = asked !== null && view?.priceId === asked ? view : null
   const state = view && ['sending', 'queued', 'generating', 'done', 'failed'].includes(view.state) && (asked === null || mine) ? view.state : asked ? mine?.state ?? 'pricing' : null
-  const why = upscaleProblem({ resolution, provider: shown })
+  const why = upscaleProblem({ resolution, provider: shown, byteplusKey })
 
   async function ask() {
     setBusy(true); setError(null)
@@ -44,7 +48,7 @@ export function UpscaleButton({ hfJobId, take, resolution, view, finishFirst }: 
   }
   async function confirm(v: UpscaleView) {
     setBusy(true); setError(null)
-    const r = await approveUpscale(project.slug, v.priceId, v.credits!, shown).catch((e: Error) => ({ ok: false, error: e.message }))
+    const r = await approveUpscale(project.slug, v.priceId, v.price!, shown).catch((e: Error) => ({ ok: false, error: e.message }))
     setBusy(false)
     if (!r.ok) { setError(r.error ?? 'Could not start the upscale.'); return }
     const waits = 'pending' in r && r.pending
@@ -63,22 +67,22 @@ export function UpscaleButton({ hfJobId, take, resolution, view, finishFirst }: 
       return (
         <p className={`${row} text-muted`} role="status">
           <LoaderCircle aria-hidden className="size-3.5 animate-spin" />
-          {state === 'generating' ? 'Upscaling to 4K' : view?.reason ? `Upscale waiting: ${view.reason}` : 'Upscale queued'}
+          {state === 'generating' ? 'Upscaling to 4K' : view?.reason ? `Upscale waiting: ${plainReason(view.reason)}` : 'Upscale queued'}
         </p>
       )
     }
-    if (state === 'priced' && mine?.credits != null) {
+    if (state === 'priced' && mine?.price) {
       return (
         <div className={row}>
           <Button type="button" tone="accent" pending={busy} pendingLabel="Sending" onClick={() => void confirm(mine)}>
-            <Maximize2 aria-hidden className="size-3.5" /> Upscale to 4K for {mine.credits} credits
+            <Maximize2 aria-hidden className="size-3.5" /> Upscale to 4K for {formatAmount(mine.price)}
           </Button>
           <Button type="button" tone="ghost" disabled={busy} onClick={() => setAsked(null)}>Cancel</Button>
           {error && <span className="text-bad" dir="auto">{error}</span>}
         </div>
       )
     }
-    const problem = error ?? (state === 'refused' ? mine?.reason : state === 'failed' ? `The upscale failed: ${view?.reason ?? 'no reason given'}` : null)
+    const problem = error ?? (state === 'refused' ? plainReason(mine?.reason) : state === 'failed' ? `The upscale failed: ${plainReason(view?.reason) || 'no reason given'}` : null)
     return (
       <div className={row}>
         <Button type="button" tone="outline" disabled={why !== null} pending={busy || state === 'pricing'} pendingLabel="Getting the price" onClick={() => void ask()}>
@@ -86,7 +90,7 @@ export function UpscaleButton({ hfJobId, take, resolution, view, finishFirst }: 
         </Button>
         {why ? <span className="text-muted">{why}</span>
           : problem ? <span className="text-bad" dir="auto">{problem}</span>
-            : state === 'pricing' && mine?.reason ? <span className="text-muted" dir="auto">{mine.reason}</span> : null}
+            : state === 'pricing' && mine?.reason ? <span className="text-muted" dir="auto">{plainReason(mine.reason)}</span> : null}
       </div>
     )
   })()
@@ -94,7 +98,7 @@ export function UpscaleButton({ hfJobId, take, resolution, view, finishFirst }: 
   return (
     <section aria-label="Upscale" className="space-y-2.5 rounded-lg border border-upscale/35 px-4 py-3.5">
       <p className="eyebrow flex items-center gap-2 text-upscale"><Maximize2 aria-hidden className="size-3.5" /> Upscale</p>
-      <p className="text-[13px] text-muted">Enlarges this video file. Seedance does not render it again.</p>
+      <p className="text-[13px] text-muted">Enlarges this video file{shown === 'api' ? ' through BytePlus' : ''}. Seedance does not render it again.</p>
       {body}
     </section>
   )

@@ -90,6 +90,7 @@ export function ReviewStage({
   item,
   catalog,
   regenCfg,
+  byteplusKey,
   prices,
   active,
   near = false,
@@ -100,6 +101,8 @@ export function ReviewStage({
   item: ReviewItem
   catalog: CatalogEntity[]
   regenCfg: RegenerateConfig
+  /** Whether this computer can upscale in API mode. */
+  byteplusKey: boolean
   prices: Record<string, Amount>
   active: boolean
   /** Next to the active one on the strip: load its video now, so moving to it is instant. */
@@ -439,7 +442,7 @@ export function ReviewStage({
         ) : seen ? (
           <div className="space-y-3">
             <Player path={candidate.path} />
-            {isVideo(candidate.path) && !upscaled && <UpscaleButton hfJobId={candidate.hfJobId} take={candidate.take} resolution={s.params?.resolution ?? null} view={item.upscale} finishFirst={finishInstead({ stage: s.stage, hfDraft: Boolean(s.hfDraft), expiresAt: s.draftExpiresAt ?? null, finals: ownFinals.length })} />}
+            {isVideo(candidate.path) && !upscaled && <UpscaleButton byteplusKey={byteplusKey} hfJobId={candidate.hfJobId} take={candidate.take} resolution={s.params?.resolution ?? null} view={item.upscale} finishFirst={finishInstead({ stage: s.stage, hfDraft: Boolean(s.hfDraft), expiresAt: s.draftExpiresAt ?? null, finals: ownFinals.length })} />}
           </div>
         ) : (
           <div className="aspect-video w-full rounded-xl border border-edge bg-black" />

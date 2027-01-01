@@ -2,7 +2,7 @@ import fs from 'node:fs/promises'
 
 /**
  * The few facts the worker needs about an .mp4/.mov, read from its index (`moov`):
- * { width, height, fps, hasAudio }. Null when the file is not one or cannot be read,
+ * { width, height, fps, duration (seconds), hasAudio }. Null when the file is not one or cannot be read,
  * which a caller takes as "not known", never as an answer.
  */
 export async function mp4Info(file) {
@@ -46,7 +46,7 @@ function boxes(buf, name, skip = 8) {
 }
 
 function fromMoov(moov) {
-  const info = { width: null, height: null, fps: null, hasAudio: false }
+  const info = { width: null, height: null, fps: null, duration: null, hasAudio: false }
   for (const trak of boxes(moov, 'trak')) {
     const [mdia] = boxes(trak, 'mdia')
     const [hdlr] = mdia ? boxes(mdia, 'hdlr') : []
@@ -60,6 +60,7 @@ function fromMoov(moov) {
     const long = mdhd[8] === 1
     const scale = mdhd.readUInt32BE(long ? 28 : 20)
     const length = long ? Number(mdhd.readBigUInt64BE(32)) : mdhd.readUInt32BE(24)
+    if (scale && length) info.duration = length / scale
     const stbl = boxes(boxes(mdia, 'minf')[0] ?? Buffer.alloc(0), 'stbl')[0]
     const stts = stbl && boxes(stbl, 'stts')[0]
     if (stts && scale && length) {

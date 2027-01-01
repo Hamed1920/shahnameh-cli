@@ -140,8 +140,9 @@ Run `/project-log` at the start of a session, or read directly:
   look at the take: a draft is finished, a finished video is upscaled. A draft that can still be
   finished is refused by the upscaler (`draftToFinish`). Say which of the three you did.
 - **Upscale never generates.** The Upscale button on Review sends the take's own video to
-  Higgsfield's upscaler (CLI only; `worker/lib/upscale.mjs`): `upscale.price`, then
-  `upscale.approve` at the price shown. The result is a job with `upscale` on it and its own take on
+  ByteDance's upscaler: through Higgsfield in CLI mode (credits), through BytePlus in API mode
+  (dollars, its own key `BYTEPLUS_MEDIAKIT_API_KEY`; `docs/reference/BYTEPLUS-UPSCALE.md`).
+  `worker/lib/upscale.mjs`: `upscale.price`, then `upscale.approve` at the price shown. The result is a job with `upscale` on it and its own take on
   Review. It is not a final of its draft, and it is never regenerated: regenerate the take it came from.
 - **Nothing is deleted from the index.** Retiring keeps an entity's number and files. Archiving a
   look moves it to `09_OUTPUT/_archive/` with its registry row saved, so it can be restored.
@@ -239,6 +240,10 @@ unverified: `docs/reference/HIGGSFIELD-API.md`. The hard rules above apply to bo
   swapped. Seedance 2.5 reaches 4k
   on both. A final is 1080p (`videoFinalResolution`) unless 4k is chosen for it. Its 480p drafts are real Higgsfield drafts (`draft: true`), finished as
   themselves within seven days; API takes from before 2026-12-28 were ordinary 480p and are not.
+- **An API upscale is the one API job that is not Higgsfield's**: it goes to BytePlus
+  (`worker/lib/providers/mediakit.mjs`, chosen by `providerForJob`). It is stamped `api` all the same,
+  so the dollar ceilings, slots, ledger and `queue/api/` records above cover it; its ledger `engine` is
+  `byteplus`. For tests use `scripts/stub-mediakit.mjs` through `SHM_BYTEPLUS_API_BASE`.
 - **Never call the real API to test.** Use `scripts/stub-api.mjs` through
   `SHM_HIGGSFIELD_API_BASE` (loopback only); a sandbox (`SHM_HIGGSFIELD_JS` set) without it is
   blocked. The key is never printed, logged, committed or asked for in chat.
@@ -340,8 +345,8 @@ Skills: `/project-log`, `/sync-out`, `/sync-in`, `/sync-check`, `/learn`, `/run-
 ```
 10_PANEL/       Next.js review panel + generation worker — the system's only code
 tools/          Validate-Project, Build-ContextPack, Ingest-Jobs, Move-ToProjects, Check-Panel, Shm-Common
-docs/           INDEXING.md, SYNC_PROTOCOL.md, VISION-BATCH-ADD.md (parked), reference/HIGGSFIELD-CLI.md
-                and HIGGSFIELD-API.md
+docs/           INDEXING.md, SYNC_PROTOCOL.md, VISION-BATCH-ADD.md (parked), reference/HIGGSFIELD-CLI.md,
+                HIGGSFIELD-API.md and BYTEPLUS-UPSCALE.md
 templates/      project/ — the skeleton the panel copies to start a new film
 shahnameh-cli/  a project (code SHM). Any top-level folder with a project.json is one.
 .generate.lock  machine-wide: held while a worker reserves spend and a slot. Never committed.

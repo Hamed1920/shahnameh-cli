@@ -136,6 +136,10 @@ test('a running worker reads a key added or replaced in .env.local, never in a s
   fs.writeFileSync(file, 'HF_API_KEY=three\nHF_API_SECRET=four\n')
   refreshApiKey(file, env as unknown as NodeJS.ProcessEnv)
   assert.equal(env.HF_API_KEY, 'three')
+  // BytePlus's key is read by itself, whether or not Higgsfield's two are there.
+  fs.writeFileSync(file, 'BYTEPLUS_MEDIAKIT_API_KEY=five\n')
+  refreshApiKey(file, env as unknown as NodeJS.ProcessEnv)
+  assert.deepEqual([(env as Record<string, string | undefined>).BYTEPLUS_MEDIAKIT_API_KEY, env.HF_API_KEY], ['five', 'three'])
   const sandbox = { SHM_HIGGSFIELD_JS: 'stub' }
   refreshApiKey(file, sandbox as unknown as NodeJS.ProcessEnv)
   assert.deepEqual(sandbox, { SHM_HIGGSFIELD_JS: 'stub' })

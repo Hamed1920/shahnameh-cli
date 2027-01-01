@@ -129,9 +129,10 @@ export function draftDeadline(draft: Provider, info: DraftInfo | null, made = 0,
 }
 
 /** What a Retry has to say when it will not run the way it did: null when it will. */
-export function retryNote(made: Provider, next: Provider, modelWhy: string | null = null): string | null {
+export function retryNote(made: Provider, next: Provider, modelWhy: string | null = null, upscale = false): string | null {
   if (modelWhy) return `${modelWhy}.`
   if (made === next) return null
+  if (upscale) return next === 'api' ? 'Sent through the CLI; a retry now upscales through BytePlus and is paid in dollars.' : 'Sent through BytePlus; a retry now upscales through the CLI and is paid in credits.'
   return next === 'api'
     ? 'Made through the CLI; a retry now runs through the Higgsfield API and is paid in dollars.'
     : 'Made through the Higgsfield API; a retry now runs through the CLI and is paid in credits.'

@@ -1,3 +1,4 @@
+import { hasUpscaleKey } from '@/lib/api-key'
 import { getDecidedEntries } from '@/lib/decided'
 import { compareReviewOrder } from '@/lib/play-through'
 import { requireProject } from '@/lib/projects'
@@ -66,6 +67,7 @@ export default async function ReviewPage({ params }: PageProps<'/[project]/revie
       items={items}
       catalog={catalog}
       regenCfg={regenCfg}
+      byteplusKey={hasUpscaleKey()}
       prices={Object.fromEntries(priceTable)}
       episodeTitles={Object.fromEntries(episodes.filter((e) => e.title).map((e) => [e.id, e.title]))}
     />

@@ -643,7 +643,7 @@ export type JobRequest =
   | (JobRequestBase & { type: 'finalize'; jobId: string; decisionId?: string; /** The attempt's number on Review, for naming its 1080p. */ attemptNumber?: number; /** Confirmed as "another 1080p" of a draft that already has one waiting. */ again?: boolean; /** Another resolution than the usual final (4k). */ resolution?: string })
   /** The Upscale button on Review (worker/lib/upscale.mjs): what it costs, then yes. */
   | (JobRequestBase & { type: 'upscale.price'; hfJobId: string; take: string })
-  | (JobRequestBase & { type: 'upscale.approve'; priceId: string; expectedTotal: number })
+  | (JobRequestBase & { type: 'upscale.approve'; priceId: string; expectedTotal: number | null; expectedTotalUsd?: number | null })
   /** Fetch the Higgsfield model list again (worker/lib/models.mjs). */
   | (JobRequestBase & { type: 'models.refresh' })
   /** A generation that failed: run it again as queued, on the machine that asks... */
@@ -698,7 +698,7 @@ export type JobRequestEvent = { batchId?: string | null; reqId?: string; ts: str
   | { event: 'error'; reason: string; sessionId?: string; genId?: string }
   | { event: 'models'; count: number; usable: number }
   | { event: 'upscale.received' }
-  | { event: 'upscale.priced'; credits: number }
+  | { event: 'upscale.priced'; credits?: number; usd?: number }
   | { event: 'upscale.error'; reason: string }
   | { event: 'studio.received'; sessionId: string; genId: string }
   | { event: 'studio.priced'; sessionId: string; genId: string; credits: number | null; count: number; total: number | null; reason?: string | null; provider?: Provider; usd?: number | null; totalUsd?: number | null }

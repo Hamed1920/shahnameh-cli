@@ -29,6 +29,7 @@
     "costCeilingUsd": 2000,
     "maxConcurrentGenerations": 4,
     "waitTimeout": "60m",
+    "upscale": { "tool_version": "standard", "scene": "aigc" },
     "defaultVideoModel": "seedance_2_5",
     "defaultImageModel": "grok_image_2_0",
     "pinnedModels": ["seedance_2_5", "seedance_2_0", "grok_image_2_0", "muse_image_2_0"]

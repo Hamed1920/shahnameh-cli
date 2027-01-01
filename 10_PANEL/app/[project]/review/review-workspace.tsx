@@ -40,11 +40,12 @@ const heldToast = (heldId: number) => `review-held-${heldId}`
  * then. Every stage stays mounted (hidden) so moving away and back, or undoing,
  * keeps what was typed and uploaded.
  */
-export function ReviewWorkspace({ items, catalog, episodeTitles, regenCfg, prices }: {
+export function ReviewWorkspace({ items, catalog, episodeTitles, regenCfg, byteplusKey, prices }: {
   items: ReviewItem[]
   catalog: CatalogEntity[]
   /** For the "Continue from here" panel on an earlier attempt. */
   regenCfg: RegenerateConfig
+  byteplusKey: boolean
   prices: Record<string, Amount>
   /** EP001 -> "Zahhak Entry", from the episode folders on disk. */
   episodeTitles: Record<string, string>
@@ -451,6 +452,7 @@ export function ReviewWorkspace({ items, catalog, episodeTitles, regenCfg, price
           item={i}
           catalog={catalog}
           regenCfg={regenCfg}
+          byteplusKey={byteplusKey}
           prices={prices}
           active={i === current}
           near={planIndex >= 0 && Boolean(planOf(i)) && Math.abs(plans.indexOf(planOf(i)!) - planIndex) <= 1}

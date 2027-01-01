@@ -47,14 +47,15 @@ export function setProvider(provider, dir) {
 
 /**
  * Read the key again from .env.local. Workers outlive the panel that started them, so one started
- * before the key was added or replaced still has the old environment. Only the two key values are
- * taken, and only when the file has both. Never in a sandbox: a test must not hold the real key.
+ * before a key was added or replaced still has the old environment. Only the keys are taken:
+ * Higgsfield's two when the file has both, and BytePlus's (the upscaler of API mode) by itself. Never in a sandbox: a test must not hold the real key.
  */
 export function refreshApiKey(file = path.join(/*turbopackIgnore: true*/ HERE, '..', '..', '.env.local'), env = process.env) {
   if (env.SHM_HIGGSFIELD_JS) return
   let text
   try { text = fs.readFileSync(file, 'utf8') } catch { return }
   const found = parseEnv(text)
+  if (upscaleKeyPresent(found)) env.BYTEPLUS_MEDIAKIT_API_KEY = found.BYTEPLUS_MEDIAKIT_API_KEY
   if (!apiKeyPresent(found)) return
   env.HF_API_KEY = found.HF_API_KEY
   env.HF_API_SECRET = found.HF_API_SECRET
@@ -67,3 +68,7 @@ export function apiAuthorization(env = process.env) {
   return id && secret ? `Key ${id}:${secret}` : null
 }
 export const apiKeyPresent = (env = process.env) => apiAuthorization(env) !== null
+
+/** The BytePlus AI MediaKit key, which the Upscale button uses in API mode; '' when it is not set. */
+export const upscaleKey = (env = process.env) => String(env.BYTEPLUS_MEDIAKIT_API_KEY ?? '').trim()
+export const upscaleKeyPresent = (env = process.env) => upscaleKey(env) !== ''
