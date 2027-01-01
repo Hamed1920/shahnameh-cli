@@ -5,7 +5,7 @@ import {
 import { FailedActions } from './failed-actions'
 import { jobLabel } from '@/lib/activity'
 import { freshCatalog } from '@/lib/catalog'
-import { apiLimitsNotice, recordProvider, retryNote } from '@/lib/finalize'
+import { apiLimitsNotice, recordProvider, retryNote, sizeText } from '@/lib/finalize'
 import { modelProblemOf } from '@/lib/models'
 import { plainReason } from '@/lib/plain'
 import { listProjects, requireProject } from '@/lib/projects'
@@ -240,8 +240,8 @@ export default async function QueuePage({ params }: PageProps<'/[project]/queue'
                         <Td className="font-mono text-xs">
                           <span className="font-medium text-fg">{q.jobId}</span>
                           {q.stage === 'final' && (
-                            <Badge tone="good" className="ml-2">
-                              {q.params?.resolution ?? '1080p'}{q.finalVersion ? ` v${q.finalVersion}` : ''} · {q.fromAttempt ? `from attempt ${q.fromAttempt}` : `of draft ${q.parentJobId ?? '?'}`}
+                            <Badge tone={q.upscale ? 'upscale' : 'good'} className="ml-2">
+                              {q.upscale ? 'upscale to ' : q.draftJobId ? 'finish draft in ' : 'new '}{sizeText(q.params?.resolution ?? '1080p')}{q.finalVersion ? ` v${q.finalVersion}` : ''} · {q.fromAttempt ? `from attempt ${q.fromAttempt}` : `of ${q.upscale ? '' : 'draft '}${q.parentJobId ?? '?'}`}
                             </Badge>
                           )}
                           {recordProvider(q) === 'api' && (

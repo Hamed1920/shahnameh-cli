@@ -6,8 +6,9 @@ import { Coins, Pause, Play, RotateCcw, Sparkles, Trash2, X } from 'lucide-react
 import { decide, type ActionResult } from '../actions'
 import { AttemptHistory } from '@/components/attempt-history'
 import { useShownProvider } from '@/components/catalog-sync'
-import { DraftDeadline, FinalBadges, FinalPickBanner, FinalResolutionChoice, FinalTarget, type FinalPick } from '@/components/finalize-button'
+import { DraftDeadline, FinalBadges, FinalIcon, FinalPickBanner, FinalResolutionChoice, FinalTarget, type FinalPick } from '@/components/finalize-button'
 import { UpscaleButton } from '@/components/upscale-button'
+import { finishInstead } from '@/lib/upscale'
 import type { RegenerateConfig } from '@/components/regenerate-button'
 import { MentionTextarea } from '@/components/mention-textarea'
 import { ReferenceEditor, useMentionOptions, sameRefFor, useReferenceEdits } from '@/components/reference-editor'
@@ -25,7 +26,7 @@ import { finalResolutionsFor, hasSound } from '@/lib/models'
 import { looksLikeWholePrompt } from '@/lib/note-shape'
 import { useAssetUrls, useProject } from '@/components/project-context'
 import { cn } from '@/lib/cn'
-import { draftInfo, estimateText, finalLabel, finalsSummary, makeAnotherLabel, newGenerationNote, recordProvider } from '@/lib/finalize'
+import { draftInfo, estimateText, finalLabel, finalsSummary, makeFinalLabel, newGenerationNote, recordProvider, sizeText } from '@/lib/finalize'
 import type { Amount } from '@/lib/money'
 import type { AttemptEntry, CatalogEntity, FinalOf, ReviewItem, Verdict } from '@/lib/types'
 
@@ -291,7 +292,9 @@ export function ReviewStage({
         : isVideoJob && sound !== !wasSilent ? 'The sound setting changed'
           : null
   // Set when the 1080p cannot be this exact draft (another provider, an ordinary 480p, expired, finished before).
-  const newNote = s.stage === 'draft' ? newGenerationNote(shown, recordProvider(s), draftInfo(s), ownFinals.length, undefined, ownRes) : null
+  const ownNote = newGenerationNote(shown, recordProvider(s), draftInfo(s), ownFinals.length, undefined, ownRes)
+  const newNote = s.stage === 'draft' ? ownNote : null
+  const comparingNote = comparing && newGenerationNote(shown, comparing.provider, comparing.draftInfo, finalsFor(comparing.jobId, comparing.finals).length)
   const canFinish = verdict === 'accepted' && s.stage === 'draft' && Boolean(s.hfDraft) && !newNote
   const finishTick = finishTouched ? finish : !hasOther
   const queuesDraft = verdict === 'accepted' && s.stage === 'draft'
@@ -316,8 +319,8 @@ export function ReviewStage({
     if (s.stage === 'draft') {
       const price = estimateText(ownCost)
       // Higgsfield prices the finish like a fresh 1080p (checked with `generate cost`), so the figure is the same.
-      if (finishing) return `Attempt ${ctx.attemptNumber}: finishes this exact draft at ${ownRes}, no new generation. Priced like any ${ownRes} of this length · ${price}`
-      return `Attempt ${ctx.attemptNumber}: generates a new ${ownRes} from scratch · ${price}${newNote ? `. ${newNote}` : ''}`
+      if (finishing) return ownCost ? `Priced like any ${sizeText(ownRes)} of this length · ${price}` : `The price is checked before it runs, and it waits if it is over your limits`
+      return `A new ${sizeText(ownRes)} generation · ${price}`
     }
     return `Files the shot. ${free}`
   })()
@@ -345,20 +348,20 @@ export function ReviewStage({
           </div>
           {s.stage === 'draft' && <DraftDeadline draft={recordProvider(s)} info={draftInfo(s)} made={ownFinals.length} className="mt-4" />}
           <div className="mt-5 flex flex-wrap items-center gap-2 text-xs text-muted">
-            {s.stage && (
+            {s.stage && !upscaled && (
               <Badge tone={s.stage === 'draft' ? 'accent' : 'good'}>{s.stage !== 'draft' ? 'final' : recordProvider(s) === 'api' && !s.hfDraft ? '480p, not a Higgsfield draft' : 'draft'}</Badge>
             )}
             {ctx.attemptNumber > 1 && <Badge>attempt {ctx.attemptNumber}</Badge>}
             {ctx.attemptFrom !== null && <Badge tone="accent">branched from attempt {ctx.attemptFrom}</Badge>}
             {ownFinals.length > 0 && <FinalBadges finals={ownFinals} resolution={regenCfg.videoFinalResolution} />}
-            {upscaled && <Badge tone="good">{upscaled.from ? `${upscaled.from} upscaled to ${s.params?.resolution ?? '4k'}` : `upscaled to ${s.params?.resolution ?? '4k'}`}</Badge>}
+            {upscaled && <Badge tone="upscale">{upscaled.from ? `upscaled copy · ${upscaled.from} to ${sizeText(s.params?.resolution ?? '4k')}` : `upscaled copy · ${sizeText(s.params?.resolution ?? '4k')}`}</Badge>}
             {upscaled?.soundLost && <Badge tone="bad">came back without sound</Badge>}
             {s.stage === 'final' && s.finalVersion && (
-              <Badge tone="good">{String(s.params?.resolution ?? '1080p')} v{s.finalVersion} · from attempt {s.fromAttempt ?? [...ctx.history, ...ctx.later].find((e) => e.jobId === s.parentJobId)?.number ?? '?'}</Badge>
+              <Badge tone="good">{s.convertedFrom ? 'finished draft' : 'new video'} · {sizeText(String(s.params?.resolution ?? '1080p'))} v{s.finalVersion} · from attempt {s.fromAttempt ?? [...ctx.history, ...ctx.later].find((e) => e.jobId === s.parentJobId)?.number ?? '?'}</Badge>
             )}
             {ctx.canFinalize && (
-              <Button type="button" size="sm" tone={pick?.jobId === s.jobId ? 'accent' : 'outline'} onClick={pickOwn} className="h-6" title="Render this draft at 1080p without deciding it here">
-                <Sparkles aria-hidden className="size-3" /> {makeAnotherLabel(ctx.attemptNumber, ownFinals.length, regenCfg.videoFinalResolution)}
+              <Button type="button" size="sm" tone={pick?.jobId === s.jobId ? 'accent' : 'outline'} onClick={pickOwn} className="h-6" title="Without deciding it here">
+                <FinalIcon finishes={!ownNote} className="size-3" /> {makeFinalLabel(`attempt ${ctx.attemptNumber}`, ownFinals.length, regenCfg.videoFinalResolution, !ownNote)}
               </Button>
             )}
             {isVideoJob && wasSilent && <Badge tone="muted">silent</Badge>}
@@ -384,7 +387,7 @@ export function ReviewStage({
                 )}
               >
                 Attempt {x.number}
-                {x.upscaled ? ' · upscaled to 4K' : x.stage === 'final' ? ' · final' : x.stage === 'draft' ? ' · draft' : ''}
+                {x.upscaled ? ' · upscaled copy' : x.stage === 'final' ? ' · final' : x.stage === 'draft' ? ' · draft' : ''}
                 {x.finals?.length ? ` · ${finalsSummary(x.finals, regenCfg.videoFinalResolution)}` : ''}
                 {x.from !== null ? ` · branched from attempt ${x.from}` : ''}
               </button>
@@ -418,12 +421,12 @@ export function ReviewStage({
               </Button>
               {comparing.canFinalize && (
                 <Button type="button" size="sm" tone={pick?.jobId === comparing.jobId ? 'accent' : 'outline'} onClick={() => pickEntry(comparing)}>
-                  <Sparkles aria-hidden className="size-3.5" /> {makeAnotherLabel(comparing.number, finalsFor(comparing.jobId, comparing.finals).length, regenCfg.videoFinalResolution)}
+                  <FinalIcon finishes={!comparingNote} /> {makeFinalLabel(`attempt ${comparing.number}`, finalsFor(comparing.jobId, comparing.finals).length, regenCfg.videoFinalResolution, !comparingNote)}
                 </Button>
               )}
               {ctx.canFinalize && (
                 <Button type="button" size="sm" tone={pick?.jobId === s.jobId ? 'accent' : 'outline'} onClick={pickOwn}>
-                  <Sparkles aria-hidden className="size-3.5" /> {makeAnotherLabel(ctx.attemptNumber, ownFinals.length, regenCfg.videoFinalResolution)}
+                  <FinalIcon finishes={!ownNote} /> {makeFinalLabel(`attempt ${ctx.attemptNumber}`, ownFinals.length, regenCfg.videoFinalResolution, !ownNote)}
                 </Button>
               )}
               <span className="text-xs text-muted">Attempt {comparing.number}:</span>
@@ -436,7 +439,7 @@ export function ReviewStage({
         ) : seen ? (
           <div className="space-y-3">
             <Player path={candidate.path} />
-            {isVideo(candidate.path) && !upscaled && <UpscaleButton hfJobId={candidate.hfJobId} take={candidate.take} resolution={s.params?.resolution ?? null} view={item.upscale} />}
+            {isVideo(candidate.path) && !upscaled && <UpscaleButton hfJobId={candidate.hfJobId} take={candidate.take} resolution={s.params?.resolution ?? null} view={item.upscale} finishFirst={finishInstead({ stage: s.stage, hfDraft: Boolean(s.hfDraft), expiresAt: s.draftExpiresAt ?? null, finals: ownFinals.length })} />}
           </div>
         ) : (
           <div className="aspect-video w-full rounded-xl border border-edge bg-black" />
@@ -464,7 +467,7 @@ export function ReviewStage({
         <Card className="p-6">
           <div className="mb-5 flex items-center justify-between">
             <span className="eyebrow text-muted">Verdict</span>
-            <span className="font-mono text-[11px] text-faint">{s.stage === 'final' ? 'final render' : 'draft'}</span>
+            <span className="font-mono text-[11px] text-faint">{upscaled ? 'upscaled copy' : s.stage === 'final' ? 'final render' : 'draft'}</span>
           </div>
           <form
             ref={form}
@@ -648,17 +651,17 @@ export function ReviewStage({
 
                     {(canFinish || (queuesDraft && hasOther)) && (
                       <div className="space-y-1.5">
-                        <Checkbox checked={finishTick} onChange={(e) => { setFinish(e.target.checked); setFinishTouched(true) }} label={canFinish ? `Finish this exact draft (attempt ${ctx.attemptNumber}) at ${ownRes}` : `Also generate attempt ${ctx.attemptNumber} at ${ownRes}`} />
+                        <Checkbox checked={finishTick} onChange={(e) => { setFinish(e.target.checked); setFinishTouched(true) }} label={canFinish ? 'Finish this exact draft' : `Also make a ${sizeText(ownRes)} of attempt ${ctx.attemptNumber}`} />
                         {skipFinal && <input type="hidden" name="final" value="off" />}
                         {!finishTick && !skipFinal && <input type="hidden" name="convert" value="off" />}
                         <p className="text-xs leading-relaxed text-faint">
                           {skipFinal
-                            ? `Off because attempt ${pickOther?.number ?? otherFinal?.number} is the one being finished. Tick it only if you also want attempt ${ctx.attemptNumber} at ${ownRes} (a second paid generation).`
+                            ? `Off because attempt ${pickOther?.number ?? otherFinal?.number} is the one being finished. Tick it only if you also want attempt ${ctx.attemptNumber} in ${sizeText(ownRes)} (a second paid generation).`
                             : finishing
-                            ? `No new generation: this draft itself is rendered at full quality, so the ${ownRes} is the video you approved.${notes.trim() ? ` Your note is kept in the review log; it is not applied to the ${ownRes}.` : ''}`
+                            ? (notes.trim() ? `Your note is kept in the review log; it is not applied to the ${sizeText(ownRes)}.` : 'Untick it to make a new video from the same prompt instead.')
                             : changedWhy
-                              ? `${changedWhy}, so a new ${ownRes} is generated from scratch.`
-                              : `A new ${ownRes} is generated from scratch with the same prompt and images.`}
+                              ? `${changedWhy}, so a new ${sizeText(ownRes)} video is made instead.`
+                              : `A new ${sizeText(ownRes)} video is made from the same prompt and images.`}
                         </p>
                       </div>
                     )}
@@ -681,6 +684,7 @@ export function ReviewStage({
                         pick={pickOther}
                         other={otherFinal}
                         resolution={pickOther ? pickRes : ownRes}
+                        finishes={finishing}
                         onCancel={() => { setPick(null); setFinalRes(''); setFinishTouched(false) }}
                         onSent={(jobId) => { markSent(jobId, pickOther!.number, pickOther!.made, pickRes); setPick(null); setFinalRes('') }}
                       />
@@ -721,7 +725,7 @@ export function ReviewStage({
               pendingLabel="Checking"
               className="mt-6 h-11 w-full"
             >
-              {verdict === 'accepted' ? (skipFinal ? `Accept attempt ${ctx.attemptNumber} (draft only, no final)` : s.stage === 'draft' ? `Accept attempt ${ctx.attemptNumber}` : 'Accept') : verdict === 'denied' ? 'Deny' : verdict === 'discarded' ? 'Discard' : 'Choose Accept or Deny'}
+              {verdict === 'accepted' ? (skipFinal ? `Accept attempt ${ctx.attemptNumber} (draft only, no final)` : s.stage === 'draft' ? `Accept and ${finishing ? 'finish' : 'make a new video'} in ${sizeText(ownRes)}` : 'Accept') : verdict === 'denied' ? 'Deny' : verdict === 'discarded' ? 'Discard' : 'Choose Accept or Deny'}
               {verdict && (
                 <Kbd className={cn('ml-1.5', verdict === 'accepted' ? 'border-ink/20 text-ink/55' : verdict === 'denied' && 'border-bad/30 text-bad/70')}>
                   Ctrl ↵

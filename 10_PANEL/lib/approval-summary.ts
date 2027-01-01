@@ -48,5 +48,5 @@ export function regenerateSummary(p: { jobId: string; decisionId?: string; provi
 }
 
 export function finalizeSummary(p: { jobId: string; resolution?: string; provider?: Provider }): string {
-  return `Send draft ${p.jobId} to ${p.resolution ?? '1080p'}${p.provider === 'api' ? ' through the Higgsfield API (a new generation, so it may differ from the draft)' : ''}`
+  return `Make the ${p.resolution === '4k' ? '4K' : p.resolution ?? '1080p'} final of draft ${p.jobId}${p.provider === 'api' ? ' through the Higgsfield API' : ''} (not an upscale)`
 }

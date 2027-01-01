@@ -63,6 +63,7 @@ const BADGE_TONES = {
   accent: 'bg-white/[0.09] text-fg',
   good: 'bg-good/10 text-good',
   bad: 'bg-bad/10 text-bad',
+  upscale: 'bg-upscale/10 text-upscale',
   muted: 'text-muted ring-1 ring-edge-strong ring-inset',
 } as const
 

@@ -120,3 +120,13 @@ test('what cannot be upscaled is refused with the reason', async () => {
   assert.match(of(await ask('hf-api', { provider: 'api' }), 'rejected').reason, /API has no upscaler/)
   assert.equal(queue().length, 1)
 })
+
+test('a draft that can still be finished is refused, with what to do instead; once finished it is not', async () => {
+  const draft = { stage: 'draft', hfDraft: true, params: { resolution: '480p', duration: 5 } }
+  take('hf-draft', video(854, 480, 24, true), draft)
+  assert.match(of(await ask('hf-draft'), 'rejected').reason, /finished, not upscaled: accept it on Review/)
+  await lib.project.appendJsonl(lib.project.P.queue, { jobId: 'J-OF-DRAFT', parentJobId: 'J-hf-draft', stage: 'final' })
+  assert.ok(of(await ask('hf-draft'), 'upscale.received'))
+  take('hf-plain', video(854, 480, 24, true), { ...draft, hfDraft: undefined })
+  assert.ok(of(await ask('hf-plain'), 'upscale.received'), 'an ordinary 480p has no finish')
+})

@@ -6,7 +6,9 @@ import { FinalBadges } from '@/components/finalize-button'
 import { RegenerateButton, type RegenerateConfig } from '@/components/regenerate-button'
 import { Button } from '@/components/ui/button'
 import { ContextMenu, type MenuEntry } from '@/components/ui/context-menu'
-import { makeAnotherLabel } from '@/lib/finalize'
+import { makeFinalLabel, newGenerationNote } from '@/lib/finalize'
+import { useShownProvider } from '@/components/catalog-sync'
+import { FinalIcon } from '@/components/finalize-button'
 import { Badge } from '@/components/ui/text'
 import { TakeMedia } from '@/components/take-media'
 import { cn } from '@/lib/cn'
@@ -142,11 +144,14 @@ export function AttemptHistory({
 }) {
   // Right-click an attempt, or use its button: "Continue from here" opens the panel that fills in that
   // attempt's prompt, references and settings. Nothing is queued until Generate is pressed inside it.
+  const shown = useShownProvider()
   const [menu, setMenu] = useState<{ at: { x: number; y: number }; entries: MenuEntry[] } | null>(null)
   const [continuing, setContinuing] = useState<AttemptEntry | null>(null)
   const [copied, setCopied] = useState<string | null>(null)
   if (history.length === 0 && later.length === 0) return null
 
+  const finishes = (h: AttemptEntry) => newGenerationNote(shown, h.provider, h.draftInfo, finalsFor(h).length) === null
+  const finalWords = (h: AttemptEntry) => makeFinalLabel(`attempt ${h.number}`, finalsFor(h).length, '1080p', finishes(h))
   const menuFor = (h: AttemptEntry): MenuEntry[] => [
     { heading: h.failed ? 'Failed job' : `Attempt ${h.number}` },
     {
@@ -164,7 +169,7 @@ export function AttemptHistory({
       ...(h.effectivePrompt ? {} : { disabled: true as const }),
     },
     ...(h.canFinalize
-      ? [{ label: makeAnotherLabel(h.number, finalsFor(h).length), icon: <Sparkles className="size-3.5" />, onSelect: () => onPickFinal(h) }]
+      ? [{ label: finalWords(h), icon: <FinalIcon finishes={finishes(h)} />, onSelect: () => onPickFinal(h) }]
       : []),
     ...(h.video
       ? [{ label: comparing === h.key ? 'Stop comparing' : 'Compare with the current video', icon: <Columns2 className="size-3.5" />, onSelect: () => onCompare(comparing === h.key ? null : h) }]
@@ -235,9 +240,9 @@ export function AttemptHistory({
                         </Button>
                       )}
                       {h.canFinalize && (
-                        <Button type="button" size="sm" tone={picked ? 'accent' : 'outline'} onClick={() => onPickFinal(h)} className="h-7" title="Render this draft at 1080p, whatever was decided about it">
-                          <Sparkles aria-hidden className="size-3.5" />
-                          {makeAnotherLabel(h.number, fins.length)}
+                        <Button type="button" size="sm" tone={picked ? 'accent' : 'outline'} onClick={() => onPickFinal(h)} className="h-7" title="Whatever was decided about it">
+                          <FinalIcon finishes={finishes(h)} />
+                          {finalWords(h)}
                         </Button>
                       )}
                       {h.video && (

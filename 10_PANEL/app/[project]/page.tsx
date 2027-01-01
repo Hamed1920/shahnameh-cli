@@ -50,6 +50,7 @@ export default async function GalleryPage({ params }: PageProps<'/[project]'>) {
       target: e.target,
       ts: e.decision.ts,
       stage: e.stage,
+      upscaled: e.upscaled,
       attempt: e.attempt,
       status: e.status,
       file: e.file,

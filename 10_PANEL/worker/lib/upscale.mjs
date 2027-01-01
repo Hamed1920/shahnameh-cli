@@ -61,6 +61,16 @@ export function upscaleParams(entry, cfg, file, info) {
   return { model: s.model, params: { ...params, video_references: [file] } }
 }
 
+/**
+ * A draft that can still be finished at full quality: that is what Accept is for, and enlarging the
+ * rough version instead is always a mistake. The panel says the same (finishInstead, lib/upscale.ts).
+ */
+export function draftToFinish(sidecar, queue, now = Date.now()) {
+  return sidecar.stage === 'draft' && sidecar.hfDraft === true
+    && !(sidecar.draftExpiresAt && Date.parse(sidecar.draftExpiresAt) <= now)
+    && !queue.some((q) => q.parentJobId === sidecar.jobId && q.stage === 'final' && !q.upscale)
+}
+
 /** The take a request names, still waiting on Review: { dir, file, sidecar }, or a refusal. */
 async function takeOf(req, fail) {
   const hf = String(req.hfJobId ?? '')
@@ -71,6 +81,7 @@ async function takeOf(req, fail) {
   const name = (await fs.readdir(dir).catch(() => [])).find((n) => n.startsWith(`${take}.`))
   if (!sidecar || !name) fail('that take is no longer waiting on Review')
   if (!VIDEO_RX.test(name)) fail('only a video can be upscaled')
+  if (draftToFinish(sidecar, await readJsonl(P.queue))) fail('this is a draft, so it is finished, not upscaled: accept it on Review and choose 1080p or 4K')
   const file = path.join(dir, name)
   const info = await mp4Info(file)
   if (alreadyLarge(info, sidecar.params?.resolution)) fail('this video is already 4k')

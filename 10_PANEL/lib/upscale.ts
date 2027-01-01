@@ -62,6 +62,14 @@ export function foldUpscales(p: {
   return out
 }
 
+/**
+ * A draft that can still be finished is finished, never upscaled: finishing renders it at full quality,
+ * upscaling would only enlarge the rough version. The worker refuses the same (draftToFinish, worker/lib/upscale.mjs).
+ */
+export function finishInstead(p: { stage: string | null; hfDraft: boolean; expiresAt: string | null; finals: number }, now = Date.now()): boolean {
+  return p.stage === 'draft' && p.hfDraft && p.finals === 0 && !(p.expiresAt && Date.parse(p.expiresAt) <= now)
+}
+
 /** Why there is no upscale of this take, or null when there can be one. The worker checks the file itself again. */
 export function upscaleProblem(p: { resolution?: string | null; provider: 'cli' | 'api' }): string | null {
   if (/^(4k|2160p)$/i.test(p.resolution ?? '')) return 'This video is already 4K.'

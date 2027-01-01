@@ -71,6 +71,14 @@ enqueue ──> QUEUE.jsonl ──> worker ──> higgsfield (CLI or API) ─�
                                         injected into revision prompts AND CONTEXT_PACK.md
 ```
 
+### Finish, make new, upscale
+
+Three ways to a better-looking video, and never the same thing. **Finish** is for a draft: Accept it
+and Seedance renders that same draft in 1080p or 4K. **Make a new one** is what happens when the
+draft can no longer be finished (or you untick it): a new generation that can look different.
+**Upscale** is for a finished video: the blue box under it on Review has another tool enlarge the
+file. A draft that can still be finished has no Upscale.
+
 ## Who writes what
 
 This is the invariant that keeps the registries intact — the PowerShell tools, the worker and

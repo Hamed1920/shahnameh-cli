@@ -30,6 +30,7 @@
   --color-accent: #fafafa;
   --color-good: #4cc38a;
   --color-bad: #f0645c;
+  --color-upscale: #6cb2f5; /* an enlarged copy, and the button that makes one: nothing else is blue */
 
   --ease-out-quint: cubic-bezier(0.22, 1, 0.36, 1);
 }

@@ -13,11 +13,13 @@ import { upscaleProblem, type UpscaleView } from '@/lib/upscale'
  * Upscale the video on screen to 4K: press, see the price, press again. It is always this very
  * video made larger, never a new one; where that cannot be done the button is off and says why.
  */
-export function UpscaleButton({ hfJobId, take, resolution, view }: {
+export function UpscaleButton({ hfJobId, take, resolution, view, finishFirst }: {
   hfJobId: string
   take: string
   /** What the video was made at. */
   resolution: string | null
+  /** A draft that Accept can still finish: then there is no upscale to offer, only the way to go. */
+  finishFirst: boolean
   /** Where its upscale stands, from the worker. */
   view: UpscaleView | null
 }) {
@@ -46,40 +48,54 @@ export function UpscaleButton({ hfJobId, take, resolution, view }: {
     setBusy(false)
     if (!r.ok) { setError(r.error ?? 'Could not start the upscale.'); return }
     const waits = 'pending' in r && r.pending
-    toaster.show({ tone: 'good', title: waits ? 'Sent to Hamed for approval' : 'Upscaling to 4K' })
+    toaster.show({ tone: 'good', title: waits ? 'Sent to Hamed for approval' : 'Upscaling the video to 4K' })
     if (waits) setAsked(null)
   }
 
+  const from = resolution && !/^4k$/i.test(resolution) ? `${resolution} video` : 'video'
   const row = 'flex min-h-9 flex-wrap items-center gap-3 text-[13px]'
-  if (state === 'done') return <p className={`${row} text-good`}>Upscaled to 4K. The 4K video is its own take of this plan.</p>
-  if (state === 'sending' || state === 'queued' || state === 'generating') {
-    return (
-      <p className={`${row} text-muted`} role="status">
-        <LoaderCircle aria-hidden className="size-3.5 animate-spin" />
-        {state === 'generating' ? 'Upscaling to 4K' : view?.reason ? `Upscale waiting: ${view.reason}` : 'Upscale queued'}
-      </p>
-    )
-  }
-  if (state === 'priced' && mine?.credits != null) {
+  // One that is under way is still shown, so that nothing already paid for disappears.
+  if (finishFirst && state === null) return <p className="text-[13px] text-muted">This is a draft, so it is finished, not upscaled. Press Accept to finish it in full quality.</p>
+
+  const body = (() => {
+    if (state === 'done') return <p className={`${row} text-upscale`}>Upscaled to 4K. The enlarged copy is its own take of this plan.</p>
+    if (state === 'sending' || state === 'queued' || state === 'generating') {
+      return (
+        <p className={`${row} text-muted`} role="status">
+          <LoaderCircle aria-hidden className="size-3.5 animate-spin" />
+          {state === 'generating' ? 'Upscaling to 4K' : view?.reason ? `Upscale waiting: ${view.reason}` : 'Upscale queued'}
+        </p>
+      )
+    }
+    if (state === 'priced' && mine?.credits != null) {
+      return (
+        <div className={row}>
+          <Button type="button" tone="accent" pending={busy} pendingLabel="Sending" onClick={() => void confirm(mine)}>
+            <Maximize2 aria-hidden className="size-3.5" /> Upscale to 4K for {mine.credits} credits
+          </Button>
+          <Button type="button" tone="ghost" disabled={busy} onClick={() => setAsked(null)}>Cancel</Button>
+          {error && <span className="text-bad" dir="auto">{error}</span>}
+        </div>
+      )
+    }
+    const problem = error ?? (state === 'refused' ? mine?.reason : state === 'failed' ? `The upscale failed: ${view?.reason ?? 'no reason given'}` : null)
     return (
       <div className={row}>
-        <Button type="button" tone="accent" pending={busy} pendingLabel="Sending" onClick={() => void confirm(mine)}>
-          <Maximize2 aria-hidden className="size-3.5" /> Upscale to 4K for {mine.credits} credits
+        <Button type="button" tone="outline" disabled={why !== null} pending={busy || state === 'pricing'} pendingLabel="Getting the price" onClick={() => void ask()}>
+          <Maximize2 aria-hidden className="size-3.5 text-upscale" /> Upscale this {from} to 4K
         </Button>
-        <Button type="button" tone="ghost" disabled={busy} onClick={() => setAsked(null)}>Cancel</Button>
-        {error && <span className="text-bad" dir="auto">{error}</span>}
+        {why ? <span className="text-muted">{why}</span>
+          : problem ? <span className="text-bad" dir="auto">{problem}</span>
+            : state === 'pricing' && mine?.reason ? <span className="text-muted" dir="auto">{mine.reason}</span> : null}
       </div>
     )
-  }
-  const problem = error ?? (state === 'refused' ? mine?.reason : state === 'failed' ? `The upscale failed: ${view?.reason ?? 'no reason given'}` : null)
+  })()
+
   return (
-    <div className={row}>
-      <Button type="button" tone="outline" disabled={why !== null} pending={busy || state === 'pricing'} pendingLabel="Getting the price" onClick={() => void ask()}>
-        <Maximize2 aria-hidden className="size-3.5" /> Upscale to 4K
-      </Button>
-      {why ? <span className="text-muted">{why}</span>
-        : problem ? <span className="text-bad" dir="auto">{problem}</span>
-          : state === 'pricing' && mine?.reason ? <span className="text-muted" dir="auto">{mine.reason}</span> : null}
-    </div>
+    <section aria-label="Upscale" className="space-y-2.5 rounded-lg border border-upscale/35 px-4 py-3.5">
+      <p className="eyebrow flex items-center gap-2 text-upscale"><Maximize2 aria-hidden className="size-3.5" /> Upscale</p>
+      <p className="text-[13px] text-muted">Enlarges this video file. Seedance does not render it again.</p>
+      {body}
+    </section>
   )
 }

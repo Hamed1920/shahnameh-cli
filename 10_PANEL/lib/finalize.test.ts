@@ -9,7 +9,7 @@ test('only a draft with its record and no final can be sent to 1080p', () => {
   assert.match(finalizeProblem({ stage: 'draft', hasSidecar: false })!, /missing/)
 })
 
-import { finalLabel, finalsSummary, makeAnotherLabel, otherFinalNote } from './finalize.ts'
+import { finalLabel, finalsSummary, makeFinalLabel, otherFinalNote } from './finalize.ts'
 
 test('chip label and the note near Accept', () => {
   assert.equal(finalLabel({ state: 'queued' }), '1080p queued')
@@ -26,11 +26,12 @@ test('versions: labels, summary, and the confirm wording', () => {
   assert.equal(finalsSummary([{ version: 1, state: 'done' }, { version: 2, state: 'generating' }]), '1080p v1 done, v2 generating')
   assert.equal(
     finalsSummary([{ version: 1, state: 'done', resolution: '1080p' }, { version: 2, state: 'generating', resolution: '4k' }]),
-    '1080p v1 done, 4k v2 generating',
+    '1080p v1 done, 4K v2 generating',
   )
-  assert.equal(finalLabel({ state: 'done', version: 2, resolution: '4k' }), '4k v2 done')
-  assert.equal(makeAnotherLabel(6, 1), 'Make another 1080p of attempt 6 (1 already made)')
-  assert.equal(makeAnotherLabel(6, 0), 'Send attempt 6 to 1080p')
+  assert.equal(finalLabel({ state: 'done', version: 2, resolution: '4k' }), '4K v2 done')
+  assert.equal(makeFinalLabel('attempt 6', 1, '1080p', true), 'Make a new 1080p from attempt 6 (1 already made)')
+  assert.equal(makeFinalLabel('draft', 0, '4k', false), 'Make a new 4K from draft')
+  assert.equal(makeFinalLabel('attempt 6', 0, '4k', true), 'Finish attempt 6 in 4K')
 })
 
 const usd = (value: number) => ({ unit: 'usd' as const, value })
@@ -51,6 +52,7 @@ test('a price reads in its own unit, and a mixed total shows both', () => {
 
 test('a draft is finished only by the provider that made it, as a real draft, in time and once', () => {
   assert.equal(newGenerationNote('cli', 'cli'), null)
+  assert.match(newGenerationNote('cli', 'cli', { hfDraft: false, expiresAt: null }) ?? '', /not made as a Seedance draft/)
   assert.match(newGenerationNote('api', 'cli') ?? '', /new generation and may differ/)
   const now = Date.parse('2026-12-28T12:00:00Z')
   const real = { hfDraft: true, expiresAt: '2027-01-04T12:00:00Z' }

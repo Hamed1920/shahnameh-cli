@@ -1,6 +1,6 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { foldUpscales, upscaleProblem } from './upscale.ts'
+import { finishInstead, foldUpscales, upscaleProblem } from './upscale.ts'
 
 const ask = (id: string) => ({ id, type: 'upscale.price', hfJobId: 'hf1234', take: 'T01' })
 const fold = (p: Partial<Parameters<typeof foldUpscales>[0]>) => foldUpscales({
@@ -32,4 +32,14 @@ test('a 4k take and API mode say why there is no upscale', () => {
   assert.match(upscaleProblem({ resolution: '4k', provider: 'cli' })!, /already 4K/)
   assert.match(upscaleProblem({ resolution: '1080p', provider: 'api' })!, /CLI only/)
   assert.equal(upscaleProblem({ resolution: '1080p', provider: 'cli' }), null)
+})
+
+test('a draft that can still be finished is finished, not upscaled; any other video may be', () => {
+  const now = Date.parse('2027-01-01T12:00:00Z')
+  const draft = { stage: 'draft', hfDraft: true, expiresAt: null, finals: 0 }
+  assert.equal(finishInstead(draft, now), true)
+  assert.equal(finishInstead({ ...draft, stage: 'final' }, now), false)
+  assert.equal(finishInstead({ ...draft, hfDraft: false }, now), false, 'an ordinary 480p')
+  assert.equal(finishInstead({ ...draft, finals: 1 }, now), false, 'finished before')
+  assert.equal(finishInstead({ ...draft, expiresAt: '2026-12-31T12:00:00Z' }, now), false, 'past its seven days')
 })

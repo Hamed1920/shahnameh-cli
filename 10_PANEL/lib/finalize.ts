@@ -14,22 +14,33 @@ export function finalizeProblem(p: {
   return null
 }
 
+/*
+ * Three different things, three different words, on every screen and in CLAUDE.md:
+ *   Finish   a draft:    Seedance renders that same draft at full quality. What Accept does.
+ *   Make new a version:  a new generation from the same prompt. The picture can differ.
+ *   Upscale  a video:    the finished file is enlarged (lib/upscale.ts). Seedance is not involved.
+ * Never use one word for another, and never "send to 4K", which says none of them.
+ */
+
+/** "4k" as people read it. */
+export const sizeText = (resolution: string): string => (/^4k$/i.test(resolution) ? '4K' : resolution)
+
 /** How an attempt's own 1080p reads on its chip and in the history: "1080p queued", "1080p done"... */
 export function finalLabel(f: { state: 'requested' | 'queued' | 'generating' | 'done' | 'failed'; version?: number; resolution?: string }, resolution = '1080p'): string {
-  return `${f.resolution ?? resolution}${f.version ? ` v${f.version}` : ''} ${f.state}`
+  return `${sizeText(f.resolution ?? resolution)}${f.version ? ` v${f.version}` : ''} ${f.state}`
 }
 
 /** "1080p v1 done, v2 generating": every version of an attempt's 1080p on one line. Empty when it has none. */
 export function finalsSummary(finals: { state: 'requested' | 'queued' | 'generating' | 'done' | 'failed'; version: number; resolution?: string }[], resolution = '1080p'): string {
   if (finals.length === 0) return ''
   // The resolution once, and again only where it changes: "1080p v1 done, 4k v2 generating".
-  const at = finals.map((f) => f.resolution ?? resolution)
+  const at = finals.map((f) => sizeText(f.resolution ?? resolution))
   return finals.map((f, i) => `${at[i] === at[i - 1] ? '' : `${at[i]} `}v${f.version} ${f.state}`).join(', ')
 }
 
-/** "Make another 1080p of attempt 6 (2 already made)": what the confirm button says when there are versions already. */
-export function makeAnotherLabel(attemptNumber: number, made: number, resolution = '1080p'): string {
-  return made > 0 ? `Make another ${resolution} of attempt ${attemptNumber} (${made} already made)` : `Send attempt ${attemptNumber} to ${resolution}`
+/** What a button that takes a draft to full quality does: finish that very draft, or make a new video. `which` is "draft" or "attempt 6". */
+export function makeFinalLabel(which: string, made: number, resolution: string, finishes: boolean): string {
+  return finishes && made === 0 ? `Finish ${which} in ${sizeText(resolution)}` : `Make a new ${sizeText(resolution)} from ${which}${made > 0 ? ` (${made} already made)` : ''}`
 }
 
 /**
@@ -40,7 +51,7 @@ export function otherFinalNote(thisNumber: number, finals: { number: number; job
   const others = finals.filter((f) => f.number !== thisNumber)
   if (others.length === 0) return null
   const list = others.map((f) => `attempt ${f.number} (${f.state}${f.jobId ? `, ${f.jobId}` : ''})`).join('; ')
-  return `A ${resolution} of ${list} already exists from this plan. Accepting attempt ${thisNumber} queues another.`
+  return `A ${sizeText(resolution)} of ${list} already exists from this plan. Accepting attempt ${thisNumber} queues another.`
 }
 
 /*
@@ -87,7 +98,8 @@ export const draftInfo = (s: { hfDraft?: boolean; draftExpiresAt?: string } | nu
  * not past Higgsfield's seven days on the API, and not finished before. `next` is the switch
  * as it stands, `draft` the draft's own record. The worker decides the same (finishesDraft).
  */
-export function newGenerationNote(next: Provider, draft: Provider, info: DraftInfo | null = null, made = 0, now = Date.now(), resolution = '1080p'): string | null {
+export function newGenerationNote(next: Provider, draft: Provider, info: DraftInfo | null = null, made = 0, now = Date.now(), res = '1080p'): string | null {
+  const resolution = sizeText(res)
   if (next !== draft) {
     return next === 'api'
       ? `This draft was made through the CLI, so through the Higgsfield API the ${resolution} is a new generation and may differ from it.`
@@ -95,6 +107,7 @@ export function newGenerationNote(next: Provider, draft: Provider, info: DraftIn
   }
   if (next === 'api' && !info?.hfDraft) return `This take is an ordinary 480p video, not a Higgsfield draft, so the ${resolution} is a new generation and may differ from it.`
   if (next === 'api' && info?.expiresAt && Date.parse(info.expiresAt) <= now) return `Higgsfield keeps an API draft for seven days and this one is past that, so the ${resolution} is a new generation and may differ from it.`
+  if (info && !info.hfDraft) return `This take was not made as a Seedance draft, so the ${resolution} is a new generation and may differ from it.`
   if (made > 0) return 'A draft is finished once and this one already has a final, so another is a new generation and may differ from it.'
   return null
 }

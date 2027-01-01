@@ -76,7 +76,9 @@ export interface DecidedEntry {
   /** Whether its 1080p can be this very draft (lib/finalize.ts newGenerationNote). */
   draftInfo: DraftInfo
   /** When this take IS a 1080p: which version, and from which attempt of the plan (when it was sent from Review). */
-  finalOrigin: { resolution: string | null; version: number | null; fromAttempt: number | null; draftJobId: string | null } | null
+  finalOrigin: { resolution: string | null; version: number | null; fromAttempt: number | null; draftJobId: string | null; /** This very draft was finished; false when the final was a new generation. */ finished: boolean } | null
+  /** An enlarged copy of another take (the Upscale button). */
+  upscaled: boolean
   /** The accepted job as queued, for the Regenerate dialog. Null when the queue record is gone. */
   source: RegenerateSource | null
 }
@@ -321,7 +323,8 @@ export async function getDecidedEntries(pr: Project): Promise<DecidedEntry[]> {
         }) === null,
         finalsMade,
         draftInfo: draftInfo(s),
-        finalOrigin: q && q.stage === 'final' && !q.upscale ? { resolution: q.params?.resolution ?? null, version: q.finalVersion ?? null, fromAttempt: q.fromAttempt ?? null, draftJobId: q.parentJobId ?? null } : null,
+        finalOrigin: q && q.stage === 'final' && !q.upscale ? { resolution: q.params?.resolution ?? null, version: q.finalVersion ?? null, fromAttempt: q.fromAttempt ?? null, draftJobId: q.parentJobId ?? null, finished: Boolean(q.draftJobId) } : null,
+        upscaled: Boolean(q?.upscale),
         finalizeCost: q ? prices.get(priceKey(q.model, { ...q.params, resolution: finalResolution })) ?? null : null,
         source,
       }

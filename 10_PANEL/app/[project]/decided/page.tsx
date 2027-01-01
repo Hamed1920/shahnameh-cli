@@ -18,7 +18,7 @@ import { BlocksDecided } from './blocks-decided'
 import { sequencePage } from '../sequences/guard'
 import { cn } from '@/lib/cn'
 import { episodeLabel, episodesIn, shortEpisode, NO_EPISODE_LABEL, type EpisodeOption } from '@/lib/episodes'
-import { providerConfig } from '@/lib/finalize'
+import { providerConfig, sizeText } from '@/lib/finalize'
 import { finalResolutionsFor } from '@/lib/models'
 import { priceKey } from '@/lib/batch-rules'
 import { getCatalog, getEpisodes, getPriceTable, getShotMoveRequests, getWorkerConfig, panelProvider } from '@/lib/store'
@@ -51,8 +51,8 @@ function Heading({ entry, movingTo }: { entry: DecidedEntry; movingTo?: string |
       <span className="font-mono text-xs text-muted">{entry.where}</span>
       {movingTo && <Badge tone="accent">moving to {shortEpisode(movingTo)}</Badge>}
       {entry.stage && (
-        <Badge tone={d.verdict === 'accepted' && !approvedDraft ? 'good' : 'muted'}>
-          {approvedDraft ? 'draft approved' : entry.stage}
+        <Badge tone={entry.upscaled ? 'upscale' : d.verdict === 'accepted' && !approvedDraft ? 'good' : 'muted'}>
+          {approvedDraft ? 'draft approved' : entry.upscaled ? 'upscaled copy' : entry.stage}
         </Badge>
       )}
       {entry.attempt > 1 && <Badge tone="muted">attempt {entry.attempt}</Badge>}
@@ -81,7 +81,7 @@ function FollowUpLine({ entry }: { entry: DecidedEntry }) {
   const o = entry.finalOrigin
   const origin = o ? (
     <p className="text-xs text-muted">
-      <Badge tone="good">{o.resolution ?? '1080p'}{o.version ? ` v${o.version}` : ''}</Badge>{' '}
+      <Badge tone="good">{o.finished ? 'finished draft' : 'new video'} · {sizeText(o.resolution ?? '1080p')}{o.version ? ` v${o.version}` : ''}</Badge>{' '}
       {o.fromAttempt ? `from attempt ${o.fromAttempt}` : `of draft ${o.draftJobId ?? '?'}`}
     </p>
   ) : null
@@ -95,7 +95,7 @@ function FollowUpLine({ entry }: { entry: DecidedEntry }) {
           ? 'Regenerates once the worker applies this.'
           : 'No regeneration was queued (perhaps the attempt limit); the worker’s log on the Queue page says why.'
     } else if (entry.stage === 'draft' && entry.status === 'waiting') {
-      text = `The ${d.finalResolution ?? '1080p'} final is queued once the worker applies this.`
+      text = `The ${sizeText(d.finalResolution ?? '1080p')} final is queued once the worker applies this.`
     }
     return text ? <>{origin}<p className="text-xs text-muted">{text}</p></> : origin
   }
@@ -105,7 +105,7 @@ function FollowUpLine({ entry }: { entry: DecidedEntry }) {
     <>
       {origin}
       <p className="flex flex-wrap items-center gap-2 text-xs text-muted">
-        <span>{f.stage === 'final' && entry.stage === 'draft' ? (entry.finalsMade > 1 ? `${f.resolution ?? '1080p'} v${entry.finalsMade} (latest of ${entry.finalsMade})` : `${f.resolution ?? '1080p'} final`) : `Attempt ${f.attempt}`}</span>
+        <span>{f.stage === 'final' && entry.stage === 'draft' ? (entry.finalsMade > 1 ? `${sizeText(f.resolution ?? '1080p')} v${entry.finalsMade} (latest of ${entry.finalsMade})` : `${sizeText(f.resolution ?? '1080p')} final`) : `Attempt ${f.attempt}`}</span>
         <Badge tone={s.tone}>{s.text}</Badge>
         <span className="font-mono text-[11px] text-faint">{f.jobId}</span>
       </p>

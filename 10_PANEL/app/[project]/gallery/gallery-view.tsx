@@ -37,6 +37,7 @@ export interface GalleryTake {
   target: string
   ts: string
   stage: 'draft' | 'final' | null
+  upscaled: boolean
   attempt: number
   status: 'waiting' | 'applied' | 'failed'
   file: string | null
@@ -754,7 +755,7 @@ function TakeCard({
             <span className="font-mono text-[11px] text-muted">{take.where}</span>
           </div>
           <div className="flex flex-wrap items-center gap-1.5">
-            <Badge tone={approvedDraft ? 'muted' : 'good'}>{approvedDraft ? 'draft approved' : 'final'}</Badge>
+            <Badge tone={approvedDraft ? 'muted' : take.upscaled ? 'upscale' : 'good'}>{approvedDraft ? 'draft approved' : take.upscaled ? 'upscaled copy' : 'final'}</Badge>
             {take.attempt > 1 && <Badge tone="muted">attempt {take.attempt}</Badge>}
             {take.status === 'waiting' && <Badge tone="accent">waiting for the worker</Badge>}
             {take.status === 'failed' && <Badge tone="bad">not applied</Badge>}

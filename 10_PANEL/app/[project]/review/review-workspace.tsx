@@ -246,7 +246,7 @@ export function ReviewWorkspace({ items, catalog, episodeTitles, regenCfg, price
     const text =
       unseen.length > 1
         ? `${unseen.length} new videos to review`
-        : `New: ${name}${first.context.attemptNumber > 1 ? ` · attempt ${first.context.attemptNumber}` : ''}${s.stage === 'final' ? ' · final' : ''}`
+        : `New: ${name}${first.context.attemptNumber > 1 ? ` · attempt ${first.context.attemptNumber}` : ''}${s.upscale ? ' · upscaled copy' : s.stage === 'final' ? ' · final' : ''}`
     toaster.show({ tone: 'new', title: text, action: { label: 'Open', onClick: () => setCurrentPath(first.candidate.path) }, duration: 10000 })
   }, [items, toaster])
 
@@ -385,7 +385,7 @@ export function ReviewWorkspace({ items, catalog, episodeTitles, regenCfg, price
                     {c.label ?? c.scene ?? i.candidate.sidecar.target.slice(-12)}
                   </span>
                   {i.candidate.sidecar.stage === 'final' && (
-                    <span className={cn('text-[11px] lg:ml-auto', on ? 'text-ink/60' : 'text-good')}>final</span>
+                    <span className={cn('text-[11px] lg:ml-auto', on ? 'text-ink/60' : i.candidate.sidecar.upscale ? 'text-upscale' : 'text-good')}>{i.candidate.sidecar.upscale ? 'upscaled' : 'final'}</span>
                   )}
                   {i.context.attemptNumber > 1 && (
                     <span className={cn('font-mono text-[11px]', i.candidate.sidecar.stage === 'final' ? '' : 'lg:ml-auto', on ? 'text-ink/50' : 'text-faint')}>×{i.context.attemptNumber}</span>
@@ -402,7 +402,7 @@ export function ReviewWorkspace({ items, catalog, episodeTitles, regenCfg, price
                         type="button"
                         onClick={() => setCurrentPath(x.candidate.path)}
                         aria-current={x === current ? 'true' : undefined}
-                        title={`Attempt ${x.context.attemptNumber}${x.candidate.sidecar.stage ? ` · ${x.candidate.sidecar.stage}` : ''}`}
+                        title={`Attempt ${x.context.attemptNumber}${x.candidate.sidecar.upscale ? ' · upscaled copy' : x.candidate.sidecar.stage ? ` · ${x.candidate.sidecar.stage}` : ''}`}
                         className={cn(
                           'focus-ring h-6 cursor-pointer rounded border px-1.5 font-mono text-[11px] transition-colors duration-150',
                           x === current ? 'border-fg text-fg' : 'border-edge text-muted hover:border-edge-strong hover:text-fg',

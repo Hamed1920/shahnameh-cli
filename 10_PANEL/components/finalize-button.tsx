@@ -1,7 +1,7 @@
 'use client'
 
 import { useState } from 'react'
-import { ArrowRight, Coins, Sparkles, X } from 'lucide-react'
+import { ArrowRight, Clapperboard, Coins, Sparkles, X } from 'lucide-react'
 import { requestFinalize } from '@/app/[project]/decided/actions'
 import { useShownProvider } from '@/components/catalog-sync'
 import { useProject } from '@/components/project-context'
@@ -9,7 +9,7 @@ import { useToast } from '@/components/toast'
 import { Button } from '@/components/ui/button'
 import { Segmented } from '@/components/ui/segmented'
 import { Badge } from '@/components/ui/text'
-import { addAmounts, draftDeadline, estimateText, finalLabel, makeAnotherLabel, newGenerationNote, priceText, type DraftInfo } from '@/lib/finalize'
+import { addAmounts, draftDeadline, estimateText, finalLabel, makeFinalLabel, newGenerationNote, priceText, sizeText, type DraftInfo } from '@/lib/finalize'
 import type { Amount, Provider } from '@/lib/money'
 import type { FinalOf } from '@/lib/types'
 
@@ -36,7 +36,7 @@ function useSendFinal(jobId: string, decisionId: string, resolution: string, mad
     const r = await requestFinalize(fd).catch((e: Error) => ({ ok: false, error: e.message }))
     setBusy(false)
     if (!r.ok) { setError(r.error ?? 'Could not send that.'); return false }
-    toaster.show({ tone: 'good', title: 'pending' in r && r.pending ? 'Sent to Hamed for approval' : `Sent to ${resolution}` })
+    toaster.show({ tone: 'good', title: 'pending' in r && r.pending ? 'Sent to Hamed for approval' : `${sizeText(resolution)} final requested` })
     onSent?.({ jobId: null, state: 'requested', version: made + 1, resolution })
     return true
   }
@@ -68,7 +68,7 @@ export function FinalizeButton({ jobId, decisionId, made = 0, choices, draft = '
     <div className="flex flex-wrap items-center gap-2.5">
       {!sent && <FinalResolutionChoice choices={choices.map((c) => c.resolution)} value={resolution} onChange={setChosen} />}
       <Button type="button" size="sm" tone="outline" pending={busy} pendingLabel="Sending" disabled={sent} onClick={send}>
-        <Sparkles aria-hidden className="size-3.5" /> {sent ? `Sent to ${resolution}` : made > 0 ? `Make another ${resolution} (${made} already made)` : `Send to ${resolution}`}
+        <FinalIcon finishes={note === null} /> {sent ? `${sizeText(resolution)} final requested` : makeFinalLabel('draft', made, resolution, note === null)}
       </Button>
       {!sent && (
         <span className="flex items-center gap-1.5 text-xs text-faint">
@@ -83,10 +83,16 @@ export function FinalizeButton({ jobId, decisionId, made = 0, choices, draft = '
   )
 }
 
+/** Finishing a draft and making a new video never share an icon; upscaling has its own (upscale-button.tsx). */
+export function FinalIcon({ finishes, className = 'size-3.5' }: { finishes: boolean; className?: string }) {
+  const Icon = finishes ? Clapperboard : Sparkles
+  return <Icon aria-hidden className={className} />
+}
+
 /** 1080p or 4k, where the model has both. Nothing when there is no choice. */
 export function FinalResolutionChoice({ choices, value, onChange }: { choices: string[]; value: string; onChange: (resolution: string) => void }) {
   if (choices.length < 2) return null
-  return <Segmented aria-label="Final resolution" value={value} onChange={onChange} options={choices.map((r) => [r, r] as const)} />
+  return <Segmented aria-label="Final resolution" value={value} onChange={onChange} options={choices.map((r) => [r, sizeText(r)] as const)} />
 }
 
 /** Until when an API draft's 1080p is this very video. Nothing for any other take. */
@@ -121,7 +127,7 @@ export function FinalPickBanner({ pick, resolution = '1080p', choices = [], onRe
       <p className="flex flex-wrap items-center gap-2 text-fg">
         <Badge tone="accent">attempt {pick.number} selected</Badge>
         <ArrowRight aria-hidden className="size-3.5 text-muted" />
-        <span>will be generated at {resolution} v{pick.made + 1} · {estimateText(pick.cost)}</span>
+        <span>{note ? `a new ${sizeText(resolution)} will be made` : `this draft will be finished in ${sizeText(resolution)}`} (v{pick.made + 1}) · {estimateText(pick.cost)}</span>
       </p>
       <DraftDeadline draft={pick.draft} info={pick.info} made={pick.made} />
       {note && <p className="text-xs leading-relaxed text-muted">{note}</p>}
@@ -129,7 +135,7 @@ export function FinalPickBanner({ pick, resolution = '1080p', choices = [], onRe
         <div className="flex flex-wrap items-center gap-2">
           <FinalResolutionChoice choices={choices} value={resolution} onChange={onResolution} />
           <Button type="button" size="sm" tone="accent" pending={busy} pendingLabel="Sending" onClick={send}>
-            <Sparkles aria-hidden className="size-3.5" /> Confirm: {makeAnotherLabel(pick.number, pick.made, resolution)} {pick.cost ? `· ~${priceText(pick.cost)}` : ''}
+            <FinalIcon finishes={note === null} /> Confirm: {makeFinalLabel(`attempt ${pick.number}`, pick.made, resolution, note === null)} {pick.cost ? `· ~${priceText(pick.cost)}` : ''}
           </Button>
           <Button type="button" size="sm" tone="ghost" onClick={onCancel}>
             <X aria-hidden className="size-3.5" /> Cancel
@@ -157,7 +163,7 @@ export function FinalBadge({ final, resolution = '1080p' }: { final: FinalOf; re
  * (Accept makes it the 1080p), another attempt selected but not yet sent, another attempt sent. When Accept
  * would ALSO generate this attempt, it says so with the total.
  */
-export function FinalTarget({ thisNumber, thisCost, thisDraft = 'cli', thisInfo = null, thisMade = 0, queuesThis, pick, other, resolution = '1080p', onCancel, onSent }: {
+export function FinalTarget({ thisNumber, thisCost, thisDraft = 'cli', thisInfo = null, thisMade = 0, queuesThis, pick, other, resolution: res = '1080p', finishes, onCancel, onSent }: {
   thisNumber: number
   thisCost: Amount | null
   /** What this attempt's draft was made with. */
@@ -172,35 +178,40 @@ export function FinalTarget({ thisNumber, thisCost, thisDraft = 'cli', thisInfo 
   /** Another attempt whose 1080p is sent (just now, or earlier). */
   other: { number: number; jobId: string | null; state: FinalOf['state']; version: number; resolution?: string } | null
   resolution?: string
+  /** Accepting finishes this very draft; false when it makes a new video. */
+  finishes: boolean
   onCancel: () => void
   onSent: (jobId: string, f: FinalOf) => void
 }) {
   const next = useShownProvider()
-  const note = pick ? newGenerationNote(next, pick.draft, pick.info, pick.made, undefined, resolution) : newGenerationNote(next, thisDraft, thisInfo, thisMade, undefined, resolution)
-  const { busy, error, send } = useSendFinal(pick?.jobId ?? '', pick?.decisionId ?? '', resolution, pick?.made ?? 0, pick?.number ?? null, (f) => pick && onSent(pick.jobId, f))
+  const resolution = sizeText(res)
+  const note = pick ? newGenerationNote(next, pick.draft, pick.info, pick.made, undefined, res) : newGenerationNote(next, thisDraft, thisInfo, thisMade, undefined, res)
+  const { busy, error, send } = useSendFinal(pick?.jobId ?? '', pick?.decisionId ?? '', res, pick?.made ?? 0, pick?.number ?? null, (f) => pick && onSent(pick.jobId, f))
   const otherNumber = other?.number ?? pick?.number ?? null
   const total = addAmounts(pick?.cost ?? thisCost, thisCost)
   return (
     <div className="space-y-2 rounded-lg border border-accent/50 bg-accent/[0.08] px-3.5 py-2.5 text-[13px] leading-relaxed text-fg" role="status">
-      <p className="eyebrow text-accent">{resolution} target</p>
+      <p className="eyebrow flex items-center gap-2 text-accent"><FinalIcon finishes={pick ? note === null : finishes} /> {(pick ? note === null : finishes) ? `Finish draft in ${resolution}` : `New ${resolution}`}</p>
       {pick ? (
         <>
-          <p><strong>NOT SENT YET.</strong> Attempt {pick.number} will be sent to {resolution} (v{pick.made + 1}{pick.made > 0 ? `, ${pick.made} already made` : ''}) only after you press Confirm ({estimateText(pick.cost)}).{queuesThis ? '' : ` Accepting attempt ${thisNumber} queues no ${resolution}.`}</p>
+          <p><strong>NOT SENT YET.</strong> {note ? `A new ${resolution} is made from attempt ${pick.number}` : `Attempt ${pick.number} is finished in ${resolution}`} (v{pick.made + 1}{pick.made > 0 ? `, ${pick.made} already made` : ''}) only after you press Confirm ({estimateText(pick.cost)}).{queuesThis ? '' : ` Accepting attempt ${thisNumber} queues no ${resolution}.`}</p>
           {note && <p className="text-xs text-muted">{note}</p>}
           <div className="flex flex-wrap items-center gap-2">
             <Button type="button" size="sm" tone="accent" pending={busy} pendingLabel="Sending" onClick={send}>
-              <Sparkles aria-hidden className="size-3.5" /> Confirm: {makeAnotherLabel(pick.number, pick.made, resolution)}
+              <FinalIcon finishes={note === null} /> Confirm: {makeFinalLabel(`attempt ${pick.number}`, pick.made, resolution, note === null)}
             </Button>
             <Button type="button" size="sm" tone="ghost" onClick={onCancel}><X aria-hidden className="size-3.5" /> Cancel</Button>
           </div>
         </>
       ) : other ? (
         <p>
-          Attempt {other.number} → {other.resolution ?? resolution} v{other.version}: <strong>{other.state}</strong>{other.jobId ? ` (${other.jobId})` : ''}.{' '}
+          Attempt {other.number} → {sizeText(other.resolution ?? resolution)} v{other.version}: <strong>{other.state}</strong>{other.jobId ? ` (${other.jobId})` : ''}.{' '}
           {queuesThis ? '' : `Only this attempt is generated at ${resolution}.`}
         </p>
       ) : (
-        <p>Accepting makes attempt {thisNumber} the {resolution} ({estimateText(thisCost)}). Nothing else is generated.{note ? ` ${note}` : ''}</p>
+        <p>{finishes
+          ? `Accepting has Seedance render this same draft at full quality, so you get the video you approved. This is not an upscale.`
+          : `Accepting makes a new video from the same prompt, so it may look different from this draft.${note ? ` ${note}` : ''}`}</p>
       )}
       {thisMade > 0 && queuesThis && (
         <p className="rounded border border-bad/40 bg-bad/10 px-2.5 py-1.5 text-bad">

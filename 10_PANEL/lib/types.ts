@@ -43,6 +43,8 @@ export interface StagingSidecar {
   /** A 1080p of a draft: which version of it, and which attempt of the plan it came from (when sent from Review). */
   finalVersion?: number
   fromAttempt?: number
+  /** The draft this take finished. Absent on a final that was a new generation. */
+  convertedFrom?: string
   /** Made as a Higgsfield draft, so that approving it untouched can finish this very draft at full quality. */
   hfDraft?: boolean
   /** An API draft can be finished until then; after it, a 1080p is a new generation. */
@@ -280,6 +282,8 @@ export interface QueueItem {
   stage?: 'draft' | 'final' | null
   finalVersion?: number
   fromAttempt?: number
+  /** The Higgsfield draft this job finishes. Absent when it is a new generation. */
+  draftJobId?: string
   /** The Upscale button (worker/lib/upscale.mjs): the same video made larger. Never generated again from its prompt. */
   upscale?: { requestId: string; priceId: string; hfJobId: string; take: string; file: string; from: string | null; hasAudio?: boolean }
 }
