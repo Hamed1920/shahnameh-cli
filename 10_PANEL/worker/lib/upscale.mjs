@@ -12,8 +12,8 @@ import { providerForJob } from './providers/index.mjs'
 import { fourK } from './providers/mediakit.mjs'
 
 /**
- * The Upscale button on Review, and on Decided for an accepted video: the take on screen, enlarged to 4k by ByteDance's upscaler, through
- * Higgsfield in CLI mode (credits) and through BytePlus in API mode (dollars; Higgsfield's API has no
+ * The Upscale button on Review, and on Decided for an accepted video: the take on screen, enlarged to 4k by ByteDance's upscaler or Topaz
+ * (the request's `tool`), through Higgsfield in CLI mode (credits) and by ByteDance's through BytePlus in API mode (dollars; Higgsfield's API has no
  * upscaler). Which one is the stamp of the request, and an approval runs where it was priced. The video itself goes in and comes back larger; nothing is ever generated from a
  * prompt here, so a take that cannot be upscaled is refused with the reason, never made again.
  *
@@ -28,8 +28,35 @@ const HF_RX = /^[A-Za-z0-9_-]{4,80}$/
 const TAKE_RX = /^T\d{2}$/
 const VIDEO_RX = /\.(mp4|mov|m4v|webm)$/i
 
+/**
+ * What Higgsfield's Topaz costs, from its published price list: its CLI refuses to price topaz_video
+ * ("does not support alpha v2 cost estimation", 1.2.5). Credits a second at 4k, rounded up: 4.04 s of Proteus
+ * really cost 5 (2027-01-01). `model` is Topaz's own id, sent as `enhancement.model`: the shape Higgsfield gave
+ * back for that run. Proteus is its default, so nothing is sent for it. topazRan() checks what really ran.
+ */
+const TOPAZ = {
+  'topaz': { model: 'prob-4', rate: 1 },
+  'topaz-artemis': { model: 'ahq-12', rate: 1 },
+  'topaz-iris': { model: 'iris-2', rate: 1 },
+  'topaz-rhea': { model: 'rhea-1', rate: 1 },
+  'topaz-theia': { model: 'thf-4', rate: 1 },
+  'topaz-gaia': { model: 'gcg-5', rate: 1 },
+  'topaz-starlight': { model: 'slp-2.5', rate: 4 },
+}
+/** Topaz has been seen to queue for over an hour, and a result given up on is still charged. */
+const TOPAZ_WAIT = '180m'
+
+/** The tools of the Upscale box in CLI mode (UPSCALE_TOOLS, lib/upscale.ts). A request with none is the first. */
+export const TOOLS = ['bytedance', 'bytedance-pro', ...Object.keys(TOPAZ)]
+const toolOf = (record) => record?.tool ?? 'bytedance'
+
 /** Higgsfield's upscaler and its settings: worker/config.json `upscale`, or these. */
-export function upscaleSettings(cfg) {
+export function upscaleSettings(cfg, tool = 'bytedance') {
+  if (TOPAZ[tool]) return { model: 'topaz_video', resolution: '2160p', params: tool === 'topaz' ? {} : { enhancement: { model: TOPAZ[tool].model } } }
+  if (tool === 'bytedance-pro') {
+    const s = upscaleSettings(cfg)
+    return { ...s, params: { ...s.params, model_version: 'pro' } }
+  }
   const { model = 'bytedance_video_upscale', resolution = '4k', ...params } = cfg?.upscale ?? { model_version: 'standard', preset: 'aigc' }
   return { model, resolution, params }
 }
@@ -40,6 +67,20 @@ export function byteplusSettings(cfg) {
 }
 const BYTEPLUS_MODEL = 'bytedance_video_upscale'
 
+/** The price of a tool Higgsfield does not price: { amount } from its published rate, or { error }; null when it is priced live. */
+export function publishedPrice(tool, info) {
+  if (!TOPAZ[tool]) return null
+  if (!info?.duration) return { error: 'the length of this video could not be read, so Topaz cannot be priced' }
+  return { amount: { unit: 'credits', value: Math.ceil(info.duration * TOPAZ[tool].rate) } }
+}
+
+/** The Topaz model that ran, when it is not the one asked for; null when it is, or the answer does not say. */
+export function topazRan(job, raw) {
+  const want = TOPAZ[job.upscale?.tool]?.model
+  const ran = [raw].flat()[0]?.params?.enhancement?.model
+  return want && ran && ran !== want ? ran : null
+}
+
 /** What BytePlus is sent for this video, or { error }. Without `fps` the video keeps its own. */
 function byteplusParams(cfg, file, info) {
   if (!info?.duration || !info.fps) return { error: 'the length and size of this video could not be read, so it cannot be priced or upscaled' }
@@ -48,10 +89,11 @@ function byteplusParams(cfg, file, info) {
 }
 
 /** What the upscaler of this record's provider is sent: { model, params, entry } or { error }. */
-function sentFor(provider, cfg, file, info) {
-  if (provider === 'api') return byteplusParams(cfg, file, info)
-  const entry = modelEntry(loadCatalog('cli'), upscaleSettings(cfg).model)
-  const sent = upscaleParams(entry, cfg, file, info)
+function sentFor(provider, cfg, file, info, tool) {
+  if (!TOOLS.includes(tool)) return { error: `unknown upscaler '${tool}'` }
+  if (provider === 'api') return tool === 'bytedance' ? byteplusParams(cfg, file, info) : { error: 'this upscaler works only in CLI mode' }
+  const entry = modelEntry(loadCatalog('cli'), upscaleSettings(cfg, tool).model)
+  const sent = upscaleParams(entry, cfg, file, info, tool)
   return sent.error ? sent : { ...sent, entry }
 }
 
@@ -72,8 +114,8 @@ export function alreadyLarge(info, resolution) {
 }
 
 /** What the upscaler is sent for this video, or { error }. The frame rate is the video's own, never the tool's default. */
-export function upscaleParams(entry, cfg, file, info) {
-  const s = upscaleSettings(cfg)
+export function upscaleParams(entry, cfg, file, info, tool) {
+  const s = upscaleSettings(cfg, tool)
   const error = toolProblem(entry, s)
   if (error) return { error }
   const has = new Set(entry.params.map((p) => p.name))
@@ -142,7 +184,7 @@ export function upscaleHandlers({ fail, emit, getCfg }) {
     async 'upscale.price'(req) {
       const provider = providerFor(req)
       const { file, info } = await takeOf(req, fail)
-      const { error } = sentFor(provider, getCfg(), file, info)
+      const { error } = sentFor(provider, getCfg(), file, info, toolOf(req))
       if (error) fail(error)
       await emit({ batchId: null, reqId: req.id, event: 'upscale.received' })
     },
@@ -168,7 +210,11 @@ export function upscaleHandlers({ fail, emit, getCfg }) {
       const copy = path.join(P.uploads, req.id, `source${path.extname(file).toLowerCase()}`)
       await fs.mkdir(path.dirname(copy), { recursive: true })
       await fs.copyFile(file, copy)
-      const { model, resolution } = provider === 'api' ? { model: BYTEPLUS_MODEL, resolution: '4k' } : upscaleSettings(getCfg())
+      const tool = toolOf(ask)
+      const s = provider === 'api' ? { model: BYTEPLUS_MODEL, resolution: '4k' } : upscaleSettings(getCfg(), tool)
+      const { model } = s
+      // Topaz's word for 4k is 2160p; people see one word.
+      const resolution = s.resolution === '2160p' ? '4k' : s.resolution
       const jobId = newJobId()
       const prompt = sidecar.basePrompt ?? sidecar.prompt ?? ''
       await appendJsonl(P.queue, {
@@ -180,6 +226,7 @@ export function upscaleHandlers({ fail, emit, getCfg }) {
         refs: [], revisionNotes: [], label: sidecar.label ?? null,
         upscale: {
           requestId: req.id, priceId: ask.id, hfJobId: ask.hfJobId, take: ask.take, file: rel(copy),
+          tool, ...(priced.estimated && { estimate: price.value }),
           from: sidecar.params?.resolution ?? null, ...(info && { hasAudio: info.hasAudio }),
         },
         priority: true,
@@ -223,12 +270,13 @@ export async function priceUpscales(state, { emit, cfg }) {
       }
       told.delete(req.id)
       const { file, info } = await takeOf(req, (m) => { throw new Error(m) })
-      const sent = sentFor(name, cfg, file, info)
+      const sent = sentFor(name, cfg, file, info, toolOf(req))
       if (sent.error) { await error(sent.error); continue }
-      const { amount, error: why } = await service.estimate(sent.model, sent.params, { entry: sent.entry })
+      const listed = publishedPrice(toolOf(req), info)
+      const { amount, error: why } = listed ?? await service.estimate(sent.model, sent.params, { entry: sent.entry })
       if (amount == null) { await error(why); continue }
-      await emit({ batchId: null, reqId: req.id, event: 'upscale.priced', [amount.unit]: amount.value })
-      await log(`COST upscale ${req.hfJobId}/${req.take} ${sent.model} = ${formatAmount(amount)}`)
+      await emit({ batchId: null, reqId: req.id, event: 'upscale.priced', [amount.unit]: amount.value, ...(listed && { estimated: true }) })
+      await log(`COST upscale ${req.hfJobId}/${req.take} ${sent.model} = ${listed ? 'about ' : ''}${formatAmount(amount)}`)
       n++
     } catch (e) {
       await error(e.message)
@@ -244,8 +292,11 @@ export async function planUpscale(job, cfg) {
   const file = path.join(ROOT, job.upscale.file)
   if (!(await fs.access(file).then(() => true, () => false))) return { skip: `the video to upscale is not on this computer (${job.upscale.file})` }
   const own = { ...cfg, upscale: { ...cfg?.upscale ?? upscaleDefaults(), model: job.model, resolution: job.params.resolution } }
-  const sent = sentFor(providerOf(job), own, file, await mp4Info(file))
-  return sent.error ? { skip: sent.error } : sent
+  const tool = toolOf(job.upscale)
+  const sent = sentFor(providerOf(job), own, file, await mp4Info(file), tool)
+  if (sent.error) return { skip: sent.error }
+  // The estimate that was approved is its price: Higgsfield gives none to check it against.
+  return { ...sent, ...(job.upscale.estimate != null && { estimate: { unit: 'credits', value: job.upscale.estimate } }), ...(TOPAZ[tool] && { waitTimeout: TOPAZ_WAIT }) }
 }
 const upscaleDefaults = () => upscaleSettings(null).params
 

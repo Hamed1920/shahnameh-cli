@@ -48,7 +48,7 @@ export default async function ReviewPage({ params }: PageProps<'/[project]/revie
         canonical && !editable.some((r) => r.path === canonical)
           ? { token: [candidate.sidecar.target, candidate.sidecar.variant].filter(Boolean).join(' '), path: canonical }
           : null
-      return { candidate, editable, plate, context: contexts.get(candidate.path)!, upscale: upscales.get(upscaleKey(candidate.hfJobId, candidate.take)) ?? null }
+      return { candidate, editable, plate, context: contexts.get(candidate.path)!, upscales: upscales.get(upscaleKey(candidate.hfJobId, candidate.take)) ?? [] }
     }),
   )
 

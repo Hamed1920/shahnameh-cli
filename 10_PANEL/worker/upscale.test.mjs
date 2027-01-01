@@ -101,6 +101,52 @@ test('an upscale is priced, then queued as the video itself, with no prompt and 
   assert.equal(plan.model, 'bytedance_video_upscale')
 })
 
+test('Topaz is priced from its published rate, and that approved estimate goes with the job', async () => {
+  take('hf-topaz', video(1920, 1080, 30, true))
+  const calls = lines(CALLS).length
+  const priced = await ask('hf-topaz', { tool: 'topaz' })
+  await lib.requests.priceUpscaleAsks(state)
+  const e = of(priced, 'upscale.priced')
+  assert.deepEqual([e.credits, e.estimated], [5, true])
+  assert.equal(lines(CALLS).slice(calls).some((a) => a[1] === 'cost'), false, 'Higgsfield cannot price it')
+  await send({ type: 'upscale.approve', priceId: priced.id, expectedTotal: 5 })
+  const job = queue().at(-1)
+  assert.deepEqual([job.model, job.params.resolution, job.upscale.tool, job.upscale.estimate], ['topaz_video', '4k', 'topaz', 5])
+  const plan = await lib.plan.planJob(job, [], [], { cfg })
+  assert.equal(plan.params.resolution, '2160p')
+  assert.deepEqual(Object.keys(plan.params), ['resolution', 'video_references'])
+  assert.deepEqual(plan.estimate, { unit: 'credits', value: 5 })
+  assert.equal(plan.waitTimeout, '180m')
+})
+
+test('a Topaz mode is sent as its model id, and another one having run is noticed', async () => {
+  const priced = await ask('hf-topaz', { tool: 'topaz-starlight' })
+  await lib.requests.priceUpscaleAsks(state)
+  assert.equal(of(priced, 'upscale.priced').credits, 20)
+  await send({ type: 'upscale.approve', priceId: priced.id, expectedTotal: 20 })
+  const job = queue().at(-1)
+  const plan = await lib.plan.planJob(job, [], [], { cfg })
+  assert.deepEqual(plan.params.enhancement, { model: 'slp-2.5' })
+  const { paramsToArgs } = await import('./lib/hf.mjs')
+  assert.ok(paramsToArgs(plan.params).includes('{"model":"slp-2.5"}'))
+  const { topazRan, TOOLS } = await import('./lib/upscale.mjs')
+  const raw = (model) => [{ params: { enhancement: { model } } }]
+  assert.deepEqual([topazRan(job, raw('slp-2.5')), topazRan(job, raw('prob-4')), topazRan(job, null)], [null, 'prob-4', null])
+  const { UPSCALE_TOOLS } = await import('../lib/upscale.ts')
+  assert.deepEqual(UPSCALE_TOOLS.map((t) => t.id).sort(), [...TOOLS].sort(), 'the panel and the worker offer the same')
+})
+
+test('ByteDance Pro is priced live and sent as pro; an unknown tool, and Topaz in API mode, are refused', async () => {
+  const priced = await ask('hf-topaz', { tool: 'bytedance-pro' })
+  await lib.requests.priceUpscaleAsks(state)
+  assert.equal(of(priced, 'upscale.priced').estimated, undefined)
+  await send({ type: 'upscale.approve', priceId: priced.id, expectedTotal: 12.08 })
+  const plan = await lib.plan.planJob(queue().at(-1), [], [], { cfg })
+  assert.deepEqual([plan.model, plan.params.model_version, plan.params.resolution, plan.estimate], ['bytedance_video_upscale', 'pro', '4k', undefined])
+  assert.match(of(await ask('hf-topaz', { tool: 'zzz' }), 'rejected').reason, /unknown upscaler/)
+  assert.match(of(await ask('hf-topaz', { tool: 'topaz', provider: 'api' }), 'rejected').reason, /only in CLI mode/)
+})
+
 test('an upscale is not a final of its draft, and is never regenerated', async () => {
   const q = [{ jobId: 'J-U', parentJobId: 'J-D', stage: 'final', upscale: {} }, { jobId: 'J-F', parentJobId: 'J-D', stage: 'final' }]
   assert.equal((await lib.requests.finalsOf(q, 'J-D', async () => true)).made, 1)
@@ -112,13 +158,14 @@ test('an upscale is not a final of its draft, and is never regenerated', async (
 
 test('what cannot be upscaled is refused with the reason', async () => {
   take('hf-big', video(3840, 2160, 24, false))
+  const before = queue().length
   assert.match(of(await ask('hf-big'), 'rejected').reason, /already 4k/)
   take('hf-pic', 'x', {}, 'T01.png')
   assert.match(of(await ask('hf-pic'), 'rejected').reason, /only a video/)
   assert.match(of(await ask('hf-gone'), 'rejected').reason, /no longer waiting/)
   take('hf-wide', video(2880, 1620, 24, false))
   assert.match(of(await ask('hf-wide', { provider: 'api' }), 'rejected').reason, /larger than 2K/)
-  assert.equal(queue().length, 1)
+  assert.equal(queue().length, before)
 })
 
 test('a draft that can still be finished is refused, with what to do instead; once finished it is not', async () => {

@@ -24,7 +24,7 @@ import { episodeLabel, episodesIn, shortEpisode, NO_EPISODE_LABEL, type EpisodeO
 import { providerConfig, sizeText } from '@/lib/finalize'
 import { finalResolutionsFor } from '@/lib/models'
 import { priceKey } from '@/lib/batch-rules'
-import { getCatalog, getEpisodes, getPriceTable, getShotMoveRequests, getUpscales, getWorkerConfig, panelProvider } from '@/lib/store'
+import { getCatalog, getEpisodes, getPending, getPriceTable, getShotMoveRequests, getUpscales, getWorkerConfig, panelProvider } from '@/lib/store'
 import type { RegenerateConfig } from '@/components/regenerate-button'
 
 export const dynamic = 'force-dynamic'
@@ -216,10 +216,12 @@ export default async function DecidedPage({ params, searchParams }: PageProps<'/
     const g = await sequencePage(slug)
     return <BlocksDecided pr={g.pr} actor={g.actor} searchParams={await searchParams} />
   }
-  const [all, catalog, cfg, priceTable, episodeList, moves, upscales] = await Promise.all([
-    getDecidedEntries(pr), getCatalog(pr), getWorkerConfig(), getPriceTable(), getEpisodes(pr), getShotMoveRequests(pr), getUpscales(pr),
+  const [all, catalog, cfg, priceTable, episodeList, moves, upscales, pending] = await Promise.all([
+    getDecidedEntries(pr), getCatalog(pr), getWorkerConfig(), getPriceTable(), getEpisodes(pr), getShotMoveRequests(pr), getUpscales(pr), getPending(pr),
   ])
   const byteplusKey = hasUpscaleKey()
+  // The enlarged copies still waiting on Review, so a card does not sell the same one twice.
+  const copies = pending.flatMap((c) => (c.sidecar?.upscale && c.sidecar.jobId ? [{ jobId: c.sidecar.jobId, path: c.path }] : []))
   const titles = Object.fromEntries(episodeList.filter((e) => e.title).map((e) => [e.id, e.title]))
   // getEpisodes ends with the next free number, which is not an episode yet.
   const allEpisodes: EpisodeOption[] = episodeList.slice(0, -1).map((e) => ({ id: e.id, title: e.title, shots: e.shots }))
@@ -330,7 +332,7 @@ export default async function DecidedPage({ params, searchParams }: PageProps<'/
                   <Location entry={e} />
                   {up && (
                     <UpscaleButton hfJobId={up.hfJobId} take={up.take} decisionId={e.decision.id} resolution={e.resolution} finishFirst={false}
-                      byteplusKey={byteplusKey} view={upscales.get(upscaleKey(up.hfJobId, up.take)) ?? null} />
+                      byteplusKey={byteplusKey} views={upscales.get(upscaleKey(up.hfJobId, up.take)) ?? []} waiting={copies} />
                   )}
                   {e.canFinalize && (
                     <FinalizeButton jobId={e.decision.jobId} decisionId={e.decision.id} choices={finalChoices(e)} draft={e.provider} info={e.draftInfo} made={e.finalsMade} />

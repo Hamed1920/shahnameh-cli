@@ -140,7 +140,8 @@ Run `/project-log` at the start of a session, or read directly:
   look at the take: a draft is finished, a finished video is upscaled. A draft that can still be
   finished is refused by the upscaler (`draftToFinish`). Say which of the three you did.
 - **Upscale never generates.** The Upscale button on Review and Decided sends the take's own video to
-  ByteDance's upscaler: through Higgsfield in CLI mode (credits), through BytePlus in API mode
+  an upscaler: ByteDance, ByteDance Pro or Topaz through Higgsfield in CLI mode (credits; Topaz has no
+  live price, so the button says "about" and the approved estimate is what is booked), ByteDance's through BytePlus in API mode
   (dollars, its own key `BYTEPLUS_MEDIAKIT_API_KEY`; `docs/reference/BYTEPLUS-UPSCALE.md`).
   `worker/lib/upscale.mjs`: `upscale.price`, then `upscale.approve` at the price shown. The result is a job with `upscale` on it and its own take on
   Review. It is not a final of its draft, and it is never regenerated: regenerate the take it came from.

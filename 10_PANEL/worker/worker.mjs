@@ -34,7 +34,7 @@ import { getProvider, providerForJob } from './lib/providers/index.mjs'
 import { loadConfig } from './lib/config.mjs'
 import { acquireFileLock, holdsLock, lockIsStale, readLock, releaseFileLock } from './lib/locks.mjs'
 import { MACHINE, OLD_PANEL, ownerOf } from './lib/machine.mjs'
-import { dropUpscaleSource, lostSound } from './lib/upscale.mjs'
+import { dropUpscaleSource, lostSound, topazRan } from './lib/upscale.mjs'
 import { FilingError, checkUploads, discard, fileUpload, promote, reject, reopen } from './lib/promote.mjs'
 import { runIndexOps } from './lib/index-ops.mjs'
 import { planJob } from './lib/plan.mjs'
@@ -573,7 +573,7 @@ async function drainQueue(state) {
     // Asking again for every job behind a failed price would hold up the other provider's.
     if (!DRY && !record && !job.adoptHfJobId && noPrice.has(provider)) continue
     const priced = quoted === undefined
-      ? await provider.estimate(model, params, { entry })
+      ? plan.estimate ? { amount: plan.estimate, error: null } : await provider.estimate(model, params, { entry })
       : { amount: { unit: provider.unit, value: quoted }, error: null }
     // An imported job (job.import) carries what the account was really charged; that, not today's price, is its ledger row.
     const amount = name === 'cli' && Number.isFinite(job.importedCost) ? { unit: 'credits', value: job.importedCost } : priced.amount
@@ -724,9 +724,14 @@ async function runGeneration(state, job, plan, { provider, amount, sound, adopti
     await writeState(state)
   }
   const startedAt = Date.now()
+  const runCfg = plan.waitTimeout ? { ...cfg, waitTimeout: plan.waitTimeout } : cfg
+  // Priced from a published rate (Topaz): the balance on either side is the only word on what it really cost.
+  const balance = async () => (plan.estimate && !adopting ? (await provider.account()).credits ?? null : null)
+  const balanceBefore = await balance()
   const res = adopting
-    ? await provider.fetchById(adopting, { cfg })
-    : await provider.create({ jobId: job.jobId, model, params, entry, cfg })
+    ? await provider.fetchById(adopting, { cfg: runCfg })
+    : await provider.create({ jobId: job.jobId, model, params, entry, cfg: runCfg })
+  if (balanceBefore != null) await log(`BALANCE ${job.jobId}: ${balanceBefore} -> ${await balance() ?? 'unknown'} credits, estimated ${plan.estimate.value} (includes anything else that ran meanwhile)`)
 
   // Refused for load, or something a person has to fix, or not known whether it
   // was taken on: not a failure. It stays queued, and no ledger row is written.
@@ -886,7 +891,7 @@ async function runGeneration(state, job, plan, { provider, amount, sound, adopti
     ...(job.finalVersion && { finalVersion: job.finalVersion }),
     ...(job.fromAttempt && { fromAttempt: job.fromAttempt }),
     // The same video made larger, not a new one: what it was made from, and whether its sound came back with it.
-    ...(job.upscale && { upscale: { from: job.upscale.from, hfJobId: job.upscale.hfJobId, take: job.upscale.take, ...(candidates[0] && await lostSound(job, path.join(dir, candidates[0].file)) && { soundLost: true }) } }),
+    ...(job.upscale && { upscale: { from: job.upscale.from, hfJobId: job.upscale.hfJobId, take: job.upscale.take, ...(job.upscale.tool && { tool: job.upscale.tool }), ...(topazRan(job, res.raw) && { ranAs: topazRan(job, res.raw) }), ...(candidates[0] && await lostSound(job, path.join(dir, candidates[0].file)) && { soundLost: true }) } }),
     createdAt: new Date().toISOString(),
     costCredits: api ? null : amount?.value ?? null,
     ...(api && { costUsd: amount?.value ?? null }),

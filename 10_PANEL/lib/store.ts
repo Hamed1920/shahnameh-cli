@@ -642,7 +642,7 @@ export async function getReviewContexts(
 
 
 /** Where every upscale asked for on Review stands, by take (lib/upscale.ts). */
-export async function getUpscales(pr: Project): Promise<Map<string, UpscaleView>> {
+export async function getUpscales(pr: Project): Promise<Map<string, UpscaleView[]>> {
   const [requests, results, queue, state] = await Promise.all([
     getJobRequests(pr), readJsonl<JobRequestEvent>(pr.P.jobRequestResults), getQueue(pr), getWorkerState(pr),
   ])

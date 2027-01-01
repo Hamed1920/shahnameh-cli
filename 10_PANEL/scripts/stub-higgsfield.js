@@ -32,13 +32,14 @@ if (cmd === 'model' && sub === 'get') {
   process.exit(1)
 }
 if (cmd === 'generate' && sub === 'cost' && model === 'bytedance_video_upscale') out({ credits: 12.08 })
+if (cmd === 'generate' && sub === 'cost' && model === 'topaz_video') { process.stderr.write("Error: job_type 'topaz_video' does not support alpha v2 cost estimation\n"); process.exit(1) }
 if (cmd === 'generate' && sub === 'cost') {
   const video = /^(seedance|kling|veo|wan|minimax|gemini_omni|grok_video)/.test(model)
   const res = args[args.indexOf('--resolution') + 1]
   out({ credits: video ? (res === '4k' ? 270 : res === '1080p' ? 135 : 37.5) : 12 })
 }
 if (cmd === 'generate' && sub === 'create') {
-  const video = /^(bytedance_video|seedance|kling|veo|wan|minimax|gemini_omni|grok_video)/.test(model)
+  const video = /^(bytedance_video|topaz_video|seedance|kling|veo|wan|minimax|gemini_omni|grok_video)/.test(model)
   const id = 'stub-' + Math.random().toString(36).slice(2, 10)
   const base = process.env.STUB_SERVE || 'http://localhost:3199'
   const file = video ? process.env.STUB_VIDEO : process.env.STUB_IMAGE

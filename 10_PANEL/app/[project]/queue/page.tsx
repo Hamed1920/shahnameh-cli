@@ -1,3 +1,4 @@
+import { toolLabel } from '@/lib/upscale'
 import {
   getCandidates, getDecisions, getEpisodes, getFilings, getGeneratingJobIds, getPriceTable, getQueue, getWorkerState, getWorkerStatus,
   getWorkerConfig, panelProvider, priceKey, readJsonl, readTail,
@@ -241,7 +242,7 @@ export default async function QueuePage({ params }: PageProps<'/[project]/queue'
                           <span className="font-medium text-fg">{q.jobId}</span>
                           {q.stage === 'final' && (
                             <Badge tone={q.upscale ? 'upscale' : 'good'} className="ml-2">
-                              {q.upscale ? 'upscale to ' : q.draftJobId ? 'finish draft in ' : 'new '}{sizeText(q.params?.resolution ?? '1080p')}{q.finalVersion ? ` v${q.finalVersion}` : ''} · {q.fromAttempt ? `from attempt ${q.fromAttempt}` : `of ${q.upscale ? '' : 'draft '}${q.parentJobId ?? '?'}`}
+                              {q.upscale ? 'upscale to ' : q.draftJobId ? 'finish draft in ' : 'new '}{sizeText(q.params?.resolution ?? '1080p')}{q.upscale?.tool ? ` with ${toolLabel(q.upscale.tool)}` : ''}{q.finalVersion ? ` v${q.finalVersion}` : ''} · {q.fromAttempt ? `from attempt ${q.fromAttempt}` : `of ${q.upscale ? '' : 'draft '}${q.parentJobId ?? '?'}`}
                             </Badge>
                           )}
                           {recordProvider(q) === 'api' && (

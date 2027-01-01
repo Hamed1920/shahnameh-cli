@@ -1,5 +1,6 @@
 'use client'
 
+import { toolLabel } from '@/lib/upscale'
 import { Fragment, useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Copy, Film } from 'lucide-react'
 import { useHoldLiveRefresh } from '@/components/live-refresh'
@@ -252,7 +253,7 @@ export function ReviewWorkspace({ items, catalog, episodeTitles, regenCfg, bytep
     const text =
       unseen.length > 1
         ? `${unseen.length} new videos to review`
-        : `New: ${name}${first.context.attemptNumber > 1 ? ` · attempt ${first.context.attemptNumber}` : ''}${s.upscale ? ' · upscaled copy' : s.uploaded ? ' · uploaded video' : s.stage === 'final' ? ' · final' : ''}`
+        : `New: ${name}${first.context.attemptNumber > 1 ? ` · attempt ${first.context.attemptNumber}` : ''}${s.upscale ? ` · upscaled with ${toolLabel(s.upscale.tool)}` : s.uploaded ? ' · uploaded video' : s.stage === 'final' ? ' · final' : ''}`
     toaster.show({ tone: 'new', title: text, action: { label: 'Open', onClick: () => setCurrentPath(first.candidate.path) }, duration: 10000 })
   }, [items, toaster])
 
@@ -426,13 +427,13 @@ export function ReviewWorkspace({ items, catalog, episodeTitles, regenCfg, bytep
                         type="button"
                         onClick={() => setCurrentPath(x.candidate.path)}
                         aria-current={x === current ? 'true' : undefined}
-                        title={`Attempt ${x.context.attemptNumber}${x.candidate.sidecar.upscale ? ' · upscaled copy' : x.candidate.sidecar.stage ? ` · ${x.candidate.sidecar.stage}` : ''}`}
+                        title={`Attempt ${x.context.attemptNumber}${x.candidate.sidecar.upscale ? ` · 4K upscaled copy · ${toolLabel(x.candidate.sidecar.upscale.tool)}` : x.candidate.sidecar.stage ? ` · ${x.candidate.sidecar.stage}` : ''}`}
                         className={cn(
                           'focus-ring h-6 cursor-pointer rounded border px-1.5 font-mono text-[11px] transition-colors duration-150',
-                          x === current ? 'border-fg text-fg' : 'border-edge text-muted hover:border-edge-strong hover:text-fg',
+                          x.candidate.sidecar.upscale ? (x === current ? 'border-upscale text-upscale' : 'border-upscale/40 text-upscale/80 hover:border-upscale') : x === current ? 'border-fg text-fg' : 'border-edge text-muted hover:border-edge-strong hover:text-fg',
                         )}
                       >
-                        #{x.context.attemptNumber}
+                        #{x.context.attemptNumber}{x.candidate.sidecar.upscale ? ` ${toolLabel(x.candidate.sidecar.upscale.tool)}` : ''}
                       </button>
                     ))}
                   </div>
@@ -480,7 +481,7 @@ export function ReviewWorkspace({ items, catalog, episodeTitles, regenCfg, bytep
           active={i === current}
           near={planIndex >= 0 && Boolean(planOf(i)) && Math.abs(plans.indexOf(planOf(i)!) - planIndex) <= 1}
           onQueue={onQueue}
-          siblings={(planOf(i) ?? []).map((x) => ({ path: x.candidate.path, number: x.context.attemptNumber, stage: x.candidate.sidecar.stage, from: x.context.attemptFrom, finals: x.context.ownFinals, upscaled: Boolean(x.candidate.sidecar.upscale), here: x === i }))}
+          siblings={(planOf(i) ?? []).map((x) => ({ path: x.candidate.path, number: x.context.attemptNumber, stage: x.candidate.sidecar.stage, from: x.context.attemptFrom, finals: x.context.ownFinals, jobId: x.candidate.sidecar.jobId, upscaled: x.candidate.sidecar.upscale ? toolLabel(x.candidate.sidecar.upscale.tool) : null, here: x === i }))}
           onOpen={setCurrentPath}
         />
       ))}

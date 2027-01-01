@@ -91,6 +91,8 @@ export function hf(args, { timeoutMs = 20 * 60_000 } = {}) {
     const child = spawn(process.execPath, [entry, ...args], {
       shell: false,
       windowsHide: true,
+      // No stdin: given no --prompt (an upscale), the CLI waits for one on an open stdin until it is killed.
+      stdio: ['ignore', 'pipe', 'pipe'],
     })
     let stdout = ''
     let stderr = ''
@@ -261,7 +263,7 @@ export function paramsToArgs(params) {
         args.push(flag, String(item))
       }
     } else {
-      args.push(flag, String(v))
+      args.push(flag, typeof v === 'object' ? JSON.stringify(v) : String(v))
     }
   }
   return args

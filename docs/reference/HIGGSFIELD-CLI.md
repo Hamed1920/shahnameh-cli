@@ -148,7 +148,13 @@ What the catalogue showed on 2026-09-24 (68 image/video models, 47 usable from a
   with `video_references` (the file), `resolution` 4k, `model_version` standard | pro, `preset`
   (`aigc` is the one for AI video) and `fps`, sent as the video's own because the default is 24.
   Not yet run on the real CLI; whether the sound comes back is checked on every result.
-  `topaz_video` and the undocumented `video_upscale` are listed too and not used.
+  `topaz_video` is the other choice in the Upscale box. `generate cost` refuses it ("does not support alpha v2
+  cost estimation", CLI 1.2.5), so its price is an estimate from Higgsfield's published rate (1 credit a second at
+  4k, `publishedPrice`), shown as "about"; the worker logs the balance before and after (`BALANCE`). Its 4k is
+  `2160p`. Its modes go in `enhancement` as
+  `{"model":"<Topaz id>"}`, undocumented but the shape a real run gave back (`prob-4`, Proteus, the default); the
+  other ids are Topaz's own and not yet confirmed on Higgsfield, so a run that used another is flagged (`ranAs`). The undocumented
+  `video_upscale` is listed too and not used.
 - Only models with a `resolution` enum get a draft/final pair; Kling 3.0 and Veo render once.
 
 ### `seedance_2_5` (captured with `model get seedance_2_5 --json`, 2026-09-15)

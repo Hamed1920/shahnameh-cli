@@ -8,7 +8,7 @@ import { AttemptHistory } from '@/components/attempt-history'
 import { useShownProvider } from '@/components/catalog-sync'
 import { DraftDeadline, FinalBadges, FinalIcon, FinalPickBanner, FinalResolutionChoice, FinalTarget, type FinalPick } from '@/components/finalize-button'
 import { UpscaleButton } from '@/components/upscale-button'
-import { finishInstead } from '@/lib/upscale'
+import { finishInstead, toolLabel } from '@/lib/upscale'
 import type { RegenerateConfig } from '@/components/regenerate-button'
 import { MentionTextarea } from '@/components/mention-textarea'
 import { ReferenceEditor, useMentionOptions, sameRefFor, useReferenceEdits } from '@/components/reference-editor'
@@ -109,7 +109,7 @@ export function ReviewStage({
   near?: boolean
   onQueue: (d: QueuedDecision) => void
   /** Every take of this same plan waiting for review, this one included (`here`), oldest first. */
-  siblings?: { path: string; number: number; stage: 'draft' | 'final' | null; from: number | null; finals?: FinalOf[]; upscaled?: boolean; here?: boolean }[]
+  siblings?: { path: string; number: number; stage: 'draft' | 'final' | null; from: number | null; finals?: FinalOf[]; jobId: string; upscaled?: string | null; here?: boolean }[]
   onOpen?: (path: string) => void
 }) {
   // Every stage stays mounted so what was typed survives moving around, but a
@@ -361,7 +361,8 @@ export function ReviewStage({
             {ctx.attemptNumber > 1 && <Badge>attempt {ctx.attemptNumber}</Badge>}
             {ctx.attemptFrom !== null && <Badge tone="accent">branched from attempt {ctx.attemptFrom}</Badge>}
             {ownFinals.length > 0 && <FinalBadges finals={ownFinals} resolution={regenCfg.videoFinalResolution} />}
-            {upscaled && <Badge tone="upscale">{upscaled.from ? `upscaled copy · ${upscaled.from} to ${sizeText(s.params?.resolution ?? '4k')}` : `upscaled copy · ${sizeText(s.params?.resolution ?? '4k')}`}</Badge>}
+            {upscaled && <Badge tone="upscale">{upscaled.from ? `upscaled copy · ${upscaled.from} to ${sizeText(s.params?.resolution ?? '4k')}` : `upscaled copy · ${sizeText(s.params?.resolution ?? '4k')}`}{upscaled.tool ? ` · ${toolLabel(upscaled.tool)}` : ''}</Badge>}
+            {upscaled?.ranAs && <Badge tone="bad">Topaz ran {upscaled.ranAs} instead of the mode chosen</Badge>}
             {upscaled?.soundLost && <Badge tone="bad">came back without sound</Badge>}
             {s.stage === 'final' && s.finalVersion && (
               <Badge tone="good">{s.convertedFrom ? 'finished draft' : 'new video'} · {sizeText(String(s.params?.resolution ?? '1080p'))} v{s.finalVersion} · from attempt {s.fromAttempt ?? [...ctx.history, ...ctx.later].find((e) => e.jobId === s.parentJobId)?.number ?? '?'}</Badge>
@@ -390,11 +391,11 @@ export function ReviewStage({
                 aria-current={x.here ? 'true' : undefined}
                 className={cn(
                   'focus-ring h-7 cursor-pointer rounded-md border px-2.5 transition-colors',
-                  x.here ? 'border-fg bg-fg text-ink' : 'border-edge-strong text-fg/90 hover:border-[#505050] hover:bg-white/[0.04] hover:text-fg',
+                  x.here ? 'border-fg bg-fg text-ink' : x.upscaled ? 'border-upscale/50 text-upscale hover:border-upscale' : 'border-edge-strong text-fg/90 hover:border-[#505050] hover:bg-white/[0.04] hover:text-fg',
                 )}
               >
                 Attempt {x.number}
-                {x.upscaled ? ' · upscaled copy' : x.stage === 'final' ? ' · final' : x.stage === 'draft' ? ' · draft' : ''}
+                {x.upscaled ? ` · 4K upscaled · ${x.upscaled}` : x.stage === 'final' ? ' · final' : x.stage === 'draft' ? ' · draft' : ''}
                 {x.finals?.length ? ` · ${finalsSummary(x.finals, regenCfg.videoFinalResolution)}` : ''}
                 {x.from !== null ? ` · branched from attempt ${x.from}` : ''}
               </button>
@@ -446,7 +447,7 @@ export function ReviewStage({
         ) : seen ? (
           <div className="space-y-3">
             <Player path={candidate.path} />
-            {isVideo(candidate.path) && !upscaled && <UpscaleButton byteplusKey={byteplusKey} hfJobId={candidate.hfJobId} take={candidate.take} resolution={s.params?.resolution ?? null} view={item.upscale} finishFirst={finishInstead({ stage: s.stage, hfDraft: Boolean(s.hfDraft), expiresAt: s.draftExpiresAt ?? null, finals: ownFinals.length })} />}
+            {isVideo(candidate.path) && !upscaled && <UpscaleButton byteplusKey={byteplusKey} hfJobId={candidate.hfJobId} take={candidate.take} resolution={s.params?.resolution ?? null} views={item.upscales} waiting={siblings.filter((x) => x.upscaled)} onOpen={onOpen} finishFirst={finishInstead({ stage: s.stage, hfDraft: Boolean(s.hfDraft), expiresAt: s.draftExpiresAt ?? null, finals: ownFinals.length })} />}
           </div>
         ) : (
           <div className="aspect-video w-full rounded-xl border border-edge bg-black" />
