@@ -1,0 +1,95 @@
+{
+  "jobId": "J-20261230-D6N",
+  "parentJobId": null,
+  "hfJobId": "c8a14a7e-d4b1-4fd1-b24c-226bfdc9cb35",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · First Alley Scooter Parked",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my9xczkwwpb8n",
+    "genId": "gmy9xdgt0iac",
+    "proposal": {
+      "kind": "LOC",
+      "name": "First Alley Scooter Parked",
+      "description": "Empty scooter parked five meters past the house door"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Edit picture 1. It is the real location of our film. Keep EVERYTHING exactly: camera, houses, side street, red awning, lamp-lit iron door, garden wall, black sedan with the man in it, silver car, grey-blue garbage truck far down, lamps, wet asphalt, night light, grain.\r\nAdd only this: the delivery scooter of picture 2 with its orange box is PARKED at the LEFT curb, in front of the barred ground-floor windows, FIVE METERS BEYOND the lamp-lit iron door, farther down the alley than the door. Between the door and the scooter there is a clear empty stretch of pavement and curb. The scooter stands still on its stand, parallel to the curb, seen from behind, lights off, EMPTY: no rider, nobody beside it, nobody in the street. It has the right small size for this distance.\r\nAnd the dark van of picture 3 is parked at the same LEFT curb a few steps BEYOND the scooter, in one line with it, seen from behind, lights off, before the row of light parked cars, which begins a little farther away. Scooter and van do not touch and do not hide each other. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+  "basePrompt": "Edit picture 1. It is the real location of our film. Keep EVERYTHING exactly: camera, houses, side street, red awning, lamp-lit iron door, garden wall, black sedan with the man in it, silver car, grey-blue garbage truck far down, lamps, wet asphalt, night light, grain.\r\nAdd only this: the delivery scooter of picture 2 with its orange box is PARKED at the LEFT curb, in front of the barred ground-floor windows, FIVE METERS BEYOND the lamp-lit iron door, farther down the alley than the door. Between the door and the scooter there is a clear empty stretch of pavement and curb. The scooter stands still on its stand, parallel to the curb, seen from behind, lights off, EMPTY: no rider, nobody beside it, nobody in the street. It has the right small size for this distance.\r\nAnd the dark van of picture 3 is parked at the same LEFT curb a few steps BEYOND the scooter, in one line with it, seen from behind, lights off, before the row of light parked cars, which begins a little farther away. Scooter and van do not touch and do not hide each other. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_my9xczkwwpb8n/u3",
+    "studio:ss_my9xczkwwpb8n/u4",
+    "studio:ss_my9xczkwwpb8n/u5"
+  ],
+  "sentRefs": [
+    "studio:ss_my9xczkwwpb8n/u3",
+    "studio:ss_my9xczkwwpb8n/u4",
+    "studio:ss_my9xczkwwpb8n/u5"
+  ],
+  "createdAt": "2026-12-30T09:22:14.301Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_092143_c8a14a7e-d4b1-4fd1-b24c-226bfdc9cb35.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T09:21:43.379576Z",
+      "display_name": "Seedream 5.5",
+      "id": "c8a14a7e-d4b1-4fd1-b24c-226bfdc9cb35",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/8fcc1c5f-e796-4ccf-a331-f9e76bb7ce28.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "ef4e40bd-ce14-4b3c-8075-b83a407e0e10",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/ef4e40bd-ce14-4b3c-8075-b83a407e0e10.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "07adf2f3-b55d-4f5e-913b-ec96d1a8ec01",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/07adf2f3-b55d-4f5e-913b-ec96d1a8ec01.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "d3e11ca8-5aad-4b15-8fd2-4aba33ed6835",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/d3e11ca8-5aad-4b15-8fd2-4aba33ed6835.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Edit picture 1. It is the real location of our film. Keep EVERYTHING exactly: camera, houses, side street, red awning, lamp-lit iron door, garden wall, black sedan with the man in it, silver car, grey-blue garbage truck far down, lamps, wet asphalt, night light, grain.\r\nAdd only this: the delivery scooter of picture 2 with its orange box is PARKED at the LEFT curb, in front of the barred ground-floor windows, FIVE METERS BEYOND the lamp-lit iron door, farther down the alley than the door. Between the door and the scooter there is a clear empty stretch of pavement and curb. The scooter stands still on its stand, parallel to the curb, seen from behind, lights off, EMPTY: no rider, nobody beside it, nobody in the street. It has the right small size for this distance.\r\nAnd the dark van of picture 3 is parked at the same LEFT curb a few steps BEYOND the scooter, in one line with it, seen from behind, lights off, before the row of light parked cars, which begins a little farther away. Scooter and van do not touch and do not hide each other. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_092143_c8a14a7e-d4b1-4fd1-b24c-226bfdc9cb35.png",
+      "status": "completed"
+    }
+  ]
+}

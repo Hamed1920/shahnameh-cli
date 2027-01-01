@@ -1,0 +1,55 @@
+{
+  "jobId": "J-20261230-063",
+  "parentJobId": null,
+  "hfJobId": "01a2c7ad-bda5-7582-8fb6-f9081594a0fc",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 13A_v3",
+  "target": "PP-EP002-SC036-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 13A_v3 | IT IS OVER\nDURATION 9 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe lead analyst: curly dark hair, stubble, navy sweater over a blue shirt — <<<image_1>>>\nThe second analyst: dark hair tied back, olive shirt, patterned neck scarf — <<<image_2>>>\n\nPLACES AND FRAMES\nFirst frame: exactly this room at dawn, these people — <<<image_3>>>\n\nSTART BLOCK\n\nSITUATION\nDawn in the control center. The operation is over, everybody lives. After the longest night they are people again. The shot is about their FACES and their relief. The glass of tea is only a small gesture at the edge: never in the focus, never in close-up.\n\nCAMERA\nHandheld on the shoulder of an operator who is really there: the camera breathes, walks, reframes and refocuses by itself, always moving. No locked frame, no gimbal float, no slow motion, no extra cuts. The focus is always on the faces.\n\nLOOK\nReal 35mm film footage, early morning: natural restrained color, visible grain, real skin with pores and tired eyes, creased worn cloth, real dirt, uneven real light. No clean digital picture, no beauty light, no glow effects, no text, no captions.\n\nSHOTS\nOne unbroken shot, medium wide, never a close-up of an object.\n00–03s: the first frame. She has come to his desk and hands him the small glass. He takes it without looking at it, puts it away beside him at once and looks up to her.\n03–06s: the camera comes nearer to the two FACES: tired eyes, unbelieving, then both begin to smile. He says nothing, he only breathes out and shuts his eyes for a moment.\n06–09s: the camera drifts back and opens: behind them the team, two hug each other, one lays the head on the desk, somebody switches off a row of screens, grey-blue daylight falls from above. She sits down on the edge of the desk beside him.\n\nSOUND\nChairs, tired soft laughter without words, a switch, the hum of machines getting less. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "basePrompt": "PLAN 13A_v3 | IT IS OVER\nDURATION 9 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe lead analyst: curly dark hair, stubble, navy sweater over a blue shirt — @CHR-006/V01\nThe second analyst: dark hair tied back, olive shirt, patterned neck scarf — @CHR-007/V01\n\nPLACES AND FRAMES\nFirst frame: exactly this room at dawn, these people — @LOC-037/V14\n\nSTART BLOCK\n\nSITUATION\nDawn in the control center. The operation is over, everybody lives. After the longest night they are people again. The shot is about their FACES and their relief. The glass of tea is only a small gesture at the edge: never in the focus, never in close-up.\n\nCAMERA\nHandheld on the shoulder of an operator who is really there: the camera breathes, walks, reframes and refocuses by itself, always moving. No locked frame, no gimbal float, no slow motion, no extra cuts. The focus is always on the faces.\n\nLOOK\nReal 35mm film footage, early morning: natural restrained color, visible grain, real skin with pores and tired eyes, creased worn cloth, real dirt, uneven real light. No clean digital picture, no beauty light, no glow effects, no text, no captions.\n\nSHOTS\nOne unbroken shot, medium wide, never a close-up of an object.\n00–03s: the first frame. She has come to his desk and hands him the small glass. He takes it without looking at it, puts it away beside him at once and looks up to her.\n03–06s: the camera comes nearer to the two FACES: tired eyes, unbelieving, then both begin to smile. He says nothing, he only breathes out and shuts his eyes for a moment.\n06–09s: the camera drifts back and opens: behind them the team, two hug each other, one lays the head on the desk, somebody switches off a row of screens, grey-blue daylight falls from above. She sits down on the edge of the desk beside him.\n\nSOUND\nChairs, tired soft laughter without words, a switch, the hum of machines getting less. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 9,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-006/V01",
+    "@CHR-007/V01",
+    "@LOC-037/V14"
+  ],
+  "sentRefs": [
+    "@CHR-006/V01",
+    "@CHR-007/V01",
+    "@LOC-037/V14"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-06T16:01:33.523Z",
+  "createdAt": "2026-12-30T16:01:43.413Z",
+  "costCredits": null,
+  "costUsd": 1.0593,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c7ad-bda5-7582-8fb6-f9081594a0fc/9f7516c0-abce-454d-9426-422a98241bf9.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c7ad-bda5-7582-8fb6-f9081594a0fc",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c7ad-bda5-7582-8fb6-f9081594a0fc/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c7ad-bda5-7582-8fb6-f9081594a0fc/cancel",
+    "expires_at": "2027-01-06T16:01:33.523566+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c7ad-bda5-7582-8fb6-f9081594a0fc/9f7516c0-abce-454d-9426-422a98241bf9.mp4"
+    }
+  }
+}

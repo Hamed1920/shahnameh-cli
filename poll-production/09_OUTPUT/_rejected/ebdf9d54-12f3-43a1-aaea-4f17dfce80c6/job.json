@@ -1,0 +1,95 @@
+{
+  "jobId": "J-20261230-2SX",
+  "parentJobId": null,
+  "hfJobId": "ebdf9d54-12f3-43a1-aaea-4f17dfce80c6",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · First Alley With Scooter",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my9wdnfku6fm0",
+    "genId": "gmy9we8biqct",
+    "proposal": {
+      "kind": "LOC",
+      "name": "First Alley With Scooter",
+      "description": "Same alley after the courier has stopped at the house door"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Edit picture 1. It is the real location of our film. Keep EVERYTHING exactly: camera, houses, side street, red awning, lamp-lit iron door, parked cars, garden wall, black sedan with the man in it, silver car, the dark van parked beyond the door, grey-blue garbage truck far down, lamps, wet asphalt, night light, grain.\r\nAdd only this: the delivery scooter of picture 2 with its orange box stands at the LEFT curb directly in front of the lamp-lit iron door, a few steps behind the van, parallel to the pavement, seen from behind, lights off. The courier of picture 3, black jacket, black trousers, black helmet, sits on it with one foot on the ground and looks at the door. Scooter and courier have the right SMALL size for this distance: the helmet is lower than the lamp over the door. No other people. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+  "basePrompt": "Edit picture 1. It is the real location of our film. Keep EVERYTHING exactly: camera, houses, side street, red awning, lamp-lit iron door, parked cars, garden wall, black sedan with the man in it, silver car, the dark van parked beyond the door, grey-blue garbage truck far down, lamps, wet asphalt, night light, grain.\r\nAdd only this: the delivery scooter of picture 2 with its orange box stands at the LEFT curb directly in front of the lamp-lit iron door, a few steps behind the van, parallel to the pavement, seen from behind, lights off. The courier of picture 3, black jacket, black trousers, black helmet, sits on it with one foot on the ground and looks at the door. Scooter and courier have the right SMALL size for this distance: the helmet is lower than the lamp over the door. No other people. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_my9wdnfku6fm0/u4",
+    "studio:ss_my9wdnfku6fm0/u5",
+    "studio:ss_my9wdnfku6fm0/u6"
+  ],
+  "sentRefs": [
+    "studio:ss_my9wdnfku6fm0/u4",
+    "studio:ss_my9wdnfku6fm0/u5",
+    "studio:ss_my9wdnfku6fm0/u6"
+  ],
+  "createdAt": "2026-12-30T08:54:46.507Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_085415_ebdf9d54-12f3-43a1-aaea-4f17dfce80c6.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T08:54:15.848946Z",
+      "display_name": "Seedream 5.5",
+      "id": "ebdf9d54-12f3-43a1-aaea-4f17dfce80c6",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/8fb10f00-b8d4-4f13-a390-93551397e2bf.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "82a8b4a8-820f-49ba-ad68-a667f21e2685",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/82a8b4a8-820f-49ba-ad68-a667f21e2685.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "99251cc3-9641-4841-94d7-6ea7a2553dcc",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/99251cc3-9641-4841-94d7-6ea7a2553dcc.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "9cc7b4c1-80fb-4f36-9566-d787302b6d7c",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/9cc7b4c1-80fb-4f36-9566-d787302b6d7c.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Edit picture 1. It is the real location of our film. Keep EVERYTHING exactly: camera, houses, side street, red awning, lamp-lit iron door, parked cars, garden wall, black sedan with the man in it, silver car, the dark van parked beyond the door, grey-blue garbage truck far down, lamps, wet asphalt, night light, grain.\r\nAdd only this: the delivery scooter of picture 2 with its orange box stands at the LEFT curb directly in front of the lamp-lit iron door, a few steps behind the van, parallel to the pavement, seen from behind, lights off. The courier of picture 3, black jacket, black trousers, black helmet, sits on it with one foot on the ground and looks at the door. Scooter and courier have the right SMALL size for this distance: the helmet is lower than the lamp over the door. No other people. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_085415_ebdf9d54-12f3-43a1-aaea-4f17dfce80c6.png",
+      "status": "completed"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "jobId": "J-20270101-28P",
+  "parentJobId": null,
+  "hfJobId": "01a2d16b-4fcb-765f-ac9d-dbd1acb44d45",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 07A_v5",
+  "target": "PP-EP002-SC019-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 07A_v5 | THE NEIGHBOUR OPENS\nDURATION 4 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of this very shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color, and the same order of action. Never show them as photographs, never as a grid or a split screen, never freeze on them.\nThe door begins to open — <<<image_4>>>\nThe door is open — <<<image_5>>>\n\nIDENTITY REFERENCES (face, clothes, place and objects only, not the framing)\nThe policewoman without disguise, dark hair tied back, graphite ribbed sweater — <<<image_1>>>\nThe husband upstairs, curly dark hair, round glasses, moustache, faded blue work jacket — <<<image_2>>>\nThe landing with the brown door — <<<image_3>>>\n\nSTART BLOCK\n\nONE CONTINUOUS SHOT, NO CUT\n00–04s. Tight over the policewoman's shoulder: the back of her head, her ear and her dark ribbed sweater fill the left third, close and softly out of focus. The brown door on the right is already swinging open in the first frame. Within the first half second the husband's face comes out of the blur into sharp focus in the gap, a pale curtain and warm lamplight behind him. He leans out, his eyes search her face behind the round glasses, his brows pull together, he draws a breath to ask something and does not ask it. He looks quickly past her to the dark stairs and back at her. First confused, then worried.\nCAMERA: handheld on her shoulder, a slow small push toward his face, the focus follows him.\nLIGHT: warm lamplight from inside on his cheek and on the edge of the door, the landing side dark.\n\nLOOK\nFilm look with deep translucent blacks, fine grain, real skin with pores, restrained natural color exactly as in the frame references. No lens flare, no glow, no blue wash, no captions, no readable text. Exposure stays fixed inside the shot. People are alive in every frame: they breathe, blink and move. The camera is handheld and always moves a little.\n\nSOUND\nA door hinge, one held breath. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 07A_v5 | THE NEIGHBOUR OPENS\nDURATION 4 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of this very shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color, and the same order of action. Never show them as photographs, never as a grid or a split screen, never freeze on them.\nThe door begins to open — @REF-008/V15\nThe door is open — @REF-008/V16\n\nIDENTITY REFERENCES (face, clothes, place and objects only, not the framing)\nThe policewoman without disguise, dark hair tied back, graphite ribbed sweater — @CHR-002/V02\nThe husband upstairs, curly dark hair, round glasses, moustache, faded blue work jacket — @CHR-015/V01\nThe landing with the brown door — @LOC-006/V01\n\nSTART BLOCK\n\nONE CONTINUOUS SHOT, NO CUT\n00–04s. Tight over the policewoman's shoulder: the back of her head, her ear and her dark ribbed sweater fill the left third, close and softly out of focus. The brown door on the right is already swinging open in the first frame. Within the first half second the husband's face comes out of the blur into sharp focus in the gap, a pale curtain and warm lamplight behind him. He leans out, his eyes search her face behind the round glasses, his brows pull together, he draws a breath to ask something and does not ask it. He looks quickly past her to the dark stairs and back at her. First confused, then worried.\nCAMERA: handheld on her shoulder, a slow small push toward his face, the focus follows him.\nLIGHT: warm lamplight from inside on his cheek and on the edge of the door, the landing side dark.\n\nLOOK\nFilm look with deep translucent blacks, fine grain, real skin with pores, restrained natural color exactly as in the frame references. No lens flare, no glow, no blue wash, no captions, no readable text. Exposure stays fixed inside the shot. People are alive in every frame: they breathe, blink and move. The camera is handheld and always moves a little.\n\nSOUND\nA door hinge, one held breath. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 4,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-002/V02",
+    "@CHR-015/V01",
+    "@LOC-006/V01",
+    "@REF-008/V15",
+    "@REF-008/V16"
+  ],
+  "sentRefs": [
+    "@CHR-002/V02",
+    "@CHR-015/V01",
+    "@LOC-006/V01",
+    "@REF-008/V15",
+    "@REF-008/V16"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-08T13:24:30.683Z",
+  "createdAt": "2027-01-01T13:24:32.388Z",
+  "costCredits": null,
+  "costUsd": 0.4708,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2d16b-4fcb-765f-ac9d-dbd1acb44d45/5d4277b5-0445-4fe6-85ff-7999162dc987.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2d16b-4fcb-765f-ac9d-dbd1acb44d45",
+    "status_url": "https://api.higgsfield.ai/requests/01a2d16b-4fcb-765f-ac9d-dbd1acb44d45/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2d16b-4fcb-765f-ac9d-dbd1acb44d45/cancel",
+    "expires_at": "2027-01-08T13:24:30.683976+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2d16b-4fcb-765f-ac9d-dbd1acb44d45/5d4277b5-0445-4fe6-85ff-7999162dc987.mp4"
+    }
+  }
+}

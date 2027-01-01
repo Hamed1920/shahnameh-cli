@@ -1,0 +1,61 @@
+{
+  "jobId": "J-20261228-2Z2",
+  "parentJobId": null,
+  "hfJobId": "01a2bdaa-69be-7d8a-b18c-6488444d4b9d",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 10B_v3",
+  "target": "PP-EP002-SC028-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 10B_v3 | OUT THROUGH THE DARK\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe policewoman — <<<image_1>>>\nThe eight-year-old girl — <<<image_2>>>\nThe girl's mother — <<<image_3>>>\n\nPLACES\nThe corridor, dark — <<<image_4>>>\nThe stairs, dark — <<<image_5>>>\nThe entrance hall, dark — <<<image_6>>>\n\nSTART BLOCK\n\nSITUATION\nBehind them their neighbors' flat is being stormed. The policewoman carries the eight-year-old girl on her left arm and holds a torch in her right hand. The mother runs close behind with a second torch. The mother only thinks of her child: she touches her back, her foot, she never lets her out of her eyes. The policewoman turns around again and again to see whether the mother is still there. The girl is awake and frightened: she looks back over the shoulder at her mother, then at the light, then hides her face, then looks for her mother again. She never just stares ahead.\n\nCAMERA\nHandheld for the whole block, by an operator who is physically inside the scene and under the same stress as the people. The camera is on his shoulder, it breathes, walks, runs, bumps, arrives a moment late, loses a face and finds it again, reframes and refocuses by itself, pans quickly from one person to the other when something happens. It is always close, in the middle of the people, never watching from outside. No tripod, no locked frame, no gimbal float, no slow motion. Different lenses from shot to shot as written.\n\nACTING\nThis is a real secret police operation and everybody knows that people can die in the next minutes. Fast shallow breath, sweat, eyes that check doors and stairs, quick unfinished gestures, whispered or swallowed words, hands that are not quite steady. Everybody does something in every second. Nobody strolls, nobody poses, nobody stands and waits, nobody looks into the lens.\n\nDARKNESS\nThe electricity of the whole house has been cut. Not one lamp works: no ceiling lamp, no wall lamp, no window, no light under a door. The pictures of the place only tell where walls, stairs and doors are; the film is far darker. The ONLY light is the hand torches of the people, white and narrow, with thin smoke in the beams. Outside the beam everything is really black. Faces appear and disappear as the beams move.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nSHOTS\n3 shots, 2 hard cuts, in exactly this order and at these times.\n\nSHOT 10B-01 | 00–05s | BEHIND THEM\n28mm, the camera runs directly behind the three through the black corridor, at the height of the girl. Over the shoulder of the policewoman the girl looks back at her mother and stretches a hand out; the mother catches the small fingers for a moment. The beams swing over wall, floor, smoke. Something crashes in the flat behind us, all three flinch and run faster.\n\nSHOT 10B-02 | 05–11s | DOWN THE STAIRS\n24mm, the camera goes backward down the black stairs in front of them, very close. Only the torch in the hand of the policewoman lights the steps and from below their faces. She breathes hard, feels for each step with her foot, turns her head back: the camera pans past her to the mother, who stumbles, catches herself on the wall and looks only at her daughter. Pan back to the girl: she looks at her mother, then buries her face in the neck.\n\nSHOT 10B-03 | 11–15s | THE HALL\n35mm, from behind again, close. The beam finds the metal mailboxes, then the iron street door. The policewoman pushes it with her shoulder, turns, lets the mother go first with one hand on her back, and they fall out into the grey light of the street. The camera stumbles out after them.\n\nSOUND\nRunning steps on marble, three different breaths, a crash and muffled shouts behind walls, a muffled alarm, a hand on a wall, the iron door, then open air. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 10B_v3 | OUT THROUGH THE DARK\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe policewoman — @CHR-002/V02\nThe eight-year-old girl — @CHR-003/V01\nThe girl's mother — @CHR-004/V01\n\nPLACES\nThe corridor, dark — @LOC-005/V02\nThe stairs, dark — @LOC-004/V03\nThe entrance hall, dark — @LOC-020/V01\n\nSTART BLOCK\n\nSITUATION\nBehind them their neighbors' flat is being stormed. The policewoman carries the eight-year-old girl on her left arm and holds a torch in her right hand. The mother runs close behind with a second torch. The mother only thinks of her child: she touches her back, her foot, she never lets her out of her eyes. The policewoman turns around again and again to see whether the mother is still there. The girl is awake and frightened: she looks back over the shoulder at her mother, then at the light, then hides her face, then looks for her mother again. She never just stares ahead.\n\nCAMERA\nHandheld for the whole block, by an operator who is physically inside the scene and under the same stress as the people. The camera is on his shoulder, it breathes, walks, runs, bumps, arrives a moment late, loses a face and finds it again, reframes and refocuses by itself, pans quickly from one person to the other when something happens. It is always close, in the middle of the people, never watching from outside. No tripod, no locked frame, no gimbal float, no slow motion. Different lenses from shot to shot as written.\n\nACTING\nThis is a real secret police operation and everybody knows that people can die in the next minutes. Fast shallow breath, sweat, eyes that check doors and stairs, quick unfinished gestures, whispered or swallowed words, hands that are not quite steady. Everybody does something in every second. Nobody strolls, nobody poses, nobody stands and waits, nobody looks into the lens.\n\nDARKNESS\nThe electricity of the whole house has been cut. Not one lamp works: no ceiling lamp, no wall lamp, no window, no light under a door. The pictures of the place only tell where walls, stairs and doors are; the film is far darker. The ONLY light is the hand torches of the people, white and narrow, with thin smoke in the beams. Outside the beam everything is really black. Faces appear and disappear as the beams move.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nSHOTS\n3 shots, 2 hard cuts, in exactly this order and at these times.\n\nSHOT 10B-01 | 00–05s | BEHIND THEM\n28mm, the camera runs directly behind the three through the black corridor, at the height of the girl. Over the shoulder of the policewoman the girl looks back at her mother and stretches a hand out; the mother catches the small fingers for a moment. The beams swing over wall, floor, smoke. Something crashes in the flat behind us, all three flinch and run faster.\n\nSHOT 10B-02 | 05–11s | DOWN THE STAIRS\n24mm, the camera goes backward down the black stairs in front of them, very close. Only the torch in the hand of the policewoman lights the steps and from below their faces. She breathes hard, feels for each step with her foot, turns her head back: the camera pans past her to the mother, who stumbles, catches herself on the wall and looks only at her daughter. Pan back to the girl: she looks at her mother, then buries her face in the neck.\n\nSHOT 10B-03 | 11–15s | THE HALL\n35mm, from behind again, close. The beam finds the metal mailboxes, then the iron street door. The policewoman pushes it with her shoulder, turns, lets the mother go first with one hand on her back, and they fall out into the grey light of the street. The camera stumbles out after them.\n\nSOUND\nRunning steps on marble, three different breaths, a crash and muffled shouts behind walls, a muffled alarm, a hand on a wall, the iron door, then open air. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-002/V02",
+    "@CHR-003/V01",
+    "@CHR-004/V01",
+    "@LOC-005/V02",
+    "@LOC-004/V03",
+    "@LOC-020/V01"
+  ],
+  "sentRefs": [
+    "@CHR-002/V02",
+    "@CHR-003/V01",
+    "@CHR-004/V01",
+    "@LOC-005/V02",
+    "@LOC-004/V03",
+    "@LOC-020/V01"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-04T17:21:41.743Z",
+  "createdAt": "2026-12-28T17:21:50.095Z",
+  "costCredits": null,
+  "costUsd": 1.7655,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bdaa-69be-7d8a-b18c-6488444d4b9d/1b4e56da-0c42-4447-b55d-e70fcd675ecf.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bdaa-69be-7d8a-b18c-6488444d4b9d",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bdaa-69be-7d8a-b18c-6488444d4b9d/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bdaa-69be-7d8a-b18c-6488444d4b9d/cancel",
+    "expires_at": "2027-01-04T17:21:41.743082+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bdaa-69be-7d8a-b18c-6488444d4b9d/1b4e56da-0c42-4447-b55d-e70fcd675ecf.mp4"
+    }
+  }
+}

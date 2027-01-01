@@ -1,0 +1,51 @@
+{
+  "jobId": "J-20261229-AEP",
+  "parentJobId": null,
+  "hfJobId": "01a2c0f2-1d69-7b6d-b7d1-7cb066e7a54f",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 05B_v5",
+  "target": "PP-EP002-SC014-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 05B_v5 | A FAMILY LIVES THERE\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nTHERMAL PICTURES OF OUR PLACE\nThese pictures show our real city, alley and house as this thermal camera sees them: buildings, positions, colors, texture. Film them as living, moving film with a moving camera. Never show them as still photographs, sheets or grids.\nThe house, the two windows and the people behind them — <<<image_1>>>\n\nSTART BLOCK\n\nSITUATION\nNight. The thermal camera hovers on the other side of the alley, at the height of the roof, about fifty meters away. LONG SHOT of a real old house: roof edge, dirty plaster walls, awning, street door, lamp, cables, the neighbor house, branches, the wet alley below. The building is always the biggest thing in the picture. On the top floor two windows have people behind them; between them lie a dark unwindow and several meters of thick closed wall. The rooms behind these two windows are DARK violet; the people inside are the bright thing: they glow orange and yellow against the dark room, never dark figures against a bright window. We see people ONLY through these two windows, small and soft; the walls stay closed and solid. LEFT window: a mother and her small child. RIGHT window: three grown men. Only a wall between them.\n\nTHERMAL STYLE\nFull-frame thermal surveillance image in an inferno heat palette. Cold areas are near-black indigo and deep violet. Warm areas go from magenta-red to burning orange, and the hottest cores are bright yellow. No other colors in the heat image.\nPeople are soft glowing heat silhouettes: hottest in the head and chest, cooler toward hands and feet, edges blurred and bleeding into the dark. No faces, no eyes, no hair detail, no skin tone, no fabric texture. Adult and child are told apart only by size and posture.\nBuildings: dark violet roofs, walls in dim orange, street lamps and car engines as small hot points, faint warm reflections on wet asphalt.\nImage texture: long-lens sensor softness, fine horizontal scan lines, light sensor noise, slight heat shimmer. Natural human movement, feet on the floor.\nOverlay: one very thin pale cyan frame line with small corner marks and tiny crosshair ticks. No box in the middle, no diagonal line, no text, no numbers, no logos.\nIt must look like a real image from a real military long-range camera on a police drone or a far roof, filmed in a real city.\n\nAVOID\nGrey or white-hot monochrome, green night vision, rainbow palette, visible faces, X-ray or skeleton look, flat vector silhouettes, hard cut-out edges, cartoon, diagram or infographic look, a wall cut open like a dolls' house, readable text.\nEVERY shot is a thermal picture from its first to its last frame. It never turns into a normal night picture.\n\nCAMERA\nLong lens on a hovering drone. It slowly drifts sideways, branches and cables in the foreground move against the facade, small trembling corrections, and one slow careful push that only halves the distance. The camera is aimed at the MIDDLE between the two windows and never turns to one of them. BOTH windows and the whole wall between them stay in the picture from the first to the last frame, one in the left third, one in the right third. The roof edge and the floor below stay visible. No window ever becomes larger than one sixth of the picture width.\n\nSHOTS\nOne unbroken shot.\n\nSHOT 05B-01 | 00–10s | ONE WALL\n00–04s: the whole house in the night exactly like in the picture of the house, the push begins. A car passes below and leaves a warm trace on the asphalt. In both windows the small glowing figures already move.\n04–10s: LEFT window: one tall and one small soft figure close together, the tall one bends down to the small one, lays a hand on her head and straightens up again. RIGHT window: three tall figures, two bent over a table, the third walks slowly past the glass and stops. Both windows are seen at the same time. The dark window and the cold closed wall between them separate them.\n\nSOUND\nWind, a very low distant drone hum, one passing car. NO MUSIC. NO DIALOGUE, NO VOICES.\n\nEND BLOCK",
+  "basePrompt": "PLAN 05B_v5 | A FAMILY LIVES THERE\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nTHERMAL PICTURES OF OUR PLACE\nThese pictures show our real city, alley and house as this thermal camera sees them: buildings, positions, colors, texture. Film them as living, moving film with a moving camera. Never show them as still photographs, sheets or grids.\nThe house, the two windows and the people behind them — @LOC-023/V12\n\nSTART BLOCK\n\nSITUATION\nNight. The thermal camera hovers on the other side of the alley, at the height of the roof, about fifty meters away. LONG SHOT of a real old house: roof edge, dirty plaster walls, awning, street door, lamp, cables, the neighbor house, branches, the wet alley below. The building is always the biggest thing in the picture. On the top floor two windows have people behind them; between them lie a dark unwindow and several meters of thick closed wall. The rooms behind these two windows are DARK violet; the people inside are the bright thing: they glow orange and yellow against the dark room, never dark figures against a bright window. We see people ONLY through these two windows, small and soft; the walls stay closed and solid. LEFT window: a mother and her small child. RIGHT window: three grown men. Only a wall between them.\n\nTHERMAL STYLE\nFull-frame thermal surveillance image in an inferno heat palette. Cold areas are near-black indigo and deep violet. Warm areas go from magenta-red to burning orange, and the hottest cores are bright yellow. No other colors in the heat image.\nPeople are soft glowing heat silhouettes: hottest in the head and chest, cooler toward hands and feet, edges blurred and bleeding into the dark. No faces, no eyes, no hair detail, no skin tone, no fabric texture. Adult and child are told apart only by size and posture.\nBuildings: dark violet roofs, walls in dim orange, street lamps and car engines as small hot points, faint warm reflections on wet asphalt.\nImage texture: long-lens sensor softness, fine horizontal scan lines, light sensor noise, slight heat shimmer. Natural human movement, feet on the floor.\nOverlay: one very thin pale cyan frame line with small corner marks and tiny crosshair ticks. No box in the middle, no diagonal line, no text, no numbers, no logos.\nIt must look like a real image from a real military long-range camera on a police drone or a far roof, filmed in a real city.\n\nAVOID\nGrey or white-hot monochrome, green night vision, rainbow palette, visible faces, X-ray or skeleton look, flat vector silhouettes, hard cut-out edges, cartoon, diagram or infographic look, a wall cut open like a dolls' house, readable text.\nEVERY shot is a thermal picture from its first to its last frame. It never turns into a normal night picture.\n\nCAMERA\nLong lens on a hovering drone. It slowly drifts sideways, branches and cables in the foreground move against the facade, small trembling corrections, and one slow careful push that only halves the distance. The camera is aimed at the MIDDLE between the two windows and never turns to one of them. BOTH windows and the whole wall between them stay in the picture from the first to the last frame, one in the left third, one in the right third. The roof edge and the floor below stay visible. No window ever becomes larger than one sixth of the picture width.\n\nSHOTS\nOne unbroken shot.\n\nSHOT 05B-01 | 00–10s | ONE WALL\n00–04s: the whole house in the night exactly like in the picture of the house, the push begins. A car passes below and leaves a warm trace on the asphalt. In both windows the small glowing figures already move.\n04–10s: LEFT window: one tall and one small soft figure close together, the tall one bends down to the small one, lays a hand on her head and straightens up again. RIGHT window: three tall figures, two bent over a table, the third walks slowly past the glass and stops. Both windows are seen at the same time. The dark window and the cold closed wall between them separate them.\n\nSOUND\nWind, a very low distant drone hum, one passing car. NO MUSIC. NO DIALOGUE, NO VOICES.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 10,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@LOC-023/V12"
+  ],
+  "sentRefs": [
+    "@LOC-023/V12"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-05T08:38:19.308Z",
+  "createdAt": "2026-12-29T08:38:28.438Z",
+  "costCredits": null,
+  "costUsd": 1.177,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c0f2-1d69-7b6d-b7d1-7cb066e7a54f/9328c65b-147f-4d76-8d4b-082e2eca4ac2.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c0f2-1d69-7b6d-b7d1-7cb066e7a54f",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c0f2-1d69-7b6d-b7d1-7cb066e7a54f/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c0f2-1d69-7b6d-b7d1-7cb066e7a54f/cancel",
+    "expires_at": "2027-01-05T08:38:19.308333+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c0f2-1d69-7b6d-b7d1-7cb066e7a54f/9328c65b-147f-4d76-8d4b-082e2eca4ac2.mp4"
+    }
+  }
+}

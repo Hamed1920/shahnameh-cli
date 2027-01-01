@@ -1,0 +1,55 @@
+{
+  "jobId": "J-20261230-K4C",
+  "parentJobId": null,
+  "hfJobId": "01a2c7a9-cb02-73e0-91f0-40f9613afd87",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 07G_v1",
+  "target": "PP-EP002-SC018-SH0060",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 07G_v1 | THE ORDER\nDURATION 9 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe policewoman disguised as pizza courier: black open-face helmet, dark courier jacket with grey reflective stripes — <<<image_1>>>\nUnder the jacket she wears the graphite ribbed sweater — <<<image_2>>>\n\nPLACES AND FRAMES\nExactly this landing and her place at the wall — <<<image_3>>>\n\nSTART BLOCK\n\nSITUATION\nNight, the same landing. The order comes through the earpiece: the operation begins. In one moment the courier is gone and the policewoman is there.\n\nCAMERA\nHandheld on the shoulder of an operator who is really there: the camera breathes, walks, reframes and refocuses by itself, always moving. No locked frame, no gimbal float, no slow motion, no extra cuts. It starts at her chest, goes down with the box to the floor and comes up again with her.\n\nLOOK\nReal 35mm film footage, night: true blacks, underexposed, natural restrained color, visible grain, real skin with pores and sweat, creased worn cloth, uneven real light. No clean digital picture, no beauty light, no glow, no blue wash, no lens flare, no text, no captions.\n\nSHOTS\nOne unbroken shot, medium close.\n00–01.5s: she stands with the box in both hands. The earpiece crackles, her eyes become hard, one short nod.\n01.5–04s: she goes down on one knee and sets the pizza box on the marble floor at the wall, without any sound, the camera goes down with her hands.\n04–06.5s: she takes off the helmet with both hands and puts it on the floor beside the box; dark tied hair, a strand sticks to her wet forehead.\n06.5–09s: she pulls the courier jacket off her shoulders, drops it over the box, stands up in the graphite sweater, looks to the stairs and goes, quick and silent, past the lens.\n\nSOUND\nA crackle in the ear, cardboard on marble, helmet, a zipper, cloth, one deep breath, quick soft steps. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "basePrompt": "PLAN 07G_v1 | THE ORDER\nDURATION 9 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe policewoman disguised as pizza courier: black open-face helmet, dark courier jacket with grey reflective stripes — @CHR-002/V01\nUnder the jacket she wears the graphite ribbed sweater — @CHR-002/V02\n\nPLACES AND FRAMES\nExactly this landing and her place at the wall — @LOC-037/V02\n\nSTART BLOCK\n\nSITUATION\nNight, the same landing. The order comes through the earpiece: the operation begins. In one moment the courier is gone and the policewoman is there.\n\nCAMERA\nHandheld on the shoulder of an operator who is really there: the camera breathes, walks, reframes and refocuses by itself, always moving. No locked frame, no gimbal float, no slow motion, no extra cuts. It starts at her chest, goes down with the box to the floor and comes up again with her.\n\nLOOK\nReal 35mm film footage, night: true blacks, underexposed, natural restrained color, visible grain, real skin with pores and sweat, creased worn cloth, uneven real light. No clean digital picture, no beauty light, no glow, no blue wash, no lens flare, no text, no captions.\n\nSHOTS\nOne unbroken shot, medium close.\n00–01.5s: she stands with the box in both hands. The earpiece crackles, her eyes become hard, one short nod.\n01.5–04s: she goes down on one knee and sets the pizza box on the marble floor at the wall, without any sound, the camera goes down with her hands.\n04–06.5s: she takes off the helmet with both hands and puts it on the floor beside the box; dark tied hair, a strand sticks to her wet forehead.\n06.5–09s: she pulls the courier jacket off her shoulders, drops it over the box, stands up in the graphite sweater, looks to the stairs and goes, quick and silent, past the lens.\n\nSOUND\nA crackle in the ear, cardboard on marble, helmet, a zipper, cloth, one deep breath, quick soft steps. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 9,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-002/V01",
+    "@CHR-002/V02",
+    "@LOC-037/V02"
+  ],
+  "sentRefs": [
+    "@CHR-002/V01",
+    "@CHR-002/V02",
+    "@LOC-037/V02"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-06T15:56:54.369Z",
+  "createdAt": "2026-12-30T15:57:02.445Z",
+  "costCredits": null,
+  "costUsd": 1.0593,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c7a9-cb02-73e0-91f0-40f9613afd87/f765d0bf-a751-44ac-943c-968b54d0035f.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c7a9-cb02-73e0-91f0-40f9613afd87",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c7a9-cb02-73e0-91f0-40f9613afd87/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c7a9-cb02-73e0-91f0-40f9613afd87/cancel",
+    "expires_at": "2027-01-06T15:56:54.369616+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c7a9-cb02-73e0-91f0-40f9613afd87/f765d0bf-a751-44ac-943c-968b54d0035f.mp4"
+    }
+  }
+}

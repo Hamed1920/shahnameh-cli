@@ -1,0 +1,69 @@
+{
+  "jobId": "J-20261228-AT1",
+  "parentJobId": null,
+  "hfJobId": "01a2bd2a-ca3a-71f3-8812-d4d2f89fa4aa",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 14A_v1",
+  "target": "PP-EP002-SC038-SH0020",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 14A_v1 | THE SUN IS FINISHED\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture shows how that shot looks. Film it as living, moving film: the same camera position, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 14-02 — <<<image_8>>>\nSHOT 14-03 — <<<image_9>>>\nSHOT 14-03A — <<<image_10>>>\n\nCHARACTER REFERENCES\nThe eight-year-old girl — <<<image_1>>>\nThe girl's mother — <<<image_2>>>\n\nLOCATION REFERENCES\nThe girl's room in the morning — <<<image_3>>>\nHer desk under the window in the morning — <<<image_4>>>\n\nPROP REFERENCES\nThe sun drawing with one ray missing — <<<image_5>>>\nThe finished sun drawing — <<<image_6>>>\nYellow pencils — <<<image_7>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe night is over and she is a happy, rested child. She is never sad in this block. The room has two tall windows, the desk stands under the left one. On it the drawing of the sun: all rays are there except ONE at the upper right. She draws like a real child of eight: the paper slips a little, her left hand holds it, she presses hard, goes over the ray again, the pencil squeaks. In the end the sun is complete, a full circle of rays with no gap.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nClear morning sunlight through the windows, warm natural grade, soft shadow, sunlight as the accent. Natural color, true blacks, detail in highlights and shadows, fine grain, no glow filter.\nExposure stays fixed inside each shot.\n\nCAMERA RHYTHM\n3 shots, 2 hard cuts, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 14-02 | 00–04s | THE WINDOW OPENS\nREFS: <<<image_8>>>, <<<image_1>>>, <<<image_2>>>, <<<image_3>>>\nFrom behind the girl at her height. On frame right the mother pulls the window open and wind lifts the curtain. The girl runs three quick steps to the desk, climbs onto the chair and takes a yellow pencil from the cup.\n\nSHOT 14-03 | 04–10s | THE LAST RAY\nREFS: <<<image_9>>>, <<<image_1>>>, <<<image_4>>>, <<<image_5>>>, <<<image_7>>>\nClose, almost straight down from above the desk. Her left hand holds the paper flat. Her right hand sets the yellow pencil into the empty gap at the upper right of the sun and draws the missing ray from the sun outward, one long stroke, then goes over it twice more, firm and quick, until it is as thick and yellow as the others. The gap is closed, the sun has all its rays. The hand lifts the pencil out of the picture. The whole finished sun stays in frame.\n\nSHOT 14-03A | 10–15s | THE SMILE\nREFS: <<<image_10>>>, <<<image_1>>>, <<<image_4>>>, <<<image_6>>>\nMedium close-up at her eye level in three-quarter view. She looks at her finished sun, tilts her head, and a wide, proud, real child's smile opens over her whole face. She lifts the paper a little with both hands into the sunlight and breathes out, delighted. Hold on her smile.\n\nSOUND\nA window latch, curtain in the wind, quick bare feet, pencil on paper, close and loud, then a small happy breath. Birds outside. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 14A_v1 | THE SUN IS FINISHED\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture shows how that shot looks. Film it as living, moving film: the same camera position, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 14-02 — @REF-003/V28\nSHOT 14-03 — @REF-003/V30\nSHOT 14-03A — @REF-004/V20\n\nCHARACTER REFERENCES\nThe eight-year-old girl — @CHR-003/V01\nThe girl's mother — @CHR-004/V01\n\nLOCATION REFERENCES\nThe girl's room in the morning — @LOC-008/V04\nHer desk under the window in the morning — @LOC-009/V02\n\nPROP REFERENCES\nThe sun drawing with one ray missing — @PRP-002/V01\nThe finished sun drawing — @PRP-002/V02\nYellow pencils — @PRP-003/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe night is over and she is a happy, rested child. She is never sad in this block. The room has two tall windows, the desk stands under the left one. On it the drawing of the sun: all rays are there except ONE at the upper right. She draws like a real child of eight: the paper slips a little, her left hand holds it, she presses hard, goes over the ray again, the pencil squeaks. In the end the sun is complete, a full circle of rays with no gap.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nClear morning sunlight through the windows, warm natural grade, soft shadow, sunlight as the accent. Natural color, true blacks, detail in highlights and shadows, fine grain, no glow filter.\nExposure stays fixed inside each shot.\n\nCAMERA RHYTHM\n3 shots, 2 hard cuts, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 14-02 | 00–04s | THE WINDOW OPENS\nREFS: @REF-003/V28, @CHR-003/V01, @CHR-004/V01, @LOC-008/V04\nFrom behind the girl at her height. On frame right the mother pulls the window open and wind lifts the curtain. The girl runs three quick steps to the desk, climbs onto the chair and takes a yellow pencil from the cup.\n\nSHOT 14-03 | 04–10s | THE LAST RAY\nREFS: @REF-003/V30, @CHR-003/V01, @LOC-009/V02, @PRP-002/V01, @PRP-003/V01\nClose, almost straight down from above the desk. Her left hand holds the paper flat. Her right hand sets the yellow pencil into the empty gap at the upper right of the sun and draws the missing ray from the sun outward, one long stroke, then goes over it twice more, firm and quick, until it is as thick and yellow as the others. The gap is closed, the sun has all its rays. The hand lifts the pencil out of the picture. The whole finished sun stays in frame.\n\nSHOT 14-03A | 10–15s | THE SMILE\nREFS: @REF-004/V20, @CHR-003/V01, @LOC-009/V02, @PRP-002/V02\nMedium close-up at her eye level in three-quarter view. She looks at her finished sun, tilts her head, and a wide, proud, real child's smile opens over her whole face. She lifts the paper a little with both hands into the sunlight and breathes out, delighted. Hold on her smile.\n\nSOUND\nA window latch, curtain in the wind, quick bare feet, pencil on paper, close and loud, then a small happy breath. Birds outside. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-003/V01",
+    "@CHR-004/V01",
+    "@LOC-008/V04",
+    "@LOC-009/V02",
+    "@PRP-002/V01",
+    "@PRP-002/V02",
+    "@PRP-003/V01",
+    "@REF-003/V28",
+    "@REF-003/V30",
+    "@REF-004/V20"
+  ],
+  "sentRefs": [
+    "@CHR-003/V01",
+    "@CHR-004/V01",
+    "@LOC-008/V04",
+    "@LOC-009/V02",
+    "@PRP-002/V01",
+    "@PRP-002/V02",
+    "@PRP-003/V01",
+    "@REF-003/V28",
+    "@REF-003/V30",
+    "@REF-004/V20"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-04T15:01:58.008Z",
+  "createdAt": "2026-12-28T15:02:04.222Z",
+  "costCredits": null,
+  "costUsd": 1.7655,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd2a-ca3a-71f3-8812-d4d2f89fa4aa/2d3384fc-dfdf-4213-bc2a-bdf85810c2f6.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bd2a-ca3a-71f3-8812-d4d2f89fa4aa",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bd2a-ca3a-71f3-8812-d4d2f89fa4aa/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bd2a-ca3a-71f3-8812-d4d2f89fa4aa/cancel",
+    "expires_at": "2027-01-04T15:01:58.008897+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd2a-ca3a-71f3-8812-d4d2f89fa4aa/2d3384fc-dfdf-4213-bc2a-bdf85810c2f6.mp4"
+    }
+  }
+}

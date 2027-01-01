@@ -1,0 +1,75 @@
+{
+  "jobId": "J-20261230-TIS",
+  "parentJobId": null,
+  "hfJobId": "7b8d42db-2692-4933-afb6-f33e8ae2b432",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Corrections Three",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_myadl0el7gzvl",
+    "genId": "gmyadl7zahj9",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Corrections Three",
+      "description": "Officers with jackets, happy policewoman with the closed curtain, chief at the open window"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Edit picture 1. Keep EXACTLY the same street, camera, light, truck, scooter, van, house, and keep the older man in the navy jacket at the left exactly as he is, with the orange jacket on the ground.\r\n\r\nChange only the YOUNGER man at the truck: he stands upright now beside the right rear corner of the truck, turned to the RIGHT and half away from us, completely dressed in plain charcoal-grey field trousers, boots and a charcoal-grey field jacket; only the orange high-visibility work JACKET still hangs on his left arm, he fights with the sleeve that is caught at his glove and shakes the arm impatiently. No orange trousers. His pose is completely different from the older man.\r\n\r\nReal 35mm film still, night after rain, true blacks, visible grain, no glow, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.",
+  "basePrompt": "Edit picture 1. Keep EXACTLY the same street, camera, light, truck, scooter, van, house, and keep the older man in the navy jacket at the left exactly as he is, with the orange jacket on the ground.\r\n\r\nChange only the YOUNGER man at the truck: he stands upright now beside the right rear corner of the truck, turned to the RIGHT and half away from us, completely dressed in plain charcoal-grey field trousers, boots and a charcoal-grey field jacket; only the orange high-visibility work JACKET still hangs on his left arm, he fights with the sleeve that is caught at his glove and shakes the arm impatiently. No orange trousers. His pose is completely different from the older man.\r\n\r\nReal 35mm film still, night after rain, true blacks, visible grain, no glow, no text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_myadl0el7gzvl/u1"
+  ],
+  "sentRefs": [
+    "studio:ss_myadl0el7gzvl/u1"
+  ],
+  "createdAt": "2026-12-30T16:55:46.745Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_165511_7b8d42db-2692-4933-afb6-f33e8ae2b432.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T16:55:11.650724Z",
+      "display_name": "Seedream 5.5",
+      "id": "7b8d42db-2692-4933-afb6-f33e8ae2b432",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/938cd1b3-31f4-4f3a-9407-899b30ee6c00.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "7c759107-8c37-4e7b-85e2-e51a448245d1",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/7c759107-8c37-4e7b-85e2-e51a448245d1.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Edit picture 1. Keep EXACTLY the same street, camera, light, truck, scooter, van, house, and keep the older man in the navy jacket at the left exactly as he is, with the orange jacket on the ground.\r\n\r\nChange only the YOUNGER man at the truck: he stands upright now beside the right rear corner of the truck, turned to the RIGHT and half away from us, completely dressed in plain charcoal-grey field trousers, boots and a charcoal-grey field jacket; only the orange high-visibility work JACKET still hangs on his left arm, he fights with the sleeve that is caught at his glove and shakes the arm impatiently. No orange trousers. His pose is completely different from the older man.\r\n\r\nReal 35mm film still, night after rain, true blacks, visible grain, no glow, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_165511_7b8d42db-2692-4933-afb6-f33e8ae2b432.png",
+      "status": "completed"
+    }
+  ]
+}

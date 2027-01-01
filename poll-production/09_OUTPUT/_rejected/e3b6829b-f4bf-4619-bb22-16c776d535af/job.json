@@ -1,0 +1,95 @@
+{
+  "jobId": "J-20261230-2N4",
+  "parentJobId": null,
+  "hfJobId": "e3b6829b-f4bf-4619-bb22-16c776d535af",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Phone In Car And Moscow From Above",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_mya4ztepfnfql",
+    "genId": "gmya52edsx52",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Phone In Car And Moscow From Above",
+      "description": "Over the chief shoulder onto his phone, and the suspect in Moscow photographed from a high floor"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Real 35mm film still, winter day in Moscow, overcast, light snow is falling. Secret surveillance picture, taken from an open window on the THIRTEENTH FLOOR of a building beside the square, looking extremely steeply DOWN. Extreme high angle, about 65 degrees down, 50mm lens.\r\n\r\nFar below us the same place as in picture 1: the snowy square near Saint Basil's Cathedral, the grey-green small kiosk with snow on its roof, trodden snow with dark footpaths and wet grey cobblestones, metal barriers, street lamps. We see the roof of the kiosk, the tops of hats, shoulders and long shadows without sun, people in dark winter coats and fur hats as small figures from above, some walk, a few with umbrellas. At the top edge of the picture, in perspective from above, the colored onion domes of Saint Basil's Cathedral and a piece of the red Kremlin wall, so that everybody knows at once where we are.\r\n\r\nBeside the kiosk, a little right of the centre, stands small and alone the man of picture 1 and picture 2: grey wavy hair, no hat, olive-green long parka, black trousers, black boots, a white paper cup in his hands. He is only about one eighth of the picture high, but clearly the one person who stands still. He does not know that he is watched.\r\n\r\nAt the lower left corner, very near and completely out of focus, the edge of the snowy window ledge and a piece of the dark window frame of the thirteenth floor: we feel the great height.\r\n\r\nSnowflakes between us and the ground, some near and blurred. Cold grey daylight, natural restrained color, real 35mm grain, real dirt in the snow. No drone look, no miniature effect, no fisheye, no text, no readable signs, no frame marks, no clean digital look.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+  "basePrompt": "Real 35mm film still, winter day in Moscow, overcast, light snow is falling. Secret surveillance picture, taken from an open window on the THIRTEENTH FLOOR of a building beside the square, looking extremely steeply DOWN. Extreme high angle, about 65 degrees down, 50mm lens.\r\n\r\nFar below us the same place as in picture 1: the snowy square near Saint Basil's Cathedral, the grey-green small kiosk with snow on its roof, trodden snow with dark footpaths and wet grey cobblestones, metal barriers, street lamps. We see the roof of the kiosk, the tops of hats, shoulders and long shadows without sun, people in dark winter coats and fur hats as small figures from above, some walk, a few with umbrellas. At the top edge of the picture, in perspective from above, the colored onion domes of Saint Basil's Cathedral and a piece of the red Kremlin wall, so that everybody knows at once where we are.\r\n\r\nBeside the kiosk, a little right of the centre, stands small and alone the man of picture 1 and picture 2: grey wavy hair, no hat, olive-green long parka, black trousers, black boots, a white paper cup in his hands. He is only about one eighth of the picture high, but clearly the one person who stands still. He does not know that he is watched.\r\n\r\nAt the lower left corner, very near and completely out of focus, the edge of the snowy window ledge and a piece of the dark window frame of the thirteenth floor: we feel the great height.\r\n\r\nSnowflakes between us and the ground, some near and blurred. Cold grey daylight, natural restrained color, real 35mm grain, real dirt in the snow. No drone look, no miniature effect, no fisheye, no text, no readable signs, no frame marks, no clean digital look.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_mya4ztepfnfql/u4",
+    "studio:ss_mya4ztepfnfql/u5",
+    "studio:ss_mya4ztepfnfql/u6"
+  ],
+  "sentRefs": [
+    "studio:ss_mya4ztepfnfql/u4",
+    "studio:ss_mya4ztepfnfql/u5",
+    "studio:ss_mya4ztepfnfql/u6"
+  ],
+  "createdAt": "2026-12-30T12:57:35.922Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_125657_e3b6829b-f4bf-4619-bb22-16c776d535af.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T12:56:57.823989Z",
+      "display_name": "Seedream 5.5",
+      "id": "e3b6829b-f4bf-4619-bb22-16c776d535af",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/38e67e8a-6727-4631-92aa-6d75c0277270.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "9c2573a8-b3ed-4856-85a5-012d9f9e9517",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/9c2573a8-b3ed-4856-85a5-012d9f9e9517.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "117505b9-ea3d-48a2-85dd-8e9ff8c54a14",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/117505b9-ea3d-48a2-85dd-8e9ff8c54a14.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "b08e23b3-b63c-4f6c-8adb-608724092a5b",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/b08e23b3-b63c-4f6c-8adb-608724092a5b.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Real 35mm film still, winter day in Moscow, overcast, light snow is falling. Secret surveillance picture, taken from an open window on the THIRTEENTH FLOOR of a building beside the square, looking extremely steeply DOWN. Extreme high angle, about 65 degrees down, 50mm lens.\r\n\r\nFar below us the same place as in picture 1: the snowy square near Saint Basil's Cathedral, the grey-green small kiosk with snow on its roof, trodden snow with dark footpaths and wet grey cobblestones, metal barriers, street lamps. We see the roof of the kiosk, the tops of hats, shoulders and long shadows without sun, people in dark winter coats and fur hats as small figures from above, some walk, a few with umbrellas. At the top edge of the picture, in perspective from above, the colored onion domes of Saint Basil's Cathedral and a piece of the red Kremlin wall, so that everybody knows at once where we are.\r\n\r\nBeside the kiosk, a little right of the centre, stands small and alone the man of picture 1 and picture 2: grey wavy hair, no hat, olive-green long parka, black trousers, black boots, a white paper cup in his hands. He is only about one eighth of the picture high, but clearly the one person who stands still. He does not know that he is watched.\r\n\r\nAt the lower left corner, very near and completely out of focus, the edge of the snowy window ledge and a piece of the dark window frame of the thirteenth floor: we feel the great height.\r\n\r\nSnowflakes between us and the ground, some near and blurred. Cold grey daylight, natural restrained color, real 35mm grain, real dirt in the snow. No drone look, no miniature effect, no fisheye, no text, no readable signs, no frame marks, no clean digital look.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_125657_e3b6829b-f4bf-4619-bb22-16c776d535af.png",
+      "status": "completed"
+    }
+  ]
+}

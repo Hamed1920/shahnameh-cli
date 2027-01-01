@@ -1,0 +1,55 @@
+{
+  "jobId": "J-20261230-CID",
+  "parentJobId": null,
+  "hfJobId": "01a2c7db-37d3-7b6f-9bea-1b9b7a3d631a",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 13B_v2",
+  "target": "PP-EP002-SC037-SH0020",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 13B_v2 | THE MESSAGE IS SENT\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe policewoman in the morning: dark hair tied back, black field jacket — <<<image_1>>>\nThe mother at the window, far away and small: burgundy sweater, dark pinned-up hair — <<<image_2>>>\n\nPLACES AND FRAMES\nFirst frame: exactly this woman, this low angle, this light, the house behind her, the small window on the third floor — <<<image_3>>>\n\nSTART BLOCK\n\nSITUATION\nEarly morning. The operation is over, everybody lives, and now her daughter has answered. For the first time in this night she is simply a happy mother. High up behind her, by the way, another mother opens a curtain.\n\nCAMERA\nOne long floating take, 16-18mm lens, very near: the camera is weightless and curious, it drifts, circles, comes so near that hair and cloth nearly touch the lens, breathes with the person, it NEVER stands still, not for one second. No cut, no zoom, no tripod, no slow motion. It stays low, looks up at her, drifts slowly in a quarter circle around her from left to right and comes nearer to her face.\n\nLOOK\nNatural light ONLY: the low early sun and the open sky, no artificial light, no fill. Mostly against the light or from the side, soft haze, the sun itself may stand in the picture. Ultra wide lens, very near to the people, deep living space, real skin with pores and tired eyes, creased cloth, breath in cold air, natural restrained color, fine grain of real film. No clean digital picture, no beauty light, no text, no captions. The focus is on HER face all the time. The house and the window behind stay soft and out of focus: one only just sees what happens there.\n\nSHOTS\nOne unbroken take.\n00–03.5s: she writes the last word, presses send, looks at the phone and has to laugh, without a sound, the eyes get wet. She presses the phone for a moment against her chest.\n03.5–06s: she puts the phone into the pocket of her jacket, wipes one eye with the back of her hand, breathes out, a big real smile.\n06–10s: she lifts her face into the sun and closes her eyes, the light goes through her loose hair, the camera floats past her cheek. Softly in the background, small, on the third floor: the mother pulls the white curtain aside and lets the morning in. The policewoman does not see it.\n\nSOUND\nA soft tone of a message, cloth, a laugh that is only breath, birds, the first tram far away. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "basePrompt": "PLAN 13B_v2 | THE MESSAGE IS SENT\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe policewoman in the morning: dark hair tied back, black field jacket — @CHR-002/V03\nThe mother at the window, far away and small: burgundy sweater, dark pinned-up hair — @CHR-004/V01\n\nPLACES AND FRAMES\nFirst frame: exactly this woman, this low angle, this light, the house behind her, the small window on the third floor — @LOC-040/V03\n\nSTART BLOCK\n\nSITUATION\nEarly morning. The operation is over, everybody lives, and now her daughter has answered. For the first time in this night she is simply a happy mother. High up behind her, by the way, another mother opens a curtain.\n\nCAMERA\nOne long floating take, 16-18mm lens, very near: the camera is weightless and curious, it drifts, circles, comes so near that hair and cloth nearly touch the lens, breathes with the person, it NEVER stands still, not for one second. No cut, no zoom, no tripod, no slow motion. It stays low, looks up at her, drifts slowly in a quarter circle around her from left to right and comes nearer to her face.\n\nLOOK\nNatural light ONLY: the low early sun and the open sky, no artificial light, no fill. Mostly against the light or from the side, soft haze, the sun itself may stand in the picture. Ultra wide lens, very near to the people, deep living space, real skin with pores and tired eyes, creased cloth, breath in cold air, natural restrained color, fine grain of real film. No clean digital picture, no beauty light, no text, no captions. The focus is on HER face all the time. The house and the window behind stay soft and out of focus: one only just sees what happens there.\n\nSHOTS\nOne unbroken take.\n00–03.5s: she writes the last word, presses send, looks at the phone and has to laugh, without a sound, the eyes get wet. She presses the phone for a moment against her chest.\n03.5–06s: she puts the phone into the pocket of her jacket, wipes one eye with the back of her hand, breathes out, a big real smile.\n06–10s: she lifts her face into the sun and closes her eyes, the light goes through her loose hair, the camera floats past her cheek. Softly in the background, small, on the third floor: the mother pulls the white curtain aside and lets the morning in. The policewoman does not see it.\n\nSOUND\nA soft tone of a message, cloth, a laugh that is only breath, birds, the first tram far away. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 10,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-002/V03",
+    "@CHR-004/V01",
+    "@LOC-040/V03"
+  ],
+  "sentRefs": [
+    "@CHR-002/V03",
+    "@CHR-004/V01",
+    "@LOC-040/V03"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-06T16:50:43.708Z",
+  "createdAt": "2026-12-30T16:50:47.823Z",
+  "costCredits": null,
+  "costUsd": 1.177,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c7db-37d3-7b6f-9bea-1b9b7a3d631a/6047c22d-c259-4606-b58c-88b392ac7e0f.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c7db-37d3-7b6f-9bea-1b9b7a3d631a",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c7db-37d3-7b6f-9bea-1b9b7a3d631a/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c7db-37d3-7b6f-9bea-1b9b7a3d631a/cancel",
+    "expires_at": "2027-01-06T16:50:43.708621+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c7db-37d3-7b6f-9bea-1b9b7a3d631a/6047c22d-c259-4606-b58c-88b392ac7e0f.mp4"
+    }
+  }
+}

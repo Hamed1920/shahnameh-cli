@@ -1,0 +1,53 @@
+{
+  "jobId": "J-20261229-V8Z",
+  "parentJobId": null,
+  "hfJobId": "01a2c0e7-0691-7e1d-a609-e5ef5a8df81d",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 05D_v1",
+  "target": "PP-EP002-SC014-SH0040",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 05D_v1 | FROM WINDOW TO WINDOW\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are never shown as photographs, sheets or grids. Compose every shot new, as written below; do NOT copy the framing, layout or camera position of any picture.\n\nSTYLE\nHeat palette and image texture ONLY, not its layout, not its buildings, not its people — <<<image_1>>>\nHow a human body glows, ONLY color and softness — <<<image_2>>>\n\nSTART BLOCK\n\nSITUATION\nNight. A watcher on the roof on the other side of the alley follows the middle floor of an old apartment house with a very long thermal lens. First the window of a family, then the wall, then the window of the suspects. Everything is seen from outside, from far away, through old window frames, thin curtains and the bars of a balcony railing. The walls are closed and solid, with plaster cracks, a drain pipe and an air conditioner that glows a little.\n\nTHERMAL STYLE\nFull-frame thermal surveillance image in an inferno heat palette. Cold areas are near-black indigo and deep violet. Warm areas go from magenta-red to burning orange, and the hottest cores are bright yellow. No other colors in the heat image.\nPeople are soft glowing heat silhouettes: hottest in the head and chest, cooler toward hands and feet, edges blurred and bleeding into the dark. No faces, no eyes, no hair detail, no skin tone, no fabric texture. Adult and child are told apart only by size and posture.\nBuildings: dark violet roofs, walls in dim orange, windows glowing yellow-orange, street lamps and car engines as small hot points, faint warm reflections on wet asphalt.\nImage texture: long-lens sensor softness, fine horizontal scan lines, light sensor noise, slight heat shimmer. Natural human movement, feet on the floor.\nOverlay: one very thin pale cyan frame line with small corner marks and tiny crosshair ticks. No text, no numbers, no logos.\nIt must look like a real image from a real military long-range camera on a police drone or a far roof, filmed in a real city.\n\nAVOID\nGrey or white-hot monochrome, green night vision, rainbow palette, visible faces, X-ray or skeleton look, flat vector silhouettes, hard cut-out edges, cartoon, diagram or infographic look, a wall cut open like a dolls' house, readable text.\n\nCAMERA\nA 600 mm long lens, compressed and shallow, hand-guided on a roof edge: it trembles, breathes, hunts for focus. The blurred edge of a chimney and bare branches slide through the foreground.\n\nSHOTS\nOne unbroken shot, one slow pan from left to right.\n\nSHOT 05D-01 | 00–10s | THE DISTANCE\n00–04s: the family window with its frame, about half as wide as the picture, dark wall around it. Behind the curtain a small child sits bent over a table, her arm moves, she is drawing. The tall figure of her mother comes from the depth of the room, stops behind her, slowly lays one hand on her head. Two soft glows melt into one. The figures are about one third of the picture height, never cut by the frame of the picture.\n04–07s: the lens leaves them and pans slowly to the right over the cold dark outer wall: pipe, cracks, cables, emptiness. We feel how thin the distance is.\n07–10s: the next window. One man stands motionless with his back to the glass, very hot head and shoulders. Behind him two others lean over a table; on it a bag, completely cold, a black hole in the heat. The standing man slowly turns his head toward the wall behind which the family lives. The lens trembles and holds.\n\nSOUND\nWind on a roof, a cable that hums, one quiet breath of the watcher. NO MUSIC. NO DIALOGUE, NO VOICES.\n\nEND BLOCK",
+  "basePrompt": "PLAN 05D_v1 | FROM WINDOW TO WINDOW\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are never shown as photographs, sheets or grids. Compose every shot new, as written below; do NOT copy the framing, layout or camera position of any picture.\n\nSTYLE\nHeat palette and image texture ONLY, not its layout, not its buildings, not its people — @LOC-023/V03\nHow a human body glows, ONLY color and softness — @LOC-023/V05\n\nSTART BLOCK\n\nSITUATION\nNight. A watcher on the roof on the other side of the alley follows the middle floor of an old apartment house with a very long thermal lens. First the window of a family, then the wall, then the window of the suspects. Everything is seen from outside, from far away, through old window frames, thin curtains and the bars of a balcony railing. The walls are closed and solid, with plaster cracks, a drain pipe and an air conditioner that glows a little.\n\nTHERMAL STYLE\nFull-frame thermal surveillance image in an inferno heat palette. Cold areas are near-black indigo and deep violet. Warm areas go from magenta-red to burning orange, and the hottest cores are bright yellow. No other colors in the heat image.\nPeople are soft glowing heat silhouettes: hottest in the head and chest, cooler toward hands and feet, edges blurred and bleeding into the dark. No faces, no eyes, no hair detail, no skin tone, no fabric texture. Adult and child are told apart only by size and posture.\nBuildings: dark violet roofs, walls in dim orange, windows glowing yellow-orange, street lamps and car engines as small hot points, faint warm reflections on wet asphalt.\nImage texture: long-lens sensor softness, fine horizontal scan lines, light sensor noise, slight heat shimmer. Natural human movement, feet on the floor.\nOverlay: one very thin pale cyan frame line with small corner marks and tiny crosshair ticks. No text, no numbers, no logos.\nIt must look like a real image from a real military long-range camera on a police drone or a far roof, filmed in a real city.\n\nAVOID\nGrey or white-hot monochrome, green night vision, rainbow palette, visible faces, X-ray or skeleton look, flat vector silhouettes, hard cut-out edges, cartoon, diagram or infographic look, a wall cut open like a dolls' house, readable text.\n\nCAMERA\nA 600 mm long lens, compressed and shallow, hand-guided on a roof edge: it trembles, breathes, hunts for focus. The blurred edge of a chimney and bare branches slide through the foreground.\n\nSHOTS\nOne unbroken shot, one slow pan from left to right.\n\nSHOT 05D-01 | 00–10s | THE DISTANCE\n00–04s: the family window with its frame, about half as wide as the picture, dark wall around it. Behind the curtain a small child sits bent over a table, her arm moves, she is drawing. The tall figure of her mother comes from the depth of the room, stops behind her, slowly lays one hand on her head. Two soft glows melt into one. The figures are about one third of the picture height, never cut by the frame of the picture.\n04–07s: the lens leaves them and pans slowly to the right over the cold dark outer wall: pipe, cracks, cables, emptiness. We feel how thin the distance is.\n07–10s: the next window. One man stands motionless with his back to the glass, very hot head and shoulders. Behind him two others lean over a table; on it a bag, completely cold, a black hole in the heat. The standing man slowly turns his head toward the wall behind which the family lives. The lens trembles and holds.\n\nSOUND\nWind on a roof, a cable that hums, one quiet breath of the watcher. NO MUSIC. NO DIALOGUE, NO VOICES.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 10,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@LOC-023/V03",
+    "@LOC-023/V05"
+  ],
+  "sentRefs": [
+    "@LOC-023/V03",
+    "@LOC-023/V05"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-05T08:26:13.938Z",
+  "createdAt": "2026-12-29T08:26:23.138Z",
+  "costCredits": null,
+  "costUsd": 1.177,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c0e7-0691-7e1d-a609-e5ef5a8df81d/9c8f72dc-4ccd-4299-903e-8d618aeca0e4.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c0e7-0691-7e1d-a609-e5ef5a8df81d",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c0e7-0691-7e1d-a609-e5ef5a8df81d/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c0e7-0691-7e1d-a609-e5ef5a8df81d/cancel",
+    "expires_at": "2027-01-05T08:26:13.938052+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c0e7-0691-7e1d-a609-e5ef5a8df81d/9c8f72dc-4ccd-4299-903e-8d618aeca0e4.mp4"
+    }
+  }
+}

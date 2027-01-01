@@ -1,0 +1,56 @@
+{
+  "jobId": "J-20261229-CSQ",
+  "parentJobId": "J-20261228-XOT",
+  "hfJobId": "01a2c16b-3640-7403-a4d4-ae3083cb4012",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 15_v4",
+  "target": "PP-EP002-SC040-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 15_v4 | HER SUN\nDURATION 12 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe eight-year-old girl — <<<image_1>>>\nThe girl's mother — <<<image_2>>>\n\nPROPS\nThe finished sun drawing — <<<image_3>>>\n\nSTART BLOCK\n\nSITUATION\nEarly sunny morning. The living room window of an old apartment house, seen from outside in the air, one arm's length from the glass: weathered sand-colored plaster, an old white painted wooden window frame. A small ordinary Turkish flag, plain red with one white crescent and one white five-pointed star, hangs on a short pole beside this window. The people are LARGE in the picture, never small and far away.\n\nCAMERA AND LIGHT\nOne wide lens, 18 to 24 mm, kept a hand's width to one meter from the people, moving all the time in one soft unbroken flow: it glides around them, slips past a shoulder, goes from a face to the hands and to the sky and back, passes from one person to the next. Only natural light: the low early sun is behind or beside the people, warm rims in the hair, sun stars between leaves and roofs, soft bounced light on faces, haze and breath in the air. Deep focus, big sky, wind in hair, cloth and leaves. No tripod, no static frame, no zoom, no artificial light. Quiet, tender, alive.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nSHOTS\nOne unbroken shot.\n\nSHOT 15-01 | 00–12s | HER SUN\n20mm, one unbroken floating shot, always within one meter of the window.\n00–04s: we start very close on the yellow sun drawing pressed against the glass, small fingers spread on both sides of it, the reflection of sky and leaves sliding over it. The camera floats up and around the paper to the girl's face right behind the glass, it fills half the picture; she laughs, her breath makes a small cloud on the pane.\n04–08s: the camera keeps gliding past the frame, her mother comes out of the dark room into the sunlight, puts both arms around her from behind, lays her cheek on her hair and closes her eyes. Both faces close and large, the low sun warm on their skin.\n08–12s: wind. The curtain blows out of the open window half, the camera drifts back a little and turns with the wind, the red flag flies up right in front of the lens, sunlight shines through the cloth, crescent and star, and behind it, soft, the two laughing faces and the yellow sun.\n\nSOUND\nWind, cloth, a laugh behind glass, birds, the street far below. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 15_v4 | HER SUN\nDURATION 12 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe eight-year-old girl — @CHR-003/V01\nThe girl's mother — @CHR-004/V01\n\nPROPS\nThe finished sun drawing — @PRP-002/V02\n\nSTART BLOCK\n\nSITUATION\nEarly sunny morning. The living room window of an old apartment house, seen from outside in the air, one arm's length from the glass: weathered sand-colored plaster, an old white painted wooden window frame. A small ordinary Turkish flag, plain red with one white crescent and one white five-pointed star, hangs on a short pole beside this window. The people are LARGE in the picture, never small and far away.\n\nCAMERA AND LIGHT\nOne wide lens, 18 to 24 mm, kept a hand's width to one meter from the people, moving all the time in one soft unbroken flow: it glides around them, slips past a shoulder, goes from a face to the hands and to the sky and back, passes from one person to the next. Only natural light: the low early sun is behind or beside the people, warm rims in the hair, sun stars between leaves and roofs, soft bounced light on faces, haze and breath in the air. Deep focus, big sky, wind in hair, cloth and leaves. No tripod, no static frame, no zoom, no artificial light. Quiet, tender, alive.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nSHOTS\nOne unbroken shot.\n\nSHOT 15-01 | 00–12s | HER SUN\n20mm, one unbroken floating shot, always within one meter of the window.\n00–04s: we start very close on the yellow sun drawing pressed against the glass, small fingers spread on both sides of it, the reflection of sky and leaves sliding over it. The camera floats up and around the paper to the girl's face right behind the glass, it fills half the picture; she laughs, her breath makes a small cloud on the pane.\n04–08s: the camera keeps gliding past the frame, her mother comes out of the dark room into the sunlight, puts both arms around her from behind, lays her cheek on her hair and closes her eyes. Both faces close and large, the low sun warm on their skin.\n08–12s: wind. The curtain blows out of the open window half, the camera drifts back a little and turns with the wind, the red flag flies up right in front of the lens, sunlight shines through the cloth, crescent and star, and behind it, soft, the two laughing faces and the yellow sun.\n\nSOUND\nWind, cloth, a laugh behind glass, birds, the street far below. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 12,
+    "generate_audio": true,
+    "resolution": "1080p"
+  },
+  "refs": [
+    "@CHR-003/V01",
+    "@CHR-004/V01",
+    "@PRP-002/V02"
+  ],
+  "sentRefs": [
+    "@CHR-003/V01",
+    "@CHR-004/V01",
+    "@PRP-002/V02"
+  ],
+  "convertedFrom": "01a2bdbd-f7db-70ce-8832-e2af79a812b7",
+  "finalVersion": 1,
+  "fromAttempt": 5,
+  "createdAt": "2026-12-29T10:51:51.649Z",
+  "costCredits": null,
+  "costUsd": 5.476,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c16b-3640-7403-a4d4-ae3083cb4012/fc8a2c60-5c40-4c43-95cd-020be69c1a3c.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c16b-3640-7403-a4d4-ae3083cb4012",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c16b-3640-7403-a4d4-ae3083cb4012/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c16b-3640-7403-a4d4-ae3083cb4012/cancel",
+    "expires_at": "2027-01-05T10:51:44.783299+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c16b-3640-7403-a4d4-ae3083cb4012/fc8a2c60-5c40-4c43-95cd-020be69c1a3c.mp4"
+    }
+  }
+}

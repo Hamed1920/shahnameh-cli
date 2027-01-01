@@ -1,0 +1,104 @@
+{
+  "jobId": "J-20261228-B90",
+  "parentJobId": null,
+  "hfJobId": "0251c6bd-f8ac-4f34-a57f-c45d2f43d6d5",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Revision Plates",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my7d3mcs9a894",
+    "genId": "gmy7etsdjbam",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Revision Plates"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Edit the first picture. Keep the old plaster wall, the two white wooden windows, the open left window, the red cloth of the small flag at the left edge, the morning sun and the framing. Change only the two people behind the closed right window: they stand close to the glass and are clearly lit by the warm morning sun. The eight-year-old girl of the second picture, same face, dark hair to the shoulders, cream floral pajamas, holds her finished drawing of a big yellow sun with a full circle of rays against the glass at chest height, so that her whole face is visible above it, and laughs with a wide, happy, real child's smile. Her mother of the third picture stands behind her, a hand on her shoulder, and smiles warmly too. Both are a little larger in the window than before. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.\n<<<image_4>>> is an attached reference picture; follow it.",
+  "basePrompt": "Edit the first picture. Keep the old plaster wall, the two white wooden windows, the open left window, the red cloth of the small flag at the left edge, the morning sun and the framing. Change only the two people behind the closed right window: they stand close to the glass and are clearly lit by the warm morning sun. The eight-year-old girl of the second picture, same face, dark hair to the shoulders, cream floral pajamas, holds her finished drawing of a big yellow sun with a full circle of rays against the glass at chest height, so that her whole face is visible above it, and laughs with a wide, happy, real child's smile. Her mother of the third picture stands behind her, a hand on her shoulder, and smiles warmly too. Both are a little larger in the window than before. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_my7d3mcs9a894/u139",
+    "studio:ss_my7d3mcs9a894/u140",
+    "studio:ss_my7d3mcs9a894/u141",
+    "studio:ss_my7d3mcs9a894/u142"
+  ],
+  "sentRefs": [
+    "studio:ss_my7d3mcs9a894/u139",
+    "studio:ss_my7d3mcs9a894/u140",
+    "studio:ss_my7d3mcs9a894/u141",
+    "studio:ss_my7d3mcs9a894/u142"
+  ],
+  "createdAt": "2026-12-28T15:09:02.510Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261228_150830_0251c6bd-f8ac-4f34-a57f-c45d2f43d6d5.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-28T15:08:30.402623Z",
+      "display_name": "Seedream 5.5",
+      "id": "0251c6bd-f8ac-4f34-a57f-c45d2f43d6d5",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/34704033-ff15-4180-b7b5-f7ded228eb55.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "d4f2e49a-41e2-491e-81a4-6007f66119f5",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/d4f2e49a-41e2-491e-81a4-6007f66119f5.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "6c68d960-7d44-4db7-837a-397fa4f759eb",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/6c68d960-7d44-4db7-837a-397fa4f759eb.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "af33272b-132b-416f-92b0-1ded7b00e1ec",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/af33272b-132b-416f-92b0-1ded7b00e1ec.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "8ed6a617-7381-49c6-b2da-05463ae5de34",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/8ed6a617-7381-49c6-b2da-05463ae5de34.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Edit the first picture. Keep the old plaster wall, the two white wooden windows, the open left window, the red cloth of the small flag at the left edge, the morning sun and the framing. Change only the two people behind the closed right window: they stand close to the glass and are clearly lit by the warm morning sun. The eight-year-old girl of the second picture, same face, dark hair to the shoulders, cream floral pajamas, holds her finished drawing of a big yellow sun with a full circle of rays against the glass at chest height, so that her whole face is visible above it, and laughs with a wide, happy, real child's smile. Her mother of the third picture stands behind her, a hand on her shoulder, and smiles warmly too. Both are a little larger in the window than before. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.\n<<<image_4>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261228_150830_0251c6bd-f8ac-4f34-a57f-c45d2f43d6d5.png",
+      "status": "completed"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "jobId": "J-20261230-XJ7",
+  "parentJobId": null,
+  "hfJobId": "01a2c7ac-504f-7eff-a734-92b858b953b8",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 11C_v1",
+  "target": "PP-EP002-SC032-SH0020",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 11C_v1 | INTO THE LENS\nDURATION 6 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe photographer: young man, short black hair, stubble, charcoal field jacket — <<<image_1>>>\n\nPLACES AND FRAMES\nFirst frame: exactly this frontal view into the camera lens — <<<image_2>>>\n\nSTART BLOCK\n\nSITUATION\nNight, after the arrest. We are the one who is photographed. The police photographer points his camera straight at us and fires the flash.\n\nCAMERA\nWe stand still in front of him and look into the lens, 50mm, frontal; only our own breath moves the picture a little. No cut.\n\nLOOK\nReal 35mm film footage, night: true blacks, visible grain. Each flash is a real camera flash: for one tenth of a second hard white light bursts from the flash unit towards us, the lens glass sparkles, his face behind it is lit from the bounce, then darkness again and the eye needs a moment. The picture never stays white. No text, no brand names.\n\nSHOTS\nOne unbroken shot.\n00–01s: he brings the camera up to his eye, the lens comes to rest exactly on us. The focus ring turns a little, the glass elements inside the lens move, the reflection slides over the glass.\n01s: FLASH, straight into our eyes. Dark.\n01.3–03s: only the outline of the lens, his fingers wind on, he steps a hand nearer.\n03s: FLASH.\n03.3–04.5s: dark, he turns the camera upright.\n04.5s: FLASH. For one moment we see the aperture blades close in the lens.\n04.7–06s: darkness returns, the small red ready light of the flash glows, he looks over the camera at us, cold.\n\nSOUND\nA hard shutter and the pop of the flash three times, the thin rising whine of the flash charging, breath. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "basePrompt": "PLAN 11C_v1 | INTO THE LENS\nDURATION 6 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe photographer: young man, short black hair, stubble, charcoal field jacket — @CHR-010/V02\n\nPLACES AND FRAMES\nFirst frame: exactly this frontal view into the camera lens — @LOC-037/V09\n\nSTART BLOCK\n\nSITUATION\nNight, after the arrest. We are the one who is photographed. The police photographer points his camera straight at us and fires the flash.\n\nCAMERA\nWe stand still in front of him and look into the lens, 50mm, frontal; only our own breath moves the picture a little. No cut.\n\nLOOK\nReal 35mm film footage, night: true blacks, visible grain. Each flash is a real camera flash: for one tenth of a second hard white light bursts from the flash unit towards us, the lens glass sparkles, his face behind it is lit from the bounce, then darkness again and the eye needs a moment. The picture never stays white. No text, no brand names.\n\nSHOTS\nOne unbroken shot.\n00–01s: he brings the camera up to his eye, the lens comes to rest exactly on us. The focus ring turns a little, the glass elements inside the lens move, the reflection slides over the glass.\n01s: FLASH, straight into our eyes. Dark.\n01.3–03s: only the outline of the lens, his fingers wind on, he steps a hand nearer.\n03s: FLASH.\n03.3–04.5s: dark, he turns the camera upright.\n04.5s: FLASH. For one moment we see the aperture blades close in the lens.\n04.7–06s: darkness returns, the small red ready light of the flash glows, he looks over the camera at us, cold.\n\nSOUND\nA hard shutter and the pop of the flash three times, the thin rising whine of the flash charging, breath. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 6,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-010/V02",
+    "@LOC-037/V09"
+  ],
+  "sentRefs": [
+    "@CHR-010/V02",
+    "@LOC-037/V09"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-06T15:59:29.434Z",
+  "createdAt": "2026-12-30T15:59:36.790Z",
+  "costCredits": null,
+  "costUsd": 0.7062,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c7ac-504f-7eff-a734-92b858b953b8/4d80c9b6-fbe9-46ba-a25f-36eb9d799fd7.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c7ac-504f-7eff-a734-92b858b953b8",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c7ac-504f-7eff-a734-92b858b953b8/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c7ac-504f-7eff-a734-92b858b953b8/cancel",
+    "expires_at": "2027-01-06T15:59:29.434399+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c7ac-504f-7eff-a734-92b858b953b8/4d80c9b6-fbe9-46ba-a25f-36eb9d799fd7.mp4"
+    }
+  }
+}

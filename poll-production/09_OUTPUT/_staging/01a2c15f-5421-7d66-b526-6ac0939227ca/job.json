@@ -1,0 +1,64 @@
+{
+  "jobId": "J-20261229-H7W",
+  "parentJobId": "J-20261228-I0F",
+  "hfJobId": "01a2c15f-5421-7d66-b526-6ac0939227ca",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 08_v2",
+  "target": "PP-EP002-SC022-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 08_v2 | THERE IS A CHILD ON THIS FLOOR\nDURATION 5 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 08-04 — <<<image_6>>>\nSHOT 08-05 — <<<image_7>>>\n\nCHARACTER REFERENCES\nThe main suspect — <<<image_1>>>\nThe old man; only his right hand and knee — <<<image_2>>>\n\nLOCATION REFERENCES\nThe suspects' apartment — <<<image_3>>>\n\nPROP REFERENCES\nThe black bag — <<<image_4>>>\n\nVEHICLE REFERENCES\nInside the parked car — <<<image_5>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nSuspects' apartment: the dining table stands on frame left in front of the curtained window, a dark sofa on frame right. The main suspect stands behind the table, facing camera, the open black bag in front of him, the same bag he carried up.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nNight. One weak ceiling lamp in the corridor. The upper stairs are in shadow, with thin bars of light coming through the railing. The suspects' apartment has one weak ceiling lamp. The car is dark except for street light from the right window.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Neutral grade, darkness as the main tone. Light falls from the corridor ceiling and is cut into bars by the railing. The brightest spot is always the thing that matters: the shoes, an eye, the hand. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\n2 shots, 1 hard cut, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 08-04 | 00–02s | TIME IS RUNNING OUT\nREFS: <<<image_6>>>, <<<image_1>>>, <<<image_3>>>, <<<image_4>>>\nMedium shot in the suspects' apartment, camera at the door side of the table. The main suspect rips the zipper of the bag closed and turns fast toward a coat lying on the sofa on frame right. The camera swings right with him. Hard cut as his hand grabs the coat.\nLIGHT: Weak light from above on the bag and his shoulders. He turns out of it into the dark side of the room.\n\nSHOT 08-05 | 02–05s | THE FINGER STOPS\nREFS: <<<image_7>>>, <<<image_2>>>, <<<image_5>>>\nExtreme close-up in the parked car at night, camera locked. The old man's right hand lies on his right knee, frame center, empty. Only the hand, the knee and dark leather are in frame, no window. His index finger taps, twice, steady as a clock. At 03.5s it stops in the air and stays there. Hold on the still hand to the end.\nLIGHT: Deep night. Weak street light from frame right lies along the top of the finger. The rest of the hand is barely visible.\n\nSOUND\nA violent zipper. A finger tapping on cloth, then total silence. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 08_v2 | THERE IS A CHILD ON THIS FLOOR\nDURATION 5 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 08-04 — @REF-002/V15\nSHOT 08-05 — @REF-002/V16\n\nCHARACTER REFERENCES\nThe main suspect — @CHR-012/V05\nThe old man; only his right hand and knee — @CHR-001/V01\n\nLOCATION REFERENCES\nThe suspects' apartment — @LOC-014/V01\n\nPROP REFERENCES\nThe black bag — @PRP-007/V01\n\nVEHICLE REFERENCES\nInside the parked car — @VEH-001/V03\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nSuspects' apartment: the dining table stands on frame left in front of the curtained window, a dark sofa on frame right. The main suspect stands behind the table, facing camera, the open black bag in front of him, the same bag he carried up.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nNight. One weak ceiling lamp in the corridor. The upper stairs are in shadow, with thin bars of light coming through the railing. The suspects' apartment has one weak ceiling lamp. The car is dark except for street light from the right window.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Neutral grade, darkness as the main tone. Light falls from the corridor ceiling and is cut into bars by the railing. The brightest spot is always the thing that matters: the shoes, an eye, the hand. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\n2 shots, 1 hard cut, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 08-04 | 00–02s | TIME IS RUNNING OUT\nREFS: @REF-002/V15, @CHR-012/V05, @LOC-014/V01, @PRP-007/V01\nMedium shot in the suspects' apartment, camera at the door side of the table. The main suspect rips the zipper of the bag closed and turns fast toward a coat lying on the sofa on frame right. The camera swings right with him. Hard cut as his hand grabs the coat.\nLIGHT: Weak light from above on the bag and his shoulders. He turns out of it into the dark side of the room.\n\nSHOT 08-05 | 02–05s | THE FINGER STOPS\nREFS: @REF-002/V16, @CHR-001/V01, @VEH-001/V03\nExtreme close-up in the parked car at night, camera locked. The old man's right hand lies on his right knee, frame center, empty. Only the hand, the knee and dark leather are in frame, no window. His index finger taps, twice, steady as a clock. At 03.5s it stops in the air and stays there. Hold on the still hand to the end.\nLIGHT: Deep night. Weak street light from frame right lies along the top of the finger. The rest of the hand is barely visible.\n\nSOUND\nA violent zipper. A finger tapping on cloth, then total silence. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 5,
+    "generate_audio": true,
+    "resolution": "1080p"
+  },
+  "refs": [
+    "@CHR-012/V05",
+    "@CHR-001/V01",
+    "@LOC-014/V01",
+    "@PRP-007/V01",
+    "@VEH-001/V03",
+    "@REF-002/V15",
+    "@REF-002/V16"
+  ],
+  "sentRefs": [
+    "@CHR-012/V05",
+    "@CHR-001/V01",
+    "@LOC-014/V01",
+    "@PRP-007/V01",
+    "@VEH-001/V03",
+    "@REF-002/V15",
+    "@REF-002/V16"
+  ],
+  "convertedFrom": "01a2bc82-6b35-7390-a73e-0d9a26b636e2",
+  "finalVersion": 1,
+  "fromAttempt": 1,
+  "createdAt": "2026-12-29T10:37:57.675Z",
+  "costCredits": null,
+  "costUsd": 2.282,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c15f-5421-7d66-b526-6ac0939227ca/7bfc9de0-66e8-4c3d-a124-f0116119fff0.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c15f-5421-7d66-b526-6ac0939227ca",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c15f-5421-7d66-b526-6ac0939227ca/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c15f-5421-7d66-b526-6ac0939227ca/cancel",
+    "expires_at": "2027-01-05T10:37:54.644589+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c15f-5421-7d66-b526-6ac0939227ca/7bfc9de0-66e8-4c3d-a124-f0116119fff0.mp4"
+    }
+  }
+}

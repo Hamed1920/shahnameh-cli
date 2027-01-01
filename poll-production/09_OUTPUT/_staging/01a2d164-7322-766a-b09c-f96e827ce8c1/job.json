@@ -1,0 +1,80 @@
+{
+  "jobId": "J-20270101-1Z1",
+  "parentJobId": "J-20261228-71J",
+  "hfJobId": "01a2d164-7322-766a-b09c-f96e827ce8c1",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 09_v2",
+  "target": "PP-EP002-SC024-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 09_v2 | SMOKE AT THE DOOR\nDURATION 12 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 09-01A — <<<image_11>>>\nSHOT 09-01B — <<<image_12>>>\nSHOT 09-01C — <<<image_13>>>\nSHOT 09-02 — <<<image_14>>>\nSHOT 09-03 — <<<image_15>>>\n\nCHARACTER REFERENCES\nThe door guard — <<<image_1>>>\nField officer A, in his field look — <<<image_2>>>\nField officer B, in his field look — <<<image_3>>>\nThe eight-year-old girl — <<<image_4>>>\nThe eight-year-old girl's mother — <<<image_5>>>\n\nLOCATION REFERENCES\nThe middle-floor corridor with two doors facing each other — <<<image_6>>>\nThe eight-year-old girl's desk under the window, at night — <<<image_7>>>\nThe eight-year-old girl's front door, seen from inside — <<<image_8>>>\n\nPROP REFERENCES\nOne pair of pink shoes on the floor in front of the left door — <<<image_9>>>\nThe unfinished sun drawing on the desk — <<<image_10>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nCorridor: left door closed, right door closed, the dark stairwell at the near end. The guard stands alone with his back to the right door. Exactly one pair of child shoes, two shoes and no more, stands on the floor close in front of the left door, side by side, toes pointing at the door.\nField officer A, navy jacket, and field officer B, charcoal jacket, come from the dark stairs behind the guard's shoulder. They are the ones who take him, and their faces and jackets are readable for a moment. The smoke comes from a small grey metal canister that field officer B rolls along the floor.\nGirl's room: the girl sits at the same wooden desk under the window where she drew the sun. The drawing and the pencils lie in front of her. She wears her cream floral pajamas.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nNight. The corridor has one weak ceiling lamp, the stairs beside it are black. The girl's desk is lit by the table lamp at its left, and the hallway of her home by a ceiling lamp. The electrical cabinet is lit by one small lamp from above.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Neutral corridor and basement, brown-amber home. Smoke catches the ceiling light and becomes the brightest surface, then the frame ends in full black. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\n5 shots, 4 hard cuts, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 09-01A | 00–02s | THEY TAKE HIM\nREFS: <<<image_11>>>, <<<image_1>>>, <<<image_2>>>, <<<image_3>>>\nClose-up from the side, tight on three heads and shoulders. Field officer A's gloved hand closes over the guard's mouth from behind, field officer B locks his arm. For half a second all three faces are readable in the light. Then they pull him backward, clumsy and heavy, out of the light and into the black of the stairs. The frame is empty except for the bare wall. Camera locked.\nLIGHT: One lamp from above. They cross out of it and disappear.\n\nSHOT 09-01B | 02–04s | THE CANISTER\nREFS: <<<image_12>>>, <<<image_6>>>\nFloor level, close. A gloved hand releases a small grey metal canister. It rolls along the marble floor toward the lens, white smoke pouring out of it, and stops against the skirting. Cut.\nLIGHT: The smoke catches the ceiling light and turns white.\n\nSHOT 09-01C | 04–06s | THE SHOES\nREFS: <<<image_13>>>, <<<image_9>>>, <<<image_6>>>\nLow close-up at floor height of the foot of the left door: the lower part of the door, its frame, the line of warm light under it, and the one pair of pink shoes, toes to the door. White smoke slides in from frame right along the floor and swallows the two shoes. Cut when they are gone.\nLIGHT: The warm line under the door glows through the smoke for a moment, then fades.\n\nSHOT 09-02 | 06–09s | SHE HEARS IT\nREFS: <<<image_14>>>, <<<image_4>>>, <<<image_7>>>, <<<image_10>>>\nClose side view at desk height, camera at the right end of the desk, the table lamp glowing behind her on the far side and the curtain of the window at the right edge of frame. The girl sits at her desk in profile, bent over the unfinished sun drawing, one finger on the empty gap. A dull thud comes from outside the room. Her finger stops. She lifts her head and turns it away from the window, over her shoulder, toward the dark room behind her. Camera locked. Cut as her head stops turning.\nLIGHT: The lamp behind her draws a warm edge along her hair and cheek and lights the paper. The room she looks into is dark.\n\nSHOT 09-03 | 09–12s | THE WHITE WALL\nREFS: <<<image_15>>>, <<<image_4>>>, <<<image_5>>>, <<<image_8>>>\nThe camera follows the mother and the girl from behind, at the girl's height, fast down the short hallway toward the door. The mother is on frame left, the girl on frame right, hand in hand. The mother pulls the door open with her left hand. The doorway is one solid wall of white smoke. They stop dead and the camera stops with them. The girl moves behind her mother's arm. Hold. Cut out of the stillness.\nLIGHT: The hallway lamp makes the smoke glow white and flat. Against it the mother and the girl are nearly silhouettes.\n\nSOUND\nA quiet corridor hum. A muffled breath, a short scuffle of shoes and cloth, no shouting. A metal can rolling on marble, the hiss of smoke. A dull thud heard through a wall. Running steps, a door handle. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 09_v2 | SMOKE AT THE DOOR\nDURATION 12 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 09-01A — @REF-002/V20\nSHOT 09-01B — @REF-002/V21\nSHOT 09-01C — @REF-002/V22\nSHOT 09-02 — @REF-002/V23\nSHOT 09-03 — @REF-002/V24\n\nCHARACTER REFERENCES\nThe door guard — @CHR-014/V01\nField officer A, in his field look — @CHR-009/V02\nField officer B, in his field look — @CHR-010/V02\nThe eight-year-old girl — @CHR-003/V01\nThe eight-year-old girl's mother — @CHR-004/V01\n\nLOCATION REFERENCES\nThe middle-floor corridor with two doors facing each other — @LOC-005/V01\nThe eight-year-old girl's desk under the window, at night — @LOC-009/V01\nThe eight-year-old girl's front door, seen from inside — @LOC-011/V01\n\nPROP REFERENCES\nOne pair of pink shoes on the floor in front of the left door — @PRP-001/V01\nThe unfinished sun drawing on the desk — @PRP-002/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nCorridor: left door closed, right door closed, the dark stairwell at the near end. The guard stands alone with his back to the right door. Exactly one pair of child shoes, two shoes and no more, stands on the floor close in front of the left door, side by side, toes pointing at the door.\nField officer A, navy jacket, and field officer B, charcoal jacket, come from the dark stairs behind the guard's shoulder. They are the ones who take him, and their faces and jackets are readable for a moment. The smoke comes from a small grey metal canister that field officer B rolls along the floor.\nGirl's room: the girl sits at the same wooden desk under the window where she drew the sun. The drawing and the pencils lie in front of her. She wears her cream floral pajamas.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nNight. The corridor has one weak ceiling lamp, the stairs beside it are black. The girl's desk is lit by the table lamp at its left, and the hallway of her home by a ceiling lamp. The electrical cabinet is lit by one small lamp from above.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Neutral corridor and basement, brown-amber home. Smoke catches the ceiling light and becomes the brightest surface, then the frame ends in full black. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\n5 shots, 4 hard cuts, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 09-01A | 00–02s | THEY TAKE HIM\nREFS: @REF-002/V20, @CHR-014/V01, @CHR-009/V02, @CHR-010/V02\nClose-up from the side, tight on three heads and shoulders. Field officer A's gloved hand closes over the guard's mouth from behind, field officer B locks his arm. For half a second all three faces are readable in the light. Then they pull him backward, clumsy and heavy, out of the light and into the black of the stairs. The frame is empty except for the bare wall. Camera locked.\nLIGHT: One lamp from above. They cross out of it and disappear.\n\nSHOT 09-01B | 02–04s | THE CANISTER\nREFS: @REF-002/V21, @LOC-005/V01\nFloor level, close. A gloved hand releases a small grey metal canister. It rolls along the marble floor toward the lens, white smoke pouring out of it, and stops against the skirting. Cut.\nLIGHT: The smoke catches the ceiling light and turns white.\n\nSHOT 09-01C | 04–06s | THE SHOES\nREFS: @REF-002/V22, @PRP-001/V01, @LOC-005/V01\nLow close-up at floor height of the foot of the left door: the lower part of the door, its frame, the line of warm light under it, and the one pair of pink shoes, toes to the door. White smoke slides in from frame right along the floor and swallows the two shoes. Cut when they are gone.\nLIGHT: The warm line under the door glows through the smoke for a moment, then fades.\n\nSHOT 09-02 | 06–09s | SHE HEARS IT\nREFS: @REF-002/V23, @CHR-003/V01, @LOC-009/V01, @PRP-002/V01\nClose side view at desk height, camera at the right end of the desk, the table lamp glowing behind her on the far side and the curtain of the window at the right edge of frame. The girl sits at her desk in profile, bent over the unfinished sun drawing, one finger on the empty gap. A dull thud comes from outside the room. Her finger stops. She lifts her head and turns it away from the window, over her shoulder, toward the dark room behind her. Camera locked. Cut as her head stops turning.\nLIGHT: The lamp behind her draws a warm edge along her hair and cheek and lights the paper. The room she looks into is dark.\n\nSHOT 09-03 | 09–12s | THE WHITE WALL\nREFS: @REF-002/V24, @CHR-003/V01, @CHR-004/V01, @LOC-011/V01\nThe camera follows the mother and the girl from behind, at the girl's height, fast down the short hallway toward the door. The mother is on frame left, the girl on frame right, hand in hand. The mother pulls the door open with her left hand. The doorway is one solid wall of white smoke. They stop dead and the camera stops with them. The girl moves behind her mother's arm. Hold. Cut out of the stillness.\nLIGHT: The hallway lamp makes the smoke glow white and flat. Against it the mother and the girl are nearly silhouettes.\n\nSOUND\nA quiet corridor hum. A muffled breath, a short scuffle of shoes and cloth, no shouting. A metal can rolling on marble, the hiss of smoke. A dull thud heard through a wall. Running steps, a door handle. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 12,
+    "generate_audio": true,
+    "resolution": "4k"
+  },
+  "refs": [
+    "@CHR-014/V01",
+    "@CHR-009/V02",
+    "@CHR-010/V02",
+    "@CHR-003/V01",
+    "@CHR-004/V01",
+    "@LOC-005/V01",
+    "@LOC-009/V01",
+    "@LOC-011/V01",
+    "@PRP-001/V01",
+    "@PRP-002/V01",
+    "@REF-002/V20",
+    "@REF-002/V21",
+    "@REF-002/V22",
+    "@REF-002/V23",
+    "@REF-002/V24"
+  ],
+  "sentRefs": [
+    "@CHR-014/V01",
+    "@CHR-009/V02",
+    "@CHR-010/V02",
+    "@CHR-003/V01",
+    "@CHR-004/V01",
+    "@LOC-005/V01",
+    "@LOC-009/V01",
+    "@LOC-011/V01",
+    "@PRP-001/V01",
+    "@PRP-002/V01",
+    "@REF-002/V20",
+    "@REF-002/V21",
+    "@REF-002/V22",
+    "@REF-002/V23",
+    "@REF-002/V24"
+  ],
+  "convertedFrom": "01a2bc83-5eca-7513-bfd8-cfcb4e44d442",
+  "finalVersion": 1,
+  "fromAttempt": 1,
+  "createdAt": "2027-01-01T13:19:00.343Z",
+  "costCredits": null,
+  "costUsd": 13.263,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2d164-7322-766a-b09c-f96e827ce8c1/acc3656b-b33d-43f9-a0cd-1feda716c900.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2d164-7322-766a-b09c-f96e827ce8c1",
+    "status_url": "https://api.higgsfield.ai/requests/01a2d164-7322-766a-b09c-f96e827ce8c1/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2d164-7322-766a-b09c-f96e827ce8c1/cancel",
+    "expires_at": "2027-01-08T13:18:59.007286+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2d164-7322-766a-b09c-f96e827ce8c1/acc3656b-b33d-43f9-a0cd-1feda716c900.mp4"
+    }
+  }
+}

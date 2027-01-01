@@ -1,0 +1,62 @@
+{
+  "jobId": "J-20270101-HEJ",
+  "parentJobId": "J-20270101-RTJ",
+  "hfJobId": "01a2d179-6e48-79b0-b9e8-fc27b830f308",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 08_v3",
+  "target": "PP-EP002-SC022-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 08_v3 | FROM THE STAIRS DOWN TO THE SHOES / SHE SEES THEM\nDURATION 5 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of this very shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color, and the same order of action. Never show them as photographs, never as a grid or a split screen, never freeze on them.\nShot A, first moment — <<<image_3>>>\nShot A, end — <<<image_4>>>\nShot B, first moment — <<<image_5>>>\nShot B, end — <<<image_6>>>\n\nIDENTITY REFERENCES (face, clothes, place and objects only, not the framing)\nThe policewoman without disguise, dark ribbed high-neck sweater, small black earpiece and throat microphone — <<<image_1>>>\nThe child's shoes — <<<image_2>>>\n\nSTART BLOCK\n\nTWO SHOTS, ONE HARD CUT at 02.5s.\nSHOT A | 00–02.5s. In the dark stairwell, through the blurred wooden handrail close to the lens. In the first frame her black boots stand on a marble step on the right. In one quick movement the camera tilts down past the steps and the rail into the gap of the stairwell and finds, far below on the grey floor, a small pair of pink children's shoes. The focus snaps to the shoes at about 01.2s and stays there.\nCAMERA: handheld, one fast tilt down with motion blur, then almost still, breathing.\nSHOT B | 02.5–05s. Medium close-up from slightly below, through the blurred bars of the railing. The policewoman leans at the rail, a cream-colored door behind her. Shadows of the bars lie across her face. Her eyes are wide and look down to the right, her lips open a little, she holds her breath and moves her head slowly forward between the bars.\nCAMERA: handheld, a small slide to the left, the bars pass in the foreground.\nLIGHT: weak greenish stairwell light from the side, deep shadows.\n\nLOOK\nFilm look with deep translucent blacks, fine grain, real skin with pores, restrained natural color exactly as in the frame references. No lens flare, no glow, no blue wash, no captions, no readable text. Exposure stays fixed inside the shot. People are alive in every frame: they breathe, blink and move. The camera is handheld and always moves a little.\n\nSOUND\nOne boot on marble, cloth on wood, then silence and one breath. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 08_v3 | FROM THE STAIRS DOWN TO THE SHOES / SHE SEES THEM\nDURATION 5 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of this very shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color, and the same order of action. Never show them as photographs, never as a grid or a split screen, never freeze on them.\nShot A, first moment — @REF-008/V06\nShot A, end — @REF-008/V07\nShot B, first moment — @REF-008/V08\nShot B, end — @REF-008/V09\n\nIDENTITY REFERENCES (face, clothes, place and objects only, not the framing)\nThe policewoman without disguise, dark ribbed high-neck sweater, small black earpiece and throat microphone — @CHR-002/V02\nThe child's shoes — @PRP-001/V01\n\nSTART BLOCK\n\nTWO SHOTS, ONE HARD CUT at 02.5s.\nSHOT A | 00–02.5s. In the dark stairwell, through the blurred wooden handrail close to the lens. In the first frame her black boots stand on a marble step on the right. In one quick movement the camera tilts down past the steps and the rail into the gap of the stairwell and finds, far below on the grey floor, a small pair of pink children's shoes. The focus snaps to the shoes at about 01.2s and stays there.\nCAMERA: handheld, one fast tilt down with motion blur, then almost still, breathing.\nSHOT B | 02.5–05s. Medium close-up from slightly below, through the blurred bars of the railing. The policewoman leans at the rail, a cream-colored door behind her. Shadows of the bars lie across her face. Her eyes are wide and look down to the right, her lips open a little, she holds her breath and moves her head slowly forward between the bars.\nCAMERA: handheld, a small slide to the left, the bars pass in the foreground.\nLIGHT: weak greenish stairwell light from the side, deep shadows.\n\nLOOK\nFilm look with deep translucent blacks, fine grain, real skin with pores, restrained natural color exactly as in the frame references. No lens flare, no glow, no blue wash, no captions, no readable text. Exposure stays fixed inside the shot. People are alive in every frame: they breathe, blink and move. The camera is handheld and always moves a little.\n\nSOUND\nOne boot on marble, cloth on wood, then silence and one breath. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 5,
+    "generate_audio": true,
+    "resolution": "4k"
+  },
+  "refs": [
+    "@CHR-002/V02",
+    "@PRP-001/V01",
+    "@REF-008/V06",
+    "@REF-008/V07",
+    "@REF-008/V08",
+    "@REF-008/V09"
+  ],
+  "sentRefs": [
+    "@CHR-002/V02",
+    "@PRP-001/V01",
+    "@REF-008/V06",
+    "@REF-008/V07",
+    "@REF-008/V08",
+    "@REF-008/V09"
+  ],
+  "convertedFrom": "01a2d16b-c571-7a0e-8499-1f5ca28cc3fe",
+  "finalVersion": 1,
+  "fromAttempt": 3,
+  "createdAt": "2027-01-01T13:40:33.567Z",
+  "costCredits": null,
+  "costUsd": 5.526,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2d179-6e48-79b0-b9e8-fc27b830f308/3024e7df-3b4d-4acd-8087-52413a7926ff.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2d179-6e48-79b0-b9e8-fc27b830f308",
+    "status_url": "https://api.higgsfield.ai/requests/01a2d179-6e48-79b0-b9e8-fc27b830f308/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2d179-6e48-79b0-b9e8-fc27b830f308/cancel",
+    "expires_at": "2027-01-08T13:40:22.429821+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2d179-6e48-79b0-b9e8-fc27b830f308/3024e7df-3b4d-4acd-8087-52413a7926ff.mp4"
+    }
+  }
+}

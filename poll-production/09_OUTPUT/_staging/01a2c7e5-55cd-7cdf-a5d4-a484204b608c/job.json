@@ -1,0 +1,55 @@
+{
+  "jobId": "J-20261230-DB1",
+  "parentJobId": null,
+  "hfJobId": "01a2c7e5-55cd-7cdf-a5d4-a484204b608c",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 07D_v6",
+  "target": "PP-EP002-SC018-SH0030",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 07D_v6 | NOT GARBAGE MEN\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe OLDER man, weathered, short grey-brown hair, stubble: plain navy field jacket — <<<image_1>>>\nThe YOUNGER man, short black hair: plain charcoal field jacket and trousers — <<<image_2>>>\n\nPLACES AND FRAMES\nFirst frame: exactly this street and these two men in these two different positions; the lamp-lit iron house door beside the red awning at the left — <<<image_3>>>\n\nSTART BLOCK\n\nSITUATION\nNight after rain. The order has come. Two policemen who worked under cover as garbage men leave the truck. Both are completely dressed. They are two different people: the older one is fast, calm, already on his way; the younger one is nervous, still has the orange work jacket caught on his glove and is late.\n\nCAMERA\nWIDE, 28mm, men always from head to shoes with street, vehicles and house around them. Handheld on the shoulder of an operator who is really there: the camera breathes, walks, reframes and refocuses by itself, always moving. No locked frame, no gimbal float, no slow motion, no cut. It follows the older man first, looks back to the younger one, and goes with them to the house door.\n\nLOOK\nReal 35mm film footage, night: true blacks, underexposed, natural restrained color, visible grain, real skin with pores and sweat, creased worn cloth, uneven real light. No clean digital picture, no glow, no blue wash, no lens flare, no text, no captions. Plain jackets without badges.\n\nSHOTS\nOne unbroken wide shot. THE TWO MEN NEVER DO THE SAME THING AT THE SAME TIME, never the same pose, never side by side in step, never like a mirror. There are always at least three seconds and several metres between them.\n00–02s: the first frame. The OLDER man walks off to the left with long quick steps, pulling his collar straight, eyes on the house door. Behind him the YOUNGER one stays at the truck, turned away to the right, shakes his arm, the sleeve of the orange jacket is stuck on his glove, he pulls at it, annoyed.\n02–05s: the older man begins to run, alone, over the wet street towards the lamp-lit door. The younger one finally gets the orange jacket off his hand, throws it over the edge of the truck, looks around for his colleague.\n05–07.5s: the older man reaches the door, presses his back to the wall beside it and looks up at the windows. Only now the younger one runs, a different heavier run, slips on the wet asphalt, catches himself with one hand, runs on past the scooter.\n07.5–10s: the older one lifts a flat hand: slower. The younger one brakes and ducks down on the other side of the door, breathless. The older one already has his hand on the door, the younger one still looks back to the street.\nTruck, van, scooter and all cars stand completely still. They stop at this door and never run past it.\n\nSOUND\nZippers, wet cloth, single running steps, later the second steps, a slip, breath, the idle hum of the truck. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "basePrompt": "PLAN 07D_v6 | NOT GARBAGE MEN\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe OLDER man, weathered, short grey-brown hair, stubble: plain navy field jacket — @CHR-009/V02\nThe YOUNGER man, short black hair: plain charcoal field jacket and trousers — @CHR-010/V02\n\nPLACES AND FRAMES\nFirst frame: exactly this street and these two men in these two different positions; the lamp-lit iron house door beside the red awning at the left — @LOC-040/V11\n\nSTART BLOCK\n\nSITUATION\nNight after rain. The order has come. Two policemen who worked under cover as garbage men leave the truck. Both are completely dressed. They are two different people: the older one is fast, calm, already on his way; the younger one is nervous, still has the orange work jacket caught on his glove and is late.\n\nCAMERA\nWIDE, 28mm, men always from head to shoes with street, vehicles and house around them. Handheld on the shoulder of an operator who is really there: the camera breathes, walks, reframes and refocuses by itself, always moving. No locked frame, no gimbal float, no slow motion, no cut. It follows the older man first, looks back to the younger one, and goes with them to the house door.\n\nLOOK\nReal 35mm film footage, night: true blacks, underexposed, natural restrained color, visible grain, real skin with pores and sweat, creased worn cloth, uneven real light. No clean digital picture, no glow, no blue wash, no lens flare, no text, no captions. Plain jackets without badges.\n\nSHOTS\nOne unbroken wide shot. THE TWO MEN NEVER DO THE SAME THING AT THE SAME TIME, never the same pose, never side by side in step, never like a mirror. There are always at least three seconds and several metres between them.\n00–02s: the first frame. The OLDER man walks off to the left with long quick steps, pulling his collar straight, eyes on the house door. Behind him the YOUNGER one stays at the truck, turned away to the right, shakes his arm, the sleeve of the orange jacket is stuck on his glove, he pulls at it, annoyed.\n02–05s: the older man begins to run, alone, over the wet street towards the lamp-lit door. The younger one finally gets the orange jacket off his hand, throws it over the edge of the truck, looks around for his colleague.\n05–07.5s: the older man reaches the door, presses his back to the wall beside it and looks up at the windows. Only now the younger one runs, a different heavier run, slips on the wet asphalt, catches himself with one hand, runs on past the scooter.\n07.5–10s: the older one lifts a flat hand: slower. The younger one brakes and ducks down on the other side of the door, breathless. The older one already has his hand on the door, the younger one still looks back to the street.\nTruck, van, scooter and all cars stand completely still. They stop at this door and never run past it.\n\nSOUND\nZippers, wet cloth, single running steps, later the second steps, a slip, breath, the idle hum of the truck. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 10,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-009/V02",
+    "@CHR-010/V02",
+    "@LOC-040/V11"
+  ],
+  "sentRefs": [
+    "@CHR-009/V02",
+    "@CHR-010/V02",
+    "@LOC-040/V11"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-06T17:02:26.622Z",
+  "createdAt": "2026-12-30T17:02:33.797Z",
+  "costCredits": null,
+  "costUsd": 1.177,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c7e5-55cd-7cdf-a5d4-a484204b608c/bfd124ff-752e-4d9d-8502-2c3691aaf2d1.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c7e5-55cd-7cdf-a5d4-a484204b608c",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c7e5-55cd-7cdf-a5d4-a484204b608c/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c7e5-55cd-7cdf-a5d4-a484204b608c/cancel",
+    "expires_at": "2027-01-06T17:02:26.622313+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c7e5-55cd-7cdf-a5d4-a484204b608c/bfd124ff-752e-4d9d-8502-2c3691aaf2d1.mp4"
+    }
+  }
+}

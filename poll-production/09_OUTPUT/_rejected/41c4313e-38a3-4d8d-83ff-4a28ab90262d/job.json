@@ -1,0 +1,90 @@
+{
+  "jobId": "J-20261230-YUI",
+  "parentJobId": null,
+  "hfJobId": "41c4313e-38a3-4d8d-83ff-4a28ab90262d",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · First Alley",
+  "target": "PP-LOC-026-FIRST-ALLEY",
+  "isShot": false,
+  "outputFolder": "03_LOCATIONS",
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my9vqkylpcrdm",
+    "genId": "gmy9vvzd6qzf"
+  },
+  "model": "seedream_5_5",
+  "prompt": "Picture 1 is the real location of our film, seen from high above. Show the SAME place at the same moment from a new camera position. Keep every fact of it: the narrow side street on the left, the old corner house with the short red awning over one shutter and the lamp-lit iron door beside it, the grey old apartment houses after it, a row of parked cars farther down at the LEFT curb, the garden wall, brick pavement and bare trees on the RIGHT side, the black sedan parked at the RIGHT curb, one silver car parked in front of it, the grey-blue garbage truck far away at the same RIGHT curb, white street lamps, wet asphalt after rain, black night. NEW CAMERA: standing in the roadway a few steps BEHIND the parked black sedan, at the eye height of a standing man, 35mm, looking down the alley in the same direction. In the RIGHT foreground, large, the rear three-quarter of the black sedan of picture 2, tight at the right curb, dark, lights off, plain trunk without badge and without number plate, rain drops on the paint; through its wet rear window only the dark outline of the head and shoulders of an old man in the back seat. In front of it the silver parked car, then garden wall and trees, and small and far down at the same right curb the back of the grey-blue garbage truck of picture 3 with one orange lamp and two tiny workers. LEFT, across the wet empty road: the opening of the narrow side street, then on its corner the old house with the red awning and the lamp-lit iron door, clearly visible; the curb in front of this door is EMPTY; farther down the row of parked cars. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+  "basePrompt": "Picture 1 is the real location of our film, seen from high above. Show the SAME place at the same moment from a new camera position. Keep every fact of it: the narrow side street on the left, the old corner house with the short red awning over one shutter and the lamp-lit iron door beside it, the grey old apartment houses after it, a row of parked cars farther down at the LEFT curb, the garden wall, brick pavement and bare trees on the RIGHT side, the black sedan parked at the RIGHT curb, one silver car parked in front of it, the grey-blue garbage truck far away at the same RIGHT curb, white street lamps, wet asphalt after rain, black night. NEW CAMERA: standing in the roadway a few steps BEHIND the parked black sedan, at the eye height of a standing man, 35mm, looking down the alley in the same direction. In the RIGHT foreground, large, the rear three-quarter of the black sedan of picture 2, tight at the right curb, dark, lights off, plain trunk without badge and without number plate, rain drops on the paint; through its wet rear window only the dark outline of the head and shoulders of an old man in the back seat. In front of it the silver parked car, then garden wall and trees, and small and far down at the same right curb the back of the grey-blue garbage truck of picture 3 with one orange lamp and two tiny workers. LEFT, across the wet empty road: the opening of the narrow side street, then on its corner the old house with the red awning and the lamp-lit iron door, clearly visible; the curb in front of this door is EMPTY; farther down the row of parked cars. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_my9vqkylpcrdm/u10",
+    "studio:ss_my9vqkylpcrdm/u11",
+    "studio:ss_my9vqkylpcrdm/u12"
+  ],
+  "sentRefs": [
+    "studio:ss_my9vqkylpcrdm/u10",
+    "studio:ss_my9vqkylpcrdm/u11",
+    "studio:ss_my9vqkylpcrdm/u12"
+  ],
+  "createdAt": "2026-12-30T08:40:30.501Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_084000_41c4313e-38a3-4d8d-83ff-4a28ab90262d.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T08:40:00.16506Z",
+      "display_name": "Seedream 5.5",
+      "id": "41c4313e-38a3-4d8d-83ff-4a28ab90262d",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/d2c1ec0a-c6ff-4369-b2fc-56083b5e6c18.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "7dcfc2d7-3c66-4021-983a-d73c0a26a9f6",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/7dcfc2d7-3c66-4021-983a-d73c0a26a9f6.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "86fb089a-d6e3-4a9e-90a2-bb050cfff83c",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/86fb089a-d6e3-4a9e-90a2-bb050cfff83c.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "9bedc946-e5e5-44dc-a944-46655c361e9e",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/9bedc946-e5e5-44dc-a944-46655c361e9e.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Picture 1 is the real location of our film, seen from high above. Show the SAME place at the same moment from a new camera position. Keep every fact of it: the narrow side street on the left, the old corner house with the short red awning over one shutter and the lamp-lit iron door beside it, the grey old apartment houses after it, a row of parked cars farther down at the LEFT curb, the garden wall, brick pavement and bare trees on the RIGHT side, the black sedan parked at the RIGHT curb, one silver car parked in front of it, the grey-blue garbage truck far away at the same RIGHT curb, white street lamps, wet asphalt after rain, black night. NEW CAMERA: standing in the roadway a few steps BEHIND the parked black sedan, at the eye height of a standing man, 35mm, looking down the alley in the same direction. In the RIGHT foreground, large, the rear three-quarter of the black sedan of picture 2, tight at the right curb, dark, lights off, plain trunk without badge and without number plate, rain drops on the paint; through its wet rear window only the dark outline of the head and shoulders of an old man in the back seat. In front of it the silver parked car, then garden wall and trees, and small and far down at the same right curb the back of the grey-blue garbage truck of picture 3 with one orange lamp and two tiny workers. LEFT, across the wet empty road: the opening of the narrow side street, then on its corner the old house with the red awning and the lamp-lit iron door, clearly visible; the curb in front of this door is EMPTY; farther down the row of parked cars. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_084000_41c4313e-38a3-4d8d-83ff-4a28ab90262d.png",
+      "status": "completed"
+    }
+  ]
+}

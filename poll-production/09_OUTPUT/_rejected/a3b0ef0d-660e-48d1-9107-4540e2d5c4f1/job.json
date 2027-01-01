@@ -1,0 +1,95 @@
+{
+  "jobId": "J-20261230-VX8",
+  "parentJobId": null,
+  "hfJobId": "a3b0ef0d-660e-48d1-9107-4540e2d5c4f1",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Phone In Car And Moscow From Above",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_mya4ztepfnfql",
+    "genId": "gmya502cckzq",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Phone In Car And Moscow From Above",
+      "description": "Over the chief shoulder onto his phone, and the suspect in Moscow photographed from a high floor"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Real 35mm film still, night, inside the back of the same parked black car as in picture 1, with the same old man: silver-white hair, the same dark grey-brown wool coat with the dark scarf.\r\n\r\nCamera close behind his right shoulder, at the height of his ear, looking over the shoulder slightly down, 50mm lens at the widest aperture. A picture with three clear layers of depth:\r\nFOREGROUND, left edge and lower left, very near, dark and far out of focus: the back of his silver hair, his ear, the collar and the big dark curve of his shoulder. His face is not seen, no eyes, no nose.\r\nMIDDLE, a little right of the centre, tack sharp: his right hand, an old hand with veins and wrinkles, holds a black phone in the completely normal way, UPRIGHT, vertical, in front of his chest; four fingers behind it, the thumb free beside the lower edge of the glass. The phone is about two thirds of the picture high, seen nearly from the front, turned only a little, so the whole screen is clearly readable.\r\nBACKGROUND, far away and strongly out of focus: the side window of the car with raindrops, behind it the dark street with a few large soft round discs of light, warm and white, like in picture 1.\r\n\r\nOn the phone screen exactly picture 2: black screen, in the middle the black-and-white photo of the grey-haired man, upright, same face, same look, same crop, over the whole width of the screen. Black and white, neutral grey, no blue. No buttons, no text, no icons, no status bar. The photo is really shown BY the phone: correct perspective of the glass, a weak reflection of the street lights, a few fingerprints.\r\n\r\nLight: the neutral light of the photo touches the thumb, the fingers and a little of the scarf. The street lights draw a thin edge on his hair and shoulder. Everything else is black. Underexposed, true blacks, natural restrained color, visible grain, real skin, real cloth. Exactly one hand with five fingers. No clean digital look, no glow, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+  "basePrompt": "Real 35mm film still, night, inside the back of the same parked black car as in picture 1, with the same old man: silver-white hair, the same dark grey-brown wool coat with the dark scarf.\r\n\r\nCamera close behind his right shoulder, at the height of his ear, looking over the shoulder slightly down, 50mm lens at the widest aperture. A picture with three clear layers of depth:\r\nFOREGROUND, left edge and lower left, very near, dark and far out of focus: the back of his silver hair, his ear, the collar and the big dark curve of his shoulder. His face is not seen, no eyes, no nose.\r\nMIDDLE, a little right of the centre, tack sharp: his right hand, an old hand with veins and wrinkles, holds a black phone in the completely normal way, UPRIGHT, vertical, in front of his chest; four fingers behind it, the thumb free beside the lower edge of the glass. The phone is about two thirds of the picture high, seen nearly from the front, turned only a little, so the whole screen is clearly readable.\r\nBACKGROUND, far away and strongly out of focus: the side window of the car with raindrops, behind it the dark street with a few large soft round discs of light, warm and white, like in picture 1.\r\n\r\nOn the phone screen exactly picture 2: black screen, in the middle the black-and-white photo of the grey-haired man, upright, same face, same look, same crop, over the whole width of the screen. Black and white, neutral grey, no blue. No buttons, no text, no icons, no status bar. The photo is really shown BY the phone: correct perspective of the glass, a weak reflection of the street lights, a few fingerprints.\r\n\r\nLight: the neutral light of the photo touches the thumb, the fingers and a little of the scarf. The street lights draw a thin edge on his hair and shoulder. Everything else is black. Underexposed, true blacks, natural restrained color, visible grain, real skin, real cloth. Exactly one hand with five fingers. No clean digital look, no glow, no text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_mya4ztepfnfql/u1",
+    "studio:ss_mya4ztepfnfql/u2",
+    "studio:ss_mya4ztepfnfql/u3"
+  ],
+  "sentRefs": [
+    "studio:ss_mya4ztepfnfql/u1",
+    "studio:ss_mya4ztepfnfql/u2",
+    "studio:ss_mya4ztepfnfql/u3"
+  ],
+  "createdAt": "2026-12-30T12:55:29.450Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_125458_a3b0ef0d-660e-48d1-9107-4540e2d5c4f1.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T12:54:58.915847Z",
+      "display_name": "Seedream 5.5",
+      "id": "a3b0ef0d-660e-48d1-9107-4540e2d5c4f1",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/f2056bc5-0aa0-4577-8c24-c1de3e61a0a9.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "36392bdc-c4a4-47f5-bf11-7623e9b43b99",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/36392bdc-c4a4-47f5-bf11-7623e9b43b99.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "4193984e-693c-4102-86b6-5ec40a686f9b",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/4193984e-693c-4102-86b6-5ec40a686f9b.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "a5be24bd-9400-4c63-99e7-19fab9887d3e",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/a5be24bd-9400-4c63-99e7-19fab9887d3e.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Real 35mm film still, night, inside the back of the same parked black car as in picture 1, with the same old man: silver-white hair, the same dark grey-brown wool coat with the dark scarf.\r\n\r\nCamera close behind his right shoulder, at the height of his ear, looking over the shoulder slightly down, 50mm lens at the widest aperture. A picture with three clear layers of depth:\r\nFOREGROUND, left edge and lower left, very near, dark and far out of focus: the back of his silver hair, his ear, the collar and the big dark curve of his shoulder. His face is not seen, no eyes, no nose.\r\nMIDDLE, a little right of the centre, tack sharp: his right hand, an old hand with veins and wrinkles, holds a black phone in the completely normal way, UPRIGHT, vertical, in front of his chest; four fingers behind it, the thumb free beside the lower edge of the glass. The phone is about two thirds of the picture high, seen nearly from the front, turned only a little, so the whole screen is clearly readable.\r\nBACKGROUND, far away and strongly out of focus: the side window of the car with raindrops, behind it the dark street with a few large soft round discs of light, warm and white, like in picture 1.\r\n\r\nOn the phone screen exactly picture 2: black screen, in the middle the black-and-white photo of the grey-haired man, upright, same face, same look, same crop, over the whole width of the screen. Black and white, neutral grey, no blue. No buttons, no text, no icons, no status bar. The photo is really shown BY the phone: correct perspective of the glass, a weak reflection of the street lights, a few fingerprints.\r\n\r\nLight: the neutral light of the photo touches the thumb, the fingers and a little of the scarf. The street lights draw a thin edge on his hair and shoulder. Everything else is black. Underexposed, true blacks, natural restrained color, visible grain, real skin, real cloth. Exactly one hand with five fingers. No clean digital look, no glow, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_125458_a3b0ef0d-660e-48d1-9107-4540e2d5c4f1.png",
+      "status": "completed"
+    }
+  ]
+}

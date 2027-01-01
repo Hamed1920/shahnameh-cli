@@ -1,0 +1,61 @@
+{
+  "jobId": "J-20261228-UHY",
+  "parentJobId": null,
+  "hfJobId": "01a2bdb3-0d22-7672-acd7-606e90c990b1",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 07C_v2",
+  "target": "PP-EP002-SC018-SH0020",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 07C_v2 | NOT A COURIER\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe policewoman, disguised as a pizza courier — <<<image_1>>>\nThe policewoman, black hair tied back, graphite sweater — <<<image_2>>>\n\nPLACES\nThe street door from outside — <<<image_3>>>\nThe entrance hall — <<<image_4>>>\nThe upper landing — <<<image_5>>>\n\nPROPS\nThe pizza box — <<<image_6>>>\n\nSTART BLOCK\n\nSITUATION\nShe sneaks into a house full of danger. The pizza is only her ticket through the door. Her partners are waiting for her sign, the plan is running. She has seconds to turn from a courier into a policewoman and to reach the families. No weapon in sight. The electricity still works, weak lamps.\n\nCAMERA\nHandheld for the whole block, by an operator who is physically inside the scene and under the same stress as the people. The camera is on his shoulder, it breathes, walks, runs, bumps, arrives a moment late, loses a face and finds it again, reframes and refocuses by itself, pans quickly from one person to the other when something happens. It is always close, in the middle of the people, never watching from outside. No tripod, no locked frame, no gimbal float, no slow motion. Different lenses from shot to shot as written.\n\nACTING\nThis is a real secret police operation and everybody knows that people can die in the next minutes. Fast shallow breath, sweat, eyes that check doors and stairs, quick unfinished gestures, whispered or swallowed words, hands that are not quite steady. Everybody does something in every second. Nobody strolls, nobody poses, nobody stands and waits, nobody looks into the lens.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nSHOTS\n3 shots, 2 hard cuts, in exactly this order and at these times.\n\nSHOT 07C-01 | 00–05s | SHE SLIPS IN\n28mm, one unbroken shot, the camera sticks to her like a second skin. It follows close behind her helmet through the iron door, she catches the door with her heel so that it does not bang. The camera swings around her: she tears the helmet off, listens up the stairs, one drop of sweat, counts the doors with her eyes, whispers nothing. She goes up, two steps at a time, on her toes, the camera climbs with her.\n\nSHOT 07C-02 | 05–11s | THE CHANGE\n40mm to extreme close, restless. On the landing she drops to one knee, pushes box and helmet into the corner. The camera jumps between her hands and her face: the zipper gets stuck, she rips it open, twists out of the courier jacket, throws it over the box, pushes the earpiece into her ear with two fingers, pulls her hair back. Her eyes never leave the stairs. A noise below: she freezes, does not breathe, goes on.\n\nSHOT 07C-03 | 11–15s | THE KNOCK\n50mm. She flies to the apartment door, the camera with her, bumping against the wall. She scratches more than she knocks, twice, lays her ear and her palm on the wood, her lips say: come on, come on. She looks back at the stairs. The lock turns, she lifts her head.\n\nSOUND\nHer breath very close, an iron door caught, soft fast steps, a stuck zipper torn open, cloth, an earpiece crackle, two soft knocks, a lock. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 07C_v2 | NOT A COURIER\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe policewoman, disguised as a pizza courier — @CHR-002/V01\nThe policewoman, black hair tied back, graphite sweater — @CHR-002/V02\n\nPLACES\nThe street door from outside — @LOC-002/V01\nThe entrance hall — @LOC-003/V01\nThe upper landing — @LOC-006/V01\n\nPROPS\nThe pizza box — @PRP-005/V01\n\nSTART BLOCK\n\nSITUATION\nShe sneaks into a house full of danger. The pizza is only her ticket through the door. Her partners are waiting for her sign, the plan is running. She has seconds to turn from a courier into a policewoman and to reach the families. No weapon in sight. The electricity still works, weak lamps.\n\nCAMERA\nHandheld for the whole block, by an operator who is physically inside the scene and under the same stress as the people. The camera is on his shoulder, it breathes, walks, runs, bumps, arrives a moment late, loses a face and finds it again, reframes and refocuses by itself, pans quickly from one person to the other when something happens. It is always close, in the middle of the people, never watching from outside. No tripod, no locked frame, no gimbal float, no slow motion. Different lenses from shot to shot as written.\n\nACTING\nThis is a real secret police operation and everybody knows that people can die in the next minutes. Fast shallow breath, sweat, eyes that check doors and stairs, quick unfinished gestures, whispered or swallowed words, hands that are not quite steady. Everybody does something in every second. Nobody strolls, nobody poses, nobody stands and waits, nobody looks into the lens.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nSHOTS\n3 shots, 2 hard cuts, in exactly this order and at these times.\n\nSHOT 07C-01 | 00–05s | SHE SLIPS IN\n28mm, one unbroken shot, the camera sticks to her like a second skin. It follows close behind her helmet through the iron door, she catches the door with her heel so that it does not bang. The camera swings around her: she tears the helmet off, listens up the stairs, one drop of sweat, counts the doors with her eyes, whispers nothing. She goes up, two steps at a time, on her toes, the camera climbs with her.\n\nSHOT 07C-02 | 05–11s | THE CHANGE\n40mm to extreme close, restless. On the landing she drops to one knee, pushes box and helmet into the corner. The camera jumps between her hands and her face: the zipper gets stuck, she rips it open, twists out of the courier jacket, throws it over the box, pushes the earpiece into her ear with two fingers, pulls her hair back. Her eyes never leave the stairs. A noise below: she freezes, does not breathe, goes on.\n\nSHOT 07C-03 | 11–15s | THE KNOCK\n50mm. She flies to the apartment door, the camera with her, bumping against the wall. She scratches more than she knocks, twice, lays her ear and her palm on the wood, her lips say: come on, come on. She looks back at the stairs. The lock turns, she lifts her head.\n\nSOUND\nHer breath very close, an iron door caught, soft fast steps, a stuck zipper torn open, cloth, an earpiece crackle, two soft knocks, a lock. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-002/V01",
+    "@CHR-002/V02",
+    "@LOC-002/V01",
+    "@LOC-003/V01",
+    "@LOC-006/V01",
+    "@PRP-005/V01"
+  ],
+  "sentRefs": [
+    "@CHR-002/V01",
+    "@CHR-002/V02",
+    "@LOC-002/V01",
+    "@LOC-003/V01",
+    "@LOC-006/V01",
+    "@PRP-005/V01"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-04T17:31:18.751Z",
+  "createdAt": "2026-12-28T17:31:27.259Z",
+  "costCredits": null,
+  "costUsd": 1.7655,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bdb3-0d22-7672-acd7-606e90c990b1/69a67e2d-82a8-46cd-a754-50f44d3666d5.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bdb3-0d22-7672-acd7-606e90c990b1",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bdb3-0d22-7672-acd7-606e90c990b1/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bdb3-0d22-7672-acd7-606e90c990b1/cancel",
+    "expires_at": "2027-01-04T17:31:18.751438+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bdb3-0d22-7672-acd7-606e90c990b1/69a67e2d-82a8-46cd-a754-50f44d3666d5.mp4"
+    }
+  }
+}

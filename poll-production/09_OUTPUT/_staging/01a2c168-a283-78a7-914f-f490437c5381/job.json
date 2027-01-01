@@ -1,0 +1,56 @@
+{
+  "jobId": "J-20261229-O8D",
+  "parentJobId": "J-20261228-NGQ",
+  "hfJobId": "01a2c168-a283-78a7-914f-f490437c5381",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 14_v3",
+  "target": "PP-EP002-SC038-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 14_v3 | THE ANSWER\nDURATION 7 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe twelve-year-old girl, curly ginger red hair with a fringe — <<<image_1>>>\n\nPLACES\nHer room in the morning — <<<image_2>>>\n\nPROPS\nHer notebook — <<<image_3>>>\n\nSTART BLOCK\n\nSITUATION\nShe has fallen asleep over her homework waiting for her mother. The answer comes.\n\nCAMERA AND LIGHT\nOne wide lens, 18 to 24 mm, kept a hand's width to one meter from the people, moving all the time in one soft unbroken flow: it glides around them, slips past a shoulder, goes from a face to the hands and to the sky and back, passes from one person to the next. Only natural light: the low early sun is behind or beside the people, warm rims in the hair, sun stars between leaves and roofs, soft bounced light on faces, haze and breath in the air. Deep focus, big sky, wind in hair, cloth and leaves. No tripod, no static frame, no zoom, no artificial light. Quiet, tender, alive.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nSHOTS\nOne unbroken shot.\n\nSHOT 14-01 | 00–07s | MUM IS COMING\n18mm, one unbroken shot. Sunlight wanders through the curtain over the desk. The camera floats low over notebook and pencil to her sleeping face in the red curls glowing in the sun. The phone hums beside her ear. She blinks, grabs it, reads with one eye, sits up; the camera rises with her, circles around her: a big smile, she presses the phone to her chest, looks out of the window into the sun.\n\nSOUND\nA phone humming on wood, birds, a sleepy breath, a small laugh. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 14_v3 | THE ANSWER\nDURATION 7 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe twelve-year-old girl, curly ginger red hair with a fringe — @CHR-005/V02\n\nPLACES\nHer room in the morning — @LOC-013/V02\n\nPROPS\nHer notebook — @PRP-004/V01\n\nSTART BLOCK\n\nSITUATION\nShe has fallen asleep over her homework waiting for her mother. The answer comes.\n\nCAMERA AND LIGHT\nOne wide lens, 18 to 24 mm, kept a hand's width to one meter from the people, moving all the time in one soft unbroken flow: it glides around them, slips past a shoulder, goes from a face to the hands and to the sky and back, passes from one person to the next. Only natural light: the low early sun is behind or beside the people, warm rims in the hair, sun stars between leaves and roofs, soft bounced light on faces, haze and breath in the air. Deep focus, big sky, wind in hair, cloth and leaves. No tripod, no static frame, no zoom, no artificial light. Quiet, tender, alive.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nSHOTS\nOne unbroken shot.\n\nSHOT 14-01 | 00–07s | MUM IS COMING\n18mm, one unbroken shot. Sunlight wanders through the curtain over the desk. The camera floats low over notebook and pencil to her sleeping face in the red curls glowing in the sun. The phone hums beside her ear. She blinks, grabs it, reads with one eye, sits up; the camera rises with her, circles around her: a big smile, she presses the phone to her chest, looks out of the window into the sun.\n\nSOUND\nA phone humming on wood, birds, a sleepy breath, a small laugh. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 7,
+    "generate_audio": true,
+    "resolution": "1080p"
+  },
+  "refs": [
+    "@CHR-005/V02",
+    "@LOC-013/V02",
+    "@PRP-004/V01"
+  ],
+  "sentRefs": [
+    "@CHR-005/V02",
+    "@LOC-013/V02",
+    "@PRP-004/V01"
+  ],
+  "convertedFrom": "01a2bdb8-d62d-7ba0-9589-572594a35a55",
+  "finalVersion": 1,
+  "fromAttempt": 3,
+  "createdAt": "2026-12-29T10:48:40.384Z",
+  "costCredits": null,
+  "costUsd": 3.194,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c168-a283-78a7-914f-f490437c5381/387f28d2-4446-47be-a117-ea308be6c31e.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c168-a283-78a7-914f-f490437c5381",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c168-a283-78a7-914f-f490437c5381/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c168-a283-78a7-914f-f490437c5381/cancel",
+    "expires_at": "2027-01-05T10:48:35.494936+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c168-a283-78a7-914f-f490437c5381/387f28d2-4446-47be-a117-ea308be6c31e.mp4"
+    }
+  }
+}

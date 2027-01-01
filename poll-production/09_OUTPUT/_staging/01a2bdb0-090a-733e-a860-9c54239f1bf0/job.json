@@ -1,0 +1,61 @@
+{
+  "jobId": "J-20261228-29Q",
+  "parentJobId": null,
+  "hfJobId": "01a2bdb0-090a-733e-a860-9c54239f1bf0",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 05_v4",
+  "target": "PP-EP002-SC012-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 05_v4 | TARGET CONFIRMED\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe lead analyst — <<<image_1>>>\nThe second analyst — <<<image_2>>>\nThe third analyst — <<<image_3>>>\nThe main suspect, on the screen — <<<image_4>>>\n\nPLACES\nThe control center at night — <<<image_5>>>\n\nALREADY FILMED, for continuity only\nThe live drone picture that is on the screens — <<<image_6>>>\n\nSTART BLOCK\n\nSITUATION\nThey have hunted this man for years. The police drone above the alley shows him live on the big monitor: seen from steeply above, tan jacket, black bag, beside the dark van in front of the house. The picture on the screens is moving video. Nobody is relaxed: chairs roll, people stand up, headsets, a cup falls. No readable text.\n\nCAMERA\nHandheld for the whole block, by an operator who is physically inside the scene and under the same stress as the people. The camera is on his shoulder, it breathes, walks, runs, bumps, arrives a moment late, loses a face and finds it again, reframes and refocuses by itself, pans quickly from one person to the other when something happens. It is always close, in the middle of the people, never watching from outside. No tripod, no locked frame, no gimbal float, no slow motion. Different lenses from shot to shot as written.\n\nACTING\nThis is a real secret police operation and everybody knows that people can die in the next minutes. Fast shallow breath, sweat, eyes that check doors and stairs, quick unfinished gestures, whispered or swallowed words, hands that are not quite steady. Everybody does something in every second. Nobody strolls, nobody poses, nobody stands and waits, nobody looks into the lens.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nLIGHT\nDark room, only the light of the screens on the faces, cold and moving.\n\nSHOTS\n3 shots, 2 hard cuts, in exactly this order and at these times.\n\nSHOT 05-01 | 00–04s | IS IT HIM\n28mm. The camera hurries behind the second analyst through the rows of desks to the lead analyst, crashes to a stop between their shoulders and pushes in on the main monitor: the man in the alley from above. His hand hits a key, the drone picture zooms in on the man.\n\nSHOT 05-02 | 04–06s | THE SCREEN\n85mm, so close to the monitor that we see its pixels, trembling. The man with the bag walks to the lamp-lit door, four thin white corner marks jump onto him and lock.\n\nSHOT 05-05A | 06–10s | CONFIRMED\n50mm, very near to the two faces lit by the screen. The camera whips from her to him. She compares, breathes out and nods. He does not blink, presses the headset to his ear and speaks his line, fast and low. Behind them people start to run. The camera stays on his eyes.\n\nSOUND\nMany low voices without words, chairs, keys, one falling cup, a confirming tone. NO MUSIC. NO DIALOGUE EXCEPT ONE LINE, in SHOT 05-05A: the lead analyst says low and fast in Turkish: {Hedef geldi. İçeri giriyor.}\n\nEND BLOCK",
+  "basePrompt": "PLAN 05_v4 | TARGET CONFIRMED\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe lead analyst — @CHR-006/V01\nThe second analyst — @CHR-007/V01\nThe third analyst — @CHR-008/V01\nThe main suspect, on the screen — @CHR-012/V05\n\nPLACES\nThe control center at night — @LOC-016/V01\n\nALREADY FILMED, for continuity only\nThe live drone picture that is on the screens — @REF-005/V05\n\nSTART BLOCK\n\nSITUATION\nThey have hunted this man for years. The police drone above the alley shows him live on the big monitor: seen from steeply above, tan jacket, black bag, beside the dark van in front of the house. The picture on the screens is moving video. Nobody is relaxed: chairs roll, people stand up, headsets, a cup falls. No readable text.\n\nCAMERA\nHandheld for the whole block, by an operator who is physically inside the scene and under the same stress as the people. The camera is on his shoulder, it breathes, walks, runs, bumps, arrives a moment late, loses a face and finds it again, reframes and refocuses by itself, pans quickly from one person to the other when something happens. It is always close, in the middle of the people, never watching from outside. No tripod, no locked frame, no gimbal float, no slow motion. Different lenses from shot to shot as written.\n\nACTING\nThis is a real secret police operation and everybody knows that people can die in the next minutes. Fast shallow breath, sweat, eyes that check doors and stairs, quick unfinished gestures, whispered or swallowed words, hands that are not quite steady. Everybody does something in every second. Nobody strolls, nobody poses, nobody stands and waits, nobody looks into the lens.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nLIGHT\nDark room, only the light of the screens on the faces, cold and moving.\n\nSHOTS\n3 shots, 2 hard cuts, in exactly this order and at these times.\n\nSHOT 05-01 | 00–04s | IS IT HIM\n28mm. The camera hurries behind the second analyst through the rows of desks to the lead analyst, crashes to a stop between their shoulders and pushes in on the main monitor: the man in the alley from above. His hand hits a key, the drone picture zooms in on the man.\n\nSHOT 05-02 | 04–06s | THE SCREEN\n85mm, so close to the monitor that we see its pixels, trembling. The man with the bag walks to the lamp-lit door, four thin white corner marks jump onto him and lock.\n\nSHOT 05-05A | 06–10s | CONFIRMED\n50mm, very near to the two faces lit by the screen. The camera whips from her to him. She compares, breathes out and nods. He does not blink, presses the headset to his ear and speaks his line, fast and low. Behind them people start to run. The camera stays on his eyes.\n\nSOUND\nMany low voices without words, chairs, keys, one falling cup, a confirming tone. NO MUSIC. NO DIALOGUE EXCEPT ONE LINE, in SHOT 05-05A: the lead analyst says low and fast in Turkish: {Hedef geldi. İçeri giriyor.}\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 10,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-006/V01",
+    "@CHR-007/V01",
+    "@CHR-008/V01",
+    "@CHR-012/V05",
+    "@LOC-016/V01",
+    "@REF-005/V05"
+  ],
+  "sentRefs": [
+    "@CHR-006/V01",
+    "@CHR-007/V01",
+    "@CHR-008/V01",
+    "@CHR-012/V05",
+    "@LOC-016/V01",
+    "@REF-005/V05"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-04T17:28:02.016Z",
+  "createdAt": "2026-12-28T17:28:12.718Z",
+  "costCredits": null,
+  "costUsd": 1.177,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bdb0-090a-733e-a860-9c54239f1bf0/89f230ab-4899-4b18-a941-acce624790c1.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bdb0-090a-733e-a860-9c54239f1bf0",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bdb0-090a-733e-a860-9c54239f1bf0/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bdb0-090a-733e-a860-9c54239f1bf0/cancel",
+    "expires_at": "2027-01-04T17:28:02.016672+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bdb0-090a-733e-a860-9c54239f1bf0/89f230ab-4899-4b18-a941-acce624790c1.mp4"
+    }
+  }
+}

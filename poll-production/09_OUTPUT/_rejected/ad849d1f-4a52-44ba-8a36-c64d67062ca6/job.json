@@ -1,0 +1,95 @@
+{
+  "jobId": "J-20261230-6G3",
+  "parentJobId": null,
+  "hfJobId": "ad849d1f-4a52-44ba-8a36-c64d67062ca6",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Officers And Car Leaving",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_myacroyevnhn3",
+    "genId": "gmyacwghgl89",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Officers And Car Leaving",
+      "description": "Two officers take off the garbage clothes each in his own way, and the chief car leaving behind the running children"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Early morning, exterior, beside the parked black sedan of picture 1. The camera is LEVEL, the horizon is straight, no tilt: the sill of the window and the roof line of the car run nearly horizontal through the picture. We look at the closed REAR LEFT side window of the car nearly from the front, only slightly from the side (about 20 degrees), 28mm lens, close. The FRONT of the car is towards the LEFT edge of the picture, the rear with the small fixed quarter pane and the rear pillar is at the RIGHT. The glass is strongly tinted, nearly black, nothing inside can be seen. It works like a mirror: in it, sharp and clear and upright, the reflection of the woman of picture 2, dark hair tied back, tired face, black field jacket, walking towards the car, still three steps away; behind her in the glass the grey house of picture 3 with balconies and red awning and the bright morning sky. Around it wet black paint with drops. The woman herself is not in the picture, only her reflection. Real 35mm film still, natural light ONLY: low early sun from behind or from the side, open sky as the only fill, no artificial light. Ultra wide lens very near to the person, deep space, the feeling of a camera that floats beside a living human being. Soft morning haze, true skin with pores and tired eyes, natural restrained color, visible fine grain. No clean digital look, no glow effects, no text, no logos.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+  "basePrompt": "Early morning, exterior, beside the parked black sedan of picture 1. The camera is LEVEL, the horizon is straight, no tilt: the sill of the window and the roof line of the car run nearly horizontal through the picture. We look at the closed REAR LEFT side window of the car nearly from the front, only slightly from the side (about 20 degrees), 28mm lens, close. The FRONT of the car is towards the LEFT edge of the picture, the rear with the small fixed quarter pane and the rear pillar is at the RIGHT. The glass is strongly tinted, nearly black, nothing inside can be seen. It works like a mirror: in it, sharp and clear and upright, the reflection of the woman of picture 2, dark hair tied back, tired face, black field jacket, walking towards the car, still three steps away; behind her in the glass the grey house of picture 3 with balconies and red awning and the bright morning sky. Around it wet black paint with drops. The woman herself is not in the picture, only her reflection. Real 35mm film still, natural light ONLY: low early sun from behind or from the side, open sky as the only fill, no artificial light. Ultra wide lens very near to the person, deep space, the feeling of a camera that floats beside a living human being. Soft morning haze, true skin with pores and tired eyes, natural restrained color, visible fine grain. No clean digital look, no glow effects, no text, no logos.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_myacroyevnhn3/u8",
+    "studio:ss_myacroyevnhn3/u9",
+    "studio:ss_myacroyevnhn3/u10"
+  ],
+  "sentRefs": [
+    "studio:ss_myacroyevnhn3/u8",
+    "studio:ss_myacroyevnhn3/u9",
+    "studio:ss_myacroyevnhn3/u10"
+  ],
+  "createdAt": "2026-12-30T16:36:56.269Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_163615_ad849d1f-4a52-44ba-8a36-c64d67062ca6.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T16:36:15.970468Z",
+      "display_name": "Seedream 5.5",
+      "id": "ad849d1f-4a52-44ba-8a36-c64d67062ca6",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/cdcc6b61-6ba2-409d-8bc4-7bd2fc0ef5b5.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "5f003c2b-30dc-46c1-bcb2-d7fff75635cb",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/5f003c2b-30dc-46c1-bcb2-d7fff75635cb.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "76809cc5-9191-4ff6-a6d0-f4eac79310dc",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/76809cc5-9191-4ff6-a6d0-f4eac79310dc.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "27dbe45b-debd-406e-8847-1751036fc289",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/27dbe45b-debd-406e-8847-1751036fc289.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Early morning, exterior, beside the parked black sedan of picture 1. The camera is LEVEL, the horizon is straight, no tilt: the sill of the window and the roof line of the car run nearly horizontal through the picture. We look at the closed REAR LEFT side window of the car nearly from the front, only slightly from the side (about 20 degrees), 28mm lens, close. The FRONT of the car is towards the LEFT edge of the picture, the rear with the small fixed quarter pane and the rear pillar is at the RIGHT. The glass is strongly tinted, nearly black, nothing inside can be seen. It works like a mirror: in it, sharp and clear and upright, the reflection of the woman of picture 2, dark hair tied back, tired face, black field jacket, walking towards the car, still three steps away; behind her in the glass the grey house of picture 3 with balconies and red awning and the bright morning sky. Around it wet black paint with drops. The woman herself is not in the picture, only her reflection. Real 35mm film still, natural light ONLY: low early sun from behind or from the side, open sky as the only fill, no artificial light. Ultra wide lens very near to the person, deep space, the feeling of a camera that floats beside a living human being. Soft morning haze, true skin with pores and tired eyes, natural restrained color, visible fine grain. No clean digital look, no glow effects, no text, no logos.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_163615_ad849d1f-4a52-44ba-8a36-c64d67062ca6.png",
+      "status": "completed"
+    }
+  ]
+}

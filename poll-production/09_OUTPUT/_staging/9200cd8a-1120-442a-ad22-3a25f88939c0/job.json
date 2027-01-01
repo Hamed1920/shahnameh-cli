@@ -1,0 +1,75 @@
+{
+  "jobId": "J-20261230-UIR",
+  "parentJobId": null,
+  "hfJobId": "9200cd8a-1120-442a-ad22-3a25f88939c0",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Chief From The Front",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_myahyclciajn1",
+    "genId": "gmyahzxgwp3u",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Chief From The Front",
+      "description": "General framing guides: the chief in the car seen from the front, face visible"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Edit picture 1. Keep the same street, the same low morning sun and haze, the same wet asphalt, the same running children on the pavement at the right, the same trees and wall, the same grey apartment houses, the same black sedan.\r\n\r\nChange the LEFT side of the street: the opening through the ground floor of the house is gone, that house has a closed normal ground floor. Instead there is now a REAL SIDE STREET, a true street corner: the row of apartment houses ENDS at a clean corner with a rounded kerb and a lamp post, then comes an open side street, about seven metres wide, with asphalt, its own pavements and kerbs on both sides, a few parked cars deep inside, open to the SKY from the ground to the top, low sun shines into it, and after it the next apartment house begins with its own corner. No arch, no gate, no tunnel, no house above the side street. The black sedan is in the middle of its turn from the main street to the left into this side street, front wheels turned, nose already pointing into the side street, indicator on.\r\n\r\nReal 35mm film still, wide lens, visible grain, natural restrained color, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.",
+  "basePrompt": "Edit picture 1. Keep the same street, the same low morning sun and haze, the same wet asphalt, the same running children on the pavement at the right, the same trees and wall, the same grey apartment houses, the same black sedan.\r\n\r\nChange the LEFT side of the street: the opening through the ground floor of the house is gone, that house has a closed normal ground floor. Instead there is now a REAL SIDE STREET, a true street corner: the row of apartment houses ENDS at a clean corner with a rounded kerb and a lamp post, then comes an open side street, about seven metres wide, with asphalt, its own pavements and kerbs on both sides, a few parked cars deep inside, open to the SKY from the ground to the top, low sun shines into it, and after it the next apartment house begins with its own corner. No arch, no gate, no tunnel, no house above the side street. The black sedan is in the middle of its turn from the main street to the left into this side street, front wheels turned, nose already pointing into the side street, indicator on.\r\n\r\nReal 35mm film still, wide lens, visible grain, natural restrained color, no text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_myahyclciajn1/u6"
+  ],
+  "sentRefs": [
+    "studio:ss_myahyclciajn1/u6"
+  ],
+  "createdAt": "2026-12-30T18:59:16.158Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_185846_9200cd8a-1120-442a-ad22-3a25f88939c0.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T18:58:46.308701Z",
+      "display_name": "Seedream 5.5",
+      "id": "9200cd8a-1120-442a-ad22-3a25f88939c0",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/d9d90b31-617c-47fd-a07f-5dda44e6da35.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "a2a67765-7e23-4f03-9922-1c2172a4b06b",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/a2a67765-7e23-4f03-9922-1c2172a4b06b.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Edit picture 1. Keep the same street, the same low morning sun and haze, the same wet asphalt, the same running children on the pavement at the right, the same trees and wall, the same grey apartment houses, the same black sedan.\r\n\r\nChange the LEFT side of the street: the opening through the ground floor of the house is gone, that house has a closed normal ground floor. Instead there is now a REAL SIDE STREET, a true street corner: the row of apartment houses ENDS at a clean corner with a rounded kerb and a lamp post, then comes an open side street, about seven metres wide, with asphalt, its own pavements and kerbs on both sides, a few parked cars deep inside, open to the SKY from the ground to the top, low sun shines into it, and after it the next apartment house begins with its own corner. No arch, no gate, no tunnel, no house above the side street. The black sedan is in the middle of its turn from the main street to the left into this side street, front wheels turned, nose already pointing into the side street, indicator on.\r\n\r\nReal 35mm film still, wide lens, visible grain, natural restrained color, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_185846_9200cd8a-1120-442a-ad22-3a25f88939c0.png",
+      "status": "completed"
+    }
+  ]
+}

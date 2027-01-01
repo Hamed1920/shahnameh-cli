@@ -1,0 +1,62 @@
+{
+  "jobId": "J-20261229-MI4",
+  "parentJobId": "J-20261229-6DN",
+  "hfJobId": "01a2c152-0bcb-7b43-b4ec-ab55660676b6",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 05C_v2",
+  "target": "PP-EP002-SC014-SH0030",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 05C_v2 | THEY ALL WATCH HIM\nDURATION 12 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are never shown as photographs, sheets or grids. Compose every shot new, as written below; do NOT copy the framing, layout or camera position of any picture.\n\nCHARACTERS\nThe lead analyst — <<<image_1>>>\nThe second analyst — <<<image_2>>>\n\nPLACES\nThe control center at night — <<<image_3>>>\n\nWHAT IS ON THE SCREENS, always as moving thermal video\nShot 1, on the big wall screen: our alley from above, the van, the glowing man — <<<image_4>>>\nShot 2, on the desk monitor: the man at the house door — <<<image_5>>>\nShot 2, on the desk monitor: the facade with the lit windows — <<<image_6>>>\n\nSTART BLOCK\n\nSITUATION\nThe control center at the moment when the drone follows the man through the quarter. The big wall screen and the desk monitors show the live thermal image: the old quarter from above, dark violet roofs, orange walls, and one small glowing man with a cold dark bag walking through the alley. The pictures on the screens are moving video and change with the drone. Only the screens have the violet and orange palette. The room stays dark with its normal cool light, and the screens throw a faint violet-orange glow on the analysts. On the screens people are soft heat silhouettes without faces. No readable text, no numbers.\n\nCAMERA\nHandheld, by an operator who stands in the middle of the room and is as tense as everybody else: the camera breathes, walks between the desks, reframes and refocuses by itself. No tripod, no locked frame, no gimbal float, no slow motion.\n\nACTING\nQuiet concentration under great pressure. Nobody shouts. Eyes stuck to the screens, a hand that stops in the air, held breath. Nobody looks into the lens.\n\nLOOK\nReal 35mm film footage of real people: pores, tired eyes, creased cloth, uneven real light, true blacks, natural restrained color, visible grain. No clean digital picture, no glow effects, no captions.\n\nSHOTS\n3 shots, 2 hard cuts, in exactly this order and at these times.\n\nSHOT 05C-01 | 00–05s | THE WALL OF SCREENS\n24mm. The camera walks slowly from behind through the dark rows of desks, past shoulders and headsets out of focus, toward the lead analyst and the second analyst, both seen from behind as dark shapes. Above them one huge wall screen shows ONE thermal picture: the alley from steeply above, the small glowing man walks from the van along the wall. She points at him, the drone picture on the wall zooms in on him. The other monitors show dim maps without text.\n\nSHOT 05C-02 | 05–08s | ON THE GLASS\n85mm, very close to a desk monitor, trembling, we feel its pixels and the edge of the monitor. The glowing man goes through the house door; the thermal picture climbs up the facade to the two lit windows on the top floor: behind the left one a tall and a small soft figure, behind the right one three men. The reflection of her face lies softly on the glass.\n\nSHOT 05C-03 | 08–12s | THE CHILD\n50mm, close on the two faces, violet and orange light from the screens moves over their skin. She sees the small figure and slowly lowers her hand. The camera pans to him: his jaw tightens, he presses the headset to his ear, breathes in, does not take his eyes off the screen.\n\nSOUND\nMany low voices far away without words, keys, a soft electronic tone, breath, cloth. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "basePrompt": "PLAN 05C_v2 | THEY ALL WATCH HIM\nDURATION 12 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are never shown as photographs, sheets or grids. Compose every shot new, as written below; do NOT copy the framing, layout or camera position of any picture.\n\nCHARACTERS\nThe lead analyst — @CHR-006/V01\nThe second analyst — @CHR-007/V01\n\nPLACES\nThe control center at night — @LOC-016/V01\n\nWHAT IS ON THE SCREENS, always as moving thermal video\nShot 1, on the big wall screen: our alley from above, the van, the glowing man — @LOC-023/V08\nShot 2, on the desk monitor: the man at the house door — @LOC-023/V11\nShot 2, on the desk monitor: the facade with the lit windows — @LOC-023/V09\n\nSTART BLOCK\n\nSITUATION\nThe control center at the moment when the drone follows the man through the quarter. The big wall screen and the desk monitors show the live thermal image: the old quarter from above, dark violet roofs, orange walls, and one small glowing man with a cold dark bag walking through the alley. The pictures on the screens are moving video and change with the drone. Only the screens have the violet and orange palette. The room stays dark with its normal cool light, and the screens throw a faint violet-orange glow on the analysts. On the screens people are soft heat silhouettes without faces. No readable text, no numbers.\n\nCAMERA\nHandheld, by an operator who stands in the middle of the room and is as tense as everybody else: the camera breathes, walks between the desks, reframes and refocuses by itself. No tripod, no locked frame, no gimbal float, no slow motion.\n\nACTING\nQuiet concentration under great pressure. Nobody shouts. Eyes stuck to the screens, a hand that stops in the air, held breath. Nobody looks into the lens.\n\nLOOK\nReal 35mm film footage of real people: pores, tired eyes, creased cloth, uneven real light, true blacks, natural restrained color, visible grain. No clean digital picture, no glow effects, no captions.\n\nSHOTS\n3 shots, 2 hard cuts, in exactly this order and at these times.\n\nSHOT 05C-01 | 00–05s | THE WALL OF SCREENS\n24mm. The camera walks slowly from behind through the dark rows of desks, past shoulders and headsets out of focus, toward the lead analyst and the second analyst, both seen from behind as dark shapes. Above them one huge wall screen shows ONE thermal picture: the alley from steeply above, the small glowing man walks from the van along the wall. She points at him, the drone picture on the wall zooms in on him. The other monitors show dim maps without text.\n\nSHOT 05C-02 | 05–08s | ON THE GLASS\n85mm, very close to a desk monitor, trembling, we feel its pixels and the edge of the monitor. The glowing man goes through the house door; the thermal picture climbs up the facade to the two lit windows on the top floor: behind the left one a tall and a small soft figure, behind the right one three men. The reflection of her face lies softly on the glass.\n\nSHOT 05C-03 | 08–12s | THE CHILD\n50mm, close on the two faces, violet and orange light from the screens moves over their skin. She sees the small figure and slowly lowers her hand. The camera pans to him: his jaw tightens, he presses the headset to his ear, breathes in, does not take his eyes off the screen.\n\nSOUND\nMany low voices far away without words, keys, a soft electronic tone, breath, cloth. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 12,
+    "generate_audio": true,
+    "resolution": "1080p"
+  },
+  "refs": [
+    "@CHR-006/V01",
+    "@CHR-007/V01",
+    "@LOC-016/V01",
+    "@LOC-023/V08",
+    "@LOC-023/V11",
+    "@LOC-023/V09"
+  ],
+  "sentRefs": [
+    "@CHR-006/V01",
+    "@CHR-007/V01",
+    "@LOC-016/V01",
+    "@LOC-023/V08",
+    "@LOC-023/V11",
+    "@LOC-023/V09"
+  ],
+  "convertedFrom": "01a2c0ec-74d2-75f3-b0d5-066f67ba9797",
+  "finalVersion": 1,
+  "fromAttempt": 2,
+  "createdAt": "2026-12-29T10:33:47.896Z",
+  "costCredits": null,
+  "costUsd": 5.476,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c152-0bcb-7b43-b4ec-ab55660676b6/68327ca2-7c2b-4eaf-9e25-2e8b41e1e049.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c152-0bcb-7b43-b4ec-ab55660676b6",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c152-0bcb-7b43-b4ec-ab55660676b6/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c152-0bcb-7b43-b4ec-ab55660676b6/cancel",
+    "expires_at": "2027-01-05T10:33:39.292471+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c152-0bcb-7b43-b4ec-ab55660676b6/68327ca2-7c2b-4eaf-9e25-2e8b41e1e049.mp4"
+    }
+  }
+}

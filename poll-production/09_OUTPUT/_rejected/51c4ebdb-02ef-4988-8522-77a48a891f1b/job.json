@@ -1,0 +1,115 @@
+{
+  "jobId": "J-20261230-H2X",
+  "parentJobId": null,
+  "hfJobId": "51c4ebdb-02ef-4988-8522-77a48a891f1b",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Officers And Car Leaving",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_myacroyevnhn3",
+    "genId": "gmyacrvuae6h",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Officers And Car Leaving",
+      "description": "Two officers take off the garbage clothes each in his own way, and the chief car leaving behind the running children"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Night after rain, real 35mm film still. Exactly the street of picture 1: lamp-lit iron door and dark red awning at the LEFT, scooter with orange box, dark minivan and the row of parked cars behind it at the left kerb, wide wet asphalt, the dull dark blue garbage truck at the right kerb with its open rear towards us, trees and wall at the right. Same lens, same direction, but the camera stands six metres nearer to the truck: the two men are bigger, about half of the picture high, seen completely from head to shoes. Handheld, a little tilted.\r\n\r\nThe two garbage men are caught in the middle of a hurried moment and each one does something completely DIFFERENT, in a different place, turned in a different direction. No symmetry, no same pose:\r\n- The OLDER man of picture 2 and picture 3 stands at the left corner of the truck, seen from the side, turned to the LEFT to the house door; his orange jacket is already off and lies on the ground behind him, he is in the navy-blue field jacket and pulls his collar straight with one hand while he already takes the first step.\r\n- The YOUNGER man of picture 4 and picture 5 is two metres farther right and farther back: he sits on the low rear step of the truck, bent deep forward, turned to the RIGHT, one leg stretched, and tugs the orange work trousers over his boot; his orange jacket hangs still half on one arm, under it the charcoal field jacket.\r\nThey do not look at each other and not at us.\r\n\r\nPlain jackets without badges. True blacks, underexposed, natural restrained color, visible grain, real wet dirt. Nobody else. No text, no glow, no clean digital look.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.\n<<<image_4>>> is an attached reference picture; follow it.\n<<<image_5>>> is an attached reference picture; follow it.",
+  "basePrompt": "Night after rain, real 35mm film still. Exactly the street of picture 1: lamp-lit iron door and dark red awning at the LEFT, scooter with orange box, dark minivan and the row of parked cars behind it at the left kerb, wide wet asphalt, the dull dark blue garbage truck at the right kerb with its open rear towards us, trees and wall at the right. Same lens, same direction, but the camera stands six metres nearer to the truck: the two men are bigger, about half of the picture high, seen completely from head to shoes. Handheld, a little tilted.\r\n\r\nThe two garbage men are caught in the middle of a hurried moment and each one does something completely DIFFERENT, in a different place, turned in a different direction. No symmetry, no same pose:\r\n- The OLDER man of picture 2 and picture 3 stands at the left corner of the truck, seen from the side, turned to the LEFT to the house door; his orange jacket is already off and lies on the ground behind him, he is in the navy-blue field jacket and pulls his collar straight with one hand while he already takes the first step.\r\n- The YOUNGER man of picture 4 and picture 5 is two metres farther right and farther back: he sits on the low rear step of the truck, bent deep forward, turned to the RIGHT, one leg stretched, and tugs the orange work trousers over his boot; his orange jacket hangs still half on one arm, under it the charcoal field jacket.\r\nThey do not look at each other and not at us.\r\n\r\nPlain jackets without badges. True blacks, underexposed, natural restrained color, visible grain, real wet dirt. Nobody else. No text, no glow, no clean digital look.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_myacroyevnhn3/u1",
+    "studio:ss_myacroyevnhn3/u2",
+    "studio:ss_myacroyevnhn3/u3",
+    "studio:ss_myacroyevnhn3/u4",
+    "studio:ss_myacroyevnhn3/u5"
+  ],
+  "sentRefs": [
+    "studio:ss_myacroyevnhn3/u1",
+    "studio:ss_myacroyevnhn3/u2",
+    "studio:ss_myacroyevnhn3/u3",
+    "studio:ss_myacroyevnhn3/u4",
+    "studio:ss_myacroyevnhn3/u5"
+  ],
+  "createdAt": "2026-12-30T16:33:27.113Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_163256_51c4ebdb-02ef-4988-8522-77a48a891f1b.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T16:32:56.880162Z",
+      "display_name": "Seedream 5.5",
+      "id": "51c4ebdb-02ef-4988-8522-77a48a891f1b",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/b25a66d8-f6c0-43b9-989e-baea863b9734.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "e4a5c187-917e-4198-8113-25ce3f7c8aa9",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/e4a5c187-917e-4198-8113-25ce3f7c8aa9.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "bd9716c6-f1df-475b-976c-770935a9076f",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/bd9716c6-f1df-475b-976c-770935a9076f.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "8e907fa9-616f-4cf8-85e8-262dd424385f",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/8e907fa9-616f-4cf8-85e8-262dd424385f.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "6cccbde8-f206-4670-b8af-063fa4b6845b",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/6cccbde8-f206-4670-b8af-063fa4b6845b.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "d0f06298-daa1-417c-aaa9-532dc5adc3d5",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/d0f06298-daa1-417c-aaa9-532dc5adc3d5.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Night after rain, real 35mm film still. Exactly the street of picture 1: lamp-lit iron door and dark red awning at the LEFT, scooter with orange box, dark minivan and the row of parked cars behind it at the left kerb, wide wet asphalt, the dull dark blue garbage truck at the right kerb with its open rear towards us, trees and wall at the right. Same lens, same direction, but the camera stands six metres nearer to the truck: the two men are bigger, about half of the picture high, seen completely from head to shoes. Handheld, a little tilted.\r\n\r\nThe two garbage men are caught in the middle of a hurried moment and each one does something completely DIFFERENT, in a different place, turned in a different direction. No symmetry, no same pose:\r\n- The OLDER man of picture 2 and picture 3 stands at the left corner of the truck, seen from the side, turned to the LEFT to the house door; his orange jacket is already off and lies on the ground behind him, he is in the navy-blue field jacket and pulls his collar straight with one hand while he already takes the first step.\r\n- The YOUNGER man of picture 4 and picture 5 is two metres farther right and farther back: he sits on the low rear step of the truck, bent deep forward, turned to the RIGHT, one leg stretched, and tugs the orange work trousers over his boot; his orange jacket hangs still half on one arm, under it the charcoal field jacket.\r\nThey do not look at each other and not at us.\r\n\r\nPlain jackets without badges. True blacks, underexposed, natural restrained color, visible grain, real wet dirt. Nobody else. No text, no glow, no clean digital look.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.\n<<<image_4>>> is an attached reference picture; follow it.\n<<<image_5>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_163256_51c4ebdb-02ef-4988-8522-77a48a891f1b.png",
+      "status": "completed"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "jobId": "J-20261229-BOS",
+  "parentJobId": "J-20261228-UOF",
+  "hfJobId": "01a2c160-d07d-7902-95b3-5818881eea49",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 09B_v1",
+  "target": "PP-EP002-SC025-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 09B_v1 | THE WIRE\nDURATION 4 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 09B-02 — <<<image_2>>>\n\nLOCATION REFERENCES\nThe inside of the electrical cabinet, exactly as already filmed — <<<image_1>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe open grey electrical cabinet of the location image: two groups of white circuit breakers, terminal strips, bundles of red, yellow and black wires and, below the breakers, one thick grey cable hanging in a free loose curve in front of everything.\nThe cutter goes ONLY to the thick grey cable, at a place where it hangs free in the air, a hand's width below the breakers. The jaws never touch a circuit breaker, a switch or a terminal. The breakers stay untouched and whole.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nOne small work lamp from above on the metal and the wires. When the cable is cut the lamp dies and the picture is completely black.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field. Neutral, almost colorless night grade: no blue wash, no teal. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\nOne shot, no cuts.\n\nSHOT 09B-02 | 00–04s | THE CUT\nREFS: <<<image_2>>>, <<<image_1>>>\nMacro on the free hanging grey cable, the breakers only soft shapes above and behind it. A cable cutter with orange handles comes in from the right, its open jaws go around the grey cable and close. At 02s the cable parts in two with a clean cut, bare copper shining at both ends, the ends spring apart with one tiny spark. At that exact moment the light goes out: from 02.2s to the end the whole picture is completely, absolutely black. Not dark, black. Nothing can be seen any more, no cable, no hand, no breakers.\nLIGHT: One small lamp from above until the cut. After the cut no light at all.\n\nSOUND\nA glove on metal, a cable pulled free, one hard snap, a short electric crack, then absolute silence. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 09B_v1 | THE WIRE\nDURATION 4 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 09B-02 — @REF-002/V25\n\nLOCATION REFERENCES\nThe inside of the electrical cabinet, exactly as already filmed — @LOC-019/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe open grey electrical cabinet of the location image: two groups of white circuit breakers, terminal strips, bundles of red, yellow and black wires and, below the breakers, one thick grey cable hanging in a free loose curve in front of everything.\nThe cutter goes ONLY to the thick grey cable, at a place where it hangs free in the air, a hand's width below the breakers. The jaws never touch a circuit breaker, a switch or a terminal. The breakers stay untouched and whole.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nOne small work lamp from above on the metal and the wires. When the cable is cut the lamp dies and the picture is completely black.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field. Neutral, almost colorless night grade: no blue wash, no teal. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\nOne shot, no cuts.\n\nSHOT 09B-02 | 00–04s | THE CUT\nREFS: @REF-002/V25, @LOC-019/V01\nMacro on the free hanging grey cable, the breakers only soft shapes above and behind it. A cable cutter with orange handles comes in from the right, its open jaws go around the grey cable and close. At 02s the cable parts in two with a clean cut, bare copper shining at both ends, the ends spring apart with one tiny spark. At that exact moment the light goes out: from 02.2s to the end the whole picture is completely, absolutely black. Not dark, black. Nothing can be seen any more, no cable, no hand, no breakers.\nLIGHT: One small lamp from above until the cut. After the cut no light at all.\n\nSOUND\nA glove on metal, a cable pulled free, one hard snap, a short electric crack, then absolute silence. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 4,
+    "generate_audio": true,
+    "resolution": "1080p"
+  },
+  "refs": [
+    "@LOC-019/V01",
+    "@REF-002/V25"
+  ],
+  "sentRefs": [
+    "@LOC-019/V01",
+    "@REF-002/V25"
+  ],
+  "convertedFrom": "01a2bc83-6d31-7f1c-b831-0527afc7f3e6",
+  "finalVersion": 1,
+  "fromAttempt": 1,
+  "createdAt": "2026-12-29T10:39:02.562Z",
+  "costCredits": null,
+  "costUsd": 1.826,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c160-d07d-7902-95b3-5818881eea49/60afe660-4cad-49b8-b0ab-77421c596eb4.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c160-d07d-7902-95b3-5818881eea49",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c160-d07d-7902-95b3-5818881eea49/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c160-d07d-7902-95b3-5818881eea49/cancel",
+    "expires_at": "2027-01-05T10:38:51.476834+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c160-d07d-7902-95b3-5818881eea49/60afe660-4cad-49b8-b0ab-77421c596eb4.mp4"
+    }
+  }
+}

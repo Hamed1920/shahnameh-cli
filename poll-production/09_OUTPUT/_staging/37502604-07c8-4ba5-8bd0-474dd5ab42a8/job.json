@@ -1,0 +1,85 @@
+{
+  "jobId": "J-20261230-ZJ2",
+  "parentJobId": null,
+  "hfJobId": "37502604-07c8-4ba5-8bd0-474dd5ab42a8",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Corrections Four",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_myae3r5bgwon4",
+    "genId": "gmyae3zj1bq5",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Corrections Four",
+      "description": "Closed tinted window with the reflection, same frame as the open window"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Edit picture 1. Keep EXACTLY the same car, the same camera position, the same framing, the same door, the same window frame, the same pillar at the same place, the same small fixed rear glass at the right, the same light.\r\n\r\nChange only one thing: the big side window is now CLOSED. A dark tinted glass fills the whole opening of the window from edge to edge. Nothing inside the car can be seen, no seats, no man. In the dark glass we see the soft, dark reflection of the street as in picture 2: the grey apartment house with the red awning, bright morning sky at the upper left, and in the middle, small, a woman in a black field jacket, dark hair tied back, who comes nearer.\r\n\r\nReal 35mm film still, natural early morning light, visible grain, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.",
+  "basePrompt": "Edit picture 1. Keep EXACTLY the same car, the same camera position, the same framing, the same door, the same window frame, the same pillar at the same place, the same small fixed rear glass at the right, the same light.\r\n\r\nChange only one thing: the big side window is now CLOSED. A dark tinted glass fills the whole opening of the window from edge to edge. Nothing inside the car can be seen, no seats, no man. In the dark glass we see the soft, dark reflection of the street as in picture 2: the grey apartment house with the red awning, bright morning sky at the upper left, and in the middle, small, a woman in a black field jacket, dark hair tied back, who comes nearer.\r\n\r\nReal 35mm film still, natural early morning light, visible grain, no text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_myae3r5bgwon4/u1",
+    "studio:ss_myae3r5bgwon4/u2"
+  ],
+  "sentRefs": [
+    "studio:ss_myae3r5bgwon4/u1",
+    "studio:ss_myae3r5bgwon4/u2"
+  ],
+  "createdAt": "2026-12-30T17:10:36.761Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_171011_37502604-07c8-4ba5-8bd0-474dd5ab42a8.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T17:10:11.816351Z",
+      "display_name": "Seedream 5.5",
+      "id": "37502604-07c8-4ba5-8bd0-474dd5ab42a8",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/0740bc50-9df0-4aca-a647-100fe88931c9.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "f8c78f16-224b-41ac-b904-9db70745e194",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/f8c78f16-224b-41ac-b904-9db70745e194.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "d740968b-d7b2-407d-9b6d-69b6c4dd4168",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/d740968b-d7b2-407d-9b6d-69b6c4dd4168.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Edit picture 1. Keep EXACTLY the same car, the same camera position, the same framing, the same door, the same window frame, the same pillar at the same place, the same small fixed rear glass at the right, the same light.\r\n\r\nChange only one thing: the big side window is now CLOSED. A dark tinted glass fills the whole opening of the window from edge to edge. Nothing inside the car can be seen, no seats, no man. In the dark glass we see the soft, dark reflection of the street as in picture 2: the grey apartment house with the red awning, bright morning sky at the upper left, and in the middle, small, a woman in a black field jacket, dark hair tied back, who comes nearer.\r\n\r\nReal 35mm film still, natural early morning light, visible grain, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_171011_37502604-07c8-4ba5-8bd0-474dd5ab42a8.png",
+      "status": "completed"
+    }
+  ]
+}

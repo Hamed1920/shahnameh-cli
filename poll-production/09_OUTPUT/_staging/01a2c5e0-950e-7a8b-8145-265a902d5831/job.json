@@ -1,0 +1,59 @@
+{
+  "jobId": "J-20261230-8WV",
+  "parentJobId": null,
+  "hfJobId": "01a2c5e0-950e-7a8b-8145-265a902d5831",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "OPENING 3 v2",
+  "target": "PP-EP002-SC001-SH0040",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN OPENING 3 v2 | THE VAN COMES\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are only for continuity: who the people are, what they wear, how the alley, the cars and the objects look. Do NOT copy their framing, camera position, lens or moment. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nField Officer B as garbage man: younger man with short black hair. EXACTLY the clothes of the picture: worn ORANGE VEST with silver stripes over a DARK GREY-GREEN jacket, the dark sleeves are visible; DARK GREY-GREEN cargo trousers; black boots — <<<image_1>>>\nCLOTHES RULE: dark trousers, dark sleeves, only the vest is orange. No full orange suit, no orange trousers, no letters on his back, no cap.\n\nPLACES\nOur alley at night, houses on the left, garden wall and trees on the right — <<<image_5>>>\n\nVEHICLES\nThe black sedan of the chief: PARKED from the first frame to the last, dark, it never moves — <<<image_2>>>\nThe black van: the ONLY vehicle that drives in this shot — <<<image_3>>>\nThe orange garbage truck, only its big rear wheel and side are seen — <<<image_4>>>\n\nSTART BLOCK\n\nSITUATION\nWhile the men are working, a black van enters the alley at its far end, comes closer and stops far away from the truck, in front of the old houses. The black sedan of the chief has been parked at the right curb for a long time, in a row with other parked cars. The worker notices the van and shows nothing.\nTHE PLACE, the same in every shot of the film: a narrow sloping Istanbul alley. On the left a long row of old four- and five-floor apartment houses; the old grey house with the red awning over the shutter and the lamp-lit iron door is among them. On the right a pavement, bare trees and a low garden wall, behind them roofs. Parked cars along the left curb.\nOrdinary light cars are parked along the left curb and along the right curb.\n\nLOOK\nReal 35mm film footage: night after rain, wet asphalt, warm sodium street lamps, a few warm windows, true blacks, natural restrained color, visible grain, real skin and real dirt, uneven real light. Exposure fixed inside each shot. No clean digital picture, no glow effects, no lens flare effects, no text, no captions, no readable signs or number plates.\n\nCAMERA\nHandheld, on the shoulder of an operator who is really there: the camera breathes, sways with his steps, reframes and refocuses by itself, always moving a little. No tripod, no locked frame, no gimbal float, no slow motion, no rushing.\n\nACTING\nWorker B works quietly and only turns his head a little. No nod, no sign, no look into the lens.\n\nSHOTS\nOne unbroken shot.\n\nSHOT O3-01 | 00–10s | THE VAN COMES\n28mm, low, at the height of the wheel. In the left foreground, large and dark, the big rear wheel of the garbage truck and beside it worker B, half silhouette, seen from the side, orange vest over dark sleeves, dark trousers; he holds the edge of a bin. The alley runs deep into the distance, wet and shining, houses on the left, garden wall and trees on the right.\nFrom the very first frame the black sedan stands PARKED at the right curb in the middle distance, lights off, nobody at the wheel to be seen, one ordinary parked car in front of it and two behind it. It does not move at all.\n00–04s: at the far end of the alley two headlights turn around the corner, small and white, their light slides over the house walls and over the roof of the parked sedan. The focus goes from the worker to the lights.\n04–07s: the black van rolls slowly down the alley, quiet, heavy, high and boxy, clearly a van.\n07–10s: it stops at the LEFT curb in front of the houses, STILL FAR AWAY, at least thirty meters from the truck, farther away than the parked sedan, small in the picture. The brake dips it. Its headlights go out. The worker turns back to his work.\n\nSOUND\nThe idling truck, a bin lid, then slow tires on wet asphalt, a quiet engine that is switched off. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "basePrompt": "PLAN OPENING 3 v2 | THE VAN COMES\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are only for continuity: who the people are, what they wear, how the alley, the cars and the objects look. Do NOT copy their framing, camera position, lens or moment. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nField Officer B as garbage man: younger man with short black hair. EXACTLY the clothes of the picture: worn ORANGE VEST with silver stripes over a DARK GREY-GREEN jacket, the dark sleeves are visible; DARK GREY-GREEN cargo trousers; black boots — @CHR-010/V01\nCLOTHES RULE: dark trousers, dark sleeves, only the vest is orange. No full orange suit, no orange trousers, no letters on his back, no cap.\n\nPLACES\nOur alley at night, houses on the left, garden wall and trees on the right — @REF-005/V08\n\nVEHICLES\nThe black sedan of the chief: PARKED from the first frame to the last, dark, it never moves — @VEH-001/V01\nThe black van: the ONLY vehicle that drives in this shot — @VEH-002/V01\nThe orange garbage truck, only its big rear wheel and side are seen — @VEH-003/V01\n\nSTART BLOCK\n\nSITUATION\nWhile the men are working, a black van enters the alley at its far end, comes closer and stops far away from the truck, in front of the old houses. The black sedan of the chief has been parked at the right curb for a long time, in a row with other parked cars. The worker notices the van and shows nothing.\nTHE PLACE, the same in every shot of the film: a narrow sloping Istanbul alley. On the left a long row of old four- and five-floor apartment houses; the old grey house with the red awning over the shutter and the lamp-lit iron door is among them. On the right a pavement, bare trees and a low garden wall, behind them roofs. Parked cars along the left curb.\nOrdinary light cars are parked along the left curb and along the right curb.\n\nLOOK\nReal 35mm film footage: night after rain, wet asphalt, warm sodium street lamps, a few warm windows, true blacks, natural restrained color, visible grain, real skin and real dirt, uneven real light. Exposure fixed inside each shot. No clean digital picture, no glow effects, no lens flare effects, no text, no captions, no readable signs or number plates.\n\nCAMERA\nHandheld, on the shoulder of an operator who is really there: the camera breathes, sways with his steps, reframes and refocuses by itself, always moving a little. No tripod, no locked frame, no gimbal float, no slow motion, no rushing.\n\nACTING\nWorker B works quietly and only turns his head a little. No nod, no sign, no look into the lens.\n\nSHOTS\nOne unbroken shot.\n\nSHOT O3-01 | 00–10s | THE VAN COMES\n28mm, low, at the height of the wheel. In the left foreground, large and dark, the big rear wheel of the garbage truck and beside it worker B, half silhouette, seen from the side, orange vest over dark sleeves, dark trousers; he holds the edge of a bin. The alley runs deep into the distance, wet and shining, houses on the left, garden wall and trees on the right.\nFrom the very first frame the black sedan stands PARKED at the right curb in the middle distance, lights off, nobody at the wheel to be seen, one ordinary parked car in front of it and two behind it. It does not move at all.\n00–04s: at the far end of the alley two headlights turn around the corner, small and white, their light slides over the house walls and over the roof of the parked sedan. The focus goes from the worker to the lights.\n04–07s: the black van rolls slowly down the alley, quiet, heavy, high and boxy, clearly a van.\n07–10s: it stops at the LEFT curb in front of the houses, STILL FAR AWAY, at least thirty meters from the truck, farther away than the parked sedan, small in the picture. The brake dips it. Its headlights go out. The worker turns back to his work.\n\nSOUND\nThe idling truck, a bin lid, then slow tires on wet asphalt, a quiet engine that is switched off. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 10,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-010/V01",
+    "@VEH-001/V01",
+    "@VEH-002/V01",
+    "@VEH-003/V01",
+    "@REF-005/V08"
+  ],
+  "sentRefs": [
+    "@CHR-010/V01",
+    "@VEH-001/V01",
+    "@VEH-002/V01",
+    "@VEH-003/V01",
+    "@REF-005/V08"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-06T07:37:09.760Z",
+  "createdAt": "2026-12-30T07:37:14.587Z",
+  "costCredits": null,
+  "costUsd": 1.177,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c5e0-950e-7a8b-8145-265a902d5831/140d8de8-6ecb-4281-8e98-9b3719400697.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c5e0-950e-7a8b-8145-265a902d5831",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c5e0-950e-7a8b-8145-265a902d5831/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c5e0-950e-7a8b-8145-265a902d5831/cancel",
+    "expires_at": "2027-01-06T07:37:09.760439+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c5e0-950e-7a8b-8145-265a902d5831/140d8de8-6ecb-4281-8e98-9b3719400697.mp4"
+    }
+  }
+}

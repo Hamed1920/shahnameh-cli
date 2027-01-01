@@ -1,0 +1,59 @@
+{
+  "jobId": "J-20261230-QK8",
+  "parentJobId": null,
+  "hfJobId": "01a2c5eb-bb8a-78b1-b90e-dd956156f3b2",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "OPENING 3 v4",
+  "target": "PP-EP002-SC001-SH0040",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN OPENING 3 v4 | THE VAN COMES\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are only for continuity: who the people are, what they wear, how the alley, the cars and the objects look. Do NOT copy their framing, camera position, lens or moment. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nField Officer B as garbage man: younger man with short black hair. EXACTLY the clothes of the picture: worn ORANGE VEST with silver stripes over a DARK GREY-GREEN jacket, the dark sleeves are visible; DARK GREY-GREEN cargo trousers; black boots — <<<image_1>>>\nCLOTHES RULE: dark trousers, dark sleeves, only the vest is orange. No full orange suit, no orange trousers, no letters on his back, no cap.\n\nPLACES\nOnly how our alley and its houses look, NOT a shot of this film; this high view is never seen — <<<image_5>>>\n\nVEHICLES\nThe black sedan of the chief: PARKED from the first frame to the last, dark, it never moves — <<<image_2>>>\nThe black van: the ONLY vehicle that drives in this shot — <<<image_3>>>\nThe orange garbage truck, only its big rear wheel and side are seen — <<<image_4>>>\n\nSTART BLOCK\n\nSITUATION\nWhile the men are working, a black van enters the alley at its far end, drives only a short way and stops FAR BACK in the alley, in front of the old houses. The black sedan of the chief has been parked at the right curb for a long time, in a row with other parked cars. The worker notices the van and shows nothing.\nTHE PLACE, the same in every shot of the film: a narrow sloping Istanbul alley. On the left a long row of old four- and five-floor apartment houses; the old grey house with the red awning over the shutter and the lamp-lit iron door is among them. On the right a pavement, bare trees and a low garden wall, behind them roofs. Parked cars along the left curb.\nOrdinary light cars are parked along the left curb and along the right curb.\n\nLOOK\nReal 35mm film footage: night after rain, wet asphalt, warm sodium street lamps, a few warm windows, true blacks, natural restrained color, visible grain, real skin and real dirt, uneven real light. Exposure fixed inside each shot. No clean digital picture, no glow effects, no lens flare effects, no text, no captions, no readable signs or number plates.\n\nCAMERA\nHandheld, on the shoulder of an operator who is really there: the camera breathes, sways with his steps, reframes and refocuses by itself, always moving a little. No tripod, no locked frame, no gimbal float, no slow motion, no rushing.\n\nACTING\nWorker B works quietly and only turns his head a little. No nod, no sign, no look into the lens.\n\nSHOTS\nOne unbroken shot.\n\nSHOT O3-01 | 00–10s | THE VAN PARKS\nThe camera stays low on the ground behind the wheel from the first to the last frame. There is NO cut and NO second view.\n35mm, low, at the height of the wheel. In the left foreground, large and dark, the big rear wheel of the garbage truck; beside it worker B from the side, orange vest over dark grey-green sleeves, dark trousers, both hands on a bin. Past him we look along the wet alley into its depth: on the left the old houses with a long row of parked cars at the curb in front of them, on the right the garden wall and trees.\nThe black sedan is PARKED tight at the right curb, in one line with the cars parked behind it, about fifteen meters from us, dark, lights off, nobody touches it. It stays exactly there for the whole shot.\nThere is one free parking space in the row of cars at the LEFT curb, far away, about forty meters from us, much farther than the sedan.\n00–03s: at the far end of the alley the black van turns in, high and boxy, its headlights small, their light slides over the house walls. The focus goes from the worker to the van.\n03–07s: still far away, the van slows down, steers to the LEFT curb and parks in the free space between the parked cars, in front of the houses. Its headlights sweep over the walls and the entrance doors. It is now one of the cars in the left row, only its high roof shows over the others.\n07–10s: its headlights go out. The middle of the road is EMPTY from us to the far end. The worker, who watched it from the corner of his eye, turns back and pushes the bin on.\n\nSOUND\nThe idling truck, a bin lid, then slow tires on wet asphalt, a quiet engine that is switched off. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "basePrompt": "PLAN OPENING 3 v4 | THE VAN COMES\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are only for continuity: who the people are, what they wear, how the alley, the cars and the objects look. Do NOT copy their framing, camera position, lens or moment. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nField Officer B as garbage man: younger man with short black hair. EXACTLY the clothes of the picture: worn ORANGE VEST with silver stripes over a DARK GREY-GREEN jacket, the dark sleeves are visible; DARK GREY-GREEN cargo trousers; black boots — @CHR-010/V01\nCLOTHES RULE: dark trousers, dark sleeves, only the vest is orange. No full orange suit, no orange trousers, no letters on his back, no cap.\n\nPLACES\nOnly how our alley and its houses look, NOT a shot of this film; this high view is never seen — @REF-005/V11\n\nVEHICLES\nThe black sedan of the chief: PARKED from the first frame to the last, dark, it never moves — @VEH-001/V01\nThe black van: the ONLY vehicle that drives in this shot — @VEH-002/V01\nThe orange garbage truck, only its big rear wheel and side are seen — @VEH-003/V01\n\nSTART BLOCK\n\nSITUATION\nWhile the men are working, a black van enters the alley at its far end, drives only a short way and stops FAR BACK in the alley, in front of the old houses. The black sedan of the chief has been parked at the right curb for a long time, in a row with other parked cars. The worker notices the van and shows nothing.\nTHE PLACE, the same in every shot of the film: a narrow sloping Istanbul alley. On the left a long row of old four- and five-floor apartment houses; the old grey house with the red awning over the shutter and the lamp-lit iron door is among them. On the right a pavement, bare trees and a low garden wall, behind them roofs. Parked cars along the left curb.\nOrdinary light cars are parked along the left curb and along the right curb.\n\nLOOK\nReal 35mm film footage: night after rain, wet asphalt, warm sodium street lamps, a few warm windows, true blacks, natural restrained color, visible grain, real skin and real dirt, uneven real light. Exposure fixed inside each shot. No clean digital picture, no glow effects, no lens flare effects, no text, no captions, no readable signs or number plates.\n\nCAMERA\nHandheld, on the shoulder of an operator who is really there: the camera breathes, sways with his steps, reframes and refocuses by itself, always moving a little. No tripod, no locked frame, no gimbal float, no slow motion, no rushing.\n\nACTING\nWorker B works quietly and only turns his head a little. No nod, no sign, no look into the lens.\n\nSHOTS\nOne unbroken shot.\n\nSHOT O3-01 | 00–10s | THE VAN PARKS\nThe camera stays low on the ground behind the wheel from the first to the last frame. There is NO cut and NO second view.\n35mm, low, at the height of the wheel. In the left foreground, large and dark, the big rear wheel of the garbage truck; beside it worker B from the side, orange vest over dark grey-green sleeves, dark trousers, both hands on a bin. Past him we look along the wet alley into its depth: on the left the old houses with a long row of parked cars at the curb in front of them, on the right the garden wall and trees.\nThe black sedan is PARKED tight at the right curb, in one line with the cars parked behind it, about fifteen meters from us, dark, lights off, nobody touches it. It stays exactly there for the whole shot.\nThere is one free parking space in the row of cars at the LEFT curb, far away, about forty meters from us, much farther than the sedan.\n00–03s: at the far end of the alley the black van turns in, high and boxy, its headlights small, their light slides over the house walls. The focus goes from the worker to the van.\n03–07s: still far away, the van slows down, steers to the LEFT curb and parks in the free space between the parked cars, in front of the houses. Its headlights sweep over the walls and the entrance doors. It is now one of the cars in the left row, only its high roof shows over the others.\n07–10s: its headlights go out. The middle of the road is EMPTY from us to the far end. The worker, who watched it from the corner of his eye, turns back and pushes the bin on.\n\nSOUND\nThe idling truck, a bin lid, then slow tires on wet asphalt, a quiet engine that is switched off. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 10,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-010/V01",
+    "@VEH-001/V01",
+    "@VEH-002/V01",
+    "@VEH-003/V01",
+    "@REF-005/V11"
+  ],
+  "sentRefs": [
+    "@CHR-010/V01",
+    "@VEH-001/V01",
+    "@VEH-002/V01",
+    "@VEH-003/V01",
+    "@REF-005/V11"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-06T07:49:30.315Z",
+  "createdAt": "2026-12-30T07:49:36.832Z",
+  "costCredits": null,
+  "costUsd": 1.177,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c5eb-bb8a-78b1-b90e-dd956156f3b2/611b470b-055e-4ac2-a63d-cf15c0296f7a.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c5eb-bb8a-78b1-b90e-dd956156f3b2",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c5eb-bb8a-78b1-b90e-dd956156f3b2/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c5eb-bb8a-78b1-b90e-dd956156f3b2/cancel",
+    "expires_at": "2027-01-06T07:49:30.315726+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c5eb-bb8a-78b1-b90e-dd956156f3b2/611b470b-055e-4ac2-a63d-cf15c0296f7a.mp4"
+    }
+  }
+}

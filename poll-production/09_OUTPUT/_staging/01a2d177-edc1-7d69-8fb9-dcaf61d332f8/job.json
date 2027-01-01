@@ -1,0 +1,66 @@
+{
+  "jobId": "J-20270101-FXP",
+  "parentJobId": "J-20270101-A6C",
+  "hfJobId": "01a2d177-edc1-7d69-8fb9-dcaf61d332f8",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 03A_v4",
+  "target": "PP-EP002-SC008-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 03A_v4 | THE DOOR OPENS / THE LITTLE SHOES\nDURATION 4 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of this very shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color, and the same order of action. Never show them as photographs, never as a grid or a split screen, never freeze on them.\nShot A, the door begins to open — <<<image_6>>>\nShot A, the door is open — <<<image_7>>>\nShot B — <<<image_8>>>\n\nIDENTITY REFERENCES (face, clothes, place and objects only, not the framing)\nThe main suspect — <<<image_1>>>\nThe second suspect, who opens the door — <<<image_2>>>\nThe corridor — <<<image_3>>>\nThe child's shoes — <<<image_4>>>\nThe black bag — <<<image_5>>>\n\nSTART BLOCK\n\nTWO SHOTS, ONE HARD CUT at 02.0s.\nSHOT A | 00–02s. From inside a completely dark apartment. At first only a narrow strip of the lit corridor is seen on the left. The door is pulled open to the right, fast, and uncovers the main suspect standing in the corridor as a black silhouette under the ceiling lights, the heavy bag in his hand. At the right edge the dark outline of the man who opened the door, his hand on the door. The suspect takes one step forward.\nCAMERA: handheld, a small push toward the door.\nLIGHT: only the weak corridor light behind him, everything inside is black.\nSHOT B | 02–04s. Close to the floor in the corridor. A pair of small pink children's shoes with velcro straps stands on the grey stone floor in front of a dark brown door. Warm light comes from the gap under the door. A shadow passes inside and the strip of light flickers once.\nCAMERA: at floor height, a slow creeping move toward the shoes.\n\nLOOK\nFilm look with deep translucent blacks, fine grain, real skin with pores, restrained natural color exactly as in the frame references. No lens flare, no glow, no blue wash, no captions, no readable text. Exposure stays fixed inside the shot. People are alive in every frame: they breathe, blink and move. The camera is handheld and always moves a little.\n\nSOUND\nA lock, a door hinge, one step, then a quiet corridor. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 03A_v4 | THE DOOR OPENS / THE LITTLE SHOES\nDURATION 4 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of this very shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color, and the same order of action. Never show them as photographs, never as a grid or a split screen, never freeze on them.\nShot A, the door begins to open — @REF-008/V03\nShot A, the door is open — @REF-008/V04\nShot B — @REF-001/V20\n\nIDENTITY REFERENCES (face, clothes, place and objects only, not the framing)\nThe main suspect — @CHR-012/V05\nThe second suspect, who opens the door — @CHR-013/V01\nThe corridor — @LOC-005/V01\nThe child's shoes — @PRP-001/V01\nThe black bag — @PRP-007/V01\n\nSTART BLOCK\n\nTWO SHOTS, ONE HARD CUT at 02.0s.\nSHOT A | 00–02s. From inside a completely dark apartment. At first only a narrow strip of the lit corridor is seen on the left. The door is pulled open to the right, fast, and uncovers the main suspect standing in the corridor as a black silhouette under the ceiling lights, the heavy bag in his hand. At the right edge the dark outline of the man who opened the door, his hand on the door. The suspect takes one step forward.\nCAMERA: handheld, a small push toward the door.\nLIGHT: only the weak corridor light behind him, everything inside is black.\nSHOT B | 02–04s. Close to the floor in the corridor. A pair of small pink children's shoes with velcro straps stands on the grey stone floor in front of a dark brown door. Warm light comes from the gap under the door. A shadow passes inside and the strip of light flickers once.\nCAMERA: at floor height, a slow creeping move toward the shoes.\n\nLOOK\nFilm look with deep translucent blacks, fine grain, real skin with pores, restrained natural color exactly as in the frame references. No lens flare, no glow, no blue wash, no captions, no readable text. Exposure stays fixed inside the shot. People are alive in every frame: they breathe, blink and move. The camera is handheld and always moves a little.\n\nSOUND\nA lock, a door hinge, one step, then a quiet corridor. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 4,
+    "generate_audio": true,
+    "resolution": "4k"
+  },
+  "refs": [
+    "@CHR-012/V05",
+    "@CHR-013/V01",
+    "@LOC-005/V01",
+    "@PRP-001/V01",
+    "@PRP-007/V01",
+    "@REF-008/V03",
+    "@REF-008/V04",
+    "@REF-001/V20"
+  ],
+  "sentRefs": [
+    "@CHR-012/V05",
+    "@CHR-013/V01",
+    "@LOC-005/V01",
+    "@PRP-001/V01",
+    "@PRP-007/V01",
+    "@REF-008/V03",
+    "@REF-008/V04",
+    "@REF-001/V20"
+  ],
+  "convertedFrom": "01a2d16a-5828-737b-93f7-480b0836868e",
+  "finalVersion": 1,
+  "fromAttempt": 5,
+  "createdAt": "2027-01-01T13:38:44.489Z",
+  "costCredits": null,
+  "costUsd": 4.421,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2d177-edc1-7d69-8fb9-dcaf61d332f8/863bc494-6bff-4b85-95fa-9b3dbf34a38c.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2d177-edc1-7d69-8fb9-dcaf61d332f8",
+    "status_url": "https://api.higgsfield.ai/requests/01a2d177-edc1-7d69-8fb9-dcaf61d332f8/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2d177-edc1-7d69-8fb9-dcaf61d332f8/cancel",
+    "expires_at": "2027-01-08T13:38:42.629369+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2d177-edc1-7d69-8fb9-dcaf61d332f8/863bc494-6bff-4b85-95fa-9b3dbf34a38c.mp4"
+    }
+  }
+}

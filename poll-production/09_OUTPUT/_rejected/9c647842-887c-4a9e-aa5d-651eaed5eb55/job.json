@@ -1,0 +1,75 @@
+{
+  "jobId": "J-20261230-ALT",
+  "parentJobId": null,
+  "hfJobId": "9c647842-887c-4a9e-aa5d-651eaed5eb55",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · First Alley Scooter Parked",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my9xczkwwpb8n",
+    "genId": "gmy9xfxqjkwz",
+    "proposal": {
+      "kind": "LOC",
+      "name": "First Alley Scooter Parked",
+      "description": "Empty scooter parked five meters past the house door"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Edit picture 1. Remove ONLY the dark van that is parked at the left curb beyond the scooter. Where it stood there is now an empty piece of wet curb, pavement and the grey house wall with its windows. Keep EVERYTHING else exactly as it is, pixel for pixel: the empty parked scooter with the orange box in the same place and size, the lamp-lit iron door, the awning, the light parked cars farther down, the black sedan, the silver car, the garbage truck, light and grain. No people. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.\n\n<<<image_1>>> is an attached reference picture; follow it.",
+  "basePrompt": "Edit picture 1. Remove ONLY the dark van that is parked at the left curb beyond the scooter. Where it stood there is now an empty piece of wet curb, pavement and the grey house wall with its windows. Keep EVERYTHING else exactly as it is, pixel for pixel: the empty parked scooter with the orange box in the same place and size, the lamp-lit iron door, the awning, the light parked cars farther down, the black sedan, the silver car, the garbage truck, light and grain. No people. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_my9xczkwwpb8n/u6"
+  ],
+  "sentRefs": [
+    "studio:ss_my9xczkwwpb8n/u6"
+  ],
+  "createdAt": "2026-12-30T09:23:49.646Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_092318_9c647842-887c-4a9e-aa5d-651eaed5eb55.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T09:23:18.974949Z",
+      "display_name": "Seedream 5.5",
+      "id": "9c647842-887c-4a9e-aa5d-651eaed5eb55",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/c7064396-baf3-4997-b6b6-a1eaefdb6aeb.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "c96948b5-e11e-4aff-835f-a91a543f6889",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/c96948b5-e11e-4aff-835f-a91a543f6889.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Edit picture 1. Remove ONLY the dark van that is parked at the left curb beyond the scooter. Where it stood there is now an empty piece of wet curb, pavement and the grey house wall with its windows. Keep EVERYTHING else exactly as it is, pixel for pixel: the empty parked scooter with the orange box in the same place and size, the lamp-lit iron door, the awning, the light parked cars farther down, the black sedan, the silver car, the garbage truck, light and grain. No people. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.\n\n<<<image_1>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_092318_9c647842-887c-4a9e-aa5d-651eaed5eb55.png",
+      "status": "completed"
+    }
+  ]
+}

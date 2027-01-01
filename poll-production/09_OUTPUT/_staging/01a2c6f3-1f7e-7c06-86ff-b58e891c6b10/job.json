@@ -1,0 +1,63 @@
+{
+  "jobId": "J-20261230-MPZ",
+  "parentJobId": null,
+  "hfJobId": "01a2c6f3-1f7e-7c06-86ff-b58e891c6b10",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 05E_v2",
+  "target": "PP-EP002-SC012-SH0020",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 05E_v2 | THE PHOTO\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity: the place, the positions of all vehicles, the people and their clothes. Never show a picture as a sheet or grid.\n\nCHARACTERS\nThe suspect: lean man in his fifties, grey hair, tan-brown tweed jacket, olive shirt, heavy black bag — <<<image_1>>>\nThe lead analyst, curly dark hair, navy sweater — <<<image_2>>>\nThe second analyst, dark hair in a bun, olive shirt — <<<image_3>>>\n\nPLACES AND FRAMES\nFRAME A, first frame of SHOT 05E-01, exactly this street, this drone view, these positions — <<<image_4>>>\nFRAME B, the frame on which the zoom STOPS, in color: exactly this face, this head position, this look, this crop, this wet asphalt and kerb behind him — <<<image_5>>>\nFRAME C, the photo. It is FRAME B itself, the identical frame, only without color — <<<image_6>>>\nFRAME D, first frame of SHOT 05E-02, exactly this room, this desk with ONE monitor, these two people, this camera; on the screens the same photo, FRAME C — <<<image_7>>>\n\nSTART BLOCK\n\nSITUATION\nA police drone has watched the street all night. Now it finds the man, jumps onto his face and takes his photo. In the same second the photo is on the screens of the control center: it is him, he is identified.\n\nLOOK\nReal 35mm film footage, night: true blacks, natural restrained color, visible grain, real skin, real dirt, uneven real light. No clean digital picture, no glow, no lens flare effects. No text, no numbers, no graphics, no frame marks, no captions anywhere.\n\nSHOTS\n2 shots, 1 hard cut, in exactly this order and at these times.\n\nSHOT 05E-01 | 00–04.5s | FOUND\nOne unbroken drone take, steep high angle, long lens, tiny nervous corrections of the drone.\n00–02s: starts exactly as FRAME A, in color. He walks with his heavy bag from the van past the empty parked scooter towards the house door, tired, careful. Scooter, van and all cars stand completely still. Nobody else in the street.\n02–02.8s: suddenly an extremely FAST optical crash zoom, one single hard movement straight onto his face. While it flies in he lifts his head. The wet street and the kerb smear into motion blur and stay behind him the whole time. The zoom stops hard and lands EXACTLY on FRAME B.\n02.8–03.1s: FRAME B in color, sharp, for a short moment.\nAt 03.1s the photo is taken: from one frame to the next the picture FREEZES and loses its color. It is the same frame: the face, the eyes, the shoulders, the kerb and the crop stay at exactly the same place and size, nothing jumps, nothing is reframed, only the movement and the color are gone. This is FRAME C. No black frame, no flash, no cut.\n03.1–04.5s: FRAME C stands completely still, black-and-white.\n\nSHOT 05E-02 | 04.5–10s | IDENTIFIED\n35mm, handheld on the shoulder, behind the two analysts, the camera breathes. The room is in color, the photos on the screens stay black-and-white.\n04.5–06s: FRAME C stands on the one monitor on the desk, the identical photo, full screen, steady, without flicker, from the first frame of this shot to the last. Then it jumps also onto two big screens of the video wall behind, one after the other, fast.\n06–08s: the lead analyst stops moving, his hand stays on the desk. The second analyst bends nearer to the monitor, compares, then turns her head to him and nods once, short: it is him.\n08–10s: he hits one key, hard, and straightens up; far behind them people rise from their desks. The camera pushes in between the two, onto the photo on the monitor.\nThe photo never moves, never changes and never becomes a video.\n\nSOUND\nShot 1: far drone hum, steps, then a hard zoom motor, one dry camera shutter click exactly when the picture freezes. Shot 2: one short confirming tone for every screen, low voices far away without words, a key, chairs.\nNO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "basePrompt": "PLAN 05E_v2 | THE PHOTO\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity: the place, the positions of all vehicles, the people and their clothes. Never show a picture as a sheet or grid.\n\nCHARACTERS\nThe suspect: lean man in his fifties, grey hair, tan-brown tweed jacket, olive shirt, heavy black bag — @CHR-012/V05\nThe lead analyst, curly dark hair, navy sweater — @CHR-006/V01\nThe second analyst, dark hair in a bun, olive shirt — @CHR-007/V01\n\nPLACES AND FRAMES\nFRAME A, first frame of SHOT 05E-01, exactly this street, this drone view, these positions — @LOC-033/V03\nFRAME B, the frame on which the zoom STOPS, in color: exactly this face, this head position, this look, this crop, this wet asphalt and kerb behind him — @LOC-034/V02\nFRAME C, the photo. It is FRAME B itself, the identical frame, only without color — @LOC-034/V03\nFRAME D, first frame of SHOT 05E-02, exactly this room, this desk with ONE monitor, these two people, this camera; on the screens the same photo, FRAME C — @LOC-034/V01\n\nSTART BLOCK\n\nSITUATION\nA police drone has watched the street all night. Now it finds the man, jumps onto his face and takes his photo. In the same second the photo is on the screens of the control center: it is him, he is identified.\n\nLOOK\nReal 35mm film footage, night: true blacks, natural restrained color, visible grain, real skin, real dirt, uneven real light. No clean digital picture, no glow, no lens flare effects. No text, no numbers, no graphics, no frame marks, no captions anywhere.\n\nSHOTS\n2 shots, 1 hard cut, in exactly this order and at these times.\n\nSHOT 05E-01 | 00–04.5s | FOUND\nOne unbroken drone take, steep high angle, long lens, tiny nervous corrections of the drone.\n00–02s: starts exactly as FRAME A, in color. He walks with his heavy bag from the van past the empty parked scooter towards the house door, tired, careful. Scooter, van and all cars stand completely still. Nobody else in the street.\n02–02.8s: suddenly an extremely FAST optical crash zoom, one single hard movement straight onto his face. While it flies in he lifts his head. The wet street and the kerb smear into motion blur and stay behind him the whole time. The zoom stops hard and lands EXACTLY on FRAME B.\n02.8–03.1s: FRAME B in color, sharp, for a short moment.\nAt 03.1s the photo is taken: from one frame to the next the picture FREEZES and loses its color. It is the same frame: the face, the eyes, the shoulders, the kerb and the crop stay at exactly the same place and size, nothing jumps, nothing is reframed, only the movement and the color are gone. This is FRAME C. No black frame, no flash, no cut.\n03.1–04.5s: FRAME C stands completely still, black-and-white.\n\nSHOT 05E-02 | 04.5–10s | IDENTIFIED\n35mm, handheld on the shoulder, behind the two analysts, the camera breathes. The room is in color, the photos on the screens stay black-and-white.\n04.5–06s: FRAME C stands on the one monitor on the desk, the identical photo, full screen, steady, without flicker, from the first frame of this shot to the last. Then it jumps also onto two big screens of the video wall behind, one after the other, fast.\n06–08s: the lead analyst stops moving, his hand stays on the desk. The second analyst bends nearer to the monitor, compares, then turns her head to him and nods once, short: it is him.\n08–10s: he hits one key, hard, and straightens up; far behind them people rise from their desks. The camera pushes in between the two, onto the photo on the monitor.\nThe photo never moves, never changes and never becomes a video.\n\nSOUND\nShot 1: far drone hum, steps, then a hard zoom motor, one dry camera shutter click exactly when the picture freezes. Shot 2: one short confirming tone for every screen, low voices far away without words, a key, chairs.\nNO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 10,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-012/V05",
+    "@CHR-006/V01",
+    "@CHR-007/V01",
+    "@LOC-033/V03",
+    "@LOC-034/V02",
+    "@LOC-034/V03",
+    "@LOC-034/V01"
+  ],
+  "sentRefs": [
+    "@CHR-012/V05",
+    "@CHR-006/V01",
+    "@CHR-007/V01",
+    "@LOC-033/V03",
+    "@LOC-034/V02",
+    "@LOC-034/V03",
+    "@LOC-034/V01"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-06T12:37:24.317Z",
+  "createdAt": "2026-12-30T12:37:29.487Z",
+  "costCredits": null,
+  "costUsd": 1.177,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c6f3-1f7e-7c06-86ff-b58e891c6b10/7161c92f-c2b3-4033-b718-dcdc5ff9bf5b.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c6f3-1f7e-7c06-86ff-b58e891c6b10",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c6f3-1f7e-7c06-86ff-b58e891c6b10/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c6f3-1f7e-7c06-86ff-b58e891c6b10/cancel",
+    "expires_at": "2027-01-06T12:37:24.317322+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c6f3-1f7e-7c06-86ff-b58e891c6b10/7161c92f-c2b3-4033-b718-dcdc5ff9bf5b.mp4"
+    }
+  }
+}

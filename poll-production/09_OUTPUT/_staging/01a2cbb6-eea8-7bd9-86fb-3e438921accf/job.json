@@ -1,0 +1,52 @@
+{
+  "jobId": "J-20261231-ODK",
+  "parentJobId": "J-20261230-Z9M",
+  "hfJobId": "01a2cbb6-eea8-7bd9-86fb-3e438921accf",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 12C_v1",
+  "target": "PP-EP002-SC035-SH0040",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 12C_v1 | SUN OVER ISTANBUL\nDURATION 8 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nPLACES AND FRAMES\nFirst frame: exactly this sun, this silhouette, this water — <<<image_1>>>\n\nSTART BLOCK\n\nSITUATION\nIstanbul in the first minute of the day.\n\nCAMERA\nLong telephoto lens on a high roof, almost still, only the air shimmers and the operator breathes; it tilts up a finger with the sun. No cut, no time-lapse.\n\nLOOK\nReal 35mm film footage: big orange-red sun with soft edges, heat shimmer, layers of mist, dark silhouettes, golden water, visible grain. No lens flare, no star rays, no postcard look, no text, no flag.\n\nSHOTS\nOne unbroken shot.\n00–08s: the sun rises slowly and steadily from behind the far hill, higher and brighter, above the dome and the minarets of the great mosque, seagulls cross in front of the disc, the ferry crosses the golden path of light on the water, its smoke drifts. The light on the roofs in front becomes warmer.\n\nSOUND\nSeagulls, a far ferry horn, wind, the waking city. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "basePrompt": "PLAN 12C_v1 | SUN OVER ISTANBUL\nDURATION 8 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nPLACES AND FRAMES\nFirst frame: exactly this sun, this silhouette, this water — @LOC-037/V16\n\nSTART BLOCK\n\nSITUATION\nIstanbul in the first minute of the day.\n\nCAMERA\nLong telephoto lens on a high roof, almost still, only the air shimmers and the operator breathes; it tilts up a finger with the sun. No cut, no time-lapse.\n\nLOOK\nReal 35mm film footage: big orange-red sun with soft edges, heat shimmer, layers of mist, dark silhouettes, golden water, visible grain. No lens flare, no star rays, no postcard look, no text, no flag.\n\nSHOTS\nOne unbroken shot.\n00–08s: the sun rises slowly and steadily from behind the far hill, higher and brighter, above the dome and the minarets of the great mosque, seagulls cross in front of the disc, the ferry crosses the golden path of light on the water, its smoke drifts. The light on the roofs in front becomes warmer.\n\nSOUND\nSeagulls, a far ferry horn, wind, the waking city. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 8,
+    "generate_audio": true,
+    "resolution": "1080p"
+  },
+  "refs": [
+    "@LOC-037/V16"
+  ],
+  "sentRefs": [
+    "@LOC-037/V16"
+  ],
+  "convertedFrom": "01a2c7ad-a6fb-75c8-9e11-9e8ce56fd924",
+  "finalVersion": 1,
+  "fromAttempt": 1,
+  "createdAt": "2026-12-31T10:49:24.049Z",
+  "costCredits": null,
+  "costUsd": 3.651,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2cbb6-eea8-7bd9-86fb-3e438921accf/910be53e-10c3-41be-8d3d-34803471b304.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2cbb6-eea8-7bd9-86fb-3e438921accf",
+    "status_url": "https://api.higgsfield.ai/requests/01a2cbb6-eea8-7bd9-86fb-3e438921accf/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2cbb6-eea8-7bd9-86fb-3e438921accf/cancel",
+    "expires_at": "2027-01-07T10:49:18.557482+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2cbb6-eea8-7bd9-86fb-3e438921accf/910be53e-10c3-41be-8d3d-34803471b304.mp4"
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "jobId": "J-20261229-2VE",
+  "parentJobId": "J-20261228-N6Y",
+  "hfJobId": "01a2c151-5752-79ac-b7d8-b8ccd1cf938b",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 02B_v1",
+  "target": "PP-EP002-SC005-SH0020",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 02B_v1 | THE DRONE FINDS HIM\nDURATION 12 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture shows how that shot looks. Film it as living, moving film: the same camera position, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 02B-01 — <<<image_2>>>\nSHOT 02B-02 — <<<image_3>>>\nSHOT 02B-03 — <<<image_11>>>\n\nCHARACTER REFERENCES\nThe main suspect — <<<image_1>>>\n\nLOCATION REFERENCES\nThe district from the air at night — <<<image_2>>>\nThe alley from above — <<<image_3>>>\nThe alley of the film, wide — <<<image_4>>>\nThe house with the iron door — <<<image_5>>>\n\nPROP REFERENCES\nThe black bag — <<<image_6>>>\n\nVEHICLE REFERENCES\nThe dark van — <<<image_7>>>\nThe garbage truck — <<<image_8>>>\nThe black sedan — <<<image_9>>>\nThe scooter — <<<image_10>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nEverything is seen by one police drone, high in the night air, through its own lens: small real corrections of the hovering camera, a slightly compressed picture. First the city, then the district, then this one alley, then one man. In the alley the van stands at the curb in front of the grey house with the red awning and the lamp-lit iron door, the scooter in front of it, the garbage truck on the other side, the black sedan a little farther. The main suspect gets out of the van with the black bag in his right hand and it stays there. No interface, no numbers, no crosshair, no text. He does not notice anything.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nNight after rain. Wet streets shine between dark roofs, warm windows, street lamps. Neutral dark grade, true blacks, fine grain, no glow.\nExposure stays fixed inside each shot.\n\nCAMERA RHYTHM\n3 shots, 2 hard cuts, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 02B-01 | 00–04s | THE CITY\nREFS: <<<image_2>>>\nHigh aerial shot. The drone flies forward and downward over the dark roofs of the district toward one narrow lit alley in the middle of the picture. Lights of the city to the horizon. Hard cut.\n\nSHOT 02B-02 | 04–07s | THE ALLEY\nREFS: <<<image_3>>>, <<<image_4>>>, <<<image_7>>>, <<<image_8>>>, <<<image_9>>>, <<<image_10>>>\nAlmost straight down from high above the alley. The drone brakes, hovers and drifts a little. Far below the side door of the van slides open and a tiny man steps out onto the pavement.\n\nSHOT 02B-03 | 07–12s | FOUND\nREFS: <<<image_11>>>, <<<image_1>>>, <<<image_6>>>, <<<image_7>>>, <<<image_5>>>\nSame height, but the long zoom lens jumps in toward him in two quick steps, loses focus for an instant and finds it again: the man in the tan jacket with the heavy black bag beside the van, seen steeply from above, clearly recognizable. The drone holds him in the center and follows him as he crosses the pavement, four, five tired steps, to the lamp-lit iron door. Cut as his hand touches the door.\n\nSOUND\nHigh wind and the faint thin hum of the rotors, very far below one van door and steps. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 02B_v1 | THE DRONE FINDS HIM\nDURATION 12 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture shows how that shot looks. Film it as living, moving film: the same camera position, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 02B-01 — @LOC-024/V01\nSHOT 02B-02 — @LOC-018/V04\nSHOT 02B-03 — @REF-004/V03\n\nCHARACTER REFERENCES\nThe main suspect — @CHR-012/V05\n\nLOCATION REFERENCES\nThe district from the air at night — @LOC-024/V01\nThe alley from above — @LOC-018/V04\nThe alley of the film, wide — @LOC-018/V02\nThe house with the iron door — @LOC-002/V01\n\nPROP REFERENCES\nThe black bag — @PRP-007/V01\n\nVEHICLE REFERENCES\nThe dark van — @VEH-002/V01\nThe garbage truck — @VEH-003/V01\nThe black sedan — @VEH-001/V01\nThe scooter — @VEH-006/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nEverything is seen by one police drone, high in the night air, through its own lens: small real corrections of the hovering camera, a slightly compressed picture. First the city, then the district, then this one alley, then one man. In the alley the van stands at the curb in front of the grey house with the red awning and the lamp-lit iron door, the scooter in front of it, the garbage truck on the other side, the black sedan a little farther. The main suspect gets out of the van with the black bag in his right hand and it stays there. No interface, no numbers, no crosshair, no text. He does not notice anything.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nNight after rain. Wet streets shine between dark roofs, warm windows, street lamps. Neutral dark grade, true blacks, fine grain, no glow.\nExposure stays fixed inside each shot.\n\nCAMERA RHYTHM\n3 shots, 2 hard cuts, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 02B-01 | 00–04s | THE CITY\nREFS: @LOC-024/V01\nHigh aerial shot. The drone flies forward and downward over the dark roofs of the district toward one narrow lit alley in the middle of the picture. Lights of the city to the horizon. Hard cut.\n\nSHOT 02B-02 | 04–07s | THE ALLEY\nREFS: @LOC-018/V04, @LOC-018/V02, @VEH-002/V01, @VEH-003/V01, @VEH-001/V01, @VEH-006/V01\nAlmost straight down from high above the alley. The drone brakes, hovers and drifts a little. Far below the side door of the van slides open and a tiny man steps out onto the pavement.\n\nSHOT 02B-03 | 07–12s | FOUND\nREFS: @REF-004/V03, @CHR-012/V05, @PRP-007/V01, @VEH-002/V01, @LOC-002/V01\nSame height, but the long zoom lens jumps in toward him in two quick steps, loses focus for an instant and finds it again: the man in the tan jacket with the heavy black bag beside the van, seen steeply from above, clearly recognizable. The drone holds him in the center and follows him as he crosses the pavement, four, five tired steps, to the lamp-lit iron door. Cut as his hand touches the door.\n\nSOUND\nHigh wind and the faint thin hum of the rotors, very far below one van door and steps. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 12,
+    "generate_audio": true,
+    "resolution": "1080p"
+  },
+  "refs": [
+    "@CHR-012/V05",
+    "@LOC-024/V01",
+    "@LOC-018/V04",
+    "@LOC-018/V02",
+    "@LOC-002/V01",
+    "@PRP-007/V01",
+    "@VEH-002/V01",
+    "@VEH-003/V01",
+    "@VEH-001/V01",
+    "@VEH-006/V01",
+    "@REF-004/V03"
+  ],
+  "sentRefs": [
+    "@CHR-012/V05",
+    "@LOC-024/V01",
+    "@LOC-018/V04",
+    "@LOC-018/V02",
+    "@LOC-002/V01",
+    "@PRP-007/V01",
+    "@VEH-002/V01",
+    "@VEH-003/V01",
+    "@VEH-001/V01",
+    "@VEH-006/V01",
+    "@REF-004/V03"
+  ],
+  "convertedFrom": "01a2bd27-04b2-71c7-984b-ef0f9806da4d",
+  "finalVersion": 1,
+  "fromAttempt": 1,
+  "createdAt": "2026-12-29T10:23:01.831Z",
+  "costCredits": null,
+  "costUsd": 5.476,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c151-5752-79ac-b7d8-b8ccd1cf938b/5b6fd2e0-ceb7-442d-b70b-43a7c04f2b25.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c151-5752-79ac-b7d8-b8ccd1cf938b",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c151-5752-79ac-b7d8-b8ccd1cf938b/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c151-5752-79ac-b7d8-b8ccd1cf938b/cancel",
+    "expires_at": "2027-01-05T10:23:00.595889+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c151-5752-79ac-b7d8-b8ccd1cf938b/5b6fd2e0-ceb7-442d-b70b-43a7c04f2b25.mp4"
+    }
+  }
+}

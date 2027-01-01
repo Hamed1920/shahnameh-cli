@@ -1,0 +1,60 @@
+{
+  "jobId": "J-20261229-G5C",
+  "parentJobId": "J-20261228-4QN",
+  "hfJobId": "01a2c158-0d76-7264-b99b-d10db414bcb4",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 04_v5",
+  "target": "PP-EP002-SC009-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 04_v5 | SHE DRAWS\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe eight-year-old girl — <<<image_1>>>\n\nPLACES\nHer desk under the window at night — <<<image_2>>>\nThe living room in the evening — <<<image_3>>>\n\nPROPS\nThe sun drawing, one ray still missing at the upper right — <<<image_4>>>\n\nVEHICLES\nThe black sedan, outside — <<<image_5>>>\n\nSTART BLOCK\n\nSITUATION\nAn ordinary evening. The girl is happy and completely lost in her drawing. She draws like a real child of eight: quick uneven strokes back and forth, tongue between her lips, she hums, turns the paper, blows crumbs away, judges it with her head on one side, goes on. The pencil is a plain yellow coloring pencil with a yellow lead. The big sun has all its rays except one empty gap at the upper right.\n\nCAMERA\nHandheld and close, a warm curious eye that lives in this room: it breathes, drifts around the child, leans in over her shoulder, slides from her face to her hand and to the paper and back, refocuses, follows the movement of the mother. Never a locked frame, never a tripod. The move has a reason: it always goes to what the child is doing or feeling.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nLIGHT\nOne warm lamp on the desk, amber and brown, the window behind it black. In the last shot a cold street lamp on wet asphalt.\n\nSHOTS\n3 shots, 2 hard cuts, in exactly this order and at these times.\n\nSHOT 04-00 | 00–07s | LOST IN IT\n35mm, one unbroken move. It starts very close on the point of the pencil scratching yellow onto the paper, follows the small hand up the sleeve to her face, circles slowly around her to the other side while she works, laughs shortly at her own sun, and comes down again over her shoulder onto the drawing.\n\nSHOT 04-01 | 07–11s | THE PENCIL BREAKS\n85mm macro, handheld, almost lying on the paper. The point draws one ray, jumps to the last empty gap, she presses, and at 10s it snaps: the yellow point flies toward the lens. The camera flinches and tilts up to her startled face.\n\nSHOT 04-03 | 11–15s | WHAT IS OUTSIDE\nThe camera glides from the paper to the window glass, looks down through her reflection into the alley four floors below, and the focus pulls to the black sedan at the curb under the street lamp. It creeps closer to the glass.\n\nSOUND\nPencil on paper, very close, the child humming without melody, a small laugh, one dry snap, silence, drops outside. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 04_v5 | SHE DRAWS\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe eight-year-old girl — @CHR-003/V01\n\nPLACES\nHer desk under the window at night — @LOC-009/V01\nThe living room in the evening — @LOC-008/V05\n\nPROPS\nThe sun drawing, one ray still missing at the upper right — @PRP-002/V01\n\nVEHICLES\nThe black sedan, outside — @VEH-001/V01\n\nSTART BLOCK\n\nSITUATION\nAn ordinary evening. The girl is happy and completely lost in her drawing. She draws like a real child of eight: quick uneven strokes back and forth, tongue between her lips, she hums, turns the paper, blows crumbs away, judges it with her head on one side, goes on. The pencil is a plain yellow coloring pencil with a yellow lead. The big sun has all its rays except one empty gap at the upper right.\n\nCAMERA\nHandheld and close, a warm curious eye that lives in this room: it breathes, drifts around the child, leans in over her shoulder, slides from her face to her hand and to the paper and back, refocuses, follows the movement of the mother. Never a locked frame, never a tripod. The move has a reason: it always goes to what the child is doing or feeling.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nLIGHT\nOne warm lamp on the desk, amber and brown, the window behind it black. In the last shot a cold street lamp on wet asphalt.\n\nSHOTS\n3 shots, 2 hard cuts, in exactly this order and at these times.\n\nSHOT 04-00 | 00–07s | LOST IN IT\n35mm, one unbroken move. It starts very close on the point of the pencil scratching yellow onto the paper, follows the small hand up the sleeve to her face, circles slowly around her to the other side while she works, laughs shortly at her own sun, and comes down again over her shoulder onto the drawing.\n\nSHOT 04-01 | 07–11s | THE PENCIL BREAKS\n85mm macro, handheld, almost lying on the paper. The point draws one ray, jumps to the last empty gap, she presses, and at 10s it snaps: the yellow point flies toward the lens. The camera flinches and tilts up to her startled face.\n\nSHOT 04-03 | 11–15s | WHAT IS OUTSIDE\nThe camera glides from the paper to the window glass, looks down through her reflection into the alley four floors below, and the focus pulls to the black sedan at the curb under the street lamp. It creeps closer to the glass.\n\nSOUND\nPencil on paper, very close, the child humming without melody, a small laugh, one dry snap, silence, drops outside. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "1080p"
+  },
+  "refs": [
+    "@CHR-003/V01",
+    "@LOC-009/V01",
+    "@LOC-008/V05",
+    "@PRP-002/V01",
+    "@VEH-001/V01"
+  ],
+  "sentRefs": [
+    "@CHR-003/V01",
+    "@LOC-009/V01",
+    "@LOC-008/V05",
+    "@PRP-002/V01",
+    "@VEH-001/V01"
+  ],
+  "convertedFrom": "01a2bdae-243e-74b2-9f67-4b9428200156",
+  "finalVersion": 1,
+  "fromAttempt": 3,
+  "createdAt": "2026-12-29T10:30:10.250Z",
+  "costCredits": null,
+  "costUsd": 6.844,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c158-0d76-7264-b99b-d10db414bcb4/6c91b906-9b82-4d75-ae01-714933666a88.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c158-0d76-7264-b99b-d10db414bcb4",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c158-0d76-7264-b99b-d10db414bcb4/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c158-0d76-7264-b99b-d10db414bcb4/cancel",
+    "expires_at": "2027-01-05T10:30:09.684419+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c158-0d76-7264-b99b-d10db414bcb4/6c91b906-9b82-4d75-ae01-714933666a88.mp4"
+    }
+  }
+}

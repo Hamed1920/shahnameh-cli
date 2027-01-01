@@ -1,0 +1,57 @@
+{
+  "jobId": "J-20261228-NZ6",
+  "parentJobId": null,
+  "hfJobId": "01a2bd34-a5d8-75aa-afd6-d6b7c93757c8",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 12A_v1",
+  "target": "PP-EP002-SC035-SH0020",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 12A_v1 | HER ANSWER\nDURATION 4 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture shows how that shot looks. Film it as living, moving film: the same camera position, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 12A-01 — <<<image_4>>>\n\nCHARACTER REFERENCES\nThe agent — <<<image_1>>>\n\nLOCATION REFERENCES\nThe alley of the film — <<<image_2>>>\n\nVEHICLE REFERENCES\nInside the parked car — <<<image_3>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nView from the back seat of the parked black sedan through its open rear door. The agent stands in the alley at the open door, one hand on it. Behind her, clearly recognizable the whole time, the grey plaster house with the dark red awning over the shutter and the iron-grille door, balconies, parked cars and wet asphalt. Daylight, no backlight, no white sky, no sun in the lens. Nobody else is in the picture.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nPale cool dawn light after the rain, soft and even on her face. Natural color, true blacks, fine film grain, no lens flare, no glow. Normal 40mm-equivalent lens.\nExposure stays fixed inside each shot.\n\nCAMERA RHYTHM\nOne shot, no cuts.\n\nSHOT 12A-01 | 00–04s | EVERYBODY\nREFS: <<<image_4>>>, <<<image_1>>>, <<<image_2>>>, <<<image_3>>>\nMedium shot exactly like the picture, camera locked, only a very slow push toward her face. Tired, she looks down at the old man inside the car, holds his look for a second and answers with one word. Then she breathes out, her shoulders drop, and a small relieved smile comes.\n\nSOUND\nBirds, a quiet street, one long breath. NO MUSIC. NO DIALOGUE EXCEPT ONE LINE: the agent says quietly in Turkish: {Herkes.}\n\nEND BLOCK",
+  "basePrompt": "PLAN 12A_v1 | HER ANSWER\nDURATION 4 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture shows how that shot looks. Film it as living, moving film: the same camera position, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 12A-01 — @REF-004/V25\n\nCHARACTER REFERENCES\nThe agent — @CHR-002/V03\n\nLOCATION REFERENCES\nThe alley of the film — @LOC-018/V02\n\nVEHICLE REFERENCES\nInside the parked car — @VEH-001/V03\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nView from the back seat of the parked black sedan through its open rear door. The agent stands in the alley at the open door, one hand on it. Behind her, clearly recognizable the whole time, the grey plaster house with the dark red awning over the shutter and the iron-grille door, balconies, parked cars and wet asphalt. Daylight, no backlight, no white sky, no sun in the lens. Nobody else is in the picture.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nPale cool dawn light after the rain, soft and even on her face. Natural color, true blacks, fine film grain, no lens flare, no glow. Normal 40mm-equivalent lens.\nExposure stays fixed inside each shot.\n\nCAMERA RHYTHM\nOne shot, no cuts.\n\nSHOT 12A-01 | 00–04s | EVERYBODY\nREFS: @REF-004/V25, @CHR-002/V03, @LOC-018/V02, @VEH-001/V03\nMedium shot exactly like the picture, camera locked, only a very slow push toward her face. Tired, she looks down at the old man inside the car, holds his look for a second and answers with one word. Then she breathes out, her shoulders drop, and a small relieved smile comes.\n\nSOUND\nBirds, a quiet street, one long breath. NO MUSIC. NO DIALOGUE EXCEPT ONE LINE: the agent says quietly in Turkish: {Herkes.}\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 4,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-002/V03",
+    "@LOC-018/V02",
+    "@VEH-001/V03",
+    "@REF-004/V25"
+  ],
+  "sentRefs": [
+    "@CHR-002/V03",
+    "@LOC-018/V02",
+    "@VEH-001/V03",
+    "@REF-004/V25"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-04T15:12:37.713Z",
+  "createdAt": "2026-12-28T15:12:40.770Z",
+  "costCredits": null,
+  "costUsd": 0.4708,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd34-a5d8-75aa-afd6-d6b7c93757c8/9ed2628d-b74b-4f5d-a75f-fee25dc696b3.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bd34-a5d8-75aa-afd6-d6b7c93757c8",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bd34-a5d8-75aa-afd6-d6b7c93757c8/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bd34-a5d8-75aa-afd6-d6b7c93757c8/cancel",
+    "expires_at": "2027-01-04T15:12:37.713152+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd34-a5d8-75aa-afd6-d6b7c93757c8/9ed2628d-b74b-4f5d-a75f-fee25dc696b3.mp4"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "jobId": "J-20261230-HMU",
+  "parentJobId": null,
+  "hfJobId": "01a2c7dc-a22e-76b2-ba6c-b2f5cbe4363c",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 12D_v2",
+  "target": "PP-EP002-SC035-SH0050",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 12D_v2 | SHE GOES TO THE CAR\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe policewoman in the morning: dark hair tied back, black field jacket — <<<image_1>>>\n\nPLACES AND FRAMES\nFirst frame: exactly this street, she from behind very near, the black sedan parked straight at the kerb in front of her — <<<image_2>>>\nThe black sedan — <<<image_3>>>\n\nSTART BLOCK\n\nSITUATION\nEarly morning. The operation is over. The policewoman walks to the car of the chief to tell him. We go with her, step by step, as if we were her shadow.\n\nCAMERA\nOne long floating FOLLOWING take, 18mm, at the height of her head, never farther than one arm length from her: the camera walks the whole way together with her at exactly her speed, first behind her shoulder, then beside her cheek, then around her. It never stands still, it never waits for her and never stays behind. No cut, no zoom, no tripod, no slow motion.\n\nLOOK\nNatural light ONLY: the low early sun and the open sky, no artificial light, no fill. Mostly against the light or from the side, soft haze, the sun itself may stand in the picture. Ultra wide lens, very near to the people, deep living space, real skin with pores and tired eyes, creased cloth, breath in cold air, natural restrained color, fine grain of real film. No clean digital picture, no beauty light, no text, no captions.\n\nSHOTS\nOne unbroken take.\n00–04s: the first frame. We follow close behind her right shoulder along the wet street. The houses, the kerb and the parked cars glide past, the sun flickers through the trees over her hair, her breath steams. The car in front comes nearer.\n04–07.5s: walking on, the camera floats around to her side, near to her cheek: tired eyes, a night in the face, she wipes her face with the sleeve, she sees the car. Behind her profile the street moves past.\n07.5–10s: she comes to the parked car and walks along its side, past the trunk to the rear door; the camera still goes with her, now over her shoulder onto the dark closed rear window. Her last step. In the black glass her own reflection comes to meet her.\nThe black car stands completely still the whole time, PARKED CORRECTLY: exactly parallel to the kerb, tight at the kerbstone, in one line with the other parked cars. It never moves, it never stands at an angle or in the middle of the street.\n\nSOUND\nHer steps on wet asphalt very near, breath, cloth, birds. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "basePrompt": "PLAN 12D_v2 | SHE GOES TO THE CAR\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe policewoman in the morning: dark hair tied back, black field jacket — @CHR-002/V03\n\nPLACES AND FRAMES\nFirst frame: exactly this street, she from behind very near, the black sedan parked straight at the kerb in front of her — @LOC-040/V04\nThe black sedan — @VEH-001/V01\n\nSTART BLOCK\n\nSITUATION\nEarly morning. The operation is over. The policewoman walks to the car of the chief to tell him. We go with her, step by step, as if we were her shadow.\n\nCAMERA\nOne long floating FOLLOWING take, 18mm, at the height of her head, never farther than one arm length from her: the camera walks the whole way together with her at exactly her speed, first behind her shoulder, then beside her cheek, then around her. It never stands still, it never waits for her and never stays behind. No cut, no zoom, no tripod, no slow motion.\n\nLOOK\nNatural light ONLY: the low early sun and the open sky, no artificial light, no fill. Mostly against the light or from the side, soft haze, the sun itself may stand in the picture. Ultra wide lens, very near to the people, deep living space, real skin with pores and tired eyes, creased cloth, breath in cold air, natural restrained color, fine grain of real film. No clean digital picture, no beauty light, no text, no captions.\n\nSHOTS\nOne unbroken take.\n00–04s: the first frame. We follow close behind her right shoulder along the wet street. The houses, the kerb and the parked cars glide past, the sun flickers through the trees over her hair, her breath steams. The car in front comes nearer.\n04–07.5s: walking on, the camera floats around to her side, near to her cheek: tired eyes, a night in the face, she wipes her face with the sleeve, she sees the car. Behind her profile the street moves past.\n07.5–10s: she comes to the parked car and walks along its side, past the trunk to the rear door; the camera still goes with her, now over her shoulder onto the dark closed rear window. Her last step. In the black glass her own reflection comes to meet her.\nThe black car stands completely still the whole time, PARKED CORRECTLY: exactly parallel to the kerb, tight at the kerbstone, in one line with the other parked cars. It never moves, it never stands at an angle or in the middle of the street.\n\nSOUND\nHer steps on wet asphalt very near, breath, cloth, birds. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 10,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-002/V03",
+    "@LOC-040/V04",
+    "@VEH-001/V01"
+  ],
+  "sentRefs": [
+    "@CHR-002/V03",
+    "@LOC-040/V04",
+    "@VEH-001/V01"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-06T16:52:06.025Z",
+  "createdAt": "2026-12-30T16:52:11.579Z",
+  "costCredits": null,
+  "costUsd": 1.177,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c7dc-a22e-76b2-ba6c-b2f5cbe4363c/a36343f2-20f3-4706-93e0-94a35fe1f80b.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c7dc-a22e-76b2-ba6c-b2f5cbe4363c",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c7dc-a22e-76b2-ba6c-b2f5cbe4363c/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c7dc-a22e-76b2-ba6c-b2f5cbe4363c/cancel",
+    "expires_at": "2027-01-06T16:52:06.025364+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c7dc-a22e-76b2-ba6c-b2f5cbe4363c/a36343f2-20f3-4706-93e0-94a35fe1f80b.mp4"
+    }
+  }
+}

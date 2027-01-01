@@ -1,0 +1,95 @@
+{
+  "jobId": "J-20261230-GSA",
+  "parentJobId": null,
+  "hfJobId": "48882d28-0418-473d-9547-cd0abdf0edaf",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Client Edits",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_myaa9jwx4i3wb",
+    "genId": "gmyaavjxiz5n",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Client Edits",
+      "description": "First frames for the shots the client asked for: stairs, landing, shoes, guard, exchange, street, morning"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Edit picture 1. Keep EXACTLY the same framing, the same car, the same window frame, the same paint, the same drops, the same morning light, the same camera angle. Changed is only one thing: the tinted glass of the main rear side window (the large pane in the middle) is completely LOWERED into the door, so the window is an open hole; the small fixed quarter pane at the right stays tinted and closed. The reflection of the woman is gone together with the glass.\r\n\r\nInside in the dark back seat sits the chief of picture 2: old man, thick silver-white hair, dark wool coat, dark scarf, near to the window, his face turned to the window and a little up to the person outside. The hard shadow of the car roof lies over his hair, forehead, eyes and the upper half of the nose, nearly black: his eyes cannot be seen. Only the tip of the nose, the mouth, the grey stubble and the chin are lit by the pale morning light. His mouth is just opening to ask a quiet question. Behind him the dark car interior like in picture 3.\r\n\r\nReal 35mm film still, natural restrained color, true blacks, visible grain, real old skin, real cloth. No glow, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+  "basePrompt": "Edit picture 1. Keep EXACTLY the same framing, the same car, the same window frame, the same paint, the same drops, the same morning light, the same camera angle. Changed is only one thing: the tinted glass of the main rear side window (the large pane in the middle) is completely LOWERED into the door, so the window is an open hole; the small fixed quarter pane at the right stays tinted and closed. The reflection of the woman is gone together with the glass.\r\n\r\nInside in the dark back seat sits the chief of picture 2: old man, thick silver-white hair, dark wool coat, dark scarf, near to the window, his face turned to the window and a little up to the person outside. The hard shadow of the car roof lies over his hair, forehead, eyes and the upper half of the nose, nearly black: his eyes cannot be seen. Only the tip of the nose, the mouth, the grey stubble and the chin are lit by the pale morning light. His mouth is just opening to ask a quiet question. Behind him the dark car interior like in picture 3.\r\n\r\nReal 35mm film still, natural restrained color, true blacks, visible grain, real old skin, real cloth. No glow, no text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_myaa9jwx4i3wb/u40",
+    "studio:ss_myaa9jwx4i3wb/u41",
+    "studio:ss_myaa9jwx4i3wb/u42"
+  ],
+  "sentRefs": [
+    "studio:ss_myaa9jwx4i3wb/u40",
+    "studio:ss_myaa9jwx4i3wb/u41",
+    "studio:ss_myaa9jwx4i3wb/u42"
+  ],
+  "createdAt": "2026-12-30T15:40:00.368Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_153930_48882d28-0418-473d-9547-cd0abdf0edaf.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T15:39:30.073463Z",
+      "display_name": "Seedream 5.5",
+      "id": "48882d28-0418-473d-9547-cd0abdf0edaf",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/33ebb4e3-60cb-445b-8624-9c204d76c294.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "bd1c3ad6-40a0-463f-ae4b-d545dbcc5ae5",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/bd1c3ad6-40a0-463f-ae4b-d545dbcc5ae5.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "4c7b756f-38ff-47a3-9384-5d51c5348eff",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/4c7b756f-38ff-47a3-9384-5d51c5348eff.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "91767034-ea65-4b0f-b0d0-c8e22b8bc907",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/91767034-ea65-4b0f-b0d0-c8e22b8bc907.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Edit picture 1. Keep EXACTLY the same framing, the same car, the same window frame, the same paint, the same drops, the same morning light, the same camera angle. Changed is only one thing: the tinted glass of the main rear side window (the large pane in the middle) is completely LOWERED into the door, so the window is an open hole; the small fixed quarter pane at the right stays tinted and closed. The reflection of the woman is gone together with the glass.\r\n\r\nInside in the dark back seat sits the chief of picture 2: old man, thick silver-white hair, dark wool coat, dark scarf, near to the window, his face turned to the window and a little up to the person outside. The hard shadow of the car roof lies over his hair, forehead, eyes and the upper half of the nose, nearly black: his eyes cannot be seen. Only the tip of the nose, the mouth, the grey stubble and the chin are lit by the pale morning light. His mouth is just opening to ask a quiet question. Behind him the dark car interior like in picture 3.\r\n\r\nReal 35mm film still, natural restrained color, true blacks, visible grain, real old skin, real cloth. No glow, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_153930_48882d28-0418-473d-9547-cd0abdf0edaf.png",
+      "status": "completed"
+    }
+  ]
+}

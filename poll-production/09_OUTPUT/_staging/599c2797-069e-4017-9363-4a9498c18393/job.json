@@ -1,0 +1,94 @@
+{
+  "jobId": "J-20261228-5C4",
+  "parentJobId": null,
+  "hfJobId": "599c2797-069e-4017-9363-4a9498c18393",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Revision Plates",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my7d3mcs9a894",
+    "genId": "gmy7ebwcrykw",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Revision Plates"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Edit the first picture. Keep the room, the camera behind and between the shoulders of the two analysts, the desk, the phones and the dark grade exactly. Change only the pictures on the screens: the big main monitor shows the live aerial video of a police drone, exactly the second picture, with four thin white corner marks around the man in the tan jacket. The smaller monitors show the wider aerial view of the third picture. Bright but readable screens. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+  "basePrompt": "Edit the first picture. Keep the room, the camera behind and between the shoulders of the two analysts, the desk, the phones and the dark grade exactly. Change only the pictures on the screens: the big main monitor shows the live aerial video of a police drone, exactly the second picture, with four thin white corner marks around the man in the tan jacket. The smaller monitors show the wider aerial view of the third picture. Bright but readable screens. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_my7d3mcs9a894/u130",
+    "studio:ss_my7d3mcs9a894/u131",
+    "studio:ss_my7d3mcs9a894/u132"
+  ],
+  "sentRefs": [
+    "studio:ss_my7d3mcs9a894/u130",
+    "studio:ss_my7d3mcs9a894/u131",
+    "studio:ss_my7d3mcs9a894/u132"
+  ],
+  "createdAt": "2026-12-28T14:53:19.126Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261228_145251_599c2797-069e-4017-9363-4a9498c18393.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-28T14:52:51.848074Z",
+      "display_name": "Seedream 5.5",
+      "id": "599c2797-069e-4017-9363-4a9498c18393",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/49162880-3115-463c-99ec-f53b74680694.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "91bab5a3-a96a-4683-8a94-0a4c1fbf2e3c",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/91bab5a3-a96a-4683-8a94-0a4c1fbf2e3c.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "aea5eb4f-b828-40d5-a762-de448932350d",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/aea5eb4f-b828-40d5-a762-de448932350d.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "fec6861a-bdf7-4245-85f4-94a3070141fb",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/fec6861a-bdf7-4245-85f4-94a3070141fb.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Edit the first picture. Keep the room, the camera behind and between the shoulders of the two analysts, the desk, the phones and the dark grade exactly. Change only the pictures on the screens: the big main monitor shows the live aerial video of a police drone, exactly the second picture, with four thin white corner marks around the man in the tan jacket. The smaller monitors show the wider aerial view of the third picture. Bright but readable screens. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261228_145251_599c2797-069e-4017-9363-4a9498c18393.png",
+      "status": "completed"
+    }
+  ]
+}

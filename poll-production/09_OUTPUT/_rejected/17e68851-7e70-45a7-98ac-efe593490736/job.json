@@ -1,0 +1,95 @@
+{
+  "jobId": "J-20261230-ZD0",
+  "parentJobId": null,
+  "hfJobId": "17e68851-7e70-45a7-98ac-efe593490736",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Phone In Car And Moscow From Above",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_mya4ztepfnfql",
+    "genId": "gmya54oy8ih1",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Phone In Car And Moscow From Above",
+      "description": "Over the chief shoulder onto his phone, and the suspect in Moscow photographed from a high floor"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Real 35mm film still, winter day in Moscow, light snow. The same secret surveillance from the thirteenth floor, the same extremely steep high angle of picture 1, but now zoomed in completely with an extreme 600mm telephoto lens onto the FACE of the man who stands beside the kiosk.\r\n\r\nTight close-up seen from far ABOVE, camera looks about 55 degrees down on him: we see much of the top of his grey wavy wet hair with a few snowflakes in it, the forehead near to us, the brows, the nose shortened from above, the mouth and chin farther away, the shoulders of the olive-green parka with the open hood spread below him. The face fills more than half of the picture height. It is exactly the man of picture 2 and picture 3: lean man in his fifties, deep lines, grey stubble. He does not know that he is watched: just now he lifts his head a little and looks along the square to the left side of the picture, past the camera, breath steams from his mouth. At the lower edge a piece of the white paper cup in his hand.\r\n\r\nBehind him ONLY the ground, no horizon, no buildings: trodden grey-white snow and dark wet cobblestones, flattened by the long lens and far out of focus, at the left side a blurred piece of the snowy kiosk. Large soft snowflakes near the lens.\r\n\r\nThe picture of a long lens held by hand: slightly soft edges, air shimmer, visible grain, cold grey daylight, natural restrained color. Real skin, pores, cold red nose and ears. No beauty light, no clean digital look, no text, no graphics, no frame marks.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+  "basePrompt": "Real 35mm film still, winter day in Moscow, light snow. The same secret surveillance from the thirteenth floor, the same extremely steep high angle of picture 1, but now zoomed in completely with an extreme 600mm telephoto lens onto the FACE of the man who stands beside the kiosk.\r\n\r\nTight close-up seen from far ABOVE, camera looks about 55 degrees down on him: we see much of the top of his grey wavy wet hair with a few snowflakes in it, the forehead near to us, the brows, the nose shortened from above, the mouth and chin farther away, the shoulders of the olive-green parka with the open hood spread below him. The face fills more than half of the picture height. It is exactly the man of picture 2 and picture 3: lean man in his fifties, deep lines, grey stubble. He does not know that he is watched: just now he lifts his head a little and looks along the square to the left side of the picture, past the camera, breath steams from his mouth. At the lower edge a piece of the white paper cup in his hand.\r\n\r\nBehind him ONLY the ground, no horizon, no buildings: trodden grey-white snow and dark wet cobblestones, flattened by the long lens and far out of focus, at the left side a blurred piece of the snowy kiosk. Large soft snowflakes near the lens.\r\n\r\nThe picture of a long lens held by hand: slightly soft edges, air shimmer, visible grain, cold grey daylight, natural restrained color. Real skin, pores, cold red nose and ears. No beauty light, no clean digital look, no text, no graphics, no frame marks.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_mya4ztepfnfql/u7",
+    "studio:ss_mya4ztepfnfql/u8",
+    "studio:ss_mya4ztepfnfql/u9"
+  ],
+  "sentRefs": [
+    "studio:ss_mya4ztepfnfql/u7",
+    "studio:ss_mya4ztepfnfql/u8",
+    "studio:ss_mya4ztepfnfql/u9"
+  ],
+  "createdAt": "2026-12-30T12:59:18.322Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_125847_17e68851-7e70-45a7-98ac-efe593490736.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T12:58:47.711454Z",
+      "display_name": "Seedream 5.5",
+      "id": "17e68851-7e70-45a7-98ac-efe593490736",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/4c37d84d-8fd5-40c4-8e8e-e9b206eb3999.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "d0a04596-edfa-4e28-be59-00fdfd2826da",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/d0a04596-edfa-4e28-be59-00fdfd2826da.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "7a28f60c-c8b9-4df9-a60a-f542f66edb48",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/7a28f60c-c8b9-4df9-a60a-f542f66edb48.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "0ff15533-9e3e-48c0-b736-538c89e7ff98",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/0ff15533-9e3e-48c0-b736-538c89e7ff98.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Real 35mm film still, winter day in Moscow, light snow. The same secret surveillance from the thirteenth floor, the same extremely steep high angle of picture 1, but now zoomed in completely with an extreme 600mm telephoto lens onto the FACE of the man who stands beside the kiosk.\r\n\r\nTight close-up seen from far ABOVE, camera looks about 55 degrees down on him: we see much of the top of his grey wavy wet hair with a few snowflakes in it, the forehead near to us, the brows, the nose shortened from above, the mouth and chin farther away, the shoulders of the olive-green parka with the open hood spread below him. The face fills more than half of the picture height. It is exactly the man of picture 2 and picture 3: lean man in his fifties, deep lines, grey stubble. He does not know that he is watched: just now he lifts his head a little and looks along the square to the left side of the picture, past the camera, breath steams from his mouth. At the lower edge a piece of the white paper cup in his hand.\r\n\r\nBehind him ONLY the ground, no horizon, no buildings: trodden grey-white snow and dark wet cobblestones, flattened by the long lens and far out of focus, at the left side a blurred piece of the snowy kiosk. Large soft snowflakes near the lens.\r\n\r\nThe picture of a long lens held by hand: slightly soft edges, air shimmer, visible grain, cold grey daylight, natural restrained color. Real skin, pores, cold red nose and ears. No beauty light, no clean digital look, no text, no graphics, no frame marks.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_125847_17e68851-7e70-45a7-98ac-efe593490736.png",
+      "status": "completed"
+    }
+  ]
+}

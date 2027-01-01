@@ -1,0 +1,69 @@
+{
+  "jobId": "J-20261228-3U9",
+  "parentJobId": null,
+  "hfJobId": "01a2bd2d-9903-79f8-bf76-d3d8275bdef1",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 14 street_v2",
+  "target": "PP-EP002-SC039-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 14 street_v2 | AN ORDINARY MORNING\nDURATION 9 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 14-04 — <<<image_8>>>\nSHOT 14-04A — <<<image_9>>>\nSHOT 14-04B — <<<image_10>>>\nSHOT 14-04C — <<<image_4>>>\n\nCHARACTER REFERENCES\nThe shopkeeper — <<<image_1>>>\nThe bread carrier — <<<image_2>>>\nThe group of schoolchildren — <<<image_3>>>\n\nLOCATION REFERENCES\nThe grocery shop — <<<image_5>>>\nThe street in the morning — <<<image_4>>>\n\nVEHICLE REFERENCES\nThe bread van — <<<image_6>>>\nThe black sedan, outside — <<<image_7>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nStreet: the grocery shop, at the foot of the apartment building, is on frame left with its metal shutter down. The bread van is parked beside it, rear doors open, the bread carrier behind it with a crate of bread. The black sedan is parked at the right curb of the alley, under the street lamp, at the same place as the whole night.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nClear morning. Sunlight enters both rooms through their windows and falls on the desks. In the street it is the same clear morning in every shot: the sun comes from behind the buildings and shines on the wet ground.\nVery wide-angle lens kept physically close, straight lines stay straight, deep focus. Sun from behind or from the side, never flat from the front. In the rooms a warm natural grade, soft shadow, sunlight as the accent. In the street plain, honest daylight with slightly lower color. Natural color, true blacks, detail held in highlights and shadows, fine film grain. No glow filter, no stylized grade.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\n4 shots, 3 hard cuts, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 14-04 | 00–02s | THE SHUTTER\nREFS: <<<image_8>>>, <<<image_1>>>, <<<image_5>>>\nLow and close on the metal shutter of the grocery shop. It flies up with a crash and the shopkeeper's legs and apron are behind it. Hard cut.\nLIGHT: Hard morning light on the lower half of the shutter, the shop behind it still dark.\n\nSHOT 14-04A | 02–04s | BREAD\nREFS: <<<image_9>>>, <<<image_2>>>, <<<image_6>>>, <<<image_5>>>\nThe camera travels sideways beside the crate of bread at the bread carrier's walking speed, from the white van to the shop door. The bread fills the lower half of frame. He is smiling at someone out of frame. Cut at the shop door.\nLIGHT: Backlight on the bread and on the edge of his face, the street readable behind him.\n\nSHOT 14-04B | 04–06s | LATE FOR SCHOOL\nREFS: <<<image_10>>>, <<<image_3>>>, <<<image_4>>>\nAt a child's height on the pavement. Four schoolchildren run straight at the camera and past it on both sides, backpacks jumping. The camera whips around after them and stops on the street. Cut as the camera stops.\nLIGHT: Low sun behind the running children, long shadows toward the camera.\n\nSHOT 14-04C | 06–09s | NOBODY LOOKS\nREFS: <<<image_4>>>, <<<image_4>>>, <<<image_7>>>, <<<image_3>>>\nThe high wide view of the alley in the morning, camera locked. The black sedan still stands at exactly the place at the right curb where it stood all night. Now its lights go on, it pulls out from the curb and drives away down the alley, away from us, behind the running children. Nobody turns to look. It is gone. Hold on the empty parking place.\nLIGHT: Even open shade on the pavement, sun on the far side where the car was.\n\nSOUND\nA crashing shutter, a bread crate, children shouting without words, running feet, traffic, a car driving away. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 14 street_v2 | AN ORDINARY MORNING\nDURATION 9 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 14-04 — @REF-003/V32\nSHOT 14-04A — @REF-003/V33\nSHOT 14-04B — @REF-003/V34\nSHOT 14-04C — @LOC-018/V03\n\nCHARACTER REFERENCES\nThe shopkeeper — @CHR-021/V01\nThe bread carrier — @CHR-022/V01\nThe group of schoolchildren — @GRP-001/V01\n\nLOCATION REFERENCES\nThe grocery shop — @LOC-017/V01\nThe street in the morning — @LOC-018/V03\n\nVEHICLE REFERENCES\nThe bread van — @VEH-005/V01\nThe black sedan, outside — @VEH-001/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nStreet: the grocery shop, at the foot of the apartment building, is on frame left with its metal shutter down. The bread van is parked beside it, rear doors open, the bread carrier behind it with a crate of bread. The black sedan is parked at the right curb of the alley, under the street lamp, at the same place as the whole night.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nClear morning. Sunlight enters both rooms through their windows and falls on the desks. In the street it is the same clear morning in every shot: the sun comes from behind the buildings and shines on the wet ground.\nVery wide-angle lens kept physically close, straight lines stay straight, deep focus. Sun from behind or from the side, never flat from the front. In the rooms a warm natural grade, soft shadow, sunlight as the accent. In the street plain, honest daylight with slightly lower color. Natural color, true blacks, detail held in highlights and shadows, fine film grain. No glow filter, no stylized grade.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\n4 shots, 3 hard cuts, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 14-04 | 00–02s | THE SHUTTER\nREFS: @REF-003/V32, @CHR-021/V01, @LOC-017/V01\nLow and close on the metal shutter of the grocery shop. It flies up with a crash and the shopkeeper's legs and apron are behind it. Hard cut.\nLIGHT: Hard morning light on the lower half of the shutter, the shop behind it still dark.\n\nSHOT 14-04A | 02–04s | BREAD\nREFS: @REF-003/V33, @CHR-022/V01, @VEH-005/V01, @LOC-017/V01\nThe camera travels sideways beside the crate of bread at the bread carrier's walking speed, from the white van to the shop door. The bread fills the lower half of frame. He is smiling at someone out of frame. Cut at the shop door.\nLIGHT: Backlight on the bread and on the edge of his face, the street readable behind him.\n\nSHOT 14-04B | 04–06s | LATE FOR SCHOOL\nREFS: @REF-003/V34, @GRP-001/V01, @LOC-018/V03\nAt a child's height on the pavement. Four schoolchildren run straight at the camera and past it on both sides, backpacks jumping. The camera whips around after them and stops on the street. Cut as the camera stops.\nLIGHT: Low sun behind the running children, long shadows toward the camera.\n\nSHOT 14-04C | 06–09s | NOBODY LOOKS\nREFS: @LOC-018/V03, @LOC-018/V03, @VEH-001/V01, @GRP-001/V01\nThe high wide view of the alley in the morning, camera locked. The black sedan still stands at exactly the place at the right curb where it stood all night. Now its lights go on, it pulls out from the curb and drives away down the alley, away from us, behind the running children. Nobody turns to look. It is gone. Hold on the empty parking place.\nLIGHT: Even open shade on the pavement, sun on the far side where the car was.\n\nSOUND\nA crashing shutter, a bread crate, children shouting without words, running feet, traffic, a car driving away. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 9,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-021/V01",
+    "@CHR-022/V01",
+    "@GRP-001/V01",
+    "@LOC-018/V03",
+    "@LOC-017/V01",
+    "@VEH-005/V01",
+    "@VEH-001/V01",
+    "@REF-003/V32",
+    "@REF-003/V33",
+    "@REF-003/V34"
+  ],
+  "sentRefs": [
+    "@CHR-021/V01",
+    "@CHR-022/V01",
+    "@GRP-001/V01",
+    "@LOC-018/V03",
+    "@LOC-017/V01",
+    "@VEH-005/V01",
+    "@VEH-001/V01",
+    "@REF-003/V32",
+    "@REF-003/V33",
+    "@REF-003/V34"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-04T15:05:04.926Z",
+  "createdAt": "2026-12-28T15:05:07.951Z",
+  "costCredits": null,
+  "costUsd": 1.0593,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd2d-9903-79f8-bf76-d3d8275bdef1/4ae3ac4e-714f-474d-809e-bf13504be9ac.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bd2d-9903-79f8-bf76-d3d8275bdef1",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bd2d-9903-79f8-bf76-d3d8275bdef1/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bd2d-9903-79f8-bf76-d3d8275bdef1/cancel",
+    "expires_at": "2027-01-04T15:05:04.926594+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd2d-9903-79f8-bf76-d3d8275bdef1/4ae3ac4e-714f-474d-809e-bf13504be9ac.mp4"
+    }
+  }
+}

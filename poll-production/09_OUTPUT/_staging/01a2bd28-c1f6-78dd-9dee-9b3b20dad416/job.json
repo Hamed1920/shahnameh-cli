@@ -1,0 +1,57 @@
+{
+  "jobId": "J-20261228-PX4",
+  "parentJobId": null,
+  "hfJobId": "01a2bd28-c1f6-78dd-9dee-9b3b20dad416",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN R1D_v2",
+  "target": "PP-EP002-SC033-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN R1D_v2 | THE WATCHER AT DAWN\nDURATION 4 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT R1-03 — <<<image_4>>>\n\nCHARACTER REFERENCES\nThe old man, seen only from behind — <<<image_1>>>\n\nLOCATION REFERENCES\nThe building at dawn — <<<image_2>>>\n\nVEHICLE REFERENCES\nInside the parked car — <<<image_3>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe old man sits in the back seat of the parked car on frame left, his back to the camera in three-quarter, his head turned toward the side window. His face stays hidden. The dark car roof closes the top of the frame, the door panel closes the bottom. The side window fills the upper right part of the frame, and through it we see the alley at dawn. The car is parked in the narrow alley of the film, at the right curb, always at exactly the same place. Through the glass we always see the same view, diagonally across the alley: the grey plaster apartment house with the dark red awning over a closed shutter, the iron-grille street door beside it, then the row of parked cars running away into depth and the street lamps. Slightly out of focus but clearly recognizable, in real perspective, never a flat backdrop. The car does not move and the view never changes, only the light.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nDawn after the rain. Low warm sun from frame right on the building, on his hair and on his right shoulder. The inside of the car stays in soft shadow. Normal 40mm-equivalent lens, no distortion. Natural color, true blacks, restrained color, fine film grain. No lens flare, no glow.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\nOne shot, no cuts.\n\nSHOT R1-03 | 00–04s | DAWN\nREFS: <<<image_4>>>, <<<image_1>>>, <<<image_3>>>\nDead still tripod shot. Dry marks of raindrops on the glass. The first sun lies on the upper floors of the house. The old man sits calm and heavy and looks out. Only his slow breathing moves. Hold to the end.\nLIGHT: A warm edge on his hair and right shoulder.\n\nSOUND\nA few birds. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN R1D_v2 | THE WATCHER AT DAWN\nDURATION 4 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT R1-03 — @REF-004/V07\n\nCHARACTER REFERENCES\nThe old man, seen only from behind — @CHR-001/V01\n\nLOCATION REFERENCES\nThe building at dawn — @LOC-018/V02\n\nVEHICLE REFERENCES\nInside the parked car — @VEH-001/V03\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe old man sits in the back seat of the parked car on frame left, his back to the camera in three-quarter, his head turned toward the side window. His face stays hidden. The dark car roof closes the top of the frame, the door panel closes the bottom. The side window fills the upper right part of the frame, and through it we see the alley at dawn. The car is parked in the narrow alley of the film, at the right curb, always at exactly the same place. Through the glass we always see the same view, diagonally across the alley: the grey plaster apartment house with the dark red awning over a closed shutter, the iron-grille street door beside it, then the row of parked cars running away into depth and the street lamps. Slightly out of focus but clearly recognizable, in real perspective, never a flat backdrop. The car does not move and the view never changes, only the light.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nDawn after the rain. Low warm sun from frame right on the building, on his hair and on his right shoulder. The inside of the car stays in soft shadow. Normal 40mm-equivalent lens, no distortion. Natural color, true blacks, restrained color, fine film grain. No lens flare, no glow.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\nOne shot, no cuts.\n\nSHOT R1-03 | 00–04s | DAWN\nREFS: @REF-004/V07, @CHR-001/V01, @VEH-001/V03\nDead still tripod shot. Dry marks of raindrops on the glass. The first sun lies on the upper floors of the house. The old man sits calm and heavy and looks out. Only his slow breathing moves. Hold to the end.\nLIGHT: A warm edge on his hair and right shoulder.\n\nSOUND\nA few birds. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 4,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-001/V01",
+    "@LOC-018/V02",
+    "@VEH-001/V03",
+    "@REF-004/V07"
+  ],
+  "sentRefs": [
+    "@CHR-001/V01",
+    "@LOC-018/V02",
+    "@VEH-001/V03",
+    "@REF-004/V07"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-04T14:59:43.913Z",
+  "createdAt": "2026-12-28T14:59:49.278Z",
+  "costCredits": null,
+  "costUsd": 0.4708,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd28-c1f6-78dd-9dee-9b3b20dad416/17a0d590-b568-4d6e-bf8c-d9f1cac1c017.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bd28-c1f6-78dd-9dee-9b3b20dad416",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bd28-c1f6-78dd-9dee-9b3b20dad416/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bd28-c1f6-78dd-9dee-9b3b20dad416/cancel",
+    "expires_at": "2027-01-04T14:59:43.913465+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd28-c1f6-78dd-9dee-9b3b20dad416/17a0d590-b568-4d6e-bf8c-d9f1cac1c017.mp4"
+    }
+  }
+}

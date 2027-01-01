@@ -1,0 +1,64 @@
+{
+  "jobId": "J-20261229-BTF",
+  "parentJobId": "J-20261228-JE9",
+  "hfJobId": "01a2c15d-741a-774c-9153-65c983cef5be",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 07D_v2",
+  "target": "PP-EP002-SC018-SH0030",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 07D_v2 | NOT GARBAGE COLLECTORS\nDURATION 13 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nField officer A as a garbage collector — <<<image_1>>>\nField officer A, navy jacket — <<<image_2>>>\nField officer B as a garbage collector — <<<image_3>>>\nField officer B, charcoal jacket — <<<image_4>>>\n\nPLACES\nThe street door of the house — <<<image_5>>>\n\nVEHICLES\nThe garbage truck — <<<image_6>>>\n\nALREADY FILMED, for continuity only\nWhere truck, house and van stand in the alley — <<<image_7>>>\n\nSTART BLOCK\n\nSITUATION\nThe sign has come: go. Two policemen have played garbage collectors for hours. Now they throw off the disguise behind the truck, hidden from the windows, in seconds, like men who have trained it, and still nervous. Orange clothes off, own jackets underneath: A navy, B charcoal. The orange clothes stay in the truck. They check the windows of the house all the time. No weapons in sight.\n\nCAMERA\nHandheld for the whole block, by an operator who is physically inside the scene and under the same stress as the people. The camera is on his shoulder, it breathes, walks, runs, bumps, arrives a moment late, loses a face and finds it again, reframes and refocuses by itself, pans quickly from one person to the other when something happens. It is always close, in the middle of the people, never watching from outside. No tripod, no locked frame, no gimbal float, no slow motion. Different lenses from shot to shot as written.\n\nACTING\nThis is a real secret police operation and everybody knows that people can die in the next minutes. Fast shallow breath, sweat, eyes that check doors and stairs, quick unfinished gestures, whispered or swallowed words, hands that are not quite steady. Everybody does something in every second. Nobody strolls, nobody poses, nobody stands and waits, nobody looks into the lens.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nLIGHT\nWet night alley, a cold street lamp from above, the warm lamp of the iron door across the alley.\n\nSHOTS\n2 shots, 1 hard cut, in exactly this order and at these times.\n\nSHOT 07D-01 | 00–07s | OFF WITH IT\n28mm, the camera is squeezed between the two men behind the truck. It whips from one to the other: A tears the orange jacket open and drags it down his arms, one sleeve gets caught, he shakes it off; B pulls the vest over his head, kicks the orange trousers aside, wipes his face. A hand throws everything into the open side flap of the truck. Close: a radio wire under the collar, a glove pulled tight with the teeth, A looks around the corner of the truck up to the windows. They nod to each other, one short breath.\n\nSHOT 07D-02 | 07–13s | GO\n24mm, the camera runs. It starts with them, bent low, right behind their shoulders over the wet asphalt, falls back, catches up beside their faces. At the lamp-lit iron door A holds B back with his arm, listens, pushes the door open with two fingers, and they disappear inside, the camera behind them.\n\nSOUND\nCloth, a zipper, heavy breath of two men, one radio click, a steel flap closed by hand, running steps in water, an iron door. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 07D_v2 | NOT GARBAGE COLLECTORS\nDURATION 13 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nField officer A as a garbage collector — @CHR-009/V01\nField officer A, navy jacket — @CHR-009/V02\nField officer B as a garbage collector — @CHR-010/V01\nField officer B, charcoal jacket — @CHR-010/V02\n\nPLACES\nThe street door of the house — @LOC-002/V01\n\nVEHICLES\nThe garbage truck — @VEH-003/V01\n\nALREADY FILMED, for continuity only\nWhere truck, house and van stand in the alley — @REF-005/V04\n\nSTART BLOCK\n\nSITUATION\nThe sign has come: go. Two policemen have played garbage collectors for hours. Now they throw off the disguise behind the truck, hidden from the windows, in seconds, like men who have trained it, and still nervous. Orange clothes off, own jackets underneath: A navy, B charcoal. The orange clothes stay in the truck. They check the windows of the house all the time. No weapons in sight.\n\nCAMERA\nHandheld for the whole block, by an operator who is physically inside the scene and under the same stress as the people. The camera is on his shoulder, it breathes, walks, runs, bumps, arrives a moment late, loses a face and finds it again, reframes and refocuses by itself, pans quickly from one person to the other when something happens. It is always close, in the middle of the people, never watching from outside. No tripod, no locked frame, no gimbal float, no slow motion. Different lenses from shot to shot as written.\n\nACTING\nThis is a real secret police operation and everybody knows that people can die in the next minutes. Fast shallow breath, sweat, eyes that check doors and stairs, quick unfinished gestures, whispered or swallowed words, hands that are not quite steady. Everybody does something in every second. Nobody strolls, nobody poses, nobody stands and waits, nobody looks into the lens.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nLIGHT\nWet night alley, a cold street lamp from above, the warm lamp of the iron door across the alley.\n\nSHOTS\n2 shots, 1 hard cut, in exactly this order and at these times.\n\nSHOT 07D-01 | 00–07s | OFF WITH IT\n28mm, the camera is squeezed between the two men behind the truck. It whips from one to the other: A tears the orange jacket open and drags it down his arms, one sleeve gets caught, he shakes it off; B pulls the vest over his head, kicks the orange trousers aside, wipes his face. A hand throws everything into the open side flap of the truck. Close: a radio wire under the collar, a glove pulled tight with the teeth, A looks around the corner of the truck up to the windows. They nod to each other, one short breath.\n\nSHOT 07D-02 | 07–13s | GO\n24mm, the camera runs. It starts with them, bent low, right behind their shoulders over the wet asphalt, falls back, catches up beside their faces. At the lamp-lit iron door A holds B back with his arm, listens, pushes the door open with two fingers, and they disappear inside, the camera behind them.\n\nSOUND\nCloth, a zipper, heavy breath of two men, one radio click, a steel flap closed by hand, running steps in water, an iron door. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 13,
+    "generate_audio": true,
+    "resolution": "1080p"
+  },
+  "refs": [
+    "@CHR-009/V01",
+    "@CHR-009/V02",
+    "@CHR-010/V01",
+    "@CHR-010/V02",
+    "@LOC-002/V01",
+    "@VEH-003/V01",
+    "@REF-005/V04"
+  ],
+  "sentRefs": [
+    "@CHR-009/V01",
+    "@CHR-009/V02",
+    "@CHR-010/V01",
+    "@CHR-010/V02",
+    "@LOC-002/V01",
+    "@VEH-003/V01",
+    "@REF-005/V04"
+  ],
+  "convertedFrom": "01a2bdb3-0de6-7309-8b89-a136f1c5c725",
+  "finalVersion": 1,
+  "fromAttempt": 2,
+  "createdAt": "2026-12-29T10:36:17.974Z",
+  "costCredits": null,
+  "costUsd": 5.932,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c15d-741a-774c-9153-65c983cef5be/39e5010d-c31b-47c6-aafe-8256237e3f7d.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c15d-741a-774c-9153-65c983cef5be",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c15d-741a-774c-9153-65c983cef5be/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c15d-741a-774c-9153-65c983cef5be/cancel",
+    "expires_at": "2027-01-05T10:36:13.413987+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c15d-741a-774c-9153-65c983cef5be/39e5010d-c31b-47c6-aafe-8256237e3f7d.mp4"
+    }
+  }
+}

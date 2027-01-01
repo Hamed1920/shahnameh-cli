@@ -1,0 +1,55 @@
+{
+  "jobId": "J-20261229-JIQ",
+  "parentJobId": null,
+  "hfJobId": "01a2c0e7-0695-702b-b033-69e7beed8116",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 05B_v2",
+  "target": "PP-EP002-SC014-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 05B_v2 | A FAMILY LIVES THERE\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are never shown as photographs, sheets or grids. Compose every shot new, as written below; do NOT copy the framing, layout or camera position of any picture.\n\nSTYLE\nHeat palette and image texture ONLY, not its layout, not its buildings, not its people — <<<image_1>>>\nHow a human body glows, ONLY color and softness — <<<image_2>>>\n\nPLACES, for geography only, all of it becomes thermal\nThe old four-floor house in the alley — <<<image_3>>>\n\nSTART BLOCK\n\nSITUATION\nNight. The thermal camera is on the far side of the alley, high up, about sixty meters from the house. This is a LONG SHOT of a real building: the whole upper part of the facade, roof edge, chimneys, balconies with railings, drain pipes, cables, tree branches in front, thick cold walls between the windows, the alley with parked cars far below. On the middle floor two apartments lie next to each other. We see the people ONLY through the lit windows, behind thin curtains, small and soft; the walls stay closed and solid. LEFT window: a mother standing and a small child sitting at a table. Then several meters of dark solid wall. RIGHT window: three grown men. That is the danger: only one wall between them.\nNobody is taller than one eighth of the picture height, the building is always the biggest thing in the picture.\n\nTHERMAL STYLE\nFull-frame thermal surveillance image in an inferno heat palette. Cold areas are near-black indigo and deep violet. Warm areas go from magenta-red to burning orange, and the hottest cores are bright yellow. No other colors in the heat image.\nPeople are soft glowing heat silhouettes: hottest in the head and chest, cooler toward hands and feet, edges blurred and bleeding into the dark. No faces, no eyes, no hair detail, no skin tone, no fabric texture. Adult and child are told apart only by size and posture.\nBuildings: dark violet roofs, walls in dim orange, windows glowing yellow-orange, street lamps and car engines as small hot points, faint warm reflections on wet asphalt.\nImage texture: long-lens sensor softness, fine horizontal scan lines, light sensor noise, slight heat shimmer. Natural human movement, feet on the floor.\nOverlay: one very thin pale cyan frame line with small corner marks and tiny crosshair ticks. No text, no numbers, no logos.\nIt must look like a real image from a real military long-range camera on a police drone or a far roof, filmed in a real city.\n\nAVOID\nGrey or white-hot monochrome, green night vision, rainbow palette, visible faces, X-ray or skeleton look, flat vector silhouettes, hard cut-out edges, cartoon, diagram or infographic look, a wall cut open like a dolls' house, readable text.\n\nCAMERA\nLong lens on a drone hovering in front of the house, slowly drifting sideways, so that branches, cables and a chimney in the foreground move against the facade, with small trembling corrections and one slow careful push toward the middle floor. It never comes close.\n\nSHOTS\nOne unbroken shot.\n\nSHOT 05B-01 | 00–10s | ONE WALL\n00–04s: the whole house, dim orange walls, violet roof, yellow-orange windows. In a few other windows a neighbor walks through a room or a lamp goes out. We search.\n04–10s: the slow push stops when the middle floor with both windows and the wall between them fills the width of the picture, with one floor above and one floor below still visible. Left, the tall soft figure bends down to the small one, puts a hand on the small head for a moment and straightens up again. Right, at the same time, two men stand over a table, a third walks slowly past the window and stops. The dark wall between them stays empty and cold. The lower fifth of the picture stays calm and dark.\n\nSOUND\nWind, a very low distant drone hum. NO MUSIC. NO DIALOGUE, NO VOICES.\n\nEND BLOCK",
+  "basePrompt": "PLAN 05B_v2 | A FAMILY LIVES THERE\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are never shown as photographs, sheets or grids. Compose every shot new, as written below; do NOT copy the framing, layout or camera position of any picture.\n\nSTYLE\nHeat palette and image texture ONLY, not its layout, not its buildings, not its people — @LOC-023/V03\nHow a human body glows, ONLY color and softness — @LOC-023/V05\n\nPLACES, for geography only, all of it becomes thermal\nThe old four-floor house in the alley — @REF-005/V04\n\nSTART BLOCK\n\nSITUATION\nNight. The thermal camera is on the far side of the alley, high up, about sixty meters from the house. This is a LONG SHOT of a real building: the whole upper part of the facade, roof edge, chimneys, balconies with railings, drain pipes, cables, tree branches in front, thick cold walls between the windows, the alley with parked cars far below. On the middle floor two apartments lie next to each other. We see the people ONLY through the lit windows, behind thin curtains, small and soft; the walls stay closed and solid. LEFT window: a mother standing and a small child sitting at a table. Then several meters of dark solid wall. RIGHT window: three grown men. That is the danger: only one wall between them.\nNobody is taller than one eighth of the picture height, the building is always the biggest thing in the picture.\n\nTHERMAL STYLE\nFull-frame thermal surveillance image in an inferno heat palette. Cold areas are near-black indigo and deep violet. Warm areas go from magenta-red to burning orange, and the hottest cores are bright yellow. No other colors in the heat image.\nPeople are soft glowing heat silhouettes: hottest in the head and chest, cooler toward hands and feet, edges blurred and bleeding into the dark. No faces, no eyes, no hair detail, no skin tone, no fabric texture. Adult and child are told apart only by size and posture.\nBuildings: dark violet roofs, walls in dim orange, windows glowing yellow-orange, street lamps and car engines as small hot points, faint warm reflections on wet asphalt.\nImage texture: long-lens sensor softness, fine horizontal scan lines, light sensor noise, slight heat shimmer. Natural human movement, feet on the floor.\nOverlay: one very thin pale cyan frame line with small corner marks and tiny crosshair ticks. No text, no numbers, no logos.\nIt must look like a real image from a real military long-range camera on a police drone or a far roof, filmed in a real city.\n\nAVOID\nGrey or white-hot monochrome, green night vision, rainbow palette, visible faces, X-ray or skeleton look, flat vector silhouettes, hard cut-out edges, cartoon, diagram or infographic look, a wall cut open like a dolls' house, readable text.\n\nCAMERA\nLong lens on a drone hovering in front of the house, slowly drifting sideways, so that branches, cables and a chimney in the foreground move against the facade, with small trembling corrections and one slow careful push toward the middle floor. It never comes close.\n\nSHOTS\nOne unbroken shot.\n\nSHOT 05B-01 | 00–10s | ONE WALL\n00–04s: the whole house, dim orange walls, violet roof, yellow-orange windows. In a few other windows a neighbor walks through a room or a lamp goes out. We search.\n04–10s: the slow push stops when the middle floor with both windows and the wall between them fills the width of the picture, with one floor above and one floor below still visible. Left, the tall soft figure bends down to the small one, puts a hand on the small head for a moment and straightens up again. Right, at the same time, two men stand over a table, a third walks slowly past the window and stops. The dark wall between them stays empty and cold. The lower fifth of the picture stays calm and dark.\n\nSOUND\nWind, a very low distant drone hum. NO MUSIC. NO DIALOGUE, NO VOICES.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 10,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@LOC-023/V03",
+    "@LOC-023/V05",
+    "@REF-005/V04"
+  ],
+  "sentRefs": [
+    "@LOC-023/V03",
+    "@LOC-023/V05",
+    "@REF-005/V04"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-05T08:26:04.151Z",
+  "createdAt": "2026-12-29T08:26:11.255Z",
+  "costCredits": null,
+  "costUsd": 1.177,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c0e7-0695-702b-b033-69e7beed8116/c4e3ac31-08f0-40a3-96c5-97456fa9984b.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c0e7-0695-702b-b033-69e7beed8116",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c0e7-0695-702b-b033-69e7beed8116/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c0e7-0695-702b-b033-69e7beed8116/cancel",
+    "expires_at": "2027-01-05T08:26:04.151798+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c0e7-0695-702b-b033-69e7beed8116/c4e3ac31-08f0-40a3-96c5-97456fa9984b.mp4"
+    }
+  }
+}

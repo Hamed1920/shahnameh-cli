@@ -1,0 +1,60 @@
+{
+  "jobId": "J-20261229-NIB",
+  "parentJobId": "J-20261228-RTS",
+  "hfJobId": "01a2c14c-f784-764f-a8c1-3e8f79db1983",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN R1_v4",
+  "target": "PP-EP002-SC002-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN R1_v4 | THE WATCHER\nDURATION 9 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT R1-01 — <<<image_4>>>\nSHOT R1-02 — <<<image_4>>>, then <<<image_5>>>\n\nCHARACTER REFERENCES\nThe old man, seen only from behind — <<<image_1>>>\n\nLOCATION REFERENCES\nThe car and the blurred alley behind the window — <<<image_2>>>\n\nVEHICLE REFERENCES\nInside the parked car — <<<image_3>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe old man sits in the back seat on frame left, his back to the camera in three-quarter, his head turned toward the side window. His face stays hidden. His hands are below frame and he holds nothing. The dark car roof closes the top of the frame, the door panel closes the bottom. The side window fills the upper right part of the frame.\nThe car is parked in the narrow alley of the film, at the right curb, always at exactly the same place. Through the glass we always see the same view, diagonally across the alley: the grey plaster apartment house with the dark red awning over a closed shutter, the iron-grille street door beside it, then the row of parked cars running away into depth and the street lamps. Slightly out of focus but clearly recognizable, in real perspective, never a flat backdrop. The car does not move and the view never changes, only the light.\nSharp focus is on the old man's ear and shoulder and on the raindrops on the glass.\nInside and outside are seen through the same lens: a 75mm lens at eye level, camera level, shallow depth of field. The horizon of the alley lies just above the window sill, at the height of his chin. No wide angle, no low angle, no looking up, no tilted walls, no distortion.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nPERFORMANCE\nThe old man gave the order for everything that happens tonight and he knows the exact second. Nothing surprises him. In both shots he is calm, heavy and still. His head, neck and shoulders keep exactly the same position from the first frame to the last. The only movement is slow, even breathing that never changes its rhythm.\n\nLIGHTING\nInside the parked car it is dark. The only light comes from outside, through the side window on frame right, and draws a thin cool edge along the old man's hair, right ear and shoulder. The seat, the roof and the lower left of frame stay black.\nIn the two night shots most of the frame is black. The alley is dim neutral grey-brown, with the round lamps and the two small warm glows as the only accents. No blue wash, no teal, no green, no moonlight. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no red light.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\n2 shots, 1 hard cut, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT R1-01 | 00–04s | NIGHT\nREFS: <<<image_4>>>, <<<image_1>>>, <<<image_3>>>\nThe frame of the first picture. Raindrops slide slowly down the glass in front of the alley. The lamp above the iron door and two windows of the house glow warm. He watches, breathing slowly. Hard cut.\nLIGHT: The street lamps draw a thin rim on his hair, ear and shoulder. The rest of him is a black shape.\n\nSHOT R1-02 | 04–09s | THE LIGHTS GO OUT\nREFS: <<<image_4>>>, <<<image_5>>>, <<<image_1>>>, <<<image_3>>>\nSame frame, still night. It begins exactly like the first picture: the warm windows and the warm lamp above the iron door are on. At 05.5s ALL of them go out in the same instant: every window AND the warm lamp above the iron door. From 05.5s to the end the whole house is black, there is no warm light anywhere on it, exactly like the second picture. Only the cold street lamps far down the alley stay on. The old man does nothing at all: no start, no turn, no held breath. He simply goes on watching. Hold on this stillness.\nLIGHT: The picture loses its warm accent and is only a little darker. The rim on his ear stays the same. No flashing light.\n\nSOUND\nLight rain on the roof. When the lights go out one low distant electrical clunk, then only rain. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN R1_v4 | THE WATCHER\nDURATION 9 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT R1-01 — @REF-004/V05\nSHOT R1-02 — @REF-004/V05, then @REF-004/V06\n\nCHARACTER REFERENCES\nThe old man, seen only from behind — @CHR-001/V01\n\nLOCATION REFERENCES\nThe car and the blurred alley behind the window — @LOC-018/V02\n\nVEHICLE REFERENCES\nInside the parked car — @VEH-001/V03\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe old man sits in the back seat on frame left, his back to the camera in three-quarter, his head turned toward the side window. His face stays hidden. His hands are below frame and he holds nothing. The dark car roof closes the top of the frame, the door panel closes the bottom. The side window fills the upper right part of the frame.\nThe car is parked in the narrow alley of the film, at the right curb, always at exactly the same place. Through the glass we always see the same view, diagonally across the alley: the grey plaster apartment house with the dark red awning over a closed shutter, the iron-grille street door beside it, then the row of parked cars running away into depth and the street lamps. Slightly out of focus but clearly recognizable, in real perspective, never a flat backdrop. The car does not move and the view never changes, only the light.\nSharp focus is on the old man's ear and shoulder and on the raindrops on the glass.\nInside and outside are seen through the same lens: a 75mm lens at eye level, camera level, shallow depth of field. The horizon of the alley lies just above the window sill, at the height of his chin. No wide angle, no low angle, no looking up, no tilted walls, no distortion.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nPERFORMANCE\nThe old man gave the order for everything that happens tonight and he knows the exact second. Nothing surprises him. In both shots he is calm, heavy and still. His head, neck and shoulders keep exactly the same position from the first frame to the last. The only movement is slow, even breathing that never changes its rhythm.\n\nLIGHTING\nInside the parked car it is dark. The only light comes from outside, through the side window on frame right, and draws a thin cool edge along the old man's hair, right ear and shoulder. The seat, the roof and the lower left of frame stay black.\nIn the two night shots most of the frame is black. The alley is dim neutral grey-brown, with the round lamps and the two small warm glows as the only accents. No blue wash, no teal, no green, no moonlight. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no red light.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\n2 shots, 1 hard cut, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT R1-01 | 00–04s | NIGHT\nREFS: @REF-004/V05, @CHR-001/V01, @VEH-001/V03\nThe frame of the first picture. Raindrops slide slowly down the glass in front of the alley. The lamp above the iron door and two windows of the house glow warm. He watches, breathing slowly. Hard cut.\nLIGHT: The street lamps draw a thin rim on his hair, ear and shoulder. The rest of him is a black shape.\n\nSHOT R1-02 | 04–09s | THE LIGHTS GO OUT\nREFS: @REF-004/V05, @REF-004/V06, @CHR-001/V01, @VEH-001/V03\nSame frame, still night. It begins exactly like the first picture: the warm windows and the warm lamp above the iron door are on. At 05.5s ALL of them go out in the same instant: every window AND the warm lamp above the iron door. From 05.5s to the end the whole house is black, there is no warm light anywhere on it, exactly like the second picture. Only the cold street lamps far down the alley stay on. The old man does nothing at all: no start, no turn, no held breath. He simply goes on watching. Hold on this stillness.\nLIGHT: The picture loses its warm accent and is only a little darker. The rim on his ear stays the same. No flashing light.\n\nSOUND\nLight rain on the roof. When the lights go out one low distant electrical clunk, then only rain. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 9,
+    "generate_audio": true,
+    "resolution": "1080p"
+  },
+  "refs": [
+    "@CHR-001/V01",
+    "@LOC-018/V02",
+    "@VEH-001/V03",
+    "@REF-004/V05",
+    "@REF-004/V06"
+  ],
+  "sentRefs": [
+    "@CHR-001/V01",
+    "@LOC-018/V02",
+    "@VEH-001/V03",
+    "@REF-004/V05",
+    "@REF-004/V06"
+  ],
+  "convertedFrom": "01a2bd2f-2f0b-766f-aeb4-6a1d76e1c187",
+  "finalVersion": 1,
+  "fromAttempt": 3,
+  "createdAt": "2026-12-29T10:17:32.320Z",
+  "costCredits": null,
+  "costUsd": 4.107,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c14c-f784-764f-a8c1-3e8f79db1983/3ebdc74e-6348-42c5-9926-dcb9c5d88f71.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c14c-f784-764f-a8c1-3e8f79db1983",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c14c-f784-764f-a8c1-3e8f79db1983/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c14c-f784-764f-a8c1-3e8f79db1983/cancel",
+    "expires_at": "2027-01-05T10:17:31.922909+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c14c-f784-764f-a8c1-3e8f79db1983/3ebdc74e-6348-42c5-9926-dcb9c5d88f71.mp4"
+    }
+  }
+}

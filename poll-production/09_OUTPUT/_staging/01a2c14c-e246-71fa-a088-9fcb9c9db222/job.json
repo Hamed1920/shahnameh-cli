@@ -1,0 +1,64 @@
+{
+  "jobId": "J-20261229-K96",
+  "parentJobId": "J-20261228-NV8",
+  "hfJobId": "01a2c14c-e246-71fa-a088-9fcb9c9db222",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 01_v2",
+  "target": "PP-EP002-SC001-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 01_v2 | THE STREET IS WORKING\nDURATION 4 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 01-01 — <<<image_6>>>, then <<<image_7>>>\n\nCHARACTER REFERENCES\nField officer A, disguised as a garbage collector — <<<image_1>>>\nField officer B, disguised as a garbage collector — <<<image_2>>>\n\nLOCATION REFERENCES\nThe narrow street of the building at night — <<<image_3>>>\n\nVEHICLE REFERENCES\nThe garbage truck — <<<image_4>>>\nThe black sedan, outside — <<<image_5>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nEverything happens at street level, on one narrow old residential street of a Turkish city. The camera stands on the asphalt or on the pavement at the height of the people, never higher. The garbage truck is parked at the curb. Field officer A stands at its open rear with a full garbage bag in both hands, field officer B one step to his left, one hand on the truck. The black sedan is parked farther down the same street, on the opposite curb. The old apartment building is a grey plaster five-storey block with narrow balconies. It stands right beside the street, on the same ground as the people, and we only ever see parts of it: a closed metal shutter and a piece of wall close to us, or two lit windows seen from below. There is no wide view of the whole building in this block.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nLate night after rain. The sky is black. Street lamps light the wet asphalt in separate pools. Shop shutters are closed. In shot 01-02A two neighboring windows glow warm on a middle floor.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. The night keeps the cool undertone of the location, but almost drained of color: no blue wash, no teal, no moonlight. About sixty percent of the frame is black, thirty percent neutral grey midtones on wet asphalt, ten percent warm accent where a street lamp or the two windows burn. Light falls from high above in separate pools, with real darkness between them. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\nOne shot, no cuts.\n\nSHOT 01-01 | 00–04s | ALREADY MOVING\nREFS: <<<image_6>>>, <<<image_7>>>, <<<image_1>>>, <<<image_2>>>, <<<image_4>>>, <<<image_5>>>\nStarts as an extreme close-up of the bag hitting the steel mouth of the truck. Without stopping, the camera tracks sideways to the left at chest height, close to the men: past field officer A's hands and face, past field officer B, who lifts his eyes for half a second to something high above the camera and looks down again, and along the side of the truck. As it clears the truck it looks down the length of the street at eye level: wet asphalt running away from us into the dark, closed shutters and parked cars close on the left side, a street lamp, and the black sedan parked at the right curb twenty meters away, its windshield toward us. It stops hard on that picture. Deep perspective, the street has a vanishing point, the men, the truck and the cars all stand on the same ground. Cut the instant the camera stops.\nLIGHT: Hands and faces cross in and out of light from above, eyes mostly in shadow. In the last picture the lamp and its reflection on the road lead the eye to the sedan.\n\nSOUND\nA steel slam on the first frame, garbage compressor, one distant dog. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 01_v2 | THE STREET IS WORKING\nDURATION 4 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 01-01 — @REF-001/V01, then @REF-001/V02\n\nCHARACTER REFERENCES\nField officer A, disguised as a garbage collector — @CHR-009/V01\nField officer B, disguised as a garbage collector — @CHR-010/V01\n\nLOCATION REFERENCES\nThe narrow street of the building at night — @LOC-018/V01\n\nVEHICLE REFERENCES\nThe garbage truck — @VEH-003/V01\nThe black sedan, outside — @VEH-001/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nEverything happens at street level, on one narrow old residential street of a Turkish city. The camera stands on the asphalt or on the pavement at the height of the people, never higher. The garbage truck is parked at the curb. Field officer A stands at its open rear with a full garbage bag in both hands, field officer B one step to his left, one hand on the truck. The black sedan is parked farther down the same street, on the opposite curb. The old apartment building is a grey plaster five-storey block with narrow balconies. It stands right beside the street, on the same ground as the people, and we only ever see parts of it: a closed metal shutter and a piece of wall close to us, or two lit windows seen from below. There is no wide view of the whole building in this block.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nLate night after rain. The sky is black. Street lamps light the wet asphalt in separate pools. Shop shutters are closed. In shot 01-02A two neighboring windows glow warm on a middle floor.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. The night keeps the cool undertone of the location, but almost drained of color: no blue wash, no teal, no moonlight. About sixty percent of the frame is black, thirty percent neutral grey midtones on wet asphalt, ten percent warm accent where a street lamp or the two windows burn. Light falls from high above in separate pools, with real darkness between them. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\nOne shot, no cuts.\n\nSHOT 01-01 | 00–04s | ALREADY MOVING\nREFS: @REF-001/V01, @REF-001/V02, @CHR-009/V01, @CHR-010/V01, @VEH-003/V01, @VEH-001/V01\nStarts as an extreme close-up of the bag hitting the steel mouth of the truck. Without stopping, the camera tracks sideways to the left at chest height, close to the men: past field officer A's hands and face, past field officer B, who lifts his eyes for half a second to something high above the camera and looks down again, and along the side of the truck. As it clears the truck it looks down the length of the street at eye level: wet asphalt running away from us into the dark, closed shutters and parked cars close on the left side, a street lamp, and the black sedan parked at the right curb twenty meters away, its windshield toward us. It stops hard on that picture. Deep perspective, the street has a vanishing point, the men, the truck and the cars all stand on the same ground. Cut the instant the camera stops.\nLIGHT: Hands and faces cross in and out of light from above, eyes mostly in shadow. In the last picture the lamp and its reflection on the road lead the eye to the sedan.\n\nSOUND\nA steel slam on the first frame, garbage compressor, one distant dog. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 4,
+    "generate_audio": true,
+    "resolution": "1080p"
+  },
+  "refs": [
+    "@CHR-009/V01",
+    "@CHR-010/V01",
+    "@LOC-018/V01",
+    "@VEH-003/V01",
+    "@VEH-001/V01",
+    "@REF-001/V01",
+    "@REF-001/V02"
+  ],
+  "sentRefs": [
+    "@CHR-009/V01",
+    "@CHR-010/V01",
+    "@LOC-018/V01",
+    "@VEH-003/V01",
+    "@VEH-001/V01",
+    "@REF-001/V01",
+    "@REF-001/V02"
+  ],
+  "convertedFrom": "01a2bc7b-98f2-7904-8c19-e7d6b4c0fc75",
+  "finalVersion": 1,
+  "fromAttempt": 1,
+  "createdAt": "2026-12-29T10:17:16.519Z",
+  "costCredits": null,
+  "costUsd": 1.826,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c14c-e246-71fa-a088-9fcb9c9db222/0e874dd8-5282-49bf-8deb-bcacc597a5f6.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c14c-e246-71fa-a088-9fcb9c9db222",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c14c-e246-71fa-a088-9fcb9c9db222/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c14c-e246-71fa-a088-9fcb9c9db222/cancel",
+    "expires_at": "2027-01-05T10:17:05.826961+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c14c-e246-71fa-a088-9fcb9c9db222/0e874dd8-5282-49bf-8deb-bcacc597a5f6.mp4"
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "jobId": "J-20261230-O2X",
+  "parentJobId": null,
+  "hfJobId": "778d8906-cbf7-4c6d-9ca3-9c43f0184794",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Client Edits",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_myaa9jwx4i3wb",
+    "genId": "gmyaabautbj3",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Client Edits",
+      "description": "First frames for the shots the client asked for: stairs, landing, shoes, guard, exchange, street, morning"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "A real film still.  Night, upper landing of the apartment house, exactly the place of picture 1: brown wooden door at the left, small dark window in the middle, marble floor, stairs with metal railing at the right going up and down, pale yellow-grey walls, one weak ceiling lamp. Handheld camera at eye level, 40mm lens, from the end of the landing, a wide shot. The woman of picture 2 stands alone with her back to the wall between the window and the stairs, black open-face helmet on, dark courier jacket with grey reflective stripes, black trousers and boots, a flat brown pizza box held with both hands in front of her stomach. She is seen from head to boots, about two thirds of the picture high, a little right of the centre. She waits for an order: body still and tight, head turned a little to the stairs, she listens to the earpiece, eyes awake. Empty staircase around her. Real 35mm film still. Natural restrained color, true blacks, underexposed, visible film grain, uneven real light, real skin with pores, worn real cloth, real dirt. No clean digital look, no glow, no blue wash, no lens flare, no text, no captions, no logos. Never copy a character sheet: the sheets are only for face, hair and clothes.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+  "basePrompt": "A real film still.  Night, upper landing of the apartment house, exactly the place of picture 1: brown wooden door at the left, small dark window in the middle, marble floor, stairs with metal railing at the right going up and down, pale yellow-grey walls, one weak ceiling lamp. Handheld camera at eye level, 40mm lens, from the end of the landing, a wide shot. The woman of picture 2 stands alone with her back to the wall between the window and the stairs, black open-face helmet on, dark courier jacket with grey reflective stripes, black trousers and boots, a flat brown pizza box held with both hands in front of her stomach. She is seen from head to boots, about two thirds of the picture high, a little right of the centre. She waits for an order: body still and tight, head turned a little to the stairs, she listens to the earpiece, eyes awake. Empty staircase around her. Real 35mm film still. Natural restrained color, true blacks, underexposed, visible film grain, uneven real light, real skin with pores, worn real cloth, real dirt. No clean digital look, no glow, no blue wash, no lens flare, no text, no captions, no logos. Never copy a character sheet: the sheets are only for face, hair and clothes.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_myaa9jwx4i3wb/u4",
+    "studio:ss_myaa9jwx4i3wb/u5",
+    "studio:ss_myaa9jwx4i3wb/u6"
+  ],
+  "sentRefs": [
+    "studio:ss_myaa9jwx4i3wb/u4",
+    "studio:ss_myaa9jwx4i3wb/u5",
+    "studio:ss_myaa9jwx4i3wb/u6"
+  ],
+  "createdAt": "2026-12-30T15:24:17.358Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_152346_778d8906-cbf7-4c6d-9ca3-9c43f0184794.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T15:23:46.874063Z",
+      "display_name": "Seedream 5.5",
+      "id": "778d8906-cbf7-4c6d-9ca3-9c43f0184794",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/d06cb2b3-000f-4e6e-bdcd-ca31fbdd082a.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "c2bf5475-e806-4a02-8c60-3a5c87e4b73d",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/c2bf5475-e806-4a02-8c60-3a5c87e4b73d.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "907a9247-46e1-4221-aa95-88026d0fcb8a",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/907a9247-46e1-4221-aa95-88026d0fcb8a.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "01fc5ed9-9e7c-4322-8ed9-194699fd5d0b",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/01fc5ed9-9e7c-4322-8ed9-194699fd5d0b.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "A real film still.  Night, upper landing of the apartment house, exactly the place of picture 1: brown wooden door at the left, small dark window in the middle, marble floor, stairs with metal railing at the right going up and down, pale yellow-grey walls, one weak ceiling lamp. Handheld camera at eye level, 40mm lens, from the end of the landing, a wide shot. The woman of picture 2 stands alone with her back to the wall between the window and the stairs, black open-face helmet on, dark courier jacket with grey reflective stripes, black trousers and boots, a flat brown pizza box held with both hands in front of her stomach. She is seen from head to boots, about two thirds of the picture high, a little right of the centre. She waits for an order: body still and tight, head turned a little to the stairs, she listens to the earpiece, eyes awake. Empty staircase around her. Real 35mm film still. Natural restrained color, true blacks, underexposed, visible film grain, uneven real light, real skin with pores, worn real cloth, real dirt. No clean digital look, no glow, no blue wash, no lens flare, no text, no captions, no logos. Never copy a character sheet: the sheets are only for face, hair and clothes.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_152346_778d8906-cbf7-4c6d-9ca3-9c43f0184794.png",
+      "status": "completed"
+    }
+  ]
+}

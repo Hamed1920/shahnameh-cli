@@ -1,0 +1,85 @@
+{
+  "jobId": "J-20261230-MBG",
+  "parentJobId": null,
+  "hfJobId": "029cdc1c-8309-4825-bc00-657dac696b47",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · First Arrivals",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_mya14sqpi74rz",
+    "genId": "gmya19q5gt1l",
+    "proposal": {
+      "kind": "LOC",
+      "name": "First Arrivals",
+      "description": "Plates for the chief car passing the truck and the van passing behind the chief"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Edit picture 1. It is a frame of our real film. Keep the man, the car and the window EXACTLY: camera, profile, the hard black shadow of the car roof over hair, forehead, eyes and ear, the weak light only on nose tip, mouth, stubble and chin, scarf, coat, window frame, rain drops on the glass.\r\nChange ONLY what is seen OUTSIDE through the side window. The iron door, the lamp over the door, the red awning, the house wall and its windows are GONE. The car stands farther up the street, at the mouth of a small side street. Outside there is now open depth: the wet dark road close behind the glass, across it the dark opening of the side street, very far out of focus: black night, a few small soft round lights far away, some cold and some warm, and their long blurred reflections on the wet asphalt. No house front, no door, no scooter, no parked car, no person near. Picture 2 shows the same street and the place of the car, only for light and colors. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.",
+  "basePrompt": "Edit picture 1. It is a frame of our real film. Keep the man, the car and the window EXACTLY: camera, profile, the hard black shadow of the car roof over hair, forehead, eyes and ear, the weak light only on nose tip, mouth, stubble and chin, scarf, coat, window frame, rain drops on the glass.\r\nChange ONLY what is seen OUTSIDE through the side window. The iron door, the lamp over the door, the red awning, the house wall and its windows are GONE. The car stands farther up the street, at the mouth of a small side street. Outside there is now open depth: the wet dark road close behind the glass, across it the dark opening of the side street, very far out of focus: black night, a few small soft round lights far away, some cold and some warm, and their long blurred reflections on the wet asphalt. No house front, no door, no scooter, no parked car, no person near. Picture 2 shows the same street and the place of the car, only for light and colors. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_mya14sqpi74rz/u8",
+    "studio:ss_mya14sqpi74rz/u9"
+  ],
+  "sentRefs": [
+    "studio:ss_mya14sqpi74rz/u8",
+    "studio:ss_mya14sqpi74rz/u9"
+  ],
+  "createdAt": "2026-12-30T11:10:55.533Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_111025_029cdc1c-8309-4825-bc00-657dac696b47.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T11:10:25.360724Z",
+      "display_name": "Seedream 5.5",
+      "id": "029cdc1c-8309-4825-bc00-657dac696b47",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/b6a8611e-a39f-4076-8c7d-95d05585eeb6.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "4d5d8aec-4a15-4a21-93ff-b686283f982b",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/4d5d8aec-4a15-4a21-93ff-b686283f982b.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "663ca910-a910-4e9e-8221-506208bab906",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/663ca910-a910-4e9e-8221-506208bab906.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Edit picture 1. It is a frame of our real film. Keep the man, the car and the window EXACTLY: camera, profile, the hard black shadow of the car roof over hair, forehead, eyes and ear, the weak light only on nose tip, mouth, stubble and chin, scarf, coat, window frame, rain drops on the glass.\r\nChange ONLY what is seen OUTSIDE through the side window. The iron door, the lamp over the door, the red awning, the house wall and its windows are GONE. The car stands farther up the street, at the mouth of a small side street. Outside there is now open depth: the wet dark road close behind the glass, across it the dark opening of the side street, very far out of focus: black night, a few small soft round lights far away, some cold and some warm, and their long blurred reflections on the wet asphalt. No house front, no door, no scooter, no parked car, no person near. Picture 2 shows the same street and the place of the car, only for light and colors. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_111025_029cdc1c-8309-4825-bc00-657dac696b47.png",
+      "status": "completed"
+    }
+  ]
+}

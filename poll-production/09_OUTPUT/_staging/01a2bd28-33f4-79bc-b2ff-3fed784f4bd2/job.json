@@ -1,0 +1,67 @@
+{
+  "jobId": "J-20261228-M8E",
+  "parentJobId": null,
+  "hfJobId": "01a2bd28-33f4-79bc-b2ff-3fed784f4bd2",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 05_v3",
+  "target": "PP-EP002-SC012-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 05_v3 | TARGET CONFIRMED\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture shows how that shot looks. Film it as living, moving film: the same camera position, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 05-01 — <<<image_7>>>\nSHOT 05-02 — <<<image_8>>>\nSHOT 05-05A — <<<image_9>>>\n\nCHARACTER REFERENCES\nThe lead analyst — <<<image_1>>>\nThe second analyst — <<<image_2>>>\nThe main suspect, on the drone picture — <<<image_3>>>\n\nLOCATION REFERENCES\nThe control center at night — <<<image_4>>>\nThe alley from above, on the screens — <<<image_5>>>\n\nVEHICLE REFERENCES\nThe dark van, on the drone picture — <<<image_6>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe lead analyst sits on frame left, the second analyst on frame right, side by side at one desk in front of the main monitor. The main monitor shows LIVE what the police drone sees at this moment: the alley from high above, the dark van in front of the house, the man in the tan jacket with the black bag. The picture on the monitor is moving video, not a photograph. No readable text on any screen.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nNight. The control center is lit by its screens. Light from the main monitor falls on the front of both faces, the rows of desks behind them stay dark. Cold, neutral, almost colorless grade, deep blacks, fine-to-medium grain, no lens flare, no glow. Normal 40mm-equivalent lens.\nExposure stays fixed inside each shot.\n\nCAMERA RHYTHM\n3 shots, 2 hard cuts, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 05-01 | 00–04s | LIVE\nREFS: <<<image_7>>>, <<<image_1>>>, <<<image_2>>>, <<<image_4>>>\nFrom behind and between their shoulders. On the main monitor the drone picture moves: the man gets away from the van and walks with his bag. The lead analyst leans forward and presses one key, the drone picture zooms in on the man. The camera pushes in between the two backs toward the screen.\n\nSHOT 05-02 | 04–07s | LOCKED\nREFS: <<<image_8>>>, <<<image_3>>>, <<<image_6>>>\nThe monitor fills almost the whole frame, its dark bezel at the edges, a fine screen texture over the picture. The drone picture from steeply above: four thin white corner marks close around the man in the tan jacket and stay on him while he walks to the lamp-lit iron door and goes in.\n\nSHOT 05-05A | 07–10s | CONFIRMED\nREFS: <<<image_9>>>, <<<image_1>>>, <<<image_2>>>, <<<image_4>>>\nReverse angle from beside the monitor, medium close-up in three-quarter view, both faces in one frame. The second analyst looks from the screen to him and nods once. The lead analyst does not take his eyes off the screen and speaks calmly into the small microphone of his headset. Hold one second after the line.\n\nSOUND\nThe quiet hum of machines, one key, a soft confirming tone. NO MUSIC. NO DIALOGUE EXCEPT ONE LINE, in SHOT 05-05A: the lead analyst says low and calm in Turkish: {Hedef geldi. İçeri giriyor.}\n\nEND BLOCK",
+  "basePrompt": "PLAN 05_v3 | TARGET CONFIRMED\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture shows how that shot looks. Film it as living, moving film: the same camera position, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 05-01 — @REF-004/V04\nSHOT 05-02 — @REF-004/V03\nSHOT 05-05A — @REF-001/V31\n\nCHARACTER REFERENCES\nThe lead analyst — @CHR-006/V01\nThe second analyst — @CHR-007/V01\nThe main suspect, on the drone picture — @CHR-012/V05\n\nLOCATION REFERENCES\nThe control center at night — @LOC-016/V01\nThe alley from above, on the screens — @LOC-018/V04\n\nVEHICLE REFERENCES\nThe dark van, on the drone picture — @VEH-002/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe lead analyst sits on frame left, the second analyst on frame right, side by side at one desk in front of the main monitor. The main monitor shows LIVE what the police drone sees at this moment: the alley from high above, the dark van in front of the house, the man in the tan jacket with the black bag. The picture on the monitor is moving video, not a photograph. No readable text on any screen.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nNight. The control center is lit by its screens. Light from the main monitor falls on the front of both faces, the rows of desks behind them stay dark. Cold, neutral, almost colorless grade, deep blacks, fine-to-medium grain, no lens flare, no glow. Normal 40mm-equivalent lens.\nExposure stays fixed inside each shot.\n\nCAMERA RHYTHM\n3 shots, 2 hard cuts, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 05-01 | 00–04s | LIVE\nREFS: @REF-004/V04, @CHR-006/V01, @CHR-007/V01, @LOC-016/V01\nFrom behind and between their shoulders. On the main monitor the drone picture moves: the man gets away from the van and walks with his bag. The lead analyst leans forward and presses one key, the drone picture zooms in on the man. The camera pushes in between the two backs toward the screen.\n\nSHOT 05-02 | 04–07s | LOCKED\nREFS: @REF-004/V03, @CHR-012/V05, @VEH-002/V01\nThe monitor fills almost the whole frame, its dark bezel at the edges, a fine screen texture over the picture. The drone picture from steeply above: four thin white corner marks close around the man in the tan jacket and stay on him while he walks to the lamp-lit iron door and goes in.\n\nSHOT 05-05A | 07–10s | CONFIRMED\nREFS: @REF-001/V31, @CHR-006/V01, @CHR-007/V01, @LOC-016/V01\nReverse angle from beside the monitor, medium close-up in three-quarter view, both faces in one frame. The second analyst looks from the screen to him and nods once. The lead analyst does not take his eyes off the screen and speaks calmly into the small microphone of his headset. Hold one second after the line.\n\nSOUND\nThe quiet hum of machines, one key, a soft confirming tone. NO MUSIC. NO DIALOGUE EXCEPT ONE LINE, in SHOT 05-05A: the lead analyst says low and calm in Turkish: {Hedef geldi. İçeri giriyor.}\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 10,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-006/V01",
+    "@CHR-007/V01",
+    "@CHR-012/V05",
+    "@LOC-016/V01",
+    "@LOC-018/V04",
+    "@VEH-002/V01",
+    "@REF-004/V04",
+    "@REF-004/V03",
+    "@REF-001/V31"
+  ],
+  "sentRefs": [
+    "@CHR-006/V01",
+    "@CHR-007/V01",
+    "@CHR-012/V05",
+    "@LOC-016/V01",
+    "@LOC-018/V04",
+    "@VEH-002/V01",
+    "@REF-004/V04",
+    "@REF-004/V03",
+    "@REF-001/V31"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-04T14:59:01.923Z",
+  "createdAt": "2026-12-28T14:59:04.640Z",
+  "costCredits": null,
+  "costUsd": 1.177,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd28-33f4-79bc-b2ff-3fed784f4bd2/61aa9011-8209-42c6-937a-b308970d65df.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bd28-33f4-79bc-b2ff-3fed784f4bd2",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bd28-33f4-79bc-b2ff-3fed784f4bd2/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bd28-33f4-79bc-b2ff-3fed784f4bd2/cancel",
+    "expires_at": "2027-01-04T14:59:01.923352+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd28-33f4-79bc-b2ff-3fed784f4bd2/61aa9011-8209-42c6-937a-b308970d65df.mp4"
+    }
+  }
+}

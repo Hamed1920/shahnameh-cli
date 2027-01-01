@@ -1,0 +1,61 @@
+{
+  "jobId": "J-20261228-VWC",
+  "parentJobId": null,
+  "hfJobId": "01a2bdc8-dee6-71ea-bd62-0368956289cc",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 07C_v4",
+  "target": "PP-EP002-SC018-SH0020",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 07C_v4 | NOT A COURIER\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe policewoman, disguised as a pizza courier — <<<image_1>>>\nThe policewoman, black hair tied back, graphite sweater — <<<image_2>>>\n\nPLACES\nThe street door from outside — <<<image_3>>>\nThe entrance hall — <<<image_4>>>\nThe upper landing — <<<image_5>>>\n\nPROPS\nThe pizza box — <<<image_6>>>\n\nSTART BLOCK\n\nSITUATION\nShe comes from the street INTO a house full of danger. The pizza is only her ticket through the door. She has a clear plan and enough time. If a neighbor or the suspects heard hurry or saw nerves, everything would be over, so she moves like an ordinary courier: calm, quiet, economical. The whole tension is inside her: in the eyes, in the breath she holds back, in one drop of sweat. Direction, very important: she goes from the dark street INTO the lit house and further in, away from the street. She never comes out of the house and never walks from the hall toward the street. No weapon in sight. The electricity still works, weak lamps.\n\nCAMERA\nHandheld for the whole block, on the shoulder of an operator who is very close to her and moves quietly with her. The camera breathes, follows her, reframes and refocuses by itself, always moving a little, never rushing, no whip pans. No tripod, no locked frame, no gimbal float, no slow motion. Different lenses from shot to shot as written.\n\nACTING\nVery restrained and real, a professional who hides her fear. Slow exact hands, unhurried steps, long looks, small pauses in which she only listens. No big gestures, no tearing, no throwing, no running, no gasping. She does not speak at all: her mouth stays CLOSED for the whole block, no whispering, no lip movement, no words in any language. She never looks into the lens.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nSHOTS\n3 shots, 2 hard cuts, in exactly this order and at these times.\n\nSHOT 07C-01 | 00–05s | SHE GOES IN\n28mm, one unbroken shot from BEHIND her. It begins on the dark street close behind the back of her helmet and her courier jacket, the pizza box on her arm; in front of her the iron and glass house door. She pushes the door open with her shoulder and walks through it, AWAY from the camera, into the lit entrance hall with the mailboxes; at the far end of the hall are the stairs. The camera follows right behind her over the threshold, so that the street is behind us now. Inside she stops, turns half around, reaches back past the camera and pushes the door shut behind us, very gently, a soft click; for a moment we see her calm watchful face under the helmet. Then she turns away from the camera again and walks slowly deeper into the hall, toward the stairs at the far end, we see her back getting smaller, she looks up the stairwell and listens.\n\nSHOT 07C-02 | 05–11s | THE CHANGE\n40mm to extreme close. On the landing she kneels down, sets the pizza box and the helmet on the floor in the corner without a sound. The camera wanders between her hands and her face: she opens the zipper slowly so that nobody hears it, slips out of the courier jacket, under it the graphite sweater, folds the jacket over the box, puts the earpiece into her ear, tucks a strand of hair back. A noise below: she stops, only her eyes move to the stairs, she waits, then goes on just as calmly.\n\nSHOT 07C-03 | 11–15s | THE DOOR\n50mm. She walks softly to the apartment door, the camera beside her shoulder. She knocks twice, very gently, with one knuckle, lays her palm on the wood and listens, mouth closed. She looks once toward the stairs. The lock turns, she lifts her head and her face becomes friendly.\n\nSOUND\nQuiet breath through the nose, an iron door that clicks shut softly, slow steps on marble, a slow zipper, cloth, two soft knocks, a lock. NO MUSIC. NO DIALOGUE, NO VOICES, NO WORDS.\n\nEND BLOCK",
+  "basePrompt": "PLAN 07C_v4 | NOT A COURIER\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe policewoman, disguised as a pizza courier — @CHR-002/V01\nThe policewoman, black hair tied back, graphite sweater — @CHR-002/V02\n\nPLACES\nThe street door from outside — @LOC-002/V01\nThe entrance hall — @LOC-003/V01\nThe upper landing — @LOC-006/V01\n\nPROPS\nThe pizza box — @PRP-005/V01\n\nSTART BLOCK\n\nSITUATION\nShe comes from the street INTO a house full of danger. The pizza is only her ticket through the door. She has a clear plan and enough time. If a neighbor or the suspects heard hurry or saw nerves, everything would be over, so she moves like an ordinary courier: calm, quiet, economical. The whole tension is inside her: in the eyes, in the breath she holds back, in one drop of sweat. Direction, very important: she goes from the dark street INTO the lit house and further in, away from the street. She never comes out of the house and never walks from the hall toward the street. No weapon in sight. The electricity still works, weak lamps.\n\nCAMERA\nHandheld for the whole block, on the shoulder of an operator who is very close to her and moves quietly with her. The camera breathes, follows her, reframes and refocuses by itself, always moving a little, never rushing, no whip pans. No tripod, no locked frame, no gimbal float, no slow motion. Different lenses from shot to shot as written.\n\nACTING\nVery restrained and real, a professional who hides her fear. Slow exact hands, unhurried steps, long looks, small pauses in which she only listens. No big gestures, no tearing, no throwing, no running, no gasping. She does not speak at all: her mouth stays CLOSED for the whole block, no whispering, no lip movement, no words in any language. She never looks into the lens.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nSHOTS\n3 shots, 2 hard cuts, in exactly this order and at these times.\n\nSHOT 07C-01 | 00–05s | SHE GOES IN\n28mm, one unbroken shot from BEHIND her. It begins on the dark street close behind the back of her helmet and her courier jacket, the pizza box on her arm; in front of her the iron and glass house door. She pushes the door open with her shoulder and walks through it, AWAY from the camera, into the lit entrance hall with the mailboxes; at the far end of the hall are the stairs. The camera follows right behind her over the threshold, so that the street is behind us now. Inside she stops, turns half around, reaches back past the camera and pushes the door shut behind us, very gently, a soft click; for a moment we see her calm watchful face under the helmet. Then she turns away from the camera again and walks slowly deeper into the hall, toward the stairs at the far end, we see her back getting smaller, she looks up the stairwell and listens.\n\nSHOT 07C-02 | 05–11s | THE CHANGE\n40mm to extreme close. On the landing she kneels down, sets the pizza box and the helmet on the floor in the corner without a sound. The camera wanders between her hands and her face: she opens the zipper slowly so that nobody hears it, slips out of the courier jacket, under it the graphite sweater, folds the jacket over the box, puts the earpiece into her ear, tucks a strand of hair back. A noise below: she stops, only her eyes move to the stairs, she waits, then goes on just as calmly.\n\nSHOT 07C-03 | 11–15s | THE DOOR\n50mm. She walks softly to the apartment door, the camera beside her shoulder. She knocks twice, very gently, with one knuckle, lays her palm on the wood and listens, mouth closed. She looks once toward the stairs. The lock turns, she lifts her head and her face becomes friendly.\n\nSOUND\nQuiet breath through the nose, an iron door that clicks shut softly, slow steps on marble, a slow zipper, cloth, two soft knocks, a lock. NO MUSIC. NO DIALOGUE, NO VOICES, NO WORDS.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-002/V01",
+    "@CHR-002/V02",
+    "@LOC-002/V01",
+    "@LOC-003/V01",
+    "@LOC-006/V01",
+    "@PRP-005/V01"
+  ],
+  "sentRefs": [
+    "@CHR-002/V01",
+    "@CHR-002/V02",
+    "@LOC-002/V01",
+    "@LOC-003/V01",
+    "@LOC-006/V01",
+    "@PRP-005/V01"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-04T17:55:08.292Z",
+  "createdAt": "2026-12-28T17:55:19.209Z",
+  "costCredits": null,
+  "costUsd": 1.7655,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bdc8-dee6-71ea-bd62-0368956289cc/3369ab7f-39a1-4e5c-ba4a-9f8f2c0507ac.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bdc8-dee6-71ea-bd62-0368956289cc",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bdc8-dee6-71ea-bd62-0368956289cc/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bdc8-dee6-71ea-bd62-0368956289cc/cancel",
+    "expires_at": "2027-01-04T17:55:08.292244+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bdc8-dee6-71ea-bd62-0368956289cc/3369ab7f-39a1-4e5c-ba4a-9f8f2c0507ac.mp4"
+    }
+  }
+}

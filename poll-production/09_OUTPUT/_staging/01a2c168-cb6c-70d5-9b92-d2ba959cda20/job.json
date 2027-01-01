@@ -1,0 +1,64 @@
+{
+  "jobId": "J-20261229-A6H",
+  "parentJobId": "J-20261228-6WN",
+  "hfJobId": "01a2c168-cb6c-70d5-9b92-d2ba959cda20",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 14A_v2",
+  "target": "PP-EP002-SC038-SH0020",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 14A_v2 | THE SUN IS FINISHED\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe eight-year-old girl — <<<image_1>>>\nThe girl's mother — <<<image_2>>>\n\nPLACES\nThe girl's room in the morning — <<<image_3>>>\nHer desk in the morning — <<<image_4>>>\n\nPROPS\nThe sun drawing, one ray missing — <<<image_5>>>\nThe finished sun drawing — <<<image_6>>>\nYellow pencils — <<<image_7>>>\n\nSTART BLOCK\n\nSITUATION\nThe morning after. She remembers her sun and jumps up to finish it. She is happy and impatient. The drawing has all its rays except one at the upper right; in the end the circle of rays is complete, no gap.\n\nCAMERA AND LIGHT\nOne wide lens, 18 to 24 mm, kept a hand's width to one meter from the people, moving all the time in one soft unbroken flow: it glides around them, slips past a shoulder, goes from a face to the hands and to the sky and back, passes from one person to the next. Only natural light: the low early sun is behind or beside the people, warm rims in the hair, sun stars between leaves and roofs, soft bounced light on faces, haze and breath in the air. Deep focus, big sky, wind in hair, cloth and leaves. No tripod, no static frame, no zoom, no artificial light. Quiet, tender, alive.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nSHOTS\n3 shots, 2 hard cuts, in exactly this order and at these times.\n\nSHOT 14-02 | 00–06s | LIGHT\n18mm, one unbroken move at her height. The mother pulls the window open, wind fills the curtain, light floods the room. The girl runs barefoot through the blowing curtain, the camera flies along beside her, around her, she climbs onto the chair and grabs a yellow pencil.\n\nSHOT 14-03 | 06–10s | THE LAST RAY\n24mm, very close, moving. The camera slides from her concentrated eyes down the arm to the paper: the pencil draws the last missing ray, once, twice, thick and yellow, sun spots dance over the paper. The sun is complete.\n\nSHOT 14-03A | 10–15s | HER SMILE\n20mm. The camera swings up from the paper to her face: she looks, holds her breath, and beams, a wide gap-toothed proud smile. She holds the drawing up into the sunlight, the light shines through the paper, she calls her mother with her eyes; the mother kneels down into the picture and hugs her from behind. The camera circles around both into the sun.\n\nSOUND\nA window, wind in cloth, bare feet, pencil on paper, a happy breath, a kiss, birds. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 14A_v2 | THE SUN IS FINISHED\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe eight-year-old girl — @CHR-003/V01\nThe girl's mother — @CHR-004/V01\n\nPLACES\nThe girl's room in the morning — @LOC-008/V04\nHer desk in the morning — @LOC-009/V02\n\nPROPS\nThe sun drawing, one ray missing — @PRP-002/V01\nThe finished sun drawing — @PRP-002/V02\nYellow pencils — @PRP-003/V01\n\nSTART BLOCK\n\nSITUATION\nThe morning after. She remembers her sun and jumps up to finish it. She is happy and impatient. The drawing has all its rays except one at the upper right; in the end the circle of rays is complete, no gap.\n\nCAMERA AND LIGHT\nOne wide lens, 18 to 24 mm, kept a hand's width to one meter from the people, moving all the time in one soft unbroken flow: it glides around them, slips past a shoulder, goes from a face to the hands and to the sky and back, passes from one person to the next. Only natural light: the low early sun is behind or beside the people, warm rims in the hair, sun stars between leaves and roofs, soft bounced light on faces, haze and breath in the air. Deep focus, big sky, wind in hair, cloth and leaves. No tripod, no static frame, no zoom, no artificial light. Quiet, tender, alive.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nSHOTS\n3 shots, 2 hard cuts, in exactly this order and at these times.\n\nSHOT 14-02 | 00–06s | LIGHT\n18mm, one unbroken move at her height. The mother pulls the window open, wind fills the curtain, light floods the room. The girl runs barefoot through the blowing curtain, the camera flies along beside her, around her, she climbs onto the chair and grabs a yellow pencil.\n\nSHOT 14-03 | 06–10s | THE LAST RAY\n24mm, very close, moving. The camera slides from her concentrated eyes down the arm to the paper: the pencil draws the last missing ray, once, twice, thick and yellow, sun spots dance over the paper. The sun is complete.\n\nSHOT 14-03A | 10–15s | HER SMILE\n20mm. The camera swings up from the paper to her face: she looks, holds her breath, and beams, a wide gap-toothed proud smile. She holds the drawing up into the sunlight, the light shines through the paper, she calls her mother with her eyes; the mother kneels down into the picture and hugs her from behind. The camera circles around both into the sun.\n\nSOUND\nA window, wind in cloth, bare feet, pencil on paper, a happy breath, a kiss, birds. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "1080p"
+  },
+  "refs": [
+    "@CHR-003/V01",
+    "@CHR-004/V01",
+    "@LOC-008/V04",
+    "@LOC-009/V02",
+    "@PRP-002/V01",
+    "@PRP-002/V02",
+    "@PRP-003/V01"
+  ],
+  "sentRefs": [
+    "@CHR-003/V01",
+    "@CHR-004/V01",
+    "@LOC-008/V04",
+    "@LOC-009/V02",
+    "@PRP-002/V01",
+    "@PRP-002/V02",
+    "@PRP-003/V01"
+  ],
+  "convertedFrom": "01a2bdb8-eaf7-7b04-a239-eaa645b579a0",
+  "finalVersion": 1,
+  "fromAttempt": 2,
+  "createdAt": "2026-12-29T10:49:15.677Z",
+  "costCredits": null,
+  "costUsd": 6.844,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c168-cb6c-70d5-9b92-d2ba959cda20/d07b9cdc-c370-48b9-909e-ffe720af3204.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c168-cb6c-70d5-9b92-d2ba959cda20",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c168-cb6c-70d5-9b92-d2ba959cda20/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c168-cb6c-70d5-9b92-d2ba959cda20/cancel",
+    "expires_at": "2027-01-05T10:49:07.046642+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c168-cb6c-70d5-9b92-d2ba959cda20/d07b9cdc-c370-48b9-909e-ffe720af3204.mp4"
+    }
+  }
+}

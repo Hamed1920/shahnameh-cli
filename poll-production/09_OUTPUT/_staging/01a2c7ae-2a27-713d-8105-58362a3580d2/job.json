@@ -1,0 +1,57 @@
+{
+  "jobId": "J-20261230-8VK",
+  "parentJobId": null,
+  "hfJobId": "01a2c7ae-2a27-713d-8105-58362a3580d2",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 12E_v1",
+  "target": "PP-EP002-SC035-SH0060",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 12E_v1 | THE WINDOW COMES DOWN\nDURATION 11 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe policewoman in the morning: dark hair tied back, black field jacket — <<<image_1>>>\nThe chief, old man, silver-white hair, dark wool coat, dark scarf — <<<image_2>>>. The hard shadow of the car roof covers his hair, forehead and eyes the whole time; only nose tip, mouth, stubble and chin are lit\n\nPLACES AND FRAMES\nFRAME A, first frame: the closed tinted rear window with her reflection in it — <<<image_3>>>\nFRAME B, when the window is down: the chief inside, seen from outside — <<<image_4>>>\n\nSTART BLOCK\n\nSITUATION\nEarly morning. The dark glass hides who sits inside. We see only the reflection of the policewoman coming. Then the glass goes down and the chief is there. He has only one question.\n\nCAMERA\nHandheld close beside the car, 65mm, it breathes and moves slowly along the window with her reflection. One take, no cut, no slow motion.\n\nLOOK\nReal 35mm film footage, early morning: natural restrained color, visible grain, real skin with pores and tired eyes, creased worn cloth, real dirt, uneven real light. No clean digital picture, no beauty light, no glow effects, no text, no captions.\n\nSHOTS\nOne unbroken shot.\n00–04s: FRAME A. In the nearly black window glass we see her reflection come nearer step by step, growing, the grey house and the morning sky curved behind her. She stops; her reflection stands large in the glass, tired face, looking at the window.\n04–06.5s: with the hum of a motor the window glass sinks evenly down into the door. The upper edge of the glass moves down through the picture, her reflection sinks with it and is cut off, and above the edge the dark inside of the car appears: silver hair in shadow, then the mouth and the chin of the chief.\n06.5–11s: FRAME B. The glass is gone. He turns his face a little up to her, waits one breath and asks his question, low and tired. Then he waits for the answer, his lips pressed together.\n\nSOUND\nSteps on wet asphalt that stop, the hum of the window motor, birds, his breath. NO MUSIC. NO DIALOGUE EXCEPT ONE LINE: the old man asks low in natural Istanbul Turkish: {Herkes sağ salim mi?}\n\nEND BLOCK",
+  "basePrompt": "PLAN 12E_v1 | THE WINDOW COMES DOWN\nDURATION 11 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe policewoman in the morning: dark hair tied back, black field jacket — @CHR-002/V03\nThe chief, old man, silver-white hair, dark wool coat, dark scarf — @CHR-001/V01. The hard shadow of the car roof covers his hair, forehead and eyes the whole time; only nose tip, mouth, stubble and chin are lit\n\nPLACES AND FRAMES\nFRAME A, first frame: the closed tinted rear window with her reflection in it — @LOC-037/V11\nFRAME B, when the window is down: the chief inside, seen from outside — @LOC-037/V12\n\nSTART BLOCK\n\nSITUATION\nEarly morning. The dark glass hides who sits inside. We see only the reflection of the policewoman coming. Then the glass goes down and the chief is there. He has only one question.\n\nCAMERA\nHandheld close beside the car, 65mm, it breathes and moves slowly along the window with her reflection. One take, no cut, no slow motion.\n\nLOOK\nReal 35mm film footage, early morning: natural restrained color, visible grain, real skin with pores and tired eyes, creased worn cloth, real dirt, uneven real light. No clean digital picture, no beauty light, no glow effects, no text, no captions.\n\nSHOTS\nOne unbroken shot.\n00–04s: FRAME A. In the nearly black window glass we see her reflection come nearer step by step, growing, the grey house and the morning sky curved behind her. She stops; her reflection stands large in the glass, tired face, looking at the window.\n04–06.5s: with the hum of a motor the window glass sinks evenly down into the door. The upper edge of the glass moves down through the picture, her reflection sinks with it and is cut off, and above the edge the dark inside of the car appears: silver hair in shadow, then the mouth and the chin of the chief.\n06.5–11s: FRAME B. The glass is gone. He turns his face a little up to her, waits one breath and asks his question, low and tired. Then he waits for the answer, his lips pressed together.\n\nSOUND\nSteps on wet asphalt that stop, the hum of the window motor, birds, his breath. NO MUSIC. NO DIALOGUE EXCEPT ONE LINE: the old man asks low in natural Istanbul Turkish: {Herkes sağ salim mi?}\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 11,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-002/V03",
+    "@CHR-001/V01",
+    "@LOC-037/V11",
+    "@LOC-037/V12"
+  ],
+  "sentRefs": [
+    "@CHR-002/V03",
+    "@CHR-001/V01",
+    "@LOC-037/V11",
+    "@LOC-037/V12"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-06T16:01:32.832Z",
+  "createdAt": "2026-12-30T16:01:35.075Z",
+  "costCredits": null,
+  "costUsd": 1.2947,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c7ae-2a27-713d-8105-58362a3580d2/387376a5-0f1d-4476-ace9-186575f7aebc.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c7ae-2a27-713d-8105-58362a3580d2",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c7ae-2a27-713d-8105-58362a3580d2/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c7ae-2a27-713d-8105-58362a3580d2/cancel",
+    "expires_at": "2027-01-06T16:01:32.832908+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c7ae-2a27-713d-8105-58362a3580d2/387376a5-0f1d-4476-ace9-186575f7aebc.mp4"
+    }
+  }
+}

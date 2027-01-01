@@ -1,0 +1,65 @@
+{
+  "jobId": "J-20261228-0MS",
+  "parentJobId": null,
+  "hfJobId": "01a2bd31-fdc2-7035-be2c-70960794e8fa",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 07B_v2",
+  "target": "PP-EP002-SC020-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 07B_v2 | SLOWLY\nDURATION 8 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture shows how that shot looks. Film it as living, moving film: the same camera position, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 07B-01 — <<<image_7>>>\nSHOT 07B-02 — <<<image_8>>>\n\nCHARACTER REFERENCES\nThe old husband of the ground floor — <<<image_1>>>\nThe old wife of the ground floor — <<<image_2>>>\nField officer A, navy field jacket — <<<image_3>>>\nField officer B, charcoal field jacket — <<<image_4>>>\n\nLOCATION REFERENCES\nThe street door of the house — <<<image_5>>>\nThe alley of the film — <<<image_6>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe two policemen who were the garbage collectors bring an old couple to safety. Their faces are open and clearly visible in both shots, no masks. They are gentle and patient, like sons with their own parents: open hands, soft eyes, they adapt to the slow steps. Exactly two old people. They are frightened at first and calm down because of these two men. Nobody is pushed or pulled. The electricity is still on. No weapon.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nNight. A weak ceiling lamp in the hall, the warm lamp above the entrance outside. Neutral dark grade, deep translucent blacks, fine-to-medium grain, no lens flare. Normal 40mm-equivalent lens. All faces readable.\nExposure stays fixed inside each shot.\n\nCAMERA RHYTHM\n2 shots, 1 hard cut, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 07B-01 | 00–03s | THE HALL\nREFS: <<<image_7>>>, <<<image_1>>>, <<<image_2>>>, <<<image_4>>>, <<<image_5>>>\nThe hall, the camera direction and the old couple exactly as in the picture: inside the entrance hall looking out toward the open iron-grille street door, metal mailboxes on the right wall, the dark alley with a lamp outside. The old husband and the old wife walk away from us toward the door, arm in arm. Field officer B, young, black hair, charcoal jacket, walks backward in front of them, close to them and clearly lit by the hall lamp, his face toward us and toward them, both hands open, showing them the way, and nods to them encouragingly. No other people.\n\nSHOT 07B-02 | 03–08s | THE STEP\nREFS: <<<image_8>>>, <<<image_1>>>, <<<image_2>>>, <<<image_3>>>, <<<image_4>>>, <<<image_5>>>\nOutside in front of the door, medium shot. The old man's foot feels for the step and he hesitates. Field officer A holds his elbow, looks him in the eyes with a small warm smile and speaks his line. Field officer B has the old woman's hand and puts her shawl back over her shoulder. The old man breathes out, trusts him and comes down the step. They walk on together.\n\nSOUND\nA walking stick on marble, slow steps, a frightened breath that calms down. NO MUSIC. NO DIALOGUE EXCEPT ONE LINE, in SHOT 07B-02: field officer A says softly and kindly in Turkish: {Yavaş amca, acele yok.}\n\nEND BLOCK",
+  "basePrompt": "PLAN 07B_v2 | SLOWLY\nDURATION 8 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture shows how that shot looks. Film it as living, moving film: the same camera position, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 07B-01 — @REF-004/V26\nSHOT 07B-02 — @REF-004/V23\n\nCHARACTER REFERENCES\nThe old husband of the ground floor — @CHR-017/V01\nThe old wife of the ground floor — @CHR-018/V01\nField officer A, navy field jacket — @CHR-009/V02\nField officer B, charcoal field jacket — @CHR-010/V02\n\nLOCATION REFERENCES\nThe street door of the house — @LOC-002/V01\nThe alley of the film — @LOC-018/V02\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe two policemen who were the garbage collectors bring an old couple to safety. Their faces are open and clearly visible in both shots, no masks. They are gentle and patient, like sons with their own parents: open hands, soft eyes, they adapt to the slow steps. Exactly two old people. They are frightened at first and calm down because of these two men. Nobody is pushed or pulled. The electricity is still on. No weapon.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nNight. A weak ceiling lamp in the hall, the warm lamp above the entrance outside. Neutral dark grade, deep translucent blacks, fine-to-medium grain, no lens flare. Normal 40mm-equivalent lens. All faces readable.\nExposure stays fixed inside each shot.\n\nCAMERA RHYTHM\n2 shots, 1 hard cut, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 07B-01 | 00–03s | THE HALL\nREFS: @REF-004/V26, @CHR-017/V01, @CHR-018/V01, @CHR-010/V02, @LOC-002/V01\nThe hall, the camera direction and the old couple exactly as in the picture: inside the entrance hall looking out toward the open iron-grille street door, metal mailboxes on the right wall, the dark alley with a lamp outside. The old husband and the old wife walk away from us toward the door, arm in arm. Field officer B, young, black hair, charcoal jacket, walks backward in front of them, close to them and clearly lit by the hall lamp, his face toward us and toward them, both hands open, showing them the way, and nods to them encouragingly. No other people.\n\nSHOT 07B-02 | 03–08s | THE STEP\nREFS: @REF-004/V23, @CHR-017/V01, @CHR-018/V01, @CHR-009/V02, @CHR-010/V02, @LOC-002/V01\nOutside in front of the door, medium shot. The old man's foot feels for the step and he hesitates. Field officer A holds his elbow, looks him in the eyes with a small warm smile and speaks his line. Field officer B has the old woman's hand and puts her shawl back over her shoulder. The old man breathes out, trusts him and comes down the step. They walk on together.\n\nSOUND\nA walking stick on marble, slow steps, a frightened breath that calms down. NO MUSIC. NO DIALOGUE EXCEPT ONE LINE, in SHOT 07B-02: field officer A says softly and kindly in Turkish: {Yavaş amca, acele yok.}\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 8,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-017/V01",
+    "@CHR-018/V01",
+    "@CHR-009/V02",
+    "@CHR-010/V02",
+    "@LOC-002/V01",
+    "@LOC-018/V02",
+    "@REF-004/V26",
+    "@REF-004/V23"
+  ],
+  "sentRefs": [
+    "@CHR-017/V01",
+    "@CHR-018/V01",
+    "@CHR-009/V02",
+    "@CHR-010/V02",
+    "@LOC-002/V01",
+    "@LOC-018/V02",
+    "@REF-004/V26",
+    "@REF-004/V23"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-04T15:09:33.164Z",
+  "createdAt": "2026-12-28T15:09:34.448Z",
+  "costCredits": null,
+  "costUsd": 0.9416,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd31-fdc2-7035-be2c-70960794e8fa/77765fc3-3fa8-440a-b3db-ed09aee672d0.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bd31-fdc2-7035-be2c-70960794e8fa",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bd31-fdc2-7035-be2c-70960794e8fa/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bd31-fdc2-7035-be2c-70960794e8fa/cancel",
+    "expires_at": "2027-01-04T15:09:33.164521+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd31-fdc2-7035-be2c-70960794e8fa/77765fc3-3fa8-440a-b3db-ed09aee672d0.mp4"
+    }
+  }
+}

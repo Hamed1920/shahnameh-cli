@@ -1,0 +1,95 @@
+{
+  "jobId": "J-20261230-MQT",
+  "parentJobId": null,
+  "hfJobId": "c820757f-89c0-407c-a60e-61f48c6bed9e",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Chief From The Seat",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_myakhhi4gxjdj",
+    "genId": "gmyakhrry8ci",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Chief From The Seat",
+      "description": "Low angle from the right rear seat to the left window"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "A new film frame of the same scene in the same car, seen from a completely new camera position. Do not copy the framing of picture 1.\r\n\r\nPicture 1 shows only the car interior, the two people and the light. Picture 2 is the old man: exactly this face, silver-white hair, brown-grey wool coat, black scarf. Picture 3 is the woman.\r\n\r\nTHE CAR: he sits on the LEFT rear seat, directly behind the driver's seat, beside the left rear door.\r\nTHE CAMERA lies LOW on the empty RIGHT rear seat, at the height of the seat cushion, and looks UP and ACROSS the rear bench to the open LEFT side window. LOW ANGLE.\r\n\r\nSo in the picture: in the foreground, large, the old man from the chest up, seen from below from his side. The backrest of the rear bench is at the LEFT edge of the picture, the back of the driver's seat with its headrest is at the RIGHT edge. His body points to the right. His face is turned a little towards us, three-quarter view, we clearly see both eyes, nose and mouth. Directly beside and behind his head is the big open side window: in it, outside the car, the woman in the black field jacket bends down and looks in at him, her face clearly visible in the window, a little softer in focus. Above her a grey apartment house and the pale morning sky, above him the dark fabric ceiling of the car. In the lowest part of the picture, out of focus, black leather of the seat.\r\n\r\nSoft clean early morning light, his face is well lit from our side, no hard shadow on his face. 24mm lens, very near. Real 35mm film still, natural light only, real old skin with pores, visible grain, natural restrained color, no glow, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+  "basePrompt": "A new film frame of the same scene in the same car, seen from a completely new camera position. Do not copy the framing of picture 1.\r\n\r\nPicture 1 shows only the car interior, the two people and the light. Picture 2 is the old man: exactly this face, silver-white hair, brown-grey wool coat, black scarf. Picture 3 is the woman.\r\n\r\nTHE CAR: he sits on the LEFT rear seat, directly behind the driver's seat, beside the left rear door.\r\nTHE CAMERA lies LOW on the empty RIGHT rear seat, at the height of the seat cushion, and looks UP and ACROSS the rear bench to the open LEFT side window. LOW ANGLE.\r\n\r\nSo in the picture: in the foreground, large, the old man from the chest up, seen from below from his side. The backrest of the rear bench is at the LEFT edge of the picture, the back of the driver's seat with its headrest is at the RIGHT edge. His body points to the right. His face is turned a little towards us, three-quarter view, we clearly see both eyes, nose and mouth. Directly beside and behind his head is the big open side window: in it, outside the car, the woman in the black field jacket bends down and looks in at him, her face clearly visible in the window, a little softer in focus. Above her a grey apartment house and the pale morning sky, above him the dark fabric ceiling of the car. In the lowest part of the picture, out of focus, black leather of the seat.\r\n\r\nSoft clean early morning light, his face is well lit from our side, no hard shadow on his face. 24mm lens, very near. Real 35mm film still, natural light only, real old skin with pores, visible grain, natural restrained color, no glow, no text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_myakhhi4gxjdj/u1",
+    "studio:ss_myakhhi4gxjdj/u2",
+    "studio:ss_myakhhi4gxjdj/u3"
+  ],
+  "sentRefs": [
+    "studio:ss_myakhhi4gxjdj/u1",
+    "studio:ss_myakhhi4gxjdj/u2",
+    "studio:ss_myakhhi4gxjdj/u3"
+  ],
+  "createdAt": "2026-12-30T20:09:19.878Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_200840_c820757f-89c0-407c-a60e-61f48c6bed9e.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T20:08:40.077469Z",
+      "display_name": "Seedream 5.5",
+      "id": "c820757f-89c0-407c-a60e-61f48c6bed9e",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/c5a9de53-7fd0-4b97-a1a5-c028376c395f.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "6f165f14-f9ff-400e-9183-d417f0ee7e7e",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/6f165f14-f9ff-400e-9183-d417f0ee7e7e.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "78e6de18-d8b3-4b3a-a748-3822d3431f4b",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/78e6de18-d8b3-4b3a-a748-3822d3431f4b.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "62359f17-44ca-4f8b-9bf4-97f7b9611b5f",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/62359f17-44ca-4f8b-9bf4-97f7b9611b5f.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "A new film frame of the same scene in the same car, seen from a completely new camera position. Do not copy the framing of picture 1.\r\n\r\nPicture 1 shows only the car interior, the two people and the light. Picture 2 is the old man: exactly this face, silver-white hair, brown-grey wool coat, black scarf. Picture 3 is the woman.\r\n\r\nTHE CAR: he sits on the LEFT rear seat, directly behind the driver's seat, beside the left rear door.\r\nTHE CAMERA lies LOW on the empty RIGHT rear seat, at the height of the seat cushion, and looks UP and ACROSS the rear bench to the open LEFT side window. LOW ANGLE.\r\n\r\nSo in the picture: in the foreground, large, the old man from the chest up, seen from below from his side. The backrest of the rear bench is at the LEFT edge of the picture, the back of the driver's seat with its headrest is at the RIGHT edge. His body points to the right. His face is turned a little towards us, three-quarter view, we clearly see both eyes, nose and mouth. Directly beside and behind his head is the big open side window: in it, outside the car, the woman in the black field jacket bends down and looks in at him, her face clearly visible in the window, a little softer in focus. Above her a grey apartment house and the pale morning sky, above him the dark fabric ceiling of the car. In the lowest part of the picture, out of focus, black leather of the seat.\r\n\r\nSoft clean early morning light, his face is well lit from our side, no hard shadow on his face. 24mm lens, very near. Real 35mm film still, natural light only, real old skin with pores, visible grain, natural restrained color, no glow, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_200840_c820757f-89c0-407c-a60e-61f48c6bed9e.png",
+      "status": "completed"
+    }
+  ]
+}

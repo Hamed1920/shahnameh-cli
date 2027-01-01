@@ -1,0 +1,115 @@
+{
+  "jobId": "J-20261230-EHQ",
+  "parentJobId": null,
+  "hfJobId": "84ebae6c-9491-479a-be06-6d92e417ab1e",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Client Edits",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_myaa9jwx4i3wb",
+    "genId": "gmyaajg0vtp6",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Client Edits",
+      "description": "First frames for the shots the client asked for: stairs, landing, shoes, guard, exchange, street, morning"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "A real film still.  Night after rain. Exactly the street of picture 1 and picture 2: the grey corner house with the dark red awning over the roller shutter and the lamp-lit iron door at the LEFT, red-brown pavement, the parked scooter with the orange box at the left kerb five metres beyond the door, directly beyond it the parked dark minivan, then the row of parked cars, wide wet asphalt; at the RIGHT kerb the parked cars and trees with a wall. Handheld camera at eye level in the middle of the street, 28mm lens, WIDE shot, standing about level with the scooter and looking down the street in the same direction as picture 1. The black sedan is behind the camera and is not in the picture. At the right kerb, twelve metres in front of us, stands the garbage truck of picture 3, dull dark blue, its open rear with the hopper towards us, one small orange lamp on it. Behind the truck stand the two garbage men of picture 4 and picture 5, seen from head to shoes, about half of the picture high, fronts towards us: both are just tearing off their high-visibility work jackets, under them the first a navy-blue field jacket, the second a charcoal-grey field jacket; one jacket already lies on the wet ground. They look at the lamp-lit house door at the left. The whole street with door, scooter, van and truck is seen in one picture. Nobody else. Real 35mm film still. Natural restrained color, true blacks, visible film grain, uneven real light, real skin with pores, worn real cloth, real dirt. No clean digital look, no glow, no lens flare, no text, no captions, no logos. Never copy a character sheet: the sheets are only for face, hair and clothes.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.\n<<<image_4>>> is an attached reference picture; follow it.\n<<<image_5>>> is an attached reference picture; follow it.",
+  "basePrompt": "A real film still.  Night after rain. Exactly the street of picture 1 and picture 2: the grey corner house with the dark red awning over the roller shutter and the lamp-lit iron door at the LEFT, red-brown pavement, the parked scooter with the orange box at the left kerb five metres beyond the door, directly beyond it the parked dark minivan, then the row of parked cars, wide wet asphalt; at the RIGHT kerb the parked cars and trees with a wall. Handheld camera at eye level in the middle of the street, 28mm lens, WIDE shot, standing about level with the scooter and looking down the street in the same direction as picture 1. The black sedan is behind the camera and is not in the picture. At the right kerb, twelve metres in front of us, stands the garbage truck of picture 3, dull dark blue, its open rear with the hopper towards us, one small orange lamp on it. Behind the truck stand the two garbage men of picture 4 and picture 5, seen from head to shoes, about half of the picture high, fronts towards us: both are just tearing off their high-visibility work jackets, under them the first a navy-blue field jacket, the second a charcoal-grey field jacket; one jacket already lies on the wet ground. They look at the lamp-lit house door at the left. The whole street with door, scooter, van and truck is seen in one picture. Nobody else. Real 35mm film still. Natural restrained color, true blacks, visible film grain, uneven real light, real skin with pores, worn real cloth, real dirt. No clean digital look, no glow, no lens flare, no text, no captions, no logos. Never copy a character sheet: the sheets are only for face, hair and clothes.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_myaa9jwx4i3wb/u19",
+    "studio:ss_myaa9jwx4i3wb/u20",
+    "studio:ss_myaa9jwx4i3wb/u21",
+    "studio:ss_myaa9jwx4i3wb/u22",
+    "studio:ss_myaa9jwx4i3wb/u23"
+  ],
+  "sentRefs": [
+    "studio:ss_myaa9jwx4i3wb/u19",
+    "studio:ss_myaa9jwx4i3wb/u20",
+    "studio:ss_myaa9jwx4i3wb/u21",
+    "studio:ss_myaa9jwx4i3wb/u22",
+    "studio:ss_myaa9jwx4i3wb/u23"
+  ],
+  "createdAt": "2026-12-30T15:30:54.124Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_153018_84ebae6c-9491-479a-be06-6d92e417ab1e.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T15:30:18.755283Z",
+      "display_name": "Seedream 5.5",
+      "id": "84ebae6c-9491-479a-be06-6d92e417ab1e",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/f2c2db14-4bc7-4c04-a9fb-e61d08fad0d1.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "adb09439-9c65-4160-bd3e-e58814b477f6",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/adb09439-9c65-4160-bd3e-e58814b477f6.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "e49d2c78-3bce-4d8a-8174-b87961ed1bee",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/e49d2c78-3bce-4d8a-8174-b87961ed1bee.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "c5d81a87-0ff0-486f-828a-cf63e5d91c7f",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/c5d81a87-0ff0-486f-828a-cf63e5d91c7f.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "9fc35593-9553-4450-ad0a-1b14b6c03832",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/9fc35593-9553-4450-ad0a-1b14b6c03832.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "029c63e7-5002-40db-9cf6-3a1a6de75127",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/029c63e7-5002-40db-9cf6-3a1a6de75127.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "A real film still.  Night after rain. Exactly the street of picture 1 and picture 2: the grey corner house with the dark red awning over the roller shutter and the lamp-lit iron door at the LEFT, red-brown pavement, the parked scooter with the orange box at the left kerb five metres beyond the door, directly beyond it the parked dark minivan, then the row of parked cars, wide wet asphalt; at the RIGHT kerb the parked cars and trees with a wall. Handheld camera at eye level in the middle of the street, 28mm lens, WIDE shot, standing about level with the scooter and looking down the street in the same direction as picture 1. The black sedan is behind the camera and is not in the picture. At the right kerb, twelve metres in front of us, stands the garbage truck of picture 3, dull dark blue, its open rear with the hopper towards us, one small orange lamp on it. Behind the truck stand the two garbage men of picture 4 and picture 5, seen from head to shoes, about half of the picture high, fronts towards us: both are just tearing off their high-visibility work jackets, under them the first a navy-blue field jacket, the second a charcoal-grey field jacket; one jacket already lies on the wet ground. They look at the lamp-lit house door at the left. The whole street with door, scooter, van and truck is seen in one picture. Nobody else. Real 35mm film still. Natural restrained color, true blacks, visible film grain, uneven real light, real skin with pores, worn real cloth, real dirt. No clean digital look, no glow, no lens flare, no text, no captions, no logos. Never copy a character sheet: the sheets are only for face, hair and clothes.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.\n<<<image_4>>> is an attached reference picture; follow it.\n<<<image_5>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_153018_84ebae6c-9491-479a-be06-6d92e417ab1e.png",
+      "status": "completed"
+    }
+  ]
+}

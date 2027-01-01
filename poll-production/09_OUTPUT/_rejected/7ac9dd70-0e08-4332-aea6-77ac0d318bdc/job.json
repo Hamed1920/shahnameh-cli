@@ -1,0 +1,75 @@
+{
+  "jobId": "J-20261230-TCZ",
+  "parentJobId": null,
+  "hfJobId": "7ac9dd70-0e08-4332-aea6-77ac0d318bdc",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · First Alley With Scooter",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my9wdnfku6fm0",
+    "genId": "gmy9weppuvia",
+    "proposal": {
+      "kind": "LOC",
+      "name": "First Alley With Scooter",
+      "description": "Same alley after the courier has stopped at the house door"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Edit picture 1. It is a frame of our real film: the view from the dark room through the old window. Keep EVERYTHING exactly: camera, window frame, lace curtain, plant, reflections, wet road, garden wall, bare trees, street lamp, night light, grain, the black sedan with the man in its place and its size, and the part of the garbage truck at the left edge.\r\nChange only this: the street is quieter. Of the ordinary light cars only TWO remain at the far curb: one well in FRONT of the black sedan (left of it) and one well BEHIND it (right of it), each with a free gap of at least one and a half car lengths to the sedan. All other light cars are gone; there the empty wet curb, the pavement and the garden wall are seen. The sedan is not alone, but there is air around it. No people. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.\n\n<<<image_1>>> is an attached reference picture; follow it.",
+  "basePrompt": "Edit picture 1. It is a frame of our real film: the view from the dark room through the old window. Keep EVERYTHING exactly: camera, window frame, lace curtain, plant, reflections, wet road, garden wall, bare trees, street lamp, night light, grain, the black sedan with the man in its place and its size, and the part of the garbage truck at the left edge.\r\nChange only this: the street is quieter. Of the ordinary light cars only TWO remain at the far curb: one well in FRONT of the black sedan (left of it) and one well BEHIND it (right of it), each with a free gap of at least one and a half car lengths to the sedan. All other light cars are gone; there the empty wet curb, the pavement and the garden wall are seen. The sedan is not alone, but there is air around it. No people. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_my9wdnfku6fm0/u7"
+  ],
+  "sentRefs": [
+    "studio:ss_my9wdnfku6fm0/u7"
+  ],
+  "createdAt": "2026-12-30T08:54:59.435Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_085423_7ac9dd70-0e08-4332-aea6-77ac0d318bdc.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T08:54:23.152805Z",
+      "display_name": "Seedream 5.5",
+      "id": "7ac9dd70-0e08-4332-aea6-77ac0d318bdc",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/658b43b6-4c08-4b0f-9fd6-5bc5d0dd9bdd.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "fdb557f3-8db7-4430-ad4c-1e997a704724",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/fdb557f3-8db7-4430-ad4c-1e997a704724.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Edit picture 1. It is a frame of our real film: the view from the dark room through the old window. Keep EVERYTHING exactly: camera, window frame, lace curtain, plant, reflections, wet road, garden wall, bare trees, street lamp, night light, grain, the black sedan with the man in its place and its size, and the part of the garbage truck at the left edge.\r\nChange only this: the street is quieter. Of the ordinary light cars only TWO remain at the far curb: one well in FRONT of the black sedan (left of it) and one well BEHIND it (right of it), each with a free gap of at least one and a half car lengths to the sedan. All other light cars are gone; there the empty wet curb, the pavement and the garden wall are seen. The sedan is not alone, but there is air around it. No people. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.\n\n<<<image_1>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_085423_7ac9dd70-0e08-4332-aea6-77ac0d318bdc.png",
+      "status": "completed"
+    }
+  ]
+}

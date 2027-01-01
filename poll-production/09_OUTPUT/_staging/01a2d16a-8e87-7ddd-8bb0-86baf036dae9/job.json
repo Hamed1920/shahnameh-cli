@@ -1,0 +1,57 @@
+{
+  "jobId": "J-20270101-FG9",
+  "parentJobId": null,
+  "hfJobId": "01a2d16a-8e87-7ddd-8bb0-86baf036dae9",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 02A_v4",
+  "target": "PP-EP002-SC006-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 02A_v4 | HE LOOKS UP AT THE HOUSE\nDURATION 4 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of this very shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color, and the same order of action. Never show them as photographs, never as a grid or a split screen, never freeze on them.\nThe first moment — <<<image_3>>>\nAfter he has looked up — <<<image_4>>>\n\nIDENTITY REFERENCES (face, clothes, place and objects only, not the framing)\nThe main suspect, tan jacket, dark green shirt — <<<image_1>>>\nThe alley at night — <<<image_2>>>\n\nSTART BLOCK\n\nONE CONTINUOUS SHOT, NO CUT\n00–04s. Night street, medium close-up from slightly below. The man stands beside a white wrought-iron window grille on the left; behind him dark trees and the front of a parked black car. In the first half second he looks ahead past the camera. Then, in one movement, he lifts his head and looks up at the upper windows of the house. His eyes search one window after the other, his jaw is tight, he swallows. He stays looking up to the end, breathing.\nCAMERA: handheld, walking back half a step, a very small drift to the left and up with his look. The grille slides slowly past in the foreground.\nLIGHT: one weak cool street light from the left on the grille, soft light on his face, the background almost black.\n\nLOOK\nFilm look with deep translucent blacks, fine grain, real skin with pores, restrained natural color exactly as in the frame references. No lens flare, no glow, no blue wash, no captions, no readable text. Exposure stays fixed inside the shot. People are alive in every frame: they breathe, blink and move. The camera is handheld and always moves a little.\n\nSOUND\nQuiet street, distant dog, cloth, breath. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 02A_v4 | HE LOOKS UP AT THE HOUSE\nDURATION 4 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of this very shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color, and the same order of action. Never show them as photographs, never as a grid or a split screen, never freeze on them.\nThe first moment — @REF-008/V01\nAfter he has looked up — @REF-001/V14\n\nIDENTITY REFERENCES (face, clothes, place and objects only, not the framing)\nThe main suspect, tan jacket, dark green shirt — @CHR-012/V05\nThe alley at night — @LOC-018/V01\n\nSTART BLOCK\n\nONE CONTINUOUS SHOT, NO CUT\n00–04s. Night street, medium close-up from slightly below. The man stands beside a white wrought-iron window grille on the left; behind him dark trees and the front of a parked black car. In the first half second he looks ahead past the camera. Then, in one movement, he lifts his head and looks up at the upper windows of the house. His eyes search one window after the other, his jaw is tight, he swallows. He stays looking up to the end, breathing.\nCAMERA: handheld, walking back half a step, a very small drift to the left and up with his look. The grille slides slowly past in the foreground.\nLIGHT: one weak cool street light from the left on the grille, soft light on his face, the background almost black.\n\nLOOK\nFilm look with deep translucent blacks, fine grain, real skin with pores, restrained natural color exactly as in the frame references. No lens flare, no glow, no blue wash, no captions, no readable text. Exposure stays fixed inside the shot. People are alive in every frame: they breathe, blink and move. The camera is handheld and always moves a little.\n\nSOUND\nQuiet street, distant dog, cloth, breath. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 4,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-012/V05",
+    "@LOC-018/V01",
+    "@REF-008/V01",
+    "@REF-001/V14"
+  ],
+  "sentRefs": [
+    "@CHR-012/V05",
+    "@LOC-018/V01",
+    "@REF-008/V01",
+    "@REF-001/V14"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-08T13:23:40.795Z",
+  "createdAt": "2027-01-01T13:23:45.233Z",
+  "costCredits": null,
+  "costUsd": 0.4708,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2d16a-8e87-7ddd-8bb0-86baf036dae9/c1623bac-5d56-4b11-b809-585a456f7ffd.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2d16a-8e87-7ddd-8bb0-86baf036dae9",
+    "status_url": "https://api.higgsfield.ai/requests/01a2d16a-8e87-7ddd-8bb0-86baf036dae9/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2d16a-8e87-7ddd-8bb0-86baf036dae9/cancel",
+    "expires_at": "2027-01-08T13:23:40.795876+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2d16a-8e87-7ddd-8bb0-86baf036dae9/c1623bac-5d56-4b11-b809-585a456f7ffd.mp4"
+    }
+  }
+}

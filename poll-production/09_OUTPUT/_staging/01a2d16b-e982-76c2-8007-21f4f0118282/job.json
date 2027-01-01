@@ -1,0 +1,53 @@
+{
+  "jobId": "J-20270101-4XK",
+  "parentJobId": null,
+  "hfJobId": "01a2d16b-e982-76c2-8007-21f4f0118282",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 11A_v3",
+  "target": "PP-EP002-SC032-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 11A_v3 | ON THE LITTLE SCREEN\nDURATION 4 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of this very shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color, and the same order of action. Never show them as photographs, never as a grid or a split screen, never freeze on them.\nThe shot — <<<image_2>>>\n\nIDENTITY REFERENCES (face, clothes, place and objects only, not the framing)\nThe main suspect, tan jacket, dark green shirt — <<<image_1>>>\n\nSTART BLOCK\n\nONE CONTINUOUS SHOT, NO CUT\n00–04s. Extreme close-up of a small black digital camcorder in a man's hand. Its flip-out screen fills the middle of the picture. On the little screen: the face and shoulders of the main suspect, frontal, lit by a cold hard flash in front of a dark blue curtain. He looks straight into the lens and does not blink. The thumb at the lower left moves slowly up along the edge of the screen; the fingers adjust their grip and the camcorder trembles a little. At 02.5s the little screen switches off: it turns dark blue, then black, and the picture sinks into darkness.\nNo text, numbers, icons or brand on the device.\nCAMERA: handheld macro, a tiny slow push, shallow focus on the little screen.\nLIGHT: the little screen is the main light on the fingers, a faint warm reddish tone behind.\n\nLOOK\nFilm look with deep translucent blacks, fine grain, real skin with pores, restrained natural color exactly as in the frame references. No lens flare, no glow, no blue wash, no captions, no readable text. Exposure stays fixed inside the shot. People are alive in every frame: they breathe, blink and move. The camera is handheld and always moves a little.\n\nSOUND\nThe faint whine of the camcorder, one slow breath, a small click. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 11A_v3 | ON THE LITTLE SCREEN\nDURATION 4 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of this very shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color, and the same order of action. Never show them as photographs, never as a grid or a split screen, never freeze on them.\nThe shot — @REF-008/V17\n\nIDENTITY REFERENCES (face, clothes, place and objects only, not the framing)\nThe main suspect, tan jacket, dark green shirt — @CHR-012/V05\n\nSTART BLOCK\n\nONE CONTINUOUS SHOT, NO CUT\n00–04s. Extreme close-up of a small black digital camcorder in a man's hand. Its flip-out screen fills the middle of the picture. On the little screen: the face and shoulders of the main suspect, frontal, lit by a cold hard flash in front of a dark blue curtain. He looks straight into the lens and does not blink. The thumb at the lower left moves slowly up along the edge of the screen; the fingers adjust their grip and the camcorder trembles a little. At 02.5s the little screen switches off: it turns dark blue, then black, and the picture sinks into darkness.\nNo text, numbers, icons or brand on the device.\nCAMERA: handheld macro, a tiny slow push, shallow focus on the little screen.\nLIGHT: the little screen is the main light on the fingers, a faint warm reddish tone behind.\n\nLOOK\nFilm look with deep translucent blacks, fine grain, real skin with pores, restrained natural color exactly as in the frame references. No lens flare, no glow, no blue wash, no captions, no readable text. Exposure stays fixed inside the shot. People are alive in every frame: they breathe, blink and move. The camera is handheld and always moves a little.\n\nSOUND\nThe faint whine of the camcorder, one slow breath, a small click. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 4,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-012/V05",
+    "@REF-008/V17"
+  ],
+  "sentRefs": [
+    "@CHR-012/V05",
+    "@REF-008/V17"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-08T13:25:08.059Z",
+  "createdAt": "2027-01-01T13:25:16.895Z",
+  "costCredits": null,
+  "costUsd": 0.4708,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2d16b-e982-76c2-8007-21f4f0118282/d03f3465-2b9b-485b-8aee-60d17f5151e7.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2d16b-e982-76c2-8007-21f4f0118282",
+    "status_url": "https://api.higgsfield.ai/requests/01a2d16b-e982-76c2-8007-21f4f0118282/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2d16b-e982-76c2-8007-21f4f0118282/cancel",
+    "expires_at": "2027-01-08T13:25:08.059333+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2d16b-e982-76c2-8007-21f4f0118282/d03f3465-2b9b-485b-8aee-60d17f5151e7.mp4"
+    }
+  }
+}

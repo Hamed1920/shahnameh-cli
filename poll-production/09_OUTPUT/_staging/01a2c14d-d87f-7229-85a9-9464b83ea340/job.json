@@ -1,0 +1,62 @@
+{
+  "jobId": "J-20261229-6YZ",
+  "parentJobId": "J-20261228-VIE",
+  "hfJobId": "01a2c14d-d87f-7229-85a9-9464b83ea340",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 01_v1",
+  "target": "PP-EP002-SC003-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 01_v1 | THE STREET IS WORKING\nDURATION 5 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 01-02 — <<<image_5>>>\nSHOT 01-02A — <<<image_6>>>\n\nCHARACTER REFERENCES\nThe agent, disguised as a courier, helmet on; her full face is never shown — <<<image_1>>>\n\nLOCATION REFERENCES\nThe street at night — <<<image_2>>>\nThe narrow street of the building at night — <<<image_3>>>\n\nVEHICLE REFERENCES\nThe courier's scooter — <<<image_4>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe same narrow old street at night. The agent rides the scooter alone. She stops in front of the old apartment building and looks up at two lit windows side by side on a middle floor.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nLate night after rain. The sky is black. Street lamps light the wet asphalt in separate pools. Shop shutters are closed. Two windows glow side by side on the same middle floor, on the right half of the building's facade.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. The night keeps the cool undertone of the location, but almost drained of color: no blue wash, no teal, no moonlight. About sixty percent of the frame is black, thirty percent neutral grey midtones on wet asphalt, ten percent warm accent where a street lamp or the two windows burn. Light falls from high above in separate pools, with real darkness between them. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\n2 shots, 1 hard cut, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 01-02 | 00–03s | THE COURIER\nREFS: <<<image_5>>>, <<<image_1>>>, <<<image_4>>>, <<<image_2>>>\nLow travelling shot beside the scooter, at wheel height, moving at exactly its speed from frame right to frame left. Wet asphalt streaks under it. The agent rides facing left. We see her boots, her hands on the handlebar and the orange box, her head stays above frame. Cut on the brake lever.\nLIGHT: Street lamps slide over her hands and the box one after another, with black between them. The wet road carries the reflections.\n\nSHOT 01-02A | 03–05s | TWO LIT WINDOWS\nREFS: <<<image_6>>>, <<<image_1>>>, <<<image_4>>>, <<<image_2>>>\nClose from behind her helmet, over her right shoulder. The scooter brakes and the camera stops hard with it. She tilts her head up. Beyond the helmet, across the street, the two lit windows are sharp. Her face is not visible. Cut as the engine dies.\nLIGHT: The helmet is a black shape filling frame right. The two warm windows are the only bright thing.\n\nSOUND\nA scooter engine, short brakes, the engine dies. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 01_v1 | THE STREET IS WORKING\nDURATION 5 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 01-02 — @REF-001/V06\nSHOT 01-02A — @REF-001/V07\n\nCHARACTER REFERENCES\nThe agent, disguised as a courier, helmet on; her full face is never shown — @CHR-002/V01\n\nLOCATION REFERENCES\nThe street at night — @LOC-001/V01\nThe narrow street of the building at night — @LOC-018/V01\n\nVEHICLE REFERENCES\nThe courier's scooter — @VEH-006/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe same narrow old street at night. The agent rides the scooter alone. She stops in front of the old apartment building and looks up at two lit windows side by side on a middle floor.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nLate night after rain. The sky is black. Street lamps light the wet asphalt in separate pools. Shop shutters are closed. Two windows glow side by side on the same middle floor, on the right half of the building's facade.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. The night keeps the cool undertone of the location, but almost drained of color: no blue wash, no teal, no moonlight. About sixty percent of the frame is black, thirty percent neutral grey midtones on wet asphalt, ten percent warm accent where a street lamp or the two windows burn. Light falls from high above in separate pools, with real darkness between them. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\n2 shots, 1 hard cut, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 01-02 | 00–03s | THE COURIER\nREFS: @REF-001/V06, @CHR-002/V01, @VEH-006/V01, @LOC-001/V01\nLow travelling shot beside the scooter, at wheel height, moving at exactly its speed from frame right to frame left. Wet asphalt streaks under it. The agent rides facing left. We see her boots, her hands on the handlebar and the orange box, her head stays above frame. Cut on the brake lever.\nLIGHT: Street lamps slide over her hands and the box one after another, with black between them. The wet road carries the reflections.\n\nSHOT 01-02A | 03–05s | TWO LIT WINDOWS\nREFS: @REF-001/V07, @CHR-002/V01, @VEH-006/V01, @LOC-001/V01\nClose from behind her helmet, over her right shoulder. The scooter brakes and the camera stops hard with it. She tilts her head up. Beyond the helmet, across the street, the two lit windows are sharp. Her face is not visible. Cut as the engine dies.\nLIGHT: The helmet is a black shape filling frame right. The two warm windows are the only bright thing.\n\nSOUND\nA scooter engine, short brakes, the engine dies. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 5,
+    "generate_audio": true,
+    "resolution": "1080p"
+  },
+  "refs": [
+    "@CHR-002/V01",
+    "@LOC-001/V01",
+    "@LOC-018/V01",
+    "@VEH-006/V01",
+    "@REF-001/V06",
+    "@REF-001/V07"
+  ],
+  "sentRefs": [
+    "@CHR-002/V01",
+    "@LOC-001/V01",
+    "@LOC-018/V01",
+    "@VEH-006/V01",
+    "@REF-001/V06",
+    "@REF-001/V07"
+  ],
+  "convertedFrom": "01a2bc7b-99f5-7022-b8ce-3ee7f5679a0f",
+  "finalVersion": 1,
+  "fromAttempt": 1,
+  "createdAt": "2026-12-29T10:28:18.245Z",
+  "costCredits": null,
+  "costUsd": 2.282,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c14d-d87f-7229-85a9-9464b83ea340/47b1c17d-4672-4b5b-8939-6d6b179ed4d4.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c14d-d87f-7229-85a9-9464b83ea340",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c14d-d87f-7229-85a9-9464b83ea340/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c14d-d87f-7229-85a9-9464b83ea340/cancel",
+    "expires_at": "2027-01-05T10:28:12.078628+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c14d-d87f-7229-85a9-9464b83ea340/47b1c17d-4672-4b5b-8939-6d6b179ed4d4.mp4"
+    }
+  }
+}

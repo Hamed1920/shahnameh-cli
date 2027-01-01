@@ -1,0 +1,59 @@
+{
+  "jobId": "J-20261230-UO3",
+  "parentJobId": null,
+  "hfJobId": "01a2c5d4-1aeb-70e4-9d54-1e5f2121d6ed",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "04C_v2",
+  "target": "PP-EP002-SC009-SH0020",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 04C_v2 | THE SUN AT THE WINDOW\nDURATION 12 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are only for continuity: who the people are, what they wear, how the alley, the cars and the objects look. Do NOT copy their framing, camera position, lens or moment. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe eight-year-old girl, only her hands and the sleeves of her cream pajamas — <<<image_1>>>\n\nPROPS\nHer drawing: a yellow crayon sun on white paper, one ray is missing — <<<image_3>>>\n\nPLACES\nThe table at the window in the living room — <<<image_2>>>\nThe alley below the window — <<<image_5>>>\n\nVEHICLES in the alley below\nThe black sedan — <<<image_4>>>\n\nSTART BLOCK\n\nSITUATION\nThe girl lays her unfinished sun on the wooden table right in front of the window, on two or three thin books, next to a small plant in a clay pot. She goes away. The drawing stays there alone, and outside in the dark stands the black car. The warm little world inside, the danger outside, in one movement.\n\nLOOK\nReal 35mm film footage: warm weak lamp light from inside on paper, wood and curtain, dark cold night outside, true blacks, natural color, visible grain, small imperfections. No glow effects, no text, no captions.\n\nCAMERA\nHandheld, on the shoulder of an operator who is really there: the camera breathes, sways with his steps, reframes and refocuses by itself, always moving a little. No tripod, no locked frame, no gimbal float, no slow motion, no rushing.\n\nSHOTS\nOne unbroken shot, one continuous movement from the drawing to the window and out into the alley.\n\nSHOT 04C-01 | 00–12s | FROM THE SUN TO THE CAR\n35mm.\n00–03.5s: very close, looking down at the table at a steep angle. Two small hands lay the paper down and smooth it once. The drawing fills more than half of the picture and the WHOLE yellow sun is visible, round, with all its crayon rays and the one gap; two crayon pencils lie beside it, the leaves of a small plant at the right edge. The hands leave. The sun is the sharp hero of the picture.\n03.5–7s: the camera slides slowly forward and up over the drawing toward the window: the sun moves down and out through the lower edge, the old white window frame comes, the edge of a light curtain on the left, the plant on the right. Outside only dark blur, one round warm and one round cold spot of light.\n07–12s: the camera is at the glass and looks down through it, the focus moves slowly outside: directly below, large in the MIDDLE of the picture, our black sedan becomes sharp, parked alone at the curb under a street lamp, wet, shining, seen from above at an angle, about half as wide as the picture. No van, no scooter, no other car near it. At the left edge a part of the orange garbage truck. At the bottom the blurred upper edge of the paper with a few yellow rays. The camera breathes and holds on the car.\n\nSOUND\nPaper on wood, small steps on a carpet going away, a clock, rain drops on the window sill, the muffled truck outside. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "basePrompt": "PLAN 04C_v2 | THE SUN AT THE WINDOW\nDURATION 12 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are only for continuity: who the people are, what they wear, how the alley, the cars and the objects look. Do NOT copy their framing, camera position, lens or moment. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe eight-year-old girl, only her hands and the sleeves of her cream pajamas — @CHR-003/V01\n\nPROPS\nHer drawing: a yellow crayon sun on white paper, one ray is missing — @PRP-002/V01\n\nPLACES\nThe table at the window in the living room — @LOC-009/V01\nThe alley below the window — @REF-005/V06\n\nVEHICLES in the alley below\nThe black sedan — @VEH-001/V01\n\nSTART BLOCK\n\nSITUATION\nThe girl lays her unfinished sun on the wooden table right in front of the window, on two or three thin books, next to a small plant in a clay pot. She goes away. The drawing stays there alone, and outside in the dark stands the black car. The warm little world inside, the danger outside, in one movement.\n\nLOOK\nReal 35mm film footage: warm weak lamp light from inside on paper, wood and curtain, dark cold night outside, true blacks, natural color, visible grain, small imperfections. No glow effects, no text, no captions.\n\nCAMERA\nHandheld, on the shoulder of an operator who is really there: the camera breathes, sways with his steps, reframes and refocuses by itself, always moving a little. No tripod, no locked frame, no gimbal float, no slow motion, no rushing.\n\nSHOTS\nOne unbroken shot, one continuous movement from the drawing to the window and out into the alley.\n\nSHOT 04C-01 | 00–12s | FROM THE SUN TO THE CAR\n35mm.\n00–03.5s: very close, looking down at the table at a steep angle. Two small hands lay the paper down and smooth it once. The drawing fills more than half of the picture and the WHOLE yellow sun is visible, round, with all its crayon rays and the one gap; two crayon pencils lie beside it, the leaves of a small plant at the right edge. The hands leave. The sun is the sharp hero of the picture.\n03.5–7s: the camera slides slowly forward and up over the drawing toward the window: the sun moves down and out through the lower edge, the old white window frame comes, the edge of a light curtain on the left, the plant on the right. Outside only dark blur, one round warm and one round cold spot of light.\n07–12s: the camera is at the glass and looks down through it, the focus moves slowly outside: directly below, large in the MIDDLE of the picture, our black sedan becomes sharp, parked alone at the curb under a street lamp, wet, shining, seen from above at an angle, about half as wide as the picture. No van, no scooter, no other car near it. At the left edge a part of the orange garbage truck. At the bottom the blurred upper edge of the paper with a few yellow rays. The camera breathes and holds on the car.\n\nSOUND\nPaper on wood, small steps on a carpet going away, a clock, rain drops on the window sill, the muffled truck outside. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 12,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-003/V01",
+    "@LOC-009/V01",
+    "@PRP-002/V01",
+    "@VEH-001/V01",
+    "@REF-005/V06"
+  ],
+  "sentRefs": [
+    "@CHR-003/V01",
+    "@LOC-009/V01",
+    "@PRP-002/V01",
+    "@VEH-001/V01",
+    "@REF-005/V06"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-06T07:24:19.410Z",
+  "createdAt": "2026-12-30T07:24:22.555Z",
+  "costCredits": null,
+  "costUsd": 1.4124,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c5d4-1aeb-70e4-9d54-1e5f2121d6ed/214d8c04-2563-4bf9-9b69-2c6b7534d6bd.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c5d4-1aeb-70e4-9d54-1e5f2121d6ed",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c5d4-1aeb-70e4-9d54-1e5f2121d6ed/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c5d4-1aeb-70e4-9d54-1e5f2121d6ed/cancel",
+    "expires_at": "2027-01-06T07:24:19.410658+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c5d4-1aeb-70e4-9d54-1e5f2121d6ed/214d8c04-2563-4bf9-9b69-2c6b7534d6bd.mp4"
+    }
+  }
+}

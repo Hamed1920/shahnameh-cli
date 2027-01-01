@@ -1,0 +1,105 @@
+{
+  "jobId": "J-20261230-IUF",
+  "parentJobId": null,
+  "hfJobId": "44cbea7b-8dc6-44e9-b13b-1e55d7cf923b",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Officers And Car Leaving",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_myacroyevnhn3",
+    "genId": "gmyacyg8nv34",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Officers And Car Leaving",
+      "description": "Two officers take off the garbage clothes each in his own way, and the chief car leaving behind the running children"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Early sunny morning after the night. LOW ANGLE, 16mm lens, the camera floats very near in front of the woman of picture 2, at the height of her chest, looks up to her face: dark hair tied back with loose strands lit by the sun, black field jacket over the dark grey sweater. She is large, in the middle of the picture, a little left, from the hips up. She has just written to her daughter and looks down at the phone in her hand, and she is HAPPY: a real, tired, wide smile that reaches the eyes, a wet shine in the eyes, relief. The low sun comes from behind her at the left, a warm rim on her hair and shoulder, soft haze. At the left edge a piece of the open white ambulance door, out of focus. Behind her rises the grey apartment house of picture 1 with four floors and balconies, seen from below, softly out of focus. High up on its THIRD or FOURTH floor, small, seen only by the way, beside her head: a window where the mother of picture 3, burgundy sweater, dark pinned-up hair, just pulls a white curtain aside. She is small, soft, a secret detail in the background, not the subject. Real 35mm film still, natural light ONLY: low early sun from behind or from the side, open sky as the only fill, no artificial light. Ultra wide lens very near to the person, deep space, the feeling of a camera that floats beside a living human being. Soft morning haze, true skin with pores and tired eyes, natural restrained color, visible fine grain. No clean digital look, no glow effects, no text, no logos.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.\n<<<image_4>>> is an attached reference picture; follow it.",
+  "basePrompt": "Early sunny morning after the night. LOW ANGLE, 16mm lens, the camera floats very near in front of the woman of picture 2, at the height of her chest, looks up to her face: dark hair tied back with loose strands lit by the sun, black field jacket over the dark grey sweater. She is large, in the middle of the picture, a little left, from the hips up. She has just written to her daughter and looks down at the phone in her hand, and she is HAPPY: a real, tired, wide smile that reaches the eyes, a wet shine in the eyes, relief. The low sun comes from behind her at the left, a warm rim on her hair and shoulder, soft haze. At the left edge a piece of the open white ambulance door, out of focus. Behind her rises the grey apartment house of picture 1 with four floors and balconies, seen from below, softly out of focus. High up on its THIRD or FOURTH floor, small, seen only by the way, beside her head: a window where the mother of picture 3, burgundy sweater, dark pinned-up hair, just pulls a white curtain aside. She is small, soft, a secret detail in the background, not the subject. Real 35mm film still, natural light ONLY: low early sun from behind or from the side, open sky as the only fill, no artificial light. Ultra wide lens very near to the person, deep space, the feeling of a camera that floats beside a living human being. Soft morning haze, true skin with pores and tired eyes, natural restrained color, visible fine grain. No clean digital look, no glow effects, no text, no logos.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_myacroyevnhn3/u11",
+    "studio:ss_myacroyevnhn3/u12",
+    "studio:ss_myacroyevnhn3/u13",
+    "studio:ss_myacroyevnhn3/u14"
+  ],
+  "sentRefs": [
+    "studio:ss_myacroyevnhn3/u11",
+    "studio:ss_myacroyevnhn3/u12",
+    "studio:ss_myacroyevnhn3/u13",
+    "studio:ss_myacroyevnhn3/u14"
+  ],
+  "createdAt": "2026-12-30T16:38:23.363Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_163753_44cbea7b-8dc6-44e9-b13b-1e55d7cf923b.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T16:37:53.145553Z",
+      "display_name": "Seedream 5.5",
+      "id": "44cbea7b-8dc6-44e9-b13b-1e55d7cf923b",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/3417b3ef-426f-40ce-897f-17eb19b5eed5.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "a3ff706e-cfb5-487b-858e-1fe6a3a5f418",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/a3ff706e-cfb5-487b-858e-1fe6a3a5f418.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "47735a45-e4f6-4c67-8541-a4c8857a7836",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/47735a45-e4f6-4c67-8541-a4c8857a7836.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "9d028dbb-f77c-41b0-b3ab-8199bb9d9556",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/9d028dbb-f77c-41b0-b3ab-8199bb9d9556.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "35e344a9-cb24-4f89-8de4-22b71d62a4e2",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/35e344a9-cb24-4f89-8de4-22b71d62a4e2.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Early sunny morning after the night. LOW ANGLE, 16mm lens, the camera floats very near in front of the woman of picture 2, at the height of her chest, looks up to her face: dark hair tied back with loose strands lit by the sun, black field jacket over the dark grey sweater. She is large, in the middle of the picture, a little left, from the hips up. She has just written to her daughter and looks down at the phone in her hand, and she is HAPPY: a real, tired, wide smile that reaches the eyes, a wet shine in the eyes, relief. The low sun comes from behind her at the left, a warm rim on her hair and shoulder, soft haze. At the left edge a piece of the open white ambulance door, out of focus. Behind her rises the grey apartment house of picture 1 with four floors and balconies, seen from below, softly out of focus. High up on its THIRD or FOURTH floor, small, seen only by the way, beside her head: a window where the mother of picture 3, burgundy sweater, dark pinned-up hair, just pulls a white curtain aside. She is small, soft, a secret detail in the background, not the subject. Real 35mm film still, natural light ONLY: low early sun from behind or from the side, open sky as the only fill, no artificial light. Ultra wide lens very near to the person, deep space, the feeling of a camera that floats beside a living human being. Soft morning haze, true skin with pores and tired eyes, natural restrained color, visible fine grain. No clean digital look, no glow effects, no text, no logos.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.\n<<<image_4>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_163753_44cbea7b-8dc6-44e9-b13b-1e55d7cf923b.png",
+      "status": "completed"
+    }
+  ]
+}

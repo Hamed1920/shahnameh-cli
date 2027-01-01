@@ -1,0 +1,62 @@
+{
+  "jobId": "J-20261229-7R8",
+  "parentJobId": "J-20261228-MZ5",
+  "hfJobId": "01a2c16a-95ec-7bdd-9f91-c8471459e99b",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 14B_v1",
+  "target": "PP-EP002-SC039-SH0020",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 14B_v1 | LIFE GOES ON\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture shows how that shot looks. Film it as living, moving film: the same camera position, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 14B-01 — <<<image_4>>>\n\nCHARACTER REFERENCES\nThe greengrocer — <<<image_1>>>\nThe bread carrier — <<<image_2>>>\nNeighbors — <<<image_3>>>\n\nLOCATION REFERENCES\nThe alley of the film in the morning — <<<image_4>>>\nThe grocery shop — <<<image_5>>>\n\nVEHICLE REFERENCES\nThe bread van — <<<image_6>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe same alley on the morning after. Nobody here knows what happened in the night. All shops are open, shutters rolled up, ordinary peaceful life, people know each other and greet each other. No hurry, no police, no garbage truck. Everybody is a real person at real work, seen from close by. Nothing readable on signs.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nClear calm morning after the rain, low warm sun from the side, honest natural color, true blacks, detail held in highlights and shadows, fine film grain, no glow filter, no stylized grade. Steam, bread crust and fruit are the color accents. Normal 35mm-equivalent lens.\nExposure stays fixed inside each shot.\n\nCAMERA RHYTHM\n5 shots, 4 hard cuts, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 14B-01 | 00–03s | THE SHOPS ARE OPEN\nREFS: <<<image_4>>>, <<<image_6>>>\nHigh wide view of the alley, the camera glides slowly forward. Open shops along the houses, crates of fruit under the red awning, the bread van, people with bags, laundry moving on a balcony, birds.\n\nSHOT 14B-02 | 03–06s | BREAD\nREFS: <<<image_2>>>, <<<image_6>>>, <<<image_4>>>\nMedium shot. The bread carrier takes a crate of fresh steaming loaves from the van, carries it on his shoulder into the open bakery and jokes with a woman in the door who takes one loaf and smells it.\n\nSHOT 14B-03 | 06–09s | FRUIT\nREFS: <<<image_1>>>, <<<image_5>>>\nMedium close. The greengrocer unloads wooden crates from the bed of a small truck, stacks them in front of his shop, tips oranges into a pyramid and polishes one on his apron.\n\nSHOT 14B-04 | 09–12s | TEA\nREFS: <<<image_3>>>, <<<image_4>>>\nTwo old neighbors at a tiny table on the pavement. A boy puts down two small glasses of tea, sugar cubes, a cat stretches under the chair in the sun.\n\nSHOT 14B-05 | 12–15s | THE BASKET\nREFS: <<<image_3>>>, <<<image_4>>>\nFrom below: an old woman lowers a basket on a rope from her balcony. The bread carrier puts a loaf in, looks up, waves, and the basket rises slowly along the sunny wall. The camera tilts up with it.\n\nSOUND\nBirds, wooden crates, tea glasses, a rope on a railing, quiet voices far away without words, a radio somewhere without melody. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 14B_v1 | LIFE GOES ON\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture shows how that shot looks. Film it as living, moving film: the same camera position, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 14B-01 — @LOC-018/V03\n\nCHARACTER REFERENCES\nThe greengrocer — @CHR-021/V01\nThe bread carrier — @CHR-022/V01\nNeighbors — @GRP-002/V01\n\nLOCATION REFERENCES\nThe alley of the film in the morning — @LOC-018/V03\nThe grocery shop — @LOC-017/V01\n\nVEHICLE REFERENCES\nThe bread van — @VEH-005/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe same alley on the morning after. Nobody here knows what happened in the night. All shops are open, shutters rolled up, ordinary peaceful life, people know each other and greet each other. No hurry, no police, no garbage truck. Everybody is a real person at real work, seen from close by. Nothing readable on signs.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nClear calm morning after the rain, low warm sun from the side, honest natural color, true blacks, detail held in highlights and shadows, fine film grain, no glow filter, no stylized grade. Steam, bread crust and fruit are the color accents. Normal 35mm-equivalent lens.\nExposure stays fixed inside each shot.\n\nCAMERA RHYTHM\n5 shots, 4 hard cuts, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 14B-01 | 00–03s | THE SHOPS ARE OPEN\nREFS: @LOC-018/V03, @VEH-005/V01\nHigh wide view of the alley, the camera glides slowly forward. Open shops along the houses, crates of fruit under the red awning, the bread van, people with bags, laundry moving on a balcony, birds.\n\nSHOT 14B-02 | 03–06s | BREAD\nREFS: @CHR-022/V01, @VEH-005/V01, @LOC-018/V03\nMedium shot. The bread carrier takes a crate of fresh steaming loaves from the van, carries it on his shoulder into the open bakery and jokes with a woman in the door who takes one loaf and smells it.\n\nSHOT 14B-03 | 06–09s | FRUIT\nREFS: @CHR-021/V01, @LOC-017/V01\nMedium close. The greengrocer unloads wooden crates from the bed of a small truck, stacks them in front of his shop, tips oranges into a pyramid and polishes one on his apron.\n\nSHOT 14B-04 | 09–12s | TEA\nREFS: @GRP-002/V01, @LOC-018/V03\nTwo old neighbors at a tiny table on the pavement. A boy puts down two small glasses of tea, sugar cubes, a cat stretches under the chair in the sun.\n\nSHOT 14B-05 | 12–15s | THE BASKET\nREFS: @GRP-002/V01, @LOC-018/V03\nFrom below: an old woman lowers a basket on a rope from her balcony. The bread carrier puts a loaf in, looks up, waves, and the basket rises slowly along the sunny wall. The camera tilts up with it.\n\nSOUND\nBirds, wooden crates, tea glasses, a rope on a railing, quiet voices far away without words, a radio somewhere without melody. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "1080p"
+  },
+  "refs": [
+    "@CHR-021/V01",
+    "@CHR-022/V01",
+    "@GRP-002/V01",
+    "@LOC-018/V03",
+    "@LOC-017/V01",
+    "@VEH-005/V01"
+  ],
+  "sentRefs": [
+    "@CHR-021/V01",
+    "@CHR-022/V01",
+    "@GRP-002/V01",
+    "@LOC-018/V03",
+    "@LOC-017/V01",
+    "@VEH-005/V01"
+  ],
+  "convertedFrom": "01a2bd2d-3a4d-7abf-a19b-79399e53dec8",
+  "finalVersion": 1,
+  "fromAttempt": 1,
+  "createdAt": "2026-12-29T10:50:52.170Z",
+  "costCredits": null,
+  "costUsd": 6.844,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c16a-95ec-7bdd-9f91-c8471459e99b/99dcdd81-436d-437e-bc72-a0f1505b3a3b.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c16a-95ec-7bdd-9f91-c8471459e99b",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c16a-95ec-7bdd-9f91-c8471459e99b/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c16a-95ec-7bdd-9f91-c8471459e99b/cancel",
+    "expires_at": "2027-01-05T10:50:45.201166+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c16a-95ec-7bdd-9f91-c8471459e99b/99dcdd81-436d-437e-bc72-a0f1505b3a3b.mp4"
+    }
+  }
+}

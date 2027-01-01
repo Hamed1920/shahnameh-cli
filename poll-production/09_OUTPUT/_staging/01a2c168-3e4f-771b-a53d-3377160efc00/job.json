@@ -1,0 +1,62 @@
+{
+  "jobId": "J-20261229-8H2",
+  "parentJobId": "J-20261228-E9P",
+  "hfJobId": "01a2c168-3e4f-771b-a53d-3377160efc00",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 13_v3",
+  "target": "PP-EP002-SC037-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 13_v3 | THE SMILE\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe eight-year-old girl — <<<image_1>>>\nThe girl's mother — <<<image_2>>>\nThe policewoman, dark jacket, hair tied back — <<<image_3>>>\n\nPLACES\nThe front of the house with the red awning — <<<image_4>>>\n\nVEHICLES\nThe ambulance — <<<image_5>>>\n\nALREADY FILMED, for continuity only\nAmbulance, girl, mother, policewoman, their clothes — <<<image_6>>>\n\nSTART BLOCK\n\nSITUATION\nThe same dawn. The girl sits on the rear step of the ambulance, a blanket around her, her mother holds her. The policewoman comes to say goodbye. Everything is over.\n\nCAMERA AND LIGHT\nOne wide lens, 18 to 24 mm, kept a hand's width to one meter from the people, moving all the time in one soft unbroken flow: it glides around them, slips past a shoulder, goes from a face to the hands and to the sky and back, passes from one person to the next. Only natural light: the low early sun is behind or beside the people, warm rims in the hair, sun stars between leaves and roofs, soft bounced light on faces, haze and breath in the air. Deep focus, big sky, wind in hair, cloth and leaves. No tripod, no static frame, no zoom, no artificial light. Quiet, tender, alive.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nSHOTS\nOne unbroken shot.\n\nSHOT 13-03 | 00–10s | GOODBYE\n20mm, one unbroken circling shot. The camera floats around the ambulance, along the blanket to the face of the girl, sun in her hair. The hand of the policewoman strokes her head; the camera follows the hand up to the tired smiling face, circles around the two faces with the sun flickering between them. The girl suddenly puts her arms around her neck. The mother looks at the policewoman: thank you, without a word. The policewoman gets up, walks toward us, the camera glides backward with her, the girl waves small behind her. She takes out her phone and her face lights up.\n\nSOUND\nBirds, cloth, a small laugh, steps on wet stone. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 13_v3 | THE SMILE\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe eight-year-old girl — @CHR-003/V01\nThe girl's mother — @CHR-004/V01\nThe policewoman, dark jacket, hair tied back — @CHR-002/V03\n\nPLACES\nThe front of the house with the red awning — @LOC-002/V01\n\nVEHICLES\nThe ambulance — @VEH-004/V02\n\nALREADY FILMED, for continuity only\nAmbulance, girl, mother, policewoman, their clothes — @REF-005/V03\n\nSTART BLOCK\n\nSITUATION\nThe same dawn. The girl sits on the rear step of the ambulance, a blanket around her, her mother holds her. The policewoman comes to say goodbye. Everything is over.\n\nCAMERA AND LIGHT\nOne wide lens, 18 to 24 mm, kept a hand's width to one meter from the people, moving all the time in one soft unbroken flow: it glides around them, slips past a shoulder, goes from a face to the hands and to the sky and back, passes from one person to the next. Only natural light: the low early sun is behind or beside the people, warm rims in the hair, sun stars between leaves and roofs, soft bounced light on faces, haze and breath in the air. Deep focus, big sky, wind in hair, cloth and leaves. No tripod, no static frame, no zoom, no artificial light. Quiet, tender, alive.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nSHOTS\nOne unbroken shot.\n\nSHOT 13-03 | 00–10s | GOODBYE\n20mm, one unbroken circling shot. The camera floats around the ambulance, along the blanket to the face of the girl, sun in her hair. The hand of the policewoman strokes her head; the camera follows the hand up to the tired smiling face, circles around the two faces with the sun flickering between them. The girl suddenly puts her arms around her neck. The mother looks at the policewoman: thank you, without a word. The policewoman gets up, walks toward us, the camera glides backward with her, the girl waves small behind her. She takes out her phone and her face lights up.\n\nSOUND\nBirds, cloth, a small laugh, steps on wet stone. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 10,
+    "generate_audio": true,
+    "resolution": "1080p"
+  },
+  "refs": [
+    "@CHR-003/V01",
+    "@CHR-004/V01",
+    "@CHR-002/V03",
+    "@LOC-002/V01",
+    "@VEH-004/V02",
+    "@REF-005/V03"
+  ],
+  "sentRefs": [
+    "@CHR-003/V01",
+    "@CHR-004/V01",
+    "@CHR-002/V03",
+    "@LOC-002/V01",
+    "@VEH-004/V02",
+    "@REF-005/V03"
+  ],
+  "convertedFrom": "01a2bdb7-d686-78e0-aafa-6a4921e87ae5",
+  "finalVersion": 1,
+  "fromAttempt": 2,
+  "createdAt": "2026-12-29T10:48:36.247Z",
+  "costCredits": null,
+  "costUsd": 4.563,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c168-3e4f-771b-a53d-3377160efc00/ced49276-60e4-408e-b160-b239b7f5fa4f.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c168-3e4f-771b-a53d-3377160efc00",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c168-3e4f-771b-a53d-3377160efc00/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c168-3e4f-771b-a53d-3377160efc00/cancel",
+    "expires_at": "2027-01-05T10:48:30.989298+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c168-3e4f-771b-a53d-3377160efc00/ced49276-60e4-408e-b160-b239b7f5fa4f.mp4"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "jobId": "J-20270101-H6A",
+  "parentJobId": null,
+  "hfJobId": "01a2d17a-75f9-7940-a4ec-6ea7b6ce47d7",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 02A_v5",
+  "target": "PP-EP002-SC006-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 02A_v5 | HE WALKS FAST AND LOOKS UP AT THE HOUSE\nDURATION 4 SECONDS | HORIZONTAL 16:9 | LIVE ACTION | ONE CONTINUOUS SHOT, NO CUT\n\nFRAME REFERENCES\nTwo stills from the approved version of this very shot, only ONE SECOND apart. Same lens, framing, man, clothes, street, light and color. Never show them as photographs, never freeze on them.\nAt 00.0s — <<<image_3>>>\nAlready at 01.0s — <<<image_4>>>\n\nIDENTITY REFERENCES (face, clothes and place only)\nThe main suspect, tan jacket, dark green shirt — <<<image_1>>>\nThe street at night — <<<image_2>>>\n\nSTART BLOCK\n\nSPEED IS THE MOST IMPORTANT THING IN THIS SHOT\nThe man is in a hurry. He walks FAST toward the camera the whole time, two strong steps every second, real-time speed, never slow motion, never strolling, never standing. His shoulders rise and fall with every step, his jacket swings, his hair moves. The camera operator walks backward just as fast in front of him, so the man stays the same size in the picture while the wall on the left RUSHES past with motion blur: one complete white iron window grille passes out of the picture every second.\n\nACTION\n00.0–00.4s. Medium close-up from slightly below. Walking fast, he looks straight ahead past the camera.\n00.4–00.8s. Without slowing down he throws his head up, one quick movement, and looks at the upper windows of the house.\n00.8–02.2s. He keeps walking fast with his face turned up. His eyes jump from window to window, his mouth opens a little, he breathes hard. Two more window grilles rush past.\n02.2–02.6s. He drops his head again with a quick movement and looks ahead.\n02.6–04.0s. He walks on even faster, jaw tight, and the dark car behind him becomes clearly smaller.\n\nCAMERA: handheld, walking backward fast, a hard footstep bounce in every step, 50mm-equivalent.\nLIGHT: weak cool street light from the left on the wall and the grilles, soft light on his face, the background almost black.\n\nLOOK\nFilm look with deep translucent blacks, fine grain, real skin, restrained natural color exactly as in the frame references. No lens flare, no captions, no readable text.\n\nSOUND\nFast hard footsteps on stone, two every second, cloth, breath. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 02A_v5 | HE WALKS FAST AND LOOKS UP AT THE HOUSE\nDURATION 4 SECONDS | HORIZONTAL 16:9 | LIVE ACTION | ONE CONTINUOUS SHOT, NO CUT\n\nFRAME REFERENCES\nTwo stills from the approved version of this very shot, only ONE SECOND apart. Same lens, framing, man, clothes, street, light and color. Never show them as photographs, never freeze on them.\nAt 00.0s — @REF-008/V01\nAlready at 01.0s — @REF-001/V14\n\nIDENTITY REFERENCES (face, clothes and place only)\nThe main suspect, tan jacket, dark green shirt — @CHR-012/V05\nThe street at night — @LOC-018/V01\n\nSTART BLOCK\n\nSPEED IS THE MOST IMPORTANT THING IN THIS SHOT\nThe man is in a hurry. He walks FAST toward the camera the whole time, two strong steps every second, real-time speed, never slow motion, never strolling, never standing. His shoulders rise and fall with every step, his jacket swings, his hair moves. The camera operator walks backward just as fast in front of him, so the man stays the same size in the picture while the wall on the left RUSHES past with motion blur: one complete white iron window grille passes out of the picture every second.\n\nACTION\n00.0–00.4s. Medium close-up from slightly below. Walking fast, he looks straight ahead past the camera.\n00.4–00.8s. Without slowing down he throws his head up, one quick movement, and looks at the upper windows of the house.\n00.8–02.2s. He keeps walking fast with his face turned up. His eyes jump from window to window, his mouth opens a little, he breathes hard. Two more window grilles rush past.\n02.2–02.6s. He drops his head again with a quick movement and looks ahead.\n02.6–04.0s. He walks on even faster, jaw tight, and the dark car behind him becomes clearly smaller.\n\nCAMERA: handheld, walking backward fast, a hard footstep bounce in every step, 50mm-equivalent.\nLIGHT: weak cool street light from the left on the wall and the grilles, soft light on his face, the background almost black.\n\nLOOK\nFilm look with deep translucent blacks, fine grain, real skin, restrained natural color exactly as in the frame references. No lens flare, no captions, no readable text.\n\nSOUND\nFast hard footsteps on stone, two every second, cloth, breath. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 4,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-012/V05",
+    "@LOC-018/V01",
+    "@REF-008/V01",
+    "@REF-001/V14"
+  ],
+  "sentRefs": [
+    "@CHR-012/V05",
+    "@LOC-018/V01",
+    "@REF-008/V01",
+    "@REF-001/V14"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-08T13:40:52.712Z",
+  "createdAt": "2027-01-01T13:40:56.721Z",
+  "costCredits": null,
+  "costUsd": 0.4708,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2d17a-75f9-7940-a4ec-6ea7b6ce47d7/ecdbe3fb-ca71-484a-99be-371dd6057605.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2d17a-75f9-7940-a4ec-6ea7b6ce47d7",
+    "status_url": "https://api.higgsfield.ai/requests/01a2d17a-75f9-7940-a4ec-6ea7b6ce47d7/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2d17a-75f9-7940-a4ec-6ea7b6ce47d7/cancel",
+    "expires_at": "2027-01-08T13:40:52.712261+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2d17a-75f9-7940-a4ec-6ea7b6ce47d7/ecdbe3fb-ca71-484a-99be-371dd6057605.mp4"
+    }
+  }
+}

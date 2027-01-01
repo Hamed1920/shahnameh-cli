@@ -36,7 +36,7 @@ PP-PRP-007-BLACK-DUFFEL-BAG,PRP-007,PRP,007,BLACK-DUFFEL-BAG,Black Duffel Bag,BL
 PP-PRP-008-FAMILY-PHOTO,PRP-008,PRP,008,FAMILY-PHOTO,Family Photo,FAMILY,CONCEPT,V01,1,04_PROPS,,,"Snapshot of the female officer and her twelve-year-old daughter, cheek to cheek in a garden."
 PP-VEH-001-BLACK-SEDAN,VEH-001,VEH,001,BLACK-SEDAN,Black Sedan,BLACK,CONCEPT,V01,3,04_PROPS,,,"Black luxury sedan, seen outside and inside."
 PP-VEH-002-DARK-GREY-MINIVAN,VEH-002,VEH,002,DARK-GREY-MINIVAN,Dark Grey Minivan,DARK,CONCEPT,V01,1,04_PROPS,,,"Dark grey minivan, seen from two angles."
-PP-VEH-003-MUNICIPAL-GARBAGE-TRUCK,VEH-003,VEH,003,MUNICIPAL-GARBAGE-TRUCK,Municipal Garbage Truck,MUNICIPAL,CONCEPT,V01,1,04_PROPS,,,Rusty orange municipal garbage truck with a white cab.
+PP-VEH-003-MUNICIPAL-GARBAGE-TRUCK,VEH-003,VEH,003,MUNICIPAL-GARBAGE-TRUCK,Municipal Garbage Truck,MUNICIPAL,CONCEPT,V01,2,04_PROPS,,,Rusty orange municipal garbage truck with a white cab.
 PP-VEH-004-TURKISH-112-AMBULANCE,VEH-004,VEH,004,TURKISH-112-AMBULANCE,Turkish 112 Ambulance,TURKISH,CONCEPT,V01,2,04_PROPS,,,"White Turkish 112 ambulance with red stripes, outside and inside."
 PP-VEH-005-BREAD-DELIVERY-VAN,VEH-005,VEH,005,BREAD-DELIVERY-VAN,Bread Delivery Van,BREAD,CONCEPT,V01,1,04_PROPS,,,Plain white panel van used for bread delivery.
 PP-VEH-006-DELIVERY-SCOOTER,VEH-006,VEH,006,DELIVERY-SCOOTER,Delivery Scooter,DELIVERY,CONCEPT,V01,1,04_PROPS,,,Teal delivery scooter with an orange cargo box on the back.
@@ -57,12 +57,34 @@ PP-LOC-014-SUSPECTS-APARTMENT,LOC-014,LOC,014,SUSPECTS-APARTMENT,Suspects Apartm
 PP-LOC-015-BASEMENT-LANDING,LOC-015,LOC,015,BASEMENT-LANDING,Basement Landing,BASEMENT,CONCEPT,V01,3,03_LOCATIONS,,,"Basement landing of the building: pale walls, doors, a small high window, marble floor and a flight of stairs; in one version a grey electrical panel on the wall."
 PP-LOC-016-INTELLIGENCE-CONTROL-CENTER,LOC-016,LOC,016,INTELLIGENCE-CONTROL-CENTER,Intelligence Control Center,INTELLIGENCE,CONCEPT,V01,2,03_LOCATIONS,,,"Large dark intelligence control center: a wall of screens, rows of desks, glass offices on a mezzanine."
 PP-LOC-017-NEIGHBORHOOD-GROCERY-STORE,LOC-017,LOC,017,NEIGHBORHOOD-GROCERY-STORE,Neighborhood Grocery Store,NEIGHBORHOOD,CONCEPT,V01,1,03_LOCATIONS,,,"Corner grocery store at the foot of the apartment block, produce on display outside, seen across the road."
-PP-LOC-018-BUILDING-STREET-NIGHT,LOC-018,LOC,018,BUILDING-STREET-NIGHT,Building Street Night,BUILDING,CONCEPT,V01,1,03_LOCATIONS,,,Uploaded by hamed on op_my6zjj8vq1j5.
+PP-LOC-018-BUILDING-STREET-NIGHT,LOC-018,LOC,018,BUILDING-STREET-NIGHT,Building Street Night,BUILDING,CONCEPT,V01,4,03_LOCATIONS,,,Uploaded by hamed on op_my6zjj8vq1j5.
 PP-LOC-019-ELECTRICAL-CABINET,LOC-019,LOC,019,ELECTRICAL-CABINET,Electrical Cabinet,ELECTRICAL,CONCEPT,V01,1,03_LOCATIONS,,,Uploaded by hamed on op_my6zjj8vq1j5.
 PP-LOC-020-ENTRANCE-HALL-POWER-CUT,LOC-020,LOC,020,ENTRANCE-HALL-POWER-CUT,Entrance Hall Power Cut,ENTRANCE,CONCEPT,V01,1,03_LOCATIONS,,,Uploaded by hamed on op_my701nt5v8qp.
 PP-LOC-021-WATCHER-IN-CAR-NIGHT,LOC-021,LOC,021,WATCHER-IN-CAR-NIGHT,Watcher In Car Night,WATCHER,CONCEPT,V01,1,03_LOCATIONS,,,Uploaded by hamed on rev_my74i9rdp8bk.
 PP-LOC-022-WATCHER-IN-CAR-DAWN,LOC-022,LOC,022,WATCHER-IN-CAR-DAWN,Watcher In Car Dawn,WATCHER,CONCEPT,V01,1,03_LOCATIONS,,,Uploaded by hamed on rev_my74i9rdp8bk.
-PP-LOC-023-THERMAL-TWO-HOMES,LOC-023,LOC,023,THERMAL-TWO-HOMES,Thermal Two Homes,THERMAL,CONCEPT,V01,2,03_LOCATIONS,,,Uploaded by hamed on op_my74xzr42qoq.
+PP-LOC-023-THERMAL-TWO-HOMES,LOC-023,LOC,023,THERMAL-TWO-HOMES,Thermal Two Homes,THERMAL,CONCEPT,V01,12,03_LOCATIONS,,,Uploaded by hamed on op_my74xzr42qoq.
 PP-REF-001-CUT-FRAMES-ALPHA,REF-001,REF,001,CUT-FRAMES-ALPHA,Cut Frames Alpha,CUT,CONCEPT,V01,40,08_REFERENCE,,,Uploaded by hamed on op_my77kw29gwrv.
 PP-REF-002-EDITSTILLS-BRAVO,REF-002,REF,002,EDITSTILLS-BRAVO,Editstills Bravo,EDITSTILLS,CONCEPT,V01,40,08_REFERENCE,,,Uploaded by hamed on op_my77mb8twe1h.
 PP-REF-003-FILMSHOTS-CHARLIE,REF-003,REF,003,FILMSHOTS-CHARLIE,Filmshots Charlie,FILMSHOTS,CONCEPT,V01,42,08_REFERENCE,,,Uploaded by hamed on op_my77mrknrfq9.
+PP-LOC-024-SKYLINE-AERIAL,LOC-024,LOC,024,SKYLINE-AERIAL,Skyline Aerial,SKYLINE,CONCEPT,V01,2,03_LOCATIONS,,,Uploaded by hamed on op_my7eb9k8lajn.
+PP-REF-004-KEYSHOTS-DELTA,REF-004,REF,004,KEYSHOTS-DELTA,Keyshots Delta,KEYSHOTS,CONCEPT,V01,27,08_REFERENCE,,,Uploaded by hamed on op_my7efvgdxc4j.
+PP-REF-005-RAKORD-ECHO,REF-005,REF,005,RAKORD-ECHO,Rakord Echo,RAKORD,CONCEPT,V01,12,08_REFERENCE,,,Uploaded by hamed on op_my7jhqpk7rub.
+PP-LOC-025-FIRST-ALLEY-MASTER,LOC-025,LOC,025,FIRST-ALLEY-MASTER,First Alley Master,FIRST,RETIRED,V01,3,03_LOCATIONS,,,"Master view of the alley for the First series: chief car near, house on the corner, truck far"
+PP-LOC-026-FIRST-ALLEY,LOC-026,LOC,026,FIRST-ALLEY,First Alley,FIRST,CONCEPT,V01,6,03_LOCATIONS,,,"The alley of the First series after the director map: chief car near, corner house, truck far"
+PP-REF-006-FIRST-CHIEF-SHADOW,REF-006,REF,006,FIRST-CHIEF-SHADOW,First Chief Shadow,FIRST,CONCEPT,V01,1,08_REFERENCE,,,Light on the chief in the car: eyes in black shadow
+PP-LOC-027-FIRST-ALLEY-WITH-SCOOTER,LOC-027,LOC,027,FIRST-ALLEY-WITH-SCOOTER,First Alley With Scooter,FIRST,CONCEPT,V01,3,03_LOCATIONS,,,Same alley after the courier has stopped at the house door
+PP-REF-007-FIRST-CHIEF-FROM-BEHIND,REF-007,REF,007,FIRST-CHIEF-FROM-BEHIND,First Chief From Behind,FIRST,CONCEPT,V01,2,08_REFERENCE,,,"The chief in the back seat seen through the rear window, long silver hair"
+PP-LOC-028-FIRST-WINDOW-HIGH-FLOOR,LOC-028,LOC,028,FIRST-WINDOW-HIGH-FLOOR,First Window High Floor,FIRST,CONCEPT,V01,1,03_LOCATIONS,,,View from the girls window on the fourth floor down to the chief car
+PP-LOC-029-FIRST-ALLEY-SCOOTER-PARKED,LOC-029,LOC,029,FIRST-ALLEY-SCOOTER-PARKED,First Alley Scooter Parked,FIRST,CONCEPT,V01,3,03_LOCATIONS,,,Empty scooter parked five meters past the house door
+PP-LOC-030-FIRST-ALLEY-DRONE,LOC-030,LOC,030,FIRST-ALLEY-DRONE,First Alley Drone,FIRST,CONCEPT,V01,2,03_LOCATIONS,,,"Drone views of the First alley: whole place from high above, and closer over the truck"
+PP-LOC-031-FIRST-ARRIVALS,LOC-031,LOC,031,FIRST-ARRIVALS,First Arrivals,FIRST,CONCEPT,V01,2,03_LOCATIONS,,,Plates for the chief car passing the truck and the van passing behind the chief
+PP-LOC-032-WATCHER-AT-THE-CURTAIN,LOC-032,LOC,032,WATCHER-AT-THE-CURTAIN,Watcher At The Curtain,WATCHER,CONCEPT,V01,1,03_LOCATIONS,,,"Low angle view up the apartment facade at night, a man hides behind the curtain of a dark window"
+PP-LOC-033-DRONE-ZOOM-ON-SUSPECT,LOC-033,LOC,033,DRONE-ZOOM-ON-SUSPECT,Drone Zoom On Suspect,DRONE,CONCEPT,V01,5,03_LOCATIONS,,,"Police drone picture of the suspect in the alley, his face, and the face on the control room monitor"
+PP-LOC-034-ZOOM-AND-PHOTO-MATCH,LOC-034,LOC,034,ZOOM-AND-PHOTO-MATCH,Zoom And Photo Match,ZOOM,CONCEPT,V01,3,03_LOCATIONS,,,"Last zoom frame, the same frame as black and white photo, and the photo on the control room monitor"
+PP-LOC-035-CHIEF-PHONE-WITH-PHOTO,LOC-035,LOC,035,CHIEF-PHONE-WITH-PHOTO,Chief Phone With Photo,CHIEF,CONCEPT,V01,2,03_LOCATIONS,,,"The chief holds his phone in the dark car, the black and white photo of the suspect fills the screen"
+PP-LOC-036-PHONE-IN-CAR-AND-MOSCOW-FROM-ABOVE,LOC-036,LOC,036,PHONE-IN-CAR-AND-MOSCOW-FROM-ABOVE,Phone In Car And Moscow From Above,PHONE,CONCEPT,V01,4,03_LOCATIONS,,,"Over the chief shoulder onto his phone, and the suspect in Moscow photographed from a high floor"
+PP-LOC-037-CLIENT-EDITS,LOC-037,LOC,037,CLIENT-EDITS,Client Edits,CLIENT,CONCEPT,V01,19,03_LOCATIONS,,,"First frames for the shots the client asked for: stairs, landing, shoes, guard, exchange, street, morning"
+PP-LOC-038-CLIENT-EDITS-SECOND,LOC-038,LOC,038,CLIENT-EDITS-SECOND,Client Edits Second,CLIENT,CONCEPT,V01,2,03_LOCATIONS,,,"Men at the door, street against the morning sun"
+PP-LOC-039-GIRL-WINDOW-CLEAN,LOC-039,LOC,039,GIRL-WINDOW-CLEAN,Girl Window Clean,GIRL,CONCEPT,V01,1,03_LOCATIONS,,,Girl and mother behind the window with the sun drawing
+PP-LOC-040-OFFICERS-AND-CAR-LEAVING,LOC-040,LOC,040,OFFICERS-AND-CAR-LEAVING,Officers And Car Leaving,OFFICERS,CONCEPT,V01,19,03_LOCATIONS,,,"Two officers take off the garbage clothes each in his own way, and the chief car leaving behind the running children"
+PP-REF-008-PLANFRAMES-FOXTROT,REF-008,REF,008,PLANFRAMES-FOXTROT,Planframes Foxtrot,PLANFRAMES,CONCEPT,V01,17,08_REFERENCE,,,Uploaded by hamed on op_myd0qizhjyy7.

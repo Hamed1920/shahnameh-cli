@@ -1,0 +1,53 @@
+{
+  "jobId": "J-20261230-TX0",
+  "parentJobId": null,
+  "hfJobId": "01a2c7dc-a38d-7a99-ad15-095c59acb114",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 12B_v2",
+  "target": "PP-EP002-SC035-SH0030",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 12B_v2 | THE FIRST SHUTTER\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe shopkeeper, grey beard, checked shirt, olive apron — <<<image_1>>>\n\nPLACES AND FRAMES\nFirst frame: exactly this street, this corner house, this light, the shopkeeper at his half open shutter — <<<image_2>>>\n\nSTART BLOCK\n\nSITUATION\nThe operation is over. Over the same street, in which the night began, the sun has just risen. It is still very quiet. One man opens his shop: life begins again.\n\nCAMERA\nA drone that flies like a feeling: one long slow floating take, 24mm, it sinks from the height of the second floor along the house towards the corner shop and passes the shopkeeper at a few metres, then rises a little and looks down the street into the sun. It never stands still. No cut, no time-lapse, no slow motion.\n\nLOOK\nNatural light ONLY: the low early sun and the open sky, no artificial light, no fill. Mostly against the light or from the side, soft haze, the sun itself may stand in the picture. Ultra wide lens, very near to the people, deep living space, real skin with pores and tired eyes, creased cloth, breath in cold air, natural restrained color, fine grain of real film. No clean digital picture, no beauty light, no text, no captions.\n\nSHOTS\nOne unbroken take.\n00–04s: the first frame. The street lies in cool blue shadow, gold only on the upper floors. The shopkeeper pushes the roller shutter up with both arms in two pushes, it rattles; warm light falls out onto the wet pavement. The drone comes nearer.\n04–07s: we float past him: he puts a crate of vegetables in front of the shop, straightens his back and looks into the morning.\n07–10s: the drone rises and turns down the street: the sun comes over the roofs, the light wanders down the house fronts. Farther away ONE second shutter goes up a hand wide, one single person with a bag walks along the houses. All other shops are still closed, no traffic, no crowd. The parked cars stand still.\n\nSOUND\nA roller shutter that rattles up, a wooden crate, birds, a far second shutter, a very quiet city. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "basePrompt": "PLAN 12B_v2 | THE FIRST SHUTTER\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe shopkeeper, grey beard, checked shirt, olive apron — @CHR-021/V01\n\nPLACES AND FRAMES\nFirst frame: exactly this street, this corner house, this light, the shopkeeper at his half open shutter — @LOC-040/V05\n\nSTART BLOCK\n\nSITUATION\nThe operation is over. Over the same street, in which the night began, the sun has just risen. It is still very quiet. One man opens his shop: life begins again.\n\nCAMERA\nA drone that flies like a feeling: one long slow floating take, 24mm, it sinks from the height of the second floor along the house towards the corner shop and passes the shopkeeper at a few metres, then rises a little and looks down the street into the sun. It never stands still. No cut, no time-lapse, no slow motion.\n\nLOOK\nNatural light ONLY: the low early sun and the open sky, no artificial light, no fill. Mostly against the light or from the side, soft haze, the sun itself may stand in the picture. Ultra wide lens, very near to the people, deep living space, real skin with pores and tired eyes, creased cloth, breath in cold air, natural restrained color, fine grain of real film. No clean digital picture, no beauty light, no text, no captions.\n\nSHOTS\nOne unbroken take.\n00–04s: the first frame. The street lies in cool blue shadow, gold only on the upper floors. The shopkeeper pushes the roller shutter up with both arms in two pushes, it rattles; warm light falls out onto the wet pavement. The drone comes nearer.\n04–07s: we float past him: he puts a crate of vegetables in front of the shop, straightens his back and looks into the morning.\n07–10s: the drone rises and turns down the street: the sun comes over the roofs, the light wanders down the house fronts. Farther away ONE second shutter goes up a hand wide, one single person with a bag walks along the houses. All other shops are still closed, no traffic, no crowd. The parked cars stand still.\n\nSOUND\nA roller shutter that rattles up, a wooden crate, birds, a far second shutter, a very quiet city. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 10,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-021/V01",
+    "@LOC-040/V05"
+  ],
+  "sentRefs": [
+    "@CHR-021/V01",
+    "@LOC-040/V05"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-06T16:52:05.512Z",
+  "createdAt": "2026-12-30T16:52:10.642Z",
+  "costCredits": null,
+  "costUsd": 1.177,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c7dc-a38d-7a99-ad15-095c59acb114/219a2a76-6d0d-4468-93be-21d2beadd78a.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c7dc-a38d-7a99-ad15-095c59acb114",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c7dc-a38d-7a99-ad15-095c59acb114/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c7dc-a38d-7a99-ad15-095c59acb114/cancel",
+    "expires_at": "2027-01-06T16:52:05.512910+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c7dc-a38d-7a99-ad15-095c59acb114/219a2a76-6d0d-4468-93be-21d2beadd78a.mp4"
+    }
+  }
+}

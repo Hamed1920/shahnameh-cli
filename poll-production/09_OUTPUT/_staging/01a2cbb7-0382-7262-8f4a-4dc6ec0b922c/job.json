@@ -1,0 +1,54 @@
+{
+  "jobId": "J-20261231-7ZI",
+  "parentJobId": "J-20261230-C9F",
+  "hfJobId": "01a2cbb7-0382-7262-8f4a-4dc6ec0b922c",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 14C_v4",
+  "target": "PP-EP002-SC039-SH0030",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 14C_v4 | THE CHIEF LEAVES\nDURATION 8 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nGENERAL GUIDES\nThe pictures are only general guides for faces, clothes, vehicles and the layout of the place. NO picture is the first frame. Never begin with a picture, never freeze it, never copy its framing. The film finds its own framing with its own moving camera, already in motion in the very first frame.\n\nPLACE\nThe street and the REAL side street at the left corner: two corner houses, an open side street between them, sky above it — general guide for the place only — <<<image_1>>>\nThe black sedan — <<<image_2>>>\n\nSTART BLOCK\n\nSITUATION\nBright early morning. Children run to school, and behind them the black car that stood here the whole night leaves. Nobody notices it.\n\nCAMERA\nA classic DOLLY SHOT ON RAILS: the camera rolls FORWARD down the street along the kerb, smooth, heavy, with constant walking speed, from the first to the last frame, and never stops. 24mm, at the height of the children. The children run TOWARDS the camera and pass it closely on both sides, while the camera rolls on forward against them, towards the street corner. Houses, trees and parked cars slide past at the edges of the picture: strong parallax. In the last seconds the rolling camera turns its look slowly to the left, into the side street. The rails are never seen. No cut, no zoom, no slow motion.\n\nLOOK\nNatural light ONLY: low early sun and open sky, no artificial light. Soft haze, the sun itself may stand in the picture. Ultra wide lens, deep living space, real skin with pores and tired eyes, creased cloth, breath in cold air, natural restrained color, fine grain of real film. No clean digital picture, no beauty light, no text, no captions.\n\nSHOTS\nOne unbroken take. Everything is in motion from the very first frame: camera, children, car.\n00–03s: the camera rolls forward. Four children with school backpacks run towards us, laughing. Farther behind them the black sedan is already driving away from us along the street at normal speed, indicator left.\n03–05.5s: the children stream past the camera left and right, very near. Without stopping the sedan steers in one round curve to the LEFT around the corner, accelerates, its body leans a little in the curve, wheels spray water.\n05.5–08s: the camera has rolled nearly to the corner and looks to the left: we see the open side street with asphalt, pavements on both sides, houses left and right and the SKY above it. The sedan drives away in it, small, two red tail lights. The camera still rolls.\nThe side street is a real public street between two corner houses. The car drives only on asphalt. It never drives into a house, a gate, a passage, an arch or a courtyard. The car never stops.\n\nSOUND\nRunning steps and laughter without words very near, passing left and right, tires on wet asphalt, the engine pulls away, birds. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "basePrompt": "PLAN 14C_v4 | THE CHIEF LEAVES\nDURATION 8 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nGENERAL GUIDES\nThe pictures are only general guides for faces, clothes, vehicles and the layout of the place. NO picture is the first frame. Never begin with a picture, never freeze it, never copy its framing. The film finds its own framing with its own moving camera, already in motion in the very first frame.\n\nPLACE\nThe street and the REAL side street at the left corner: two corner houses, an open side street between them, sky above it — general guide for the place only — @LOC-040/V15\nThe black sedan — @VEH-001/V01\n\nSTART BLOCK\n\nSITUATION\nBright early morning. Children run to school, and behind them the black car that stood here the whole night leaves. Nobody notices it.\n\nCAMERA\nA classic DOLLY SHOT ON RAILS: the camera rolls FORWARD down the street along the kerb, smooth, heavy, with constant walking speed, from the first to the last frame, and never stops. 24mm, at the height of the children. The children run TOWARDS the camera and pass it closely on both sides, while the camera rolls on forward against them, towards the street corner. Houses, trees and parked cars slide past at the edges of the picture: strong parallax. In the last seconds the rolling camera turns its look slowly to the left, into the side street. The rails are never seen. No cut, no zoom, no slow motion.\n\nLOOK\nNatural light ONLY: low early sun and open sky, no artificial light. Soft haze, the sun itself may stand in the picture. Ultra wide lens, deep living space, real skin with pores and tired eyes, creased cloth, breath in cold air, natural restrained color, fine grain of real film. No clean digital picture, no beauty light, no text, no captions.\n\nSHOTS\nOne unbroken take. Everything is in motion from the very first frame: camera, children, car.\n00–03s: the camera rolls forward. Four children with school backpacks run towards us, laughing. Farther behind them the black sedan is already driving away from us along the street at normal speed, indicator left.\n03–05.5s: the children stream past the camera left and right, very near. Without stopping the sedan steers in one round curve to the LEFT around the corner, accelerates, its body leans a little in the curve, wheels spray water.\n05.5–08s: the camera has rolled nearly to the corner and looks to the left: we see the open side street with asphalt, pavements on both sides, houses left and right and the SKY above it. The sedan drives away in it, small, two red tail lights. The camera still rolls.\nThe side street is a real public street between two corner houses. The car drives only on asphalt. It never drives into a house, a gate, a passage, an arch or a courtyard. The car never stops.\n\nSOUND\nRunning steps and laughter without words very near, passing left and right, tires on wet asphalt, the engine pulls away, birds. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 8,
+    "generate_audio": true,
+    "resolution": "1080p"
+  },
+  "refs": [
+    "@LOC-040/V15",
+    "@VEH-001/V01"
+  ],
+  "sentRefs": [
+    "@LOC-040/V15",
+    "@VEH-001/V01"
+  ],
+  "convertedFrom": "01a2c856-3725-7113-9b0c-1beeab5a9710",
+  "finalVersion": 1,
+  "fromAttempt": 4,
+  "createdAt": "2026-12-31T10:49:52.719Z",
+  "costCredits": null,
+  "costUsd": 3.651,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2cbb7-0382-7262-8f4a-4dc6ec0b922c/21f17c19-eb68-4deb-9f5c-ba9dd74aa22f.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2cbb7-0382-7262-8f4a-4dc6ec0b922c",
+    "status_url": "https://api.higgsfield.ai/requests/01a2cbb7-0382-7262-8f4a-4dc6ec0b922c/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2cbb7-0382-7262-8f4a-4dc6ec0b922c/cancel",
+    "expires_at": "2027-01-07T10:49:44.458543+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2cbb7-0382-7262-8f4a-4dc6ec0b922c/21f17c19-eb68-4deb-9f5c-ba9dd74aa22f.mp4"
+    }
+  }
+}

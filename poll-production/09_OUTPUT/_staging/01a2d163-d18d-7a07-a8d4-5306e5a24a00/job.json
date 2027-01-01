@@ -1,0 +1,62 @@
+{
+  "jobId": "J-20270101-P4E",
+  "parentJobId": "J-20261228-ALJ",
+  "hfJobId": "01a2d163-d18d-7a07-a8d4-5306e5a24a00",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 03_v2",
+  "target": "PP-EP002-SC007-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 03_v2 | THE DOOR ACROSS THE CORRIDOR\nDURATION 4 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 03-01 — <<<image_5>>>, then <<<image_6>>>\n\nCHARACTER REFERENCES\nThe main suspect; his face is not shown — <<<image_1>>>\n\nLOCATION REFERENCES\nThe middle-floor corridor with two doors facing each other — <<<image_2>>>\nThe stairwell — <<<image_3>>>\n\nPROP REFERENCES\nThe black bag — <<<image_4>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe main suspect climbs the last steps of the stairs with the black bag in his right hand. The bag stays in his right hand and never touches the steps.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nNight. One weak ceiling lamp in the corridor. The stairs are almost black. The stairwell is at the near end, where the lower flight arrives and the upper flight begins. From the top of the lower flight, the corridor runs straight away from us: the left door and the right door face each other in its two side walls, close to us, and a plain wall closes the far end. A thin line of warm light shows under the left door only.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Neutral, nearly colorless grade on the stairs. The warm line under the left door is the only accent. Light falls from above and drops quickly into black. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\nOne shot, no cuts.\n\nSHOT 03-01 | 00–04s | ONE TAKE, NO CUTS\nREFS: <<<image_5>>>, <<<image_6>>>, <<<image_1>>>, <<<image_2>>>, <<<image_3>>>, <<<image_4>>>\nFollow close behind the bag up the last steps, at his pace. The bag hangs from his right fist and swings with his steps, his legs and hand above it. His back closes the top of the frame. We never see his face.\nLIGHT: On the stairs he is a dark shape against a slightly lighter wall.\n\nSOUND\nHeavy steps, tired breathing, bag straps creaking. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 03_v2 | THE DOOR ACROSS THE CORRIDOR\nDURATION 4 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 03-01 — @REF-001/V16, then @REF-001/V17\n\nCHARACTER REFERENCES\nThe main suspect; his face is not shown — @CHR-012/V05\n\nLOCATION REFERENCES\nThe middle-floor corridor with two doors facing each other — @LOC-005/V01\nThe stairwell — @LOC-004/V01\n\nPROP REFERENCES\nThe black bag — @PRP-007/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe main suspect climbs the last steps of the stairs with the black bag in his right hand. The bag stays in his right hand and never touches the steps.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nNight. One weak ceiling lamp in the corridor. The stairs are almost black. The stairwell is at the near end, where the lower flight arrives and the upper flight begins. From the top of the lower flight, the corridor runs straight away from us: the left door and the right door face each other in its two side walls, close to us, and a plain wall closes the far end. A thin line of warm light shows under the left door only.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Neutral, nearly colorless grade on the stairs. The warm line under the left door is the only accent. Light falls from above and drops quickly into black. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\nOne shot, no cuts.\n\nSHOT 03-01 | 00–04s | ONE TAKE, NO CUTS\nREFS: @REF-001/V16, @REF-001/V17, @CHR-012/V05, @LOC-005/V01, @LOC-004/V01, @PRP-007/V01\nFollow close behind the bag up the last steps, at his pace. The bag hangs from his right fist and swings with his steps, his legs and hand above it. His back closes the top of the frame. We never see his face.\nLIGHT: On the stairs he is a dark shape against a slightly lighter wall.\n\nSOUND\nHeavy steps, tired breathing, bag straps creaking. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 4,
+    "generate_audio": true,
+    "resolution": "4k"
+  },
+  "refs": [
+    "@CHR-012/V05",
+    "@LOC-005/V01",
+    "@LOC-004/V01",
+    "@PRP-007/V01",
+    "@REF-001/V16",
+    "@REF-001/V17"
+  ],
+  "sentRefs": [
+    "@CHR-012/V05",
+    "@LOC-005/V01",
+    "@LOC-004/V01",
+    "@PRP-007/V01",
+    "@REF-001/V16",
+    "@REF-001/V17"
+  ],
+  "convertedFrom": "01a2bc7c-f325-78e5-829e-6c92b2bad092",
+  "finalVersion": 1,
+  "fromAttempt": 1,
+  "createdAt": "2027-01-01T13:16:37.130Z",
+  "costCredits": null,
+  "costUsd": 4.421,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2d163-d18d-7a07-a8d4-5306e5a24a00/0ae1d346-f4b8-4de8-9606-5e95ba840e46.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2d163-d18d-7a07-a8d4-5306e5a24a00",
+    "status_url": "https://api.higgsfield.ai/requests/01a2d163-d18d-7a07-a8d4-5306e5a24a00/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2d163-d18d-7a07-a8d4-5306e5a24a00/cancel",
+    "expires_at": "2027-01-08T13:16:35.398702+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2d163-d18d-7a07-a8d4-5306e5a24a00/0ae1d346-f4b8-4de8-9606-5e95ba840e46.mp4"
+    }
+  }
+}

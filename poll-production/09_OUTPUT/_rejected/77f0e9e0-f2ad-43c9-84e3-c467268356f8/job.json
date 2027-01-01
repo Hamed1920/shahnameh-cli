@@ -1,0 +1,85 @@
+{
+  "jobId": "J-20261230-WY1",
+  "parentJobId": null,
+  "hfJobId": "77f0e9e0-f2ad-43c9-84e3-c467268356f8",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Officers And Car Leaving",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_myacroyevnhn3",
+    "genId": "gmyad4fj21b2",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Officers And Car Leaving",
+      "description": "Two officers take off the garbage clothes each in his own way, and the chief car leaving behind the running children"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Edit picture 1. Keep EXACTLY the same camera, the same long corridor, walls, floor, lamp, side doors, the red-brown door at the end and the guard who leans there, same size, same pose, same light in the depth.\r\n\r\nChange only the near left foreground:\r\n1. The first door in the left wall is now CLOSED: a complete brown-red wooden flat door, shut in its white-green painted frame, exactly like the door of the child in picture 2. No light comes out of it, no bright floor in front of it, no orange glow on frame, wall and floor: this part of the corridor has the same weak cool lamp light as the rest.\r\n2. The pair of small pink floral children's shoes stands on the marble floor directly in front of this closed door, side by side, their TOES POINT TO THE DOOR, the heels point to the corridor, as a child puts them down before it goes in.\r\n\r\nReal 35mm film still, night, true blacks, visible grain, no glow, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.",
+  "basePrompt": "Edit picture 1. Keep EXACTLY the same camera, the same long corridor, walls, floor, lamp, side doors, the red-brown door at the end and the guard who leans there, same size, same pose, same light in the depth.\r\n\r\nChange only the near left foreground:\r\n1. The first door in the left wall is now CLOSED: a complete brown-red wooden flat door, shut in its white-green painted frame, exactly like the door of the child in picture 2. No light comes out of it, no bright floor in front of it, no orange glow on frame, wall and floor: this part of the corridor has the same weak cool lamp light as the rest.\r\n2. The pair of small pink floral children's shoes stands on the marble floor directly in front of this closed door, side by side, their TOES POINT TO THE DOOR, the heels point to the corridor, as a child puts them down before it goes in.\r\n\r\nReal 35mm film still, night, true blacks, visible grain, no glow, no text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_myacroyevnhn3/u21",
+    "studio:ss_myacroyevnhn3/u22"
+  ],
+  "sentRefs": [
+    "studio:ss_myacroyevnhn3/u21",
+    "studio:ss_myacroyevnhn3/u22"
+  ],
+  "createdAt": "2026-12-30T16:42:53.533Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_164228_77f0e9e0-f2ad-43c9-84e3-c467268356f8.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T16:42:28.317407Z",
+      "display_name": "Seedream 5.5",
+      "id": "77f0e9e0-f2ad-43c9-84e3-c467268356f8",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/3e011a38-a40b-4181-a561-5c9cb6724c6f.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "3a74fe6e-593f-43b1-b39b-3b1b86e51d91",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/3a74fe6e-593f-43b1-b39b-3b1b86e51d91.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "958390cd-eb2a-4f79-b667-989a6a22ef7a",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/958390cd-eb2a-4f79-b667-989a6a22ef7a.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Edit picture 1. Keep EXACTLY the same camera, the same long corridor, walls, floor, lamp, side doors, the red-brown door at the end and the guard who leans there, same size, same pose, same light in the depth.\r\n\r\nChange only the near left foreground:\r\n1. The first door in the left wall is now CLOSED: a complete brown-red wooden flat door, shut in its white-green painted frame, exactly like the door of the child in picture 2. No light comes out of it, no bright floor in front of it, no orange glow on frame, wall and floor: this part of the corridor has the same weak cool lamp light as the rest.\r\n2. The pair of small pink floral children's shoes stands on the marble floor directly in front of this closed door, side by side, their TOES POINT TO THE DOOR, the heels point to the corridor, as a child puts them down before it goes in.\r\n\r\nReal 35mm film still, night, true blacks, visible grain, no glow, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_164228_77f0e9e0-f2ad-43c9-84e3-c467268356f8.png",
+      "status": "completed"
+    }
+  ]
+}

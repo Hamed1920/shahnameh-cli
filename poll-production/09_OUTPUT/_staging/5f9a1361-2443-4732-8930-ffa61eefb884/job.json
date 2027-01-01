@@ -1,0 +1,95 @@
+{
+  "jobId": "J-20261230-VSW",
+  "parentJobId": null,
+  "hfJobId": "5f9a1361-2443-4732-8930-ffa61eefb884",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Chief From The Front",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_myahyclciajn1",
+    "genId": "gmyai1h957yf",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Chief From The Front",
+      "description": "General framing guides: the chief in the car seen from the front, face visible"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "A new film frame of the same scene, seen from a completely new camera position.\r\n\r\nPicture 1 is only for the car and the seats: a black sedan, dark leather, early morning. Do not copy its framing. Picture 2 is the man: exactly this face, silver-white hair, brown-grey wool coat, black scarf. Picture 3 is the woman.\r\n\r\nNEW CAMERA: inside the car, between the two front seats, looking straight BACK to the rear bench. The old man sits on the rear bench, a little right of the middle of the picture, and we see his face FULLY FROM THE FRONT, both eyes clearly visible, tired, wise, calm. No shadow lies on his face: soft clean early morning light comes in from the open side window at the RIGHT edge of the picture and falls evenly on the whole face. The side window beside him at the right is open; outside, close to the window and a little out of focus, stands the woman in the black jacket, seen from the chest up, bending a little towards him. Behind him the headrest and the rear windscreen with the soft, out of focus street and the pale morning sky.\r\n\r\n28mm lens, close, medium close-up of the man. Real 35mm film still, natural light only, real old skin with pores, visible grain, natural restrained color, no glow, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+  "basePrompt": "A new film frame of the same scene, seen from a completely new camera position.\r\n\r\nPicture 1 is only for the car and the seats: a black sedan, dark leather, early morning. Do not copy its framing. Picture 2 is the man: exactly this face, silver-white hair, brown-grey wool coat, black scarf. Picture 3 is the woman.\r\n\r\nNEW CAMERA: inside the car, between the two front seats, looking straight BACK to the rear bench. The old man sits on the rear bench, a little right of the middle of the picture, and we see his face FULLY FROM THE FRONT, both eyes clearly visible, tired, wise, calm. No shadow lies on his face: soft clean early morning light comes in from the open side window at the RIGHT edge of the picture and falls evenly on the whole face. The side window beside him at the right is open; outside, close to the window and a little out of focus, stands the woman in the black jacket, seen from the chest up, bending a little towards him. Behind him the headrest and the rear windscreen with the soft, out of focus street and the pale morning sky.\r\n\r\n28mm lens, close, medium close-up of the man. Real 35mm film still, natural light only, real old skin with pores, visible grain, natural restrained color, no glow, no text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_myahyclciajn1/u7",
+    "studio:ss_myahyclciajn1/u8",
+    "studio:ss_myahyclciajn1/u9"
+  ],
+  "sentRefs": [
+    "studio:ss_myahyclciajn1/u7",
+    "studio:ss_myahyclciajn1/u8",
+    "studio:ss_myahyclciajn1/u9"
+  ],
+  "createdAt": "2026-12-30T19:00:30.667Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_190000_5f9a1361-2443-4732-8930-ffa61eefb884.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T19:00:00.554724Z",
+      "display_name": "Seedream 5.5",
+      "id": "5f9a1361-2443-4732-8930-ffa61eefb884",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/c3abd5c5-d2bc-4266-9efe-1f933be5b263.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "c024cb19-1b34-4589-bf9f-f4cd4d5888b2",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/c024cb19-1b34-4589-bf9f-f4cd4d5888b2.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "1d888055-77cf-414c-a641-f4e7c29b99fd",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/1d888055-77cf-414c-a641-f4e7c29b99fd.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "f0fff5de-f2fb-4ccb-95ab-b1983fcdea11",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/f0fff5de-f2fb-4ccb-95ab-b1983fcdea11.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "A new film frame of the same scene, seen from a completely new camera position.\r\n\r\nPicture 1 is only for the car and the seats: a black sedan, dark leather, early morning. Do not copy its framing. Picture 2 is the man: exactly this face, silver-white hair, brown-grey wool coat, black scarf. Picture 3 is the woman.\r\n\r\nNEW CAMERA: inside the car, between the two front seats, looking straight BACK to the rear bench. The old man sits on the rear bench, a little right of the middle of the picture, and we see his face FULLY FROM THE FRONT, both eyes clearly visible, tired, wise, calm. No shadow lies on his face: soft clean early morning light comes in from the open side window at the RIGHT edge of the picture and falls evenly on the whole face. The side window beside him at the right is open; outside, close to the window and a little out of focus, stands the woman in the black jacket, seen from the chest up, bending a little towards him. Behind him the headrest and the rear windscreen with the soft, out of focus street and the pale morning sky.\r\n\r\n28mm lens, close, medium close-up of the man. Real 35mm film still, natural light only, real old skin with pores, visible grain, natural restrained color, no glow, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_190000_5f9a1361-2443-4732-8930-ffa61eefb884.png",
+      "status": "completed"
+    }
+  ]
+}

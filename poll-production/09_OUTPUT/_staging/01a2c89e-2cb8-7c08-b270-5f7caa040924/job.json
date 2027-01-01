@@ -1,0 +1,57 @@
+{
+  "jobId": "J-20261230-14L",
+  "parentJobId": null,
+  "hfJobId": "01a2c89e-2cb8-7c08-b270-5f7caa040924",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 12E_v7",
+  "target": "PP-EP002-SC035-SH0060",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 12E_v7 | IS EVERYBODY SAFE\nDURATION 11 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nGENERAL GUIDES\nThe pictures are only general guides for faces, clothes, the car and the camera side. NO picture is the first frame. Never begin with a picture, never freeze it, never copy its framing exactly. The film finds its own framing with its own moving camera, already in motion in the very first frame.\n\nCHARACTERS\nThe chief: exactly this old face, silver-white hair, brown-grey wool coat, black scarf — <<<image_1>>>\nThe policewoman in the morning: dark hair tied back, black field jacket — <<<image_2>>>\n\nPLACE\nInside the chief's black sedan, seen from the empty right rear seat, low, up to the left rear window. The door is closed, one single side window — general guide only — <<<image_3>>>\nThe house directly opposite, on the other side of the street, that we see through his window behind the policewoman: grey five-storey corner house with balconies, red awning, iron house door — <<<image_4>>>\n\nSTART BLOCK\n\nSITUATION\nEarly morning. The chief waited the whole night in this car. He sits on the LEFT REAR SEAT, directly behind the driver's seat. For the first time we see his face, open and clear. The policewoman comes to his window. He has only one question.\n\nCAMERA\nEXTREME LOW ANGLE from the first to the LAST frame. The camera lies on the cushion of the empty RIGHT REAR SEAT, lower than his elbow, and always looks UP: up to his chin and face, up to the woman in the window, up to the dark ceiling. It NEVER rises, it never comes to the height of his eyes. 24mm, very near. It is a moving, floating shot: it glides slowly, flat over the leather of the seat, forward and a little around him towards the back of the front seats, and nearer to him. The headrest, the ceiling and the window frame slide past, strong parallax between him, the window and the woman outside. The camera never stands still and never leaves the car. No cut, no zoom, no slow motion.\n\nLOOK\nNatural light ONLY: soft low early sun and open sky. His whole face is well lit by soft daylight from our side. NO SHADOW on his face or eyes. Deep living space, he in the foreground and she in the window are both readable, real old skin with pores, creased wool, breath in cold air, natural restrained color, fine grain of real film. No clean digital picture, no beauty light, no text, no captions.\n\nSHOTS\nOne unbroken take. In the picture: rear backrest at the LEFT, back of the driver's seat at the RIGHT, he large in the foreground, the side window beside his head.\n00–03s: the camera already glides low over the black leather. He sits leaned back, face three-quarter to us, eyes open, looks down in front of him, awake since yesterday. Behind him the side window is closed, tinted; outside the policewoman walks up to the car and stops, only a dark soft shape in the glass. He hears her, his eyes move first.\n03–05.5s: his hand presses the button in the door. With the hum of the motor the glass sinks evenly down, clear daylight falls in; the policewoman bends down and her face appears in the open window beside his head. Both are in the picture together.\n05.5–11s: he turns his head only a little to her, his face stays three-quarter to the camera, we see BOTH his eyes and his mouth from below. She stands higher than he, bent over him in the window, we look up to both of them. One long breath, afraid of the answer. He asks low. She looks at him and does not answer yet. He waits, his lips pressed together, his eyes do not let go of her.\nThrough the window, behind her, always only the upper floors and balconies of the grey house opposite and a piece of pale sky, soft, out of focus; no wall, no garden, no tower blocks. The car stands still, the door stays closed. Only these two people.\n\nSOUND\nSteps on wet asphalt that stop, the hum of the window motor, birds, his breath, leather. NO MUSIC. NO DIALOGUE EXCEPT ONE LINE: the old man asks low in natural Istanbul Turkish: {Herkes sağ salim mi?}\n\nEND BLOCK",
+  "basePrompt": "PLAN 12E_v7 | IS EVERYBODY SAFE\nDURATION 11 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nGENERAL GUIDES\nThe pictures are only general guides for faces, clothes, the car and the camera side. NO picture is the first frame. Never begin with a picture, never freeze it, never copy its framing exactly. The film finds its own framing with its own moving camera, already in motion in the very first frame.\n\nCHARACTERS\nThe chief: exactly this old face, silver-white hair, brown-grey wool coat, black scarf — @CHR-001/V01\nThe policewoman in the morning: dark hair tied back, black field jacket — @CHR-002/V03\n\nPLACE\nInside the chief's black sedan, seen from the empty right rear seat, low, up to the left rear window. The door is closed, one single side window — general guide only — @LOC-040/V19\nThe house directly opposite, on the other side of the street, that we see through his window behind the policewoman: grey five-storey corner house with balconies, red awning, iron house door — @LOC-040/V05\n\nSTART BLOCK\n\nSITUATION\nEarly morning. The chief waited the whole night in this car. He sits on the LEFT REAR SEAT, directly behind the driver's seat. For the first time we see his face, open and clear. The policewoman comes to his window. He has only one question.\n\nCAMERA\nEXTREME LOW ANGLE from the first to the LAST frame. The camera lies on the cushion of the empty RIGHT REAR SEAT, lower than his elbow, and always looks UP: up to his chin and face, up to the woman in the window, up to the dark ceiling. It NEVER rises, it never comes to the height of his eyes. 24mm, very near. It is a moving, floating shot: it glides slowly, flat over the leather of the seat, forward and a little around him towards the back of the front seats, and nearer to him. The headrest, the ceiling and the window frame slide past, strong parallax between him, the window and the woman outside. The camera never stands still and never leaves the car. No cut, no zoom, no slow motion.\n\nLOOK\nNatural light ONLY: soft low early sun and open sky. His whole face is well lit by soft daylight from our side. NO SHADOW on his face or eyes. Deep living space, he in the foreground and she in the window are both readable, real old skin with pores, creased wool, breath in cold air, natural restrained color, fine grain of real film. No clean digital picture, no beauty light, no text, no captions.\n\nSHOTS\nOne unbroken take. In the picture: rear backrest at the LEFT, back of the driver's seat at the RIGHT, he large in the foreground, the side window beside his head.\n00–03s: the camera already glides low over the black leather. He sits leaned back, face three-quarter to us, eyes open, looks down in front of him, awake since yesterday. Behind him the side window is closed, tinted; outside the policewoman walks up to the car and stops, only a dark soft shape in the glass. He hears her, his eyes move first.\n03–05.5s: his hand presses the button in the door. With the hum of the motor the glass sinks evenly down, clear daylight falls in; the policewoman bends down and her face appears in the open window beside his head. Both are in the picture together.\n05.5–11s: he turns his head only a little to her, his face stays three-quarter to the camera, we see BOTH his eyes and his mouth from below. She stands higher than he, bent over him in the window, we look up to both of them. One long breath, afraid of the answer. He asks low. She looks at him and does not answer yet. He waits, his lips pressed together, his eyes do not let go of her.\nThrough the window, behind her, always only the upper floors and balconies of the grey house opposite and a piece of pale sky, soft, out of focus; no wall, no garden, no tower blocks. The car stands still, the door stays closed. Only these two people.\n\nSOUND\nSteps on wet asphalt that stop, the hum of the window motor, birds, his breath, leather. NO MUSIC. NO DIALOGUE EXCEPT ONE LINE: the old man asks low in natural Istanbul Turkish: {Herkes sağ salim mi?}\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 11,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-001/V01",
+    "@CHR-002/V03",
+    "@LOC-040/V19",
+    "@LOC-040/V05"
+  ],
+  "sentRefs": [
+    "@CHR-001/V01",
+    "@CHR-002/V03",
+    "@LOC-040/V19",
+    "@LOC-040/V05"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-06T20:24:00.965Z",
+  "createdAt": "2026-12-30T20:24:08.232Z",
+  "costCredits": null,
+  "costUsd": 1.2947,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c89e-2cb8-7c08-b270-5f7caa040924/e74986c3-1559-465a-94da-b5a25a2d32a5.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c89e-2cb8-7c08-b270-5f7caa040924",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c89e-2cb8-7c08-b270-5f7caa040924/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c89e-2cb8-7c08-b270-5f7caa040924/cancel",
+    "expires_at": "2027-01-06T20:24:00.965224+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c89e-2cb8-7c08-b270-5f7caa040924/e74986c3-1559-465a-94da-b5a25a2d32a5.mp4"
+    }
+  }
+}

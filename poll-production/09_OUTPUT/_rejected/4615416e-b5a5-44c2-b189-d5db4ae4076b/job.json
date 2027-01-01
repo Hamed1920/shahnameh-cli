@@ -1,0 +1,85 @@
+{
+  "jobId": "J-20261230-3LS",
+  "parentJobId": null,
+  "hfJobId": "4615416e-b5a5-44c2-b189-d5db4ae4076b",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Officers And Car Leaving",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_myacroyevnhn3",
+    "genId": "gmyacuuzn2em",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Officers And Car Leaving",
+      "description": "Two officers take off the garbage clothes each in his own way, and the chief car leaving behind the running children"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Bright early morning, the street of picture 1: grey plaster houses with balconies at the LEFT, trees and a wall at the RIGHT, wet shining asphalt, low sun in front of us, long shadows, haze. 18mm lens, camera at the height of a child, on the pavement at the right kerb, everything is in MOTION. Four schoolchildren with backpacks run towards us and past the camera, the nearest girl is already very close at the right edge, large, with motion blur, hair flying, laughing; two others are in the middle of the pavement, one still behind. In the same moment, right behind them in the middle of the street, only ten metres away and large in the picture, the black sedan of picture 2 is DRIVING away from us, seen from behind at an angle, wheels already turned to the LEFT, left indicator on, wheels with motion blur, a little spray from the wet asphalt. Directly at the left in front of the car a side street opens clearly between two grey houses, an empty narrow lane with sunlight inside; the car is about to turn into it. No vehicle stands in front of this opening. Real 35mm film still, natural light ONLY: low early sun from behind or from the side, open sky as the only fill, no artificial light. Ultra wide lens very near to the person, deep space, the feeling of a camera that floats beside a living human being. Soft morning haze, true skin with pores and tired eyes, natural restrained color, visible fine grain. No clean digital look, no glow effects, no text, no logos.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.",
+  "basePrompt": "Bright early morning, the street of picture 1: grey plaster houses with balconies at the LEFT, trees and a wall at the RIGHT, wet shining asphalt, low sun in front of us, long shadows, haze. 18mm lens, camera at the height of a child, on the pavement at the right kerb, everything is in MOTION. Four schoolchildren with backpacks run towards us and past the camera, the nearest girl is already very close at the right edge, large, with motion blur, hair flying, laughing; two others are in the middle of the pavement, one still behind. In the same moment, right behind them in the middle of the street, only ten metres away and large in the picture, the black sedan of picture 2 is DRIVING away from us, seen from behind at an angle, wheels already turned to the LEFT, left indicator on, wheels with motion blur, a little spray from the wet asphalt. Directly at the left in front of the car a side street opens clearly between two grey houses, an empty narrow lane with sunlight inside; the car is about to turn into it. No vehicle stands in front of this opening. Real 35mm film still, natural light ONLY: low early sun from behind or from the side, open sky as the only fill, no artificial light. Ultra wide lens very near to the person, deep space, the feeling of a camera that floats beside a living human being. Soft morning haze, true skin with pores and tired eyes, natural restrained color, visible fine grain. No clean digital look, no glow effects, no text, no logos.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_myacroyevnhn3/u6",
+    "studio:ss_myacroyevnhn3/u7"
+  ],
+  "sentRefs": [
+    "studio:ss_myacroyevnhn3/u6",
+    "studio:ss_myacroyevnhn3/u7"
+  ],
+  "createdAt": "2026-12-30T16:35:27.469Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_163447_4615416e-b5a5-44c2-b189-d5db4ae4076b.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T16:34:47.372623Z",
+      "display_name": "Seedream 5.5",
+      "id": "4615416e-b5a5-44c2-b189-d5db4ae4076b",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/389d5cdc-3bcc-4613-9bd6-1461406964bf.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "3a976db5-3a9c-42f4-a676-12ce6d6caae5",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/3a976db5-3a9c-42f4-a676-12ce6d6caae5.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "e31cd00c-6925-4d46-a93b-2eeeea6c477d",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/e31cd00c-6925-4d46-a93b-2eeeea6c477d.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Bright early morning, the street of picture 1: grey plaster houses with balconies at the LEFT, trees and a wall at the RIGHT, wet shining asphalt, low sun in front of us, long shadows, haze. 18mm lens, camera at the height of a child, on the pavement at the right kerb, everything is in MOTION. Four schoolchildren with backpacks run towards us and past the camera, the nearest girl is already very close at the right edge, large, with motion blur, hair flying, laughing; two others are in the middle of the pavement, one still behind. In the same moment, right behind them in the middle of the street, only ten metres away and large in the picture, the black sedan of picture 2 is DRIVING away from us, seen from behind at an angle, wheels already turned to the LEFT, left indicator on, wheels with motion blur, a little spray from the wet asphalt. Directly at the left in front of the car a side street opens clearly between two grey houses, an empty narrow lane with sunlight inside; the car is about to turn into it. No vehicle stands in front of this opening. Real 35mm film still, natural light ONLY: low early sun from behind or from the side, open sky as the only fill, no artificial light. Ultra wide lens very near to the person, deep space, the feeling of a camera that floats beside a living human being. Soft morning haze, true skin with pores and tired eyes, natural restrained color, visible fine grain. No clean digital look, no glow effects, no text, no logos.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_163447_4615416e-b5a5-44c2-b189-d5db4ae4076b.png",
+      "status": "completed"
+    }
+  ]
+}

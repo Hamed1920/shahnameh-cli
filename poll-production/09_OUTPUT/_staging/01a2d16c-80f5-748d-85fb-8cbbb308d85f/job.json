@@ -1,0 +1,59 @@
+{
+  "jobId": "J-20270101-MT1",
+  "parentJobId": null,
+  "hfJobId": "01a2d16c-80f5-748d-85fb-8cbbb308d85f",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 14_v4",
+  "target": "PP-EP002-SC038-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 14_v4 | THE GIRL AND THE OPEN WINDOW\nDURATION 4 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of this very shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color, and the same order of action. Never show them as photographs, never as a grid or a split screen, never freeze on them.\nThe first moment — <<<image_4>>>\nA moment later — <<<image_5>>>\n\nIDENTITY REFERENCES (face, clothes, place and objects only, not the framing)\nThe girl, dark shoulder-length hair, cream pajamas — <<<image_1>>>\nHer mother, burgundy sweater, jeans — <<<image_2>>>\nThe living room — <<<image_3>>>\n\nSTART BLOCK\n\nONE CONTINUOUS SHOT, NO CUT\n00–04s. Morning. From behind the girl: the back of her dark hair and her cream pajama top in the middle of the picture, medium close-up. She has just come into the living room and stands there. In the first frame her mother is almost completely hidden behind the girl's head at the window. During the first second and a half the camera slides slowly to the left, and the mother appears on the right: she stands at the window with her back to us and pushes the window open with a straight arm. The light curtains move in the air. The girl turns her head slightly toward her mother and takes a breath; she does not walk.\nCAMERA: handheld, a slow slide to the left and a small move back, always at the girl's height.\nLIGHT: soft warm morning light from the windows, the girl's back in shadow.\n\nLOOK\nFilm look with deep translucent blacks, fine grain, real skin with pores, restrained natural color exactly as in the frame references. No lens flare, no glow, no blue wash, no captions, no readable text. Exposure stays fixed inside the shot. People are alive in every frame: they breathe, blink and move. The camera is handheld and always moves a little.\n\nSOUND\nA window handle, morning birds, a curtain in the air. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 14_v4 | THE GIRL AND THE OPEN WINDOW\nDURATION 4 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of this very shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color, and the same order of action. Never show them as photographs, never as a grid or a split screen, never freeze on them.\nThe first moment — @REF-008/V10\nA moment later — @REF-008/V11\n\nIDENTITY REFERENCES (face, clothes, place and objects only, not the framing)\nThe girl, dark shoulder-length hair, cream pajamas — @CHR-003/V01\nHer mother, burgundy sweater, jeans — @CHR-004/V01\nThe living room — @LOC-008/V04\n\nSTART BLOCK\n\nONE CONTINUOUS SHOT, NO CUT\n00–04s. Morning. From behind the girl: the back of her dark hair and her cream pajama top in the middle of the picture, medium close-up. She has just come into the living room and stands there. In the first frame her mother is almost completely hidden behind the girl's head at the window. During the first second and a half the camera slides slowly to the left, and the mother appears on the right: she stands at the window with her back to us and pushes the window open with a straight arm. The light curtains move in the air. The girl turns her head slightly toward her mother and takes a breath; she does not walk.\nCAMERA: handheld, a slow slide to the left and a small move back, always at the girl's height.\nLIGHT: soft warm morning light from the windows, the girl's back in shadow.\n\nLOOK\nFilm look with deep translucent blacks, fine grain, real skin with pores, restrained natural color exactly as in the frame references. No lens flare, no glow, no blue wash, no captions, no readable text. Exposure stays fixed inside the shot. People are alive in every frame: they breathe, blink and move. The camera is handheld and always moves a little.\n\nSOUND\nA window handle, morning birds, a curtain in the air. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 4,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-003/V01",
+    "@CHR-004/V01",
+    "@LOC-008/V04",
+    "@REF-008/V10",
+    "@REF-008/V11"
+  ],
+  "sentRefs": [
+    "@CHR-003/V01",
+    "@CHR-004/V01",
+    "@LOC-008/V04",
+    "@REF-008/V10",
+    "@REF-008/V11"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-08T13:25:58.616Z",
+  "createdAt": "2027-01-01T13:26:00.815Z",
+  "costCredits": null,
+  "costUsd": 0.4708,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2d16c-80f5-748d-85fb-8cbbb308d85f/fc6b47af-6607-4ed8-8280-8b4dadaa4046.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2d16c-80f5-748d-85fb-8cbbb308d85f",
+    "status_url": "https://api.higgsfield.ai/requests/01a2d16c-80f5-748d-85fb-8cbbb308d85f/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2d16c-80f5-748d-85fb-8cbbb308d85f/cancel",
+    "expires_at": "2027-01-08T13:25:58.616875+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2d16c-80f5-748d-85fb-8cbbb308d85f/fc6b47af-6607-4ed8-8280-8b4dadaa4046.mp4"
+    }
+  }
+}

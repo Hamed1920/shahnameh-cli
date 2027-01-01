@@ -1,0 +1,95 @@
+{
+  "jobId": "J-20261230-KEF",
+  "parentJobId": null,
+  "hfJobId": "6fe4e015-0182-4ba0-84d6-af73c8dff00a",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Watcher At The Curtain",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_mya3396ebn4wo",
+    "genId": "gmya36a2t5id",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Watcher At The Curtain",
+      "description": "Low angle view up the apartment facade at night, a man hides behind the curtain of a dark window"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Real 35mm film still, night. The point of view of a man standing on the pavement close to the wall of an old Istanbul apartment house, looking steeply UP at a window on the third floor. Low angle, camera tilted up, 65mm lens, true perspective: the vertical lines of the house run together towards the top.\r\n\r\nThe house is exactly the one in picture 1 and picture 2: worn grey plaster with stains, brown wooden window frames, balconies with curled iron railings on the left, a satellite dish, cables. Same house, same material, same age.\r\n\r\nThe window stands a little right of the centre and is about one third of the picture wide. We see it from far below: the underside of the stone window sill, the window frame in perspective. The room behind is nearly dark, only a very weak, dirty warm light far back in the room, from another room. Thin, slightly yellowed curtains are closed. Behind them stands a man, secretly watching the street, waiting. He has pushed the edge of the curtain aside only a hand's width with two fingers. In the gap we see only a narrow strip of him: a dark shoulder, a little curly dark hair, the edge of a cheek, all in deep shadow. The rest of him is a soft dark silhouette through the curtain. He is NOT recognizable: no eyes, no clear face. Build, hair and black sweater from picture 3, only as a shadow. He looks down in our direction.\r\n\r\nLight: weak cold street light from below on the plaster, reflections of the night sky on the glass, true blacks, underexposed, natural restrained color. One other window higher up glows a little warm, far out of focus. Dark leaves of a street tree hang out of focus into the upper right corner. Night sky almost black.\r\n\r\nVisible film grain, real dirt, uneven real light, no clean digital look, no glow, no blue wash, no text, no signs. Not theatrical, not a horror picture: a real window that one would almost overlook.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+  "basePrompt": "Real 35mm film still, night. The point of view of a man standing on the pavement close to the wall of an old Istanbul apartment house, looking steeply UP at a window on the third floor. Low angle, camera tilted up, 65mm lens, true perspective: the vertical lines of the house run together towards the top.\r\n\r\nThe house is exactly the one in picture 1 and picture 2: worn grey plaster with stains, brown wooden window frames, balconies with curled iron railings on the left, a satellite dish, cables. Same house, same material, same age.\r\n\r\nThe window stands a little right of the centre and is about one third of the picture wide. We see it from far below: the underside of the stone window sill, the window frame in perspective. The room behind is nearly dark, only a very weak, dirty warm light far back in the room, from another room. Thin, slightly yellowed curtains are closed. Behind them stands a man, secretly watching the street, waiting. He has pushed the edge of the curtain aside only a hand's width with two fingers. In the gap we see only a narrow strip of him: a dark shoulder, a little curly dark hair, the edge of a cheek, all in deep shadow. The rest of him is a soft dark silhouette through the curtain. He is NOT recognizable: no eyes, no clear face. Build, hair and black sweater from picture 3, only as a shadow. He looks down in our direction.\r\n\r\nLight: weak cold street light from below on the plaster, reflections of the night sky on the glass, true blacks, underexposed, natural restrained color. One other window higher up glows a little warm, far out of focus. Dark leaves of a street tree hang out of focus into the upper right corner. Night sky almost black.\r\n\r\nVisible film grain, real dirt, uneven real light, no clean digital look, no glow, no blue wash, no text, no signs. Not theatrical, not a horror picture: a real window that one would almost overlook.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_mya3396ebn4wo/u1",
+    "studio:ss_mya3396ebn4wo/u2",
+    "studio:ss_mya3396ebn4wo/u3"
+  ],
+  "sentRefs": [
+    "studio:ss_mya3396ebn4wo/u1",
+    "studio:ss_mya3396ebn4wo/u2",
+    "studio:ss_mya3396ebn4wo/u3"
+  ],
+  "createdAt": "2026-12-30T12:04:29.456Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_120359_6fe4e015-0182-4ba0-84d6-af73c8dff00a.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T12:03:59.143346Z",
+      "display_name": "Seedream 5.5",
+      "id": "6fe4e015-0182-4ba0-84d6-af73c8dff00a",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/9827f62a-dfbb-450e-b214-aa354c93bd53.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "43112cd1-00c9-4211-84de-f392cf2f4c1b",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/43112cd1-00c9-4211-84de-f392cf2f4c1b.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "54409e49-25af-4c93-9881-0d2767eb0ec4",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/54409e49-25af-4c93-9881-0d2767eb0ec4.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "bfb00a62-ba60-4910-949f-b6480ff40675",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/bfb00a62-ba60-4910-949f-b6480ff40675.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Real 35mm film still, night. The point of view of a man standing on the pavement close to the wall of an old Istanbul apartment house, looking steeply UP at a window on the third floor. Low angle, camera tilted up, 65mm lens, true perspective: the vertical lines of the house run together towards the top.\r\n\r\nThe house is exactly the one in picture 1 and picture 2: worn grey plaster with stains, brown wooden window frames, balconies with curled iron railings on the left, a satellite dish, cables. Same house, same material, same age.\r\n\r\nThe window stands a little right of the centre and is about one third of the picture wide. We see it from far below: the underside of the stone window sill, the window frame in perspective. The room behind is nearly dark, only a very weak, dirty warm light far back in the room, from another room. Thin, slightly yellowed curtains are closed. Behind them stands a man, secretly watching the street, waiting. He has pushed the edge of the curtain aside only a hand's width with two fingers. In the gap we see only a narrow strip of him: a dark shoulder, a little curly dark hair, the edge of a cheek, all in deep shadow. The rest of him is a soft dark silhouette through the curtain. He is NOT recognizable: no eyes, no clear face. Build, hair and black sweater from picture 3, only as a shadow. He looks down in our direction.\r\n\r\nLight: weak cold street light from below on the plaster, reflections of the night sky on the glass, true blacks, underexposed, natural restrained color. One other window higher up glows a little warm, far out of focus. Dark leaves of a street tree hang out of focus into the upper right corner. Night sky almost black.\r\n\r\nVisible film grain, real dirt, uneven real light, no clean digital look, no glow, no blue wash, no text, no signs. Not theatrical, not a horror picture: a real window that one would almost overlook.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_120359_6fe4e015-0182-4ba0-84d6-af73c8dff00a.png",
+      "status": "completed"
+    }
+  ]
+}

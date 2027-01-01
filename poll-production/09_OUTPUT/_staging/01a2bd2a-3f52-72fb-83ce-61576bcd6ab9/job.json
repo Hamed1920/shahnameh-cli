@@ -1,0 +1,59 @@
+{
+  "jobId": "J-20261228-JPK",
+  "parentJobId": null,
+  "hfJobId": "01a2bd2a-3f52-72fb-83ce-61576bcd6ab9",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 14_v2",
+  "target": "PP-EP002-SC038-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 14_v2 | THE ANSWER\nDURATION 5 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture shows how that shot looks. Film it as living, moving film: the same camera position, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 14-01 — <<<image_4>>>, then <<<image_5>>>\n\nCHARACTER REFERENCES\nThe twelve-year-old daughter, curly ginger red hair with a fringe — <<<image_1>>>\n\nLOCATION REFERENCES\nHer room in the morning — <<<image_2>>>\n\nPROP REFERENCES\nHer notebook — <<<image_3>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nDaughter's room. She sleeps at the desk, head on her notebook, facing left, the phone beside her right hand. She is twelve, with freckles and thick curly ginger red hair to the shoulders with a fringe, in her dark cherry sweater.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nMorning sun from the window behind the desk on the edge of her red hair and across the notebook. Face in soft shadow with full detail. Warm natural grade, fine film grain.\nExposure stays fixed inside each shot.\n\nCAMERA RHYTHM\nOne shot, no cuts.\n\nSHOT 14-01 | 00–05s | THE ANSWER\nREFS: <<<image_4>>>, <<<image_5>>>, <<<image_1>>>, <<<image_2>>>, <<<image_3>>>\nMedium close side view at desk height, camera locked. The phone lights up and vibrates against the wood. She lifts her head, takes the phone with her right hand and reads, the screen turned away from us. A smile grows on her face. She puts the phone down and closes the notebook with her palm. Cut on the notebook closing.\n\nSOUND\nOne phone vibration on wood, a small breath, a notebook closing. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 14_v2 | THE ANSWER\nDURATION 5 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture shows how that shot looks. Film it as living, moving film: the same camera position, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 14-01 — @REF-004/V13, then @REF-004/V14\n\nCHARACTER REFERENCES\nThe twelve-year-old daughter, curly ginger red hair with a fringe — @CHR-005/V02\n\nLOCATION REFERENCES\nHer room in the morning — @LOC-013/V02\n\nPROP REFERENCES\nHer notebook — @PRP-004/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nDaughter's room. She sleeps at the desk, head on her notebook, facing left, the phone beside her right hand. She is twelve, with freckles and thick curly ginger red hair to the shoulders with a fringe, in her dark cherry sweater.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nMorning sun from the window behind the desk on the edge of her red hair and across the notebook. Face in soft shadow with full detail. Warm natural grade, fine film grain.\nExposure stays fixed inside each shot.\n\nCAMERA RHYTHM\nOne shot, no cuts.\n\nSHOT 14-01 | 00–05s | THE ANSWER\nREFS: @REF-004/V13, @REF-004/V14, @CHR-005/V02, @LOC-013/V02, @PRP-004/V01\nMedium close side view at desk height, camera locked. The phone lights up and vibrates against the wood. She lifts her head, takes the phone with her right hand and reads, the screen turned away from us. A smile grows on her face. She puts the phone down and closes the notebook with her palm. Cut on the notebook closing.\n\nSOUND\nOne phone vibration on wood, a small breath, a notebook closing. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 5,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-005/V02",
+    "@LOC-013/V02",
+    "@PRP-004/V01",
+    "@REF-004/V13",
+    "@REF-004/V14"
+  ],
+  "sentRefs": [
+    "@CHR-005/V02",
+    "@LOC-013/V02",
+    "@PRP-004/V01",
+    "@REF-004/V13",
+    "@REF-004/V14"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-04T15:00:51.850Z",
+  "createdAt": "2026-12-28T15:00:55.169Z",
+  "costCredits": null,
+  "costUsd": 0.5885,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd2a-3f52-72fb-83ce-61576bcd6ab9/6cc0315e-3891-4fbc-95ce-784b47b62a0e.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bd2a-3f52-72fb-83ce-61576bcd6ab9",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bd2a-3f52-72fb-83ce-61576bcd6ab9/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bd2a-3f52-72fb-83ce-61576bcd6ab9/cancel",
+    "expires_at": "2027-01-04T15:00:51.850458+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd2a-3f52-72fb-83ce-61576bcd6ab9/6cc0315e-3891-4fbc-95ce-784b47b62a0e.mp4"
+    }
+  }
+}

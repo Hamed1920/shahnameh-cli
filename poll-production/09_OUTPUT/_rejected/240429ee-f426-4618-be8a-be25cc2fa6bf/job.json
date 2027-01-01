@@ -1,0 +1,85 @@
+{
+  "jobId": "J-20261230-GI1",
+  "parentJobId": null,
+  "hfJobId": "240429ee-f426-4618-be8a-be25cc2fa6bf",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · First Arrivals",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_mya14sqpi74rz",
+    "genId": "gmya15qvzse3",
+    "proposal": {
+      "kind": "LOC",
+      "name": "First Arrivals",
+      "description": "Plates for the chief car passing the truck and the van passing behind the chief"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Edit picture 1. It is a frame of our real film. Keep EVERYTHING exactly: camera, the man in profile, the hard shadow of the car roof over his hair, forehead, eyes and ear, the light only on nose tip, mouth, chin, coat, scarf, window frame, rain drops, the blurred house outside with the warm lamp over the iron door and the red awning.\r\nAdd only this, OUTSIDE behind the wet glass, just as far out of focus as the house: to the RIGHT of the iron door, at the curb in front of the grey wall, the soft blurred shape of a small parked delivery scooter with an ORANGE box, no rider, lights off. It is small, dim and unsharp. Nothing else changes, the eyes stay completely black and invisible. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.",
+  "basePrompt": "Edit picture 1. It is a frame of our real film. Keep EVERYTHING exactly: camera, the man in profile, the hard shadow of the car roof over his hair, forehead, eyes and ear, the light only on nose tip, mouth, chin, coat, scarf, window frame, rain drops, the blurred house outside with the warm lamp over the iron door and the red awning.\r\nAdd only this, OUTSIDE behind the wet glass, just as far out of focus as the house: to the RIGHT of the iron door, at the curb in front of the grey wall, the soft blurred shape of a small parked delivery scooter with an ORANGE box, no rider, lights off. It is small, dim and unsharp. Nothing else changes, the eyes stay completely black and invisible. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_mya14sqpi74rz/u5",
+    "studio:ss_mya14sqpi74rz/u6"
+  ],
+  "sentRefs": [
+    "studio:ss_mya14sqpi74rz/u5",
+    "studio:ss_mya14sqpi74rz/u6"
+  ],
+  "createdAt": "2026-12-30T11:07:48.616Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_110723_240429ee-f426-4618-be8a-be25cc2fa6bf.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T11:07:23.343238Z",
+      "display_name": "Seedream 5.5",
+      "id": "240429ee-f426-4618-be8a-be25cc2fa6bf",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/2ab23521-bf66-4623-a122-fa96636c1762.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "ba3e4215-a2af-42b1-8ef0-56d0feb3abba",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/ba3e4215-a2af-42b1-8ef0-56d0feb3abba.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "f27405cc-f44d-4424-bf61-1e52bc1e481e",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/f27405cc-f44d-4424-bf61-1e52bc1e481e.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Edit picture 1. It is a frame of our real film. Keep EVERYTHING exactly: camera, the man in profile, the hard shadow of the car roof over his hair, forehead, eyes and ear, the light only on nose tip, mouth, chin, coat, scarf, window frame, rain drops, the blurred house outside with the warm lamp over the iron door and the red awning.\r\nAdd only this, OUTSIDE behind the wet glass, just as far out of focus as the house: to the RIGHT of the iron door, at the curb in front of the grey wall, the soft blurred shape of a small parked delivery scooter with an ORANGE box, no rider, lights off. It is small, dim and unsharp. Nothing else changes, the eyes stay completely black and invisible. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_110723_240429ee-f426-4618-be8a-be25cc2fa6bf.png",
+      "status": "completed"
+    }
+  ]
+}

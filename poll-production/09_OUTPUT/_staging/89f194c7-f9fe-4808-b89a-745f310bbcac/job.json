@@ -1,0 +1,75 @@
+{
+  "jobId": "J-20261230-RF6",
+  "parentJobId": null,
+  "hfJobId": "89f194c7-f9fe-4808-b89a-745f310bbcac",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Corrections Three",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_myadl0el7gzvl",
+    "genId": "gmyadmjpa51y",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Corrections Three",
+      "description": "Officers with jackets, happy policewoman with the closed curtain, chief at the open window"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Edit picture 1. Keep EXACTLY the same woman, the same smile, the same phone, clothes, light, sky, ambulance door, house and framing.\r\n\r\nChange only one small thing in the background: at the window of the third floor beside her head the white curtain is CLOSED now, it hangs straight and covers the whole window, and nobody is seen there. The house stays softly out of focus.\r\n\r\nReal 35mm film still, natural light, visible grain, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.",
+  "basePrompt": "Edit picture 1. Keep EXACTLY the same woman, the same smile, the same phone, clothes, light, sky, ambulance door, house and framing.\r\n\r\nChange only one small thing in the background: at the window of the third floor beside her head the white curtain is CLOSED now, it hangs straight and covers the whole window, and nobody is seen there. The house stays softly out of focus.\r\n\r\nReal 35mm film still, natural light, visible grain, no text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_myadl0el7gzvl/u2"
+  ],
+  "sentRefs": [
+    "studio:ss_myadl0el7gzvl/u2"
+  ],
+  "createdAt": "2026-12-30T16:56:48.490Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_165623_89f194c7-f9fe-4808-b89a-745f310bbcac.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T16:56:23.20561Z",
+      "display_name": "Seedream 5.5",
+      "id": "89f194c7-f9fe-4808-b89a-745f310bbcac",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/59b24d22-6ecf-438a-ba01-d4cb8d9e33c9.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "1b701f9e-f1dc-4ac7-816c-85b7a8ee335a",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/1b701f9e-f1dc-4ac7-816c-85b7a8ee335a.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Edit picture 1. Keep EXACTLY the same woman, the same smile, the same phone, clothes, light, sky, ambulance door, house and framing.\r\n\r\nChange only one small thing in the background: at the window of the third floor beside her head the white curtain is CLOSED now, it hangs straight and covers the whole window, and nobody is seen there. The house stays softly out of focus.\r\n\r\nReal 35mm film still, natural light, visible grain, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_165623_89f194c7-f9fe-4808-b89a-745f310bbcac.png",
+      "status": "completed"
+    }
+  ]
+}

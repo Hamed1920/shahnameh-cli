@@ -1,0 +1,61 @@
+{
+  "jobId": "J-20261228-EB1",
+  "parentJobId": null,
+  "hfJobId": "01a2bdb3-fe41-752c-b6a0-8b1bbb72034a",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 07B_v3",
+  "target": "PP-EP002-SC020-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 07B_v3 | SLOWLY, UNCLE\nDURATION 12 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe old husband — <<<image_1>>>\nThe old wife, headscarf and pale shawl — <<<image_2>>>\nField officer A, navy jacket — <<<image_3>>>\nField officer B, charcoal jacket — <<<image_4>>>\n\nPLACES\nThe street door of the house — <<<image_5>>>\nThe entrance hall — <<<image_6>>>\n\nSTART BLOCK\n\nSITUATION\nThe two policemen bring the old couple of the ground floor out. The old people are slow and frightened, the policemen have no time and hide it: they are gentle, like sons, but their eyes run up the stairs behind them. We always recognize the two faces from the garbage truck. The wife keeps her pale shawl on. The electricity still works.\n\nCAMERA\nHandheld for the whole block, by an operator who is physically inside the scene and under the same stress as the people. The camera is on his shoulder, it breathes, walks, runs, bumps, arrives a moment late, loses a face and finds it again, reframes and refocuses by itself, pans quickly from one person to the other when something happens. It is always close, in the middle of the people, never watching from outside. No tripod, no locked frame, no gimbal float, no slow motion. Different lenses from shot to shot as written.\n\nACTING\nThis is a real secret police operation and everybody knows that people can die in the next minutes. Fast shallow breath, sweat, eyes that check doors and stairs, quick unfinished gestures, whispered or swallowed words, hands that are not quite steady. Everybody does something in every second. Nobody strolls, nobody poses, nobody stands and waits, nobody looks into the lens.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nSHOTS\n2 shots, 1 hard cut, in exactly this order and at these times.\n\nSHOT 07B-01 | 00–06s | THROUGH THE HALL\n28mm, handheld, the camera walks backward through the narrow hall toward the street door, right in front of the four. B half carries the old wife, her arm around his neck, whispers to her. A has the old man under the arm and looks back up the stairs. The camera pans from the shaking stick up to the frightened old face, to the wife who reaches back for her husband, to B who takes her hand.\n\nSHOT 07B-02 | 06–12s | THE STEP\n40mm, the camera goes out with them through the iron door, turns and is now behind them, at their shoulders. The foot of the old man misses the step, he falls forward, A catches him with his whole body, their faces almost touch. The old man looks him in the eyes, scared; A finds a smile and says his line. The old man nods. They hurry on into the dark along the wall, the camera follows.\n\nSOUND\nA stick on marble, shuffling slippers, four breaths, an iron door, a stumble, cloth. NO MUSIC. NO DIALOGUE EXCEPT ONE LINE, in SHOT 07B-02: field officer A says softly, out of breath, in Turkish: {Yavaş amca, tuttum seni.}\n\nEND BLOCK",
+  "basePrompt": "PLAN 07B_v3 | SLOWLY, UNCLE\nDURATION 12 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe old husband — @CHR-017/V01\nThe old wife, headscarf and pale shawl — @CHR-018/V01\nField officer A, navy jacket — @CHR-009/V02\nField officer B, charcoal jacket — @CHR-010/V02\n\nPLACES\nThe street door of the house — @LOC-002/V01\nThe entrance hall — @LOC-003/V01\n\nSTART BLOCK\n\nSITUATION\nThe two policemen bring the old couple of the ground floor out. The old people are slow and frightened, the policemen have no time and hide it: they are gentle, like sons, but their eyes run up the stairs behind them. We always recognize the two faces from the garbage truck. The wife keeps her pale shawl on. The electricity still works.\n\nCAMERA\nHandheld for the whole block, by an operator who is physically inside the scene and under the same stress as the people. The camera is on his shoulder, it breathes, walks, runs, bumps, arrives a moment late, loses a face and finds it again, reframes and refocuses by itself, pans quickly from one person to the other when something happens. It is always close, in the middle of the people, never watching from outside. No tripod, no locked frame, no gimbal float, no slow motion. Different lenses from shot to shot as written.\n\nACTING\nThis is a real secret police operation and everybody knows that people can die in the next minutes. Fast shallow breath, sweat, eyes that check doors and stairs, quick unfinished gestures, whispered or swallowed words, hands that are not quite steady. Everybody does something in every second. Nobody strolls, nobody poses, nobody stands and waits, nobody looks into the lens.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nSHOTS\n2 shots, 1 hard cut, in exactly this order and at these times.\n\nSHOT 07B-01 | 00–06s | THROUGH THE HALL\n28mm, handheld, the camera walks backward through the narrow hall toward the street door, right in front of the four. B half carries the old wife, her arm around his neck, whispers to her. A has the old man under the arm and looks back up the stairs. The camera pans from the shaking stick up to the frightened old face, to the wife who reaches back for her husband, to B who takes her hand.\n\nSHOT 07B-02 | 06–12s | THE STEP\n40mm, the camera goes out with them through the iron door, turns and is now behind them, at their shoulders. The foot of the old man misses the step, he falls forward, A catches him with his whole body, their faces almost touch. The old man looks him in the eyes, scared; A finds a smile and says his line. The old man nods. They hurry on into the dark along the wall, the camera follows.\n\nSOUND\nA stick on marble, shuffling slippers, four breaths, an iron door, a stumble, cloth. NO MUSIC. NO DIALOGUE EXCEPT ONE LINE, in SHOT 07B-02: field officer A says softly, out of breath, in Turkish: {Yavaş amca, tuttum seni.}\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 12,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-017/V01",
+    "@CHR-018/V01",
+    "@CHR-009/V02",
+    "@CHR-010/V02",
+    "@LOC-002/V01",
+    "@LOC-003/V01"
+  ],
+  "sentRefs": [
+    "@CHR-017/V01",
+    "@CHR-018/V01",
+    "@CHR-009/V02",
+    "@CHR-010/V02",
+    "@LOC-002/V01",
+    "@LOC-003/V01"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-04T17:31:40.732Z",
+  "createdAt": "2026-12-28T17:31:47.271Z",
+  "costCredits": null,
+  "costUsd": 1.4124,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bdb3-fe41-752c-b6a0-8b1bbb72034a/b98264d8-3ac8-4b94-9cc0-c30b83a33b8d.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bdb3-fe41-752c-b6a0-8b1bbb72034a",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bdb3-fe41-752c-b6a0-8b1bbb72034a/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bdb3-fe41-752c-b6a0-8b1bbb72034a/cancel",
+    "expires_at": "2027-01-04T17:31:40.732139+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bdb3-fe41-752c-b6a0-8b1bbb72034a/b98264d8-3ac8-4b94-9cc0-c30b83a33b8d.mp4"
+    }
+  }
+}

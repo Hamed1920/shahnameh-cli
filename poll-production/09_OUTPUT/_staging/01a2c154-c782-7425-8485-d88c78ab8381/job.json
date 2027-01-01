@@ -1,0 +1,70 @@
+{
+  "jobId": "J-20261229-R9Q",
+  "parentJobId": "J-20261228-W06",
+  "hfJobId": "01a2c154-c782-7425-8485-d88c78ab8381",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 05A_v3",
+  "target": "PP-EP002-SC013-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 05A_v3 | SELECTED\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe man in Berlin — <<<image_1>>>\nThe man in Moscow — <<<image_2>>>\nThe man in London — <<<image_3>>>\nThe man in Brussels — <<<image_4>>>\nThe man in Istanbul — <<<image_5>>>\n\nALREADY FILMED, for continuity only\nBerlin — <<<image_6>>>\nMoscow — <<<image_7>>>\nLondon — <<<image_8>>>\nBrussels — <<<image_9>>>\nIstanbul — <<<image_10>>>\n\nSTART BLOCK\n\nSITUATION\nSecret surveillance of one man over many years in five countries. He is always the same man, he does something ordinary and does not know that he is watched, except in the last city. Real moving life around him, people cross in front of the lens.\n\nCAMERA\nEvery city is filmed by a hidden photographer with a long 100-400 mm zoom lens held in the hands. The picture trembles all the time as it does at the long end of a lens, he breathes, he searches. Every shot goes the same way without a cut: first a WIDE view in which the city is recognized at once and the man is small among people; then the lens ZOOMS IN fast and unevenly toward his face, overshoots, loses him, finds him, the focus hunts and snaps sharp on his face; the face fills the frame; a camera shutter clicks and in that instant the picture FREEZES completely for the last half second. Somebody is choosing him, somebody is taking his picture.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nSHOTS\n5 shots, 4 hard cuts, in exactly this order and at these times.\n\nSHOT 05A-01 | 00–03s | BERLIN\nWide: the Brandenburg Gate, a yellow bus, cyclists, he waits at the curb in the dark coat, small. Fast shaky zoom to his face in profile, collar in the wind. Shutter, freeze.\n\nSHOT 05A-02 | 03–06s | MOSCOW\nWide: the colored domes of Saint Basil in falling snow, a kiosk, he stands in the green parka with a paper cup. A dark shoulder blocks the lens, the zoom pushes past it to his face, steam from his mouth. Shutter, freeze.\n\nSHOT 05A-03 | 06–09s | LONDON\nWide: Big Ben, a red double-decker bus, rain, umbrellas, he walks fast in the beige coat. The lens pans with him and zooms in, an umbrella covers him, then his wet face. Shutter, freeze.\n\nSHOT 05A-04 | 09–12s | BRUSSELS\nWide: the Grand Place with the Town Hall tower and the golden houses at dusk, he sits at a cafe table in the brown jacket. Fast shaky zoom to his face as he looks sideways. Shutter, freeze.\n\nSHOT 05A-05 | 12–15s | ISTANBUL\nWide: a crowded ferry pier, mosque and minarets, gulls, he walks in the tan jacket in the crowd. The zoom hunts for him between heads, reaches his face, and he turns and looks almost into the lens. Shutter, freeze.\n\nSOUND\nReal sound of each city, very close the breath of the photographer, the motor of the lens, and one hard camera shutter at each freeze. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 05A_v3 | SELECTED\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe man in Berlin — @CHR-012/V01\nThe man in Moscow — @CHR-012/V02\nThe man in London — @CHR-012/V03\nThe man in Brussels — @CHR-012/V04\nThe man in Istanbul — @CHR-012/V05\n\nALREADY FILMED, for continuity only\nBerlin — @REF-004/V17\nMoscow — @REF-004/V16\nLondon — @REF-004/V15\nBrussels — @REF-004/V18\nIstanbul — @REF-001/V36\n\nSTART BLOCK\n\nSITUATION\nSecret surveillance of one man over many years in five countries. He is always the same man, he does something ordinary and does not know that he is watched, except in the last city. Real moving life around him, people cross in front of the lens.\n\nCAMERA\nEvery city is filmed by a hidden photographer with a long 100-400 mm zoom lens held in the hands. The picture trembles all the time as it does at the long end of a lens, he breathes, he searches. Every shot goes the same way without a cut: first a WIDE view in which the city is recognized at once and the man is small among people; then the lens ZOOMS IN fast and unevenly toward his face, overshoots, loses him, finds him, the focus hunts and snaps sharp on his face; the face fills the frame; a camera shutter clicks and in that instant the picture FREEZES completely for the last half second. Somebody is choosing him, somebody is taking his picture.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nSHOTS\n5 shots, 4 hard cuts, in exactly this order and at these times.\n\nSHOT 05A-01 | 00–03s | BERLIN\nWide: the Brandenburg Gate, a yellow bus, cyclists, he waits at the curb in the dark coat, small. Fast shaky zoom to his face in profile, collar in the wind. Shutter, freeze.\n\nSHOT 05A-02 | 03–06s | MOSCOW\nWide: the colored domes of Saint Basil in falling snow, a kiosk, he stands in the green parka with a paper cup. A dark shoulder blocks the lens, the zoom pushes past it to his face, steam from his mouth. Shutter, freeze.\n\nSHOT 05A-03 | 06–09s | LONDON\nWide: Big Ben, a red double-decker bus, rain, umbrellas, he walks fast in the beige coat. The lens pans with him and zooms in, an umbrella covers him, then his wet face. Shutter, freeze.\n\nSHOT 05A-04 | 09–12s | BRUSSELS\nWide: the Grand Place with the Town Hall tower and the golden houses at dusk, he sits at a cafe table in the brown jacket. Fast shaky zoom to his face as he looks sideways. Shutter, freeze.\n\nSHOT 05A-05 | 12–15s | ISTANBUL\nWide: a crowded ferry pier, mosque and minarets, gulls, he walks in the tan jacket in the crowd. The zoom hunts for him between heads, reaches his face, and he turns and looks almost into the lens. Shutter, freeze.\n\nSOUND\nReal sound of each city, very close the breath of the photographer, the motor of the lens, and one hard camera shutter at each freeze. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "1080p"
+  },
+  "refs": [
+    "@CHR-012/V01",
+    "@CHR-012/V02",
+    "@CHR-012/V03",
+    "@CHR-012/V04",
+    "@CHR-012/V05",
+    "@REF-004/V17",
+    "@REF-004/V16",
+    "@REF-004/V15",
+    "@REF-004/V18",
+    "@REF-001/V36"
+  ],
+  "sentRefs": [
+    "@CHR-012/V01",
+    "@CHR-012/V02",
+    "@CHR-012/V03",
+    "@CHR-012/V04",
+    "@CHR-012/V05",
+    "@REF-004/V17",
+    "@REF-004/V16",
+    "@REF-004/V15",
+    "@REF-004/V18",
+    "@REF-001/V36"
+  ],
+  "convertedFrom": "01a2bdae-23ae-7e01-afc1-2027f35eb654",
+  "finalVersion": 1,
+  "fromAttempt": 3,
+  "createdAt": "2026-12-29T10:26:48.337Z",
+  "costCredits": null,
+  "costUsd": 6.844,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c154-c782-7425-8485-d88c78ab8381/226413c4-6231-40bf-ad39-db2c0a0d53f7.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c154-c782-7425-8485-d88c78ab8381",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c154-c782-7425-8485-d88c78ab8381/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c154-c782-7425-8485-d88c78ab8381/cancel",
+    "expires_at": "2027-01-05T10:26:45.723674+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c154-c782-7425-8485-d88c78ab8381/226413c4-6231-40bf-ad39-db2c0a0d53f7.mp4"
+    }
+  }
+}

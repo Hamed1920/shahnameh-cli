@@ -1,0 +1,85 @@
+{
+  "jobId": "J-20261230-XAI",
+  "parentJobId": null,
+  "hfJobId": "41136dd5-26d3-4adc-b052-9375e13e7c65",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Chief From The Front",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_myahyclciajn1",
+    "genId": "gmyai2z4w67h",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Chief From The Front",
+      "description": "General framing guides: the chief in the car seen from the front, face visible"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "A new film frame of the same scene, seen from a new camera position.\r\n\r\nPicture 1 is only for the car: a black sedan at the kerb, early morning. Do not copy its framing. Picture 2 is the man: exactly this face, silver-white hair, brown-grey wool coat, black scarf.\r\n\r\nNEW CAMERA: outside the car, beside the front door, at the height of the window, looking diagonally BACK along the side of the car into the open rear side window. The old man on the rear seat has turned his head to the window and towards us: we see his face FULLY FROM THE FRONT, both eyes clearly visible, tired, wise, calm. No shadow lies on his face: soft clean early morning light falls evenly on the whole face, hair and eyes. The window glass is completely down. The black car body and the door run away at the edges of the picture, behind it, soft, the quiet morning street with grey apartment houses.\r\n\r\n28mm lens, near, medium close-up through the window. Real 35mm film still, natural light only, real old skin with pores, visible grain, natural restrained color, no glow, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.",
+  "basePrompt": "A new film frame of the same scene, seen from a new camera position.\r\n\r\nPicture 1 is only for the car: a black sedan at the kerb, early morning. Do not copy its framing. Picture 2 is the man: exactly this face, silver-white hair, brown-grey wool coat, black scarf.\r\n\r\nNEW CAMERA: outside the car, beside the front door, at the height of the window, looking diagonally BACK along the side of the car into the open rear side window. The old man on the rear seat has turned his head to the window and towards us: we see his face FULLY FROM THE FRONT, both eyes clearly visible, tired, wise, calm. No shadow lies on his face: soft clean early morning light falls evenly on the whole face, hair and eyes. The window glass is completely down. The black car body and the door run away at the edges of the picture, behind it, soft, the quiet morning street with grey apartment houses.\r\n\r\n28mm lens, near, medium close-up through the window. Real 35mm film still, natural light only, real old skin with pores, visible grain, natural restrained color, no glow, no text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_myahyclciajn1/u10",
+    "studio:ss_myahyclciajn1/u11"
+  ],
+  "sentRefs": [
+    "studio:ss_myahyclciajn1/u10",
+    "studio:ss_myahyclciajn1/u11"
+  ],
+  "createdAt": "2026-12-30T19:01:39.011Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_190113_41136dd5-26d3-4adc-b052-9375e13e7c65.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T19:01:13.536316Z",
+      "display_name": "Seedream 5.5",
+      "id": "41136dd5-26d3-4adc-b052-9375e13e7c65",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/4f3069c7-d6f8-475e-958a-1a9bcb5d7af9.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "9faaceed-e773-47ea-be82-53973c87b811",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/9faaceed-e773-47ea-be82-53973c87b811.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "8904cc52-e406-465a-a65e-23ec6652fe37",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/8904cc52-e406-465a-a65e-23ec6652fe37.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "A new film frame of the same scene, seen from a new camera position.\r\n\r\nPicture 1 is only for the car: a black sedan at the kerb, early morning. Do not copy its framing. Picture 2 is the man: exactly this face, silver-white hair, brown-grey wool coat, black scarf.\r\n\r\nNEW CAMERA: outside the car, beside the front door, at the height of the window, looking diagonally BACK along the side of the car into the open rear side window. The old man on the rear seat has turned his head to the window and towards us: we see his face FULLY FROM THE FRONT, both eyes clearly visible, tired, wise, calm. No shadow lies on his face: soft clean early morning light falls evenly on the whole face, hair and eyes. The window glass is completely down. The black car body and the door run away at the edges of the picture, behind it, soft, the quiet morning street with grey apartment houses.\r\n\r\n28mm lens, near, medium close-up through the window. Real 35mm film still, natural light only, real old skin with pores, visible grain, natural restrained color, no glow, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_190113_41136dd5-26d3-4adc-b052-9375e13e7c65.png",
+      "status": "completed"
+    }
+  ]
+}

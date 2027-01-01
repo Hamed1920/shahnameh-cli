@@ -1,0 +1,57 @@
+{
+  "jobId": "J-20261230-0KW",
+  "parentJobId": null,
+  "hfJobId": "01a2c614-67ef-7aa0-9ccf-94f04768280e",
+  "provider": "api",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · First Alley Master",
+  "target": "PP-LOC-025-FIRST-ALLEY-MASTER",
+  "isShot": false,
+  "outputFolder": "03_LOCATIONS",
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my9vgupdhqiez",
+    "genId": "gmy9vmyyjkam"
+  },
+  "model": "grok_image_2_0",
+  "prompt": "Picture 1 is the real location of our film, seen from high above. Build the SAME place from a new camera position. Keep every fact of it: the narrow side street on the left, the old corner house with the red awning over two shutters and the lamp-lit black iron door beside them, grey old apartment houses with balconies after it, a row of parked cars farther down on the left, the garden wall, pavement and bare trees on the RIGHT side, the black sedan parked at the RIGHT curb, one silver car parked in front of it, the grey-blue garbage truck farther down at the same RIGHT curb, white street lamps, wet asphalt after rain, black night. Same light, same colors, true blacks, film grain. NEW CAMERA: standing in the roadway a few steps BEHIND the parked black sedan, at the eye height of a standing man, 35mm, looking down the alley in the same direction. In the RIGHT foreground, large, the rear three-quarter of the black sedan of picture 2, tight at the right curb, dark, lights off, plain trunk lid without badge, without letters, without number plate, drops of rain on the paint; through its wet rear window the dark outline of the head and shoulders of an old man in the back seat. In front of the sedan the silver parked car, then the garden wall and trees, and far down at the same right curb the back of the grey-blue garbage truck of picture 3 with one orange warning lamp and two tiny workers. In the LEFT middle distance, across the road: the opening of the narrow side street, then on its corner the old house with the red awning, the two shutters and the lamp-lit iron door; the curb in front of this door is EMPTY; farther down the row of parked cars. The wet road between them is empty. No van, no scooter, no letters, no signs. Photorealistic frame of a 35mm film.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+  "basePrompt": "Picture 1 is the real location of our film, seen from high above. Build the SAME place from a new camera position. Keep every fact of it: the narrow side street on the left, the old corner house with the red awning over two shutters and the lamp-lit black iron door beside them, grey old apartment houses with balconies after it, a row of parked cars farther down on the left, the garden wall, pavement and bare trees on the RIGHT side, the black sedan parked at the RIGHT curb, one silver car parked in front of it, the grey-blue garbage truck farther down at the same RIGHT curb, white street lamps, wet asphalt after rain, black night. Same light, same colors, true blacks, film grain. NEW CAMERA: standing in the roadway a few steps BEHIND the parked black sedan, at the eye height of a standing man, 35mm, looking down the alley in the same direction. In the RIGHT foreground, large, the rear three-quarter of the black sedan of picture 2, tight at the right curb, dark, lights off, plain trunk lid without badge, without letters, without number plate, drops of rain on the paint; through its wet rear window the dark outline of the head and shoulders of an old man in the back seat. In front of the sedan the silver parked car, then the garden wall and trees, and far down at the same right curb the back of the grey-blue garbage truck of picture 3 with one orange warning lamp and two tiny workers. In the LEFT middle distance, across the road: the opening of the narrow side street, then on its corner the old house with the red awning, the two shutters and the lamp-lit iron door; the curb in front of this door is EMPTY; farther down the row of parked cars. The wet road between them is empty. No van, no scooter, no letters, no signs. Photorealistic frame of a 35mm film.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "resolution": "2k"
+  },
+  "refs": [
+    "studio:ss_my9vgupdhqiez/u10",
+    "studio:ss_my9vgupdhqiez/u11",
+    "studio:ss_my9vgupdhqiez/u12"
+  ],
+  "sentRefs": [
+    "studio:ss_my9vgupdhqiez/u10",
+    "studio:ss_my9vgupdhqiez/u11",
+    "studio:ss_my9vgupdhqiez/u12"
+  ],
+  "createdAt": "2026-12-30T08:33:16.477Z",
+  "costCredits": null,
+  "costUsd": 0.077,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c614-67ef-7aa0-9ccf-94f04768280e/ee87385d-aaf4-415c-8ee0-a6b97e177932.png"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c614-67ef-7aa0-9ccf-94f04768280e",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c614-67ef-7aa0-9ccf-94f04768280e/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c614-67ef-7aa0-9ccf-94f04768280e/cancel",
+    "expires_at": "2027-01-06T08:33:07.390544+00:00",
+    "images": [
+      {
+        "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c614-67ef-7aa0-9ccf-94f04768280e/ee87385d-aaf4-415c-8ee0-a6b97e177932.png"
+      }
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "jobId": "J-20261229-ARE",
+  "parentJobId": "J-20261229-TX1",
+  "hfJobId": "01a2c159-8a37-758a-bb9e-d88a92c8e7e1",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 05D_v2",
+  "target": "PP-EP002-SC014-SH0040",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 05D_v2 | FROM WINDOW TO WINDOW\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nTHERMAL PICTURES OF OUR PLACE\nThese pictures show our real city, alley and house as this thermal camera sees them: buildings, positions, colors, texture. Film them as living, moving film with a moving camera. Never show them as still photographs, sheets or grids.\nThe window of the family, wall, chimney, distance — <<<image_1>>>\nOnly how a grown man glows — <<<image_2>>>\n\nSTART BLOCK\n\nSITUATION\nNight. A watcher on the roof on the other side of the alley follows the middle floor of an old apartment house with a very long thermal lens. First the window of a family, then the wall, then the window of the suspects. Everything is seen from outside, from far away, through old window frames, thin curtains and the bars of a balcony railing. The walls are closed and solid, with plaster cracks, a drain pipe and an air conditioner that glows a little.\n\nTHERMAL STYLE\nFull-frame thermal surveillance image in an inferno heat palette. Cold areas are near-black indigo and deep violet. Warm areas go from magenta-red to burning orange, and the hottest cores are bright yellow. No other colors in the heat image.\nPeople are soft glowing heat silhouettes: hottest in the head and chest, cooler toward hands and feet, edges blurred and bleeding into the dark. No faces, no eyes, no hair detail, no skin tone, no fabric texture. Adult and child are told apart only by size and posture.\nBuildings: dark violet roofs, walls in dim orange, windows glowing yellow-orange, street lamps and car engines as small hot points, faint warm reflections on wet asphalt.\nImage texture: long-lens sensor softness, fine horizontal scan lines, light sensor noise, slight heat shimmer. Natural human movement, feet on the floor.\nOverlay: one very thin pale cyan frame line with small corner marks and tiny crosshair ticks. No box in the middle, no diagonal line, no text, no numbers, no logos.\nIt must look like a real image from a real military long-range camera on a police drone or a far roof, filmed in a real city.\n\nAVOID\nGrey or white-hot monochrome, green night vision, rainbow palette, visible faces, X-ray or skeleton look, flat vector silhouettes, hard cut-out edges, cartoon, diagram or infographic look, a wall cut open like a dolls' house, readable text.\nEVERY shot is a thermal picture from its first to its last frame. It never turns into a normal night picture.\n\nCAMERA\nA 600 mm long lens, compressed and shallow, hand-guided on a roof edge: it trembles, breathes, hunts for focus. The blurred edge of a chimney and bare branches slide through the foreground.\n\nSHOTS\nOne unbroken shot, one slow pan from left to right along ONE outer wall. The wall is visible during the whole pan and never dissolves into black emptiness.\n\nSHOT 05D-01 | 00–10s | THE DISTANCE\n00–04s: the family window in its frame, dark violet wall around it. A small child sits at the table and draws, her arm moves. The tall figure of her mother comes from the depth of the room, stops behind her, slowly lays one hand on her head and strokes it once. Two soft glows melt into one.\n04–06s: the lens leaves them and pans slowly to the right over the cold outer wall: a warm drain pipe, plaster cracks, cables, a dark window.\n06–10s: the next lit window in the same wall, the same size, the same old window frame and sill. Behind the glass three grown men, seen from the hips up, cut by the window sill: one stands motionless close to the glass, very hot head and shoulders, two lean over a table; on it a bag, completely cold, a black hole in the heat. The standing man slowly turns his head to the left, toward the wall behind which the family lives. The lens trembles and holds.\n\nSOUND\nWind on a roof, a cable that hums, one quiet breath of the watcher. NO MUSIC. NO DIALOGUE, NO VOICES.\n\nEND BLOCK",
+  "basePrompt": "PLAN 05D_v2 | FROM WINDOW TO WINDOW\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nTHERMAL PICTURES OF OUR PLACE\nThese pictures show our real city, alley and house as this thermal camera sees them: buildings, positions, colors, texture. Film them as living, moving film with a moving camera. Never show them as still photographs, sheets or grids.\nThe window of the family, wall, chimney, distance — @LOC-023/V10\nOnly how a grown man glows — @LOC-023/V11\n\nSTART BLOCK\n\nSITUATION\nNight. A watcher on the roof on the other side of the alley follows the middle floor of an old apartment house with a very long thermal lens. First the window of a family, then the wall, then the window of the suspects. Everything is seen from outside, from far away, through old window frames, thin curtains and the bars of a balcony railing. The walls are closed and solid, with plaster cracks, a drain pipe and an air conditioner that glows a little.\n\nTHERMAL STYLE\nFull-frame thermal surveillance image in an inferno heat palette. Cold areas are near-black indigo and deep violet. Warm areas go from magenta-red to burning orange, and the hottest cores are bright yellow. No other colors in the heat image.\nPeople are soft glowing heat silhouettes: hottest in the head and chest, cooler toward hands and feet, edges blurred and bleeding into the dark. No faces, no eyes, no hair detail, no skin tone, no fabric texture. Adult and child are told apart only by size and posture.\nBuildings: dark violet roofs, walls in dim orange, windows glowing yellow-orange, street lamps and car engines as small hot points, faint warm reflections on wet asphalt.\nImage texture: long-lens sensor softness, fine horizontal scan lines, light sensor noise, slight heat shimmer. Natural human movement, feet on the floor.\nOverlay: one very thin pale cyan frame line with small corner marks and tiny crosshair ticks. No box in the middle, no diagonal line, no text, no numbers, no logos.\nIt must look like a real image from a real military long-range camera on a police drone or a far roof, filmed in a real city.\n\nAVOID\nGrey or white-hot monochrome, green night vision, rainbow palette, visible faces, X-ray or skeleton look, flat vector silhouettes, hard cut-out edges, cartoon, diagram or infographic look, a wall cut open like a dolls' house, readable text.\nEVERY shot is a thermal picture from its first to its last frame. It never turns into a normal night picture.\n\nCAMERA\nA 600 mm long lens, compressed and shallow, hand-guided on a roof edge: it trembles, breathes, hunts for focus. The blurred edge of a chimney and bare branches slide through the foreground.\n\nSHOTS\nOne unbroken shot, one slow pan from left to right along ONE outer wall. The wall is visible during the whole pan and never dissolves into black emptiness.\n\nSHOT 05D-01 | 00–10s | THE DISTANCE\n00–04s: the family window in its frame, dark violet wall around it. A small child sits at the table and draws, her arm moves. The tall figure of her mother comes from the depth of the room, stops behind her, slowly lays one hand on her head and strokes it once. Two soft glows melt into one.\n04–06s: the lens leaves them and pans slowly to the right over the cold outer wall: a warm drain pipe, plaster cracks, cables, a dark window.\n06–10s: the next lit window in the same wall, the same size, the same old window frame and sill. Behind the glass three grown men, seen from the hips up, cut by the window sill: one stands motionless close to the glass, very hot head and shoulders, two lean over a table; on it a bag, completely cold, a black hole in the heat. The standing man slowly turns his head to the left, toward the wall behind which the family lives. The lens trembles and holds.\n\nSOUND\nWind on a roof, a cable that hums, one quiet breath of the watcher. NO MUSIC. NO DIALOGUE, NO VOICES.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 10,
+    "generate_audio": true,
+    "resolution": "1080p"
+  },
+  "refs": [
+    "@LOC-023/V10",
+    "@LOC-023/V11"
+  ],
+  "sentRefs": [
+    "@LOC-023/V10",
+    "@LOC-023/V11"
+  ],
+  "convertedFrom": "01a2c0ec-73d3-7f11-a7e7-793d8913664c",
+  "finalVersion": 1,
+  "fromAttempt": 2,
+  "createdAt": "2026-12-29T10:41:32.266Z",
+  "costCredits": null,
+  "costUsd": 4.563,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c159-8a37-758a-bb9e-d88a92c8e7e1/cb0bf6b0-120a-4a60-a87d-91d91fff55c1.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c159-8a37-758a-bb9e-d88a92c8e7e1",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c159-8a37-758a-bb9e-d88a92c8e7e1/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c159-8a37-758a-bb9e-d88a92c8e7e1/cancel",
+    "expires_at": "2027-01-05T10:41:29.754669+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c159-8a37-758a-bb9e-d88a92c8e7e1/cb0bf6b0-120a-4a60-a87d-91d91fff55c1.mp4"
+    }
+  }
+}

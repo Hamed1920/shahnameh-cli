@@ -1,0 +1,61 @@
+{
+  "jobId": "J-20261228-0YN",
+  "parentJobId": null,
+  "hfJobId": "53dae0a1-4a60-4dc8-a915-bc62a31a9681",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Revision Plates",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my7d3mcs9a894",
+    "genId": "gmy7e7bg0w2s",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Revision Plates"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Night after rain, in front of the street door of the first picture: the same iron-grille door, the same rough grey plaster wall, the same red number plate, two low marble steps. Two plainclothes policemen, the men of the character sheets, help an old couple out of the house gently, like sons helping their parents. The older policeman with stubble, navy field jacket, faces us, his face fully lit by the door lamp, warm and concerned, one hand under the old man's elbow, the other open, showing him the step. The younger policeman with black hair, charcoal field jacket, face clearly visible, holds the old woman's hand. The old man leans on his walking stick, the old woman in headscarf and shawl looks at the policeman with trust. Medium shot at chest height, all four faces readable. No weapons, no masks, no force. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.",
+  "basePrompt": "Night after rain, in front of the street door of the first picture: the same iron-grille door, the same rough grey plaster wall, the same red number plate, two low marble steps. Two plainclothes policemen, the men of the character sheets, help an old couple out of the house gently, like sons helping their parents. The older policeman with stubble, navy field jacket, faces us, his face fully lit by the door lamp, warm and concerned, one hand under the old man's elbow, the other open, showing him the step. The younger policeman with black hair, charcoal field jacket, face clearly visible, holds the old woman's hand. The old man leans on his walking stick, the old woman in headscarf and shawl looks at the policeman with trust. Medium shot at chest height, all four faces readable. No weapons, no masks, no force. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [],
+  "sentRefs": [],
+  "createdAt": "2026-12-28T14:50:19.050Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261228_144953_53dae0a1-4a60-4dc8-a915-bc62a31a9681.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-28T14:49:53.787915Z",
+      "display_name": "Seedream 5.5",
+      "id": "53dae0a1-4a60-4dc8-a915-bc62a31a9681",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/8b9f0f7f-67e5-40f0-a914-49bb8ef0ef9a.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [],
+        "prompt": "Night after rain, in front of the street door of the first picture: the same iron-grille door, the same rough grey plaster wall, the same red number plate, two low marble steps. Two plainclothes policemen, the men of the character sheets, help an old couple out of the house gently, like sons helping their parents. The older policeman with stubble, navy field jacket, faces us, his face fully lit by the door lamp, warm and concerned, one hand under the old man's elbow, the other open, showing him the step. The younger policeman with black hair, charcoal field jacket, face clearly visible, holds the old woman's hand. The old man leans on his walking stick, the old woman in headscarf and shawl looks at the policeman with trust. Medium shot at chest height, all four faces readable. No weapons, no masks, no force. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261228_144953_53dae0a1-4a60-4dc8-a915-bc62a31a9681.png",
+      "status": "completed"
+    }
+  ]
+}

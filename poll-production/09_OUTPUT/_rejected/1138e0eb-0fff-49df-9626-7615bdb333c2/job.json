@@ -1,0 +1,75 @@
+{
+  "jobId": "J-20261230-AN0",
+  "parentJobId": null,
+  "hfJobId": "1138e0eb-0fff-49df-9626-7615bdb333c2",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Girl Window Clean",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_myac5hmqmejyo",
+    "genId": "gmyac5p2qbr2",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Girl Window Clean",
+      "description": "Girl and mother behind the window with the sun drawing"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Edit picture 1. Keep everything EXACTLY as it is: the same old white window, the same wall, the same girl, the same mother, the same hands, the same drawing of the yellow sun, the same light, the same framing.\r\n\r\nChange only one thing: behind the glass at the left, between the white curtain and the mother, there is a dark red shape. Remove it completely and put there only the dark quiet room with a soft green-brown reflection of trees, like at the other side. In the whole picture there is nothing red any more except the burgundy sweater of the mother.\r\n\r\nReal 35mm film still, visible grain.\n\n<<<image_1>>> is an attached reference picture; follow it.",
+  "basePrompt": "Edit picture 1. Keep everything EXACTLY as it is: the same old white window, the same wall, the same girl, the same mother, the same hands, the same drawing of the yellow sun, the same light, the same framing.\r\n\r\nChange only one thing: behind the glass at the left, between the white curtain and the mother, there is a dark red shape. Remove it completely and put there only the dark quiet room with a soft green-brown reflection of trees, like at the other side. In the whole picture there is nothing red any more except the burgundy sweater of the mother.\r\n\r\nReal 35mm film still, visible grain.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_myac5hmqmejyo/u1"
+  ],
+  "sentRefs": [
+    "studio:ss_myac5hmqmejyo/u1"
+  ],
+  "createdAt": "2026-12-30T16:15:38.636Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_161513_1138e0eb-0fff-49df-9626-7615bdb333c2.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T16:15:13.316707Z",
+      "display_name": "Seedream 5.5",
+      "id": "1138e0eb-0fff-49df-9626-7615bdb333c2",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/1fc6fa46-c164-4883-8353-020ec52276b3.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "d2bd9746-6c3a-4f9d-b5f9-2b4ba4c31189",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/d2bd9746-6c3a-4f9d-b5f9-2b4ba4c31189.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Edit picture 1. Keep everything EXACTLY as it is: the same old white window, the same wall, the same girl, the same mother, the same hands, the same drawing of the yellow sun, the same light, the same framing.\r\n\r\nChange only one thing: behind the glass at the left, between the white curtain and the mother, there is a dark red shape. Remove it completely and put there only the dark quiet room with a soft green-brown reflection of trees, like at the other side. In the whole picture there is nothing red any more except the burgundy sweater of the mother.\r\n\r\nReal 35mm film still, visible grain.\n\n<<<image_1>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_161513_1138e0eb-0fff-49df-9626-7615bdb333c2.png",
+      "status": "completed"
+    }
+  ]
+}

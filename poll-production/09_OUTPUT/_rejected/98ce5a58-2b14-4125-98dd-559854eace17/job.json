@@ -1,0 +1,75 @@
+{
+  "jobId": "J-20261230-J15",
+  "parentJobId": null,
+  "hfJobId": "98ce5a58-2b14-4125-98dd-559854eace17",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Client Edits Second",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_myabvmmsphbze",
+    "genId": "gmyabvtvh6xz",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Client Edits Second",
+      "description": "Men at the door, street against the morning sun"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Edit picture 1. Keep EXACTLY the same camera, the same framing, the same street, house, door, awning, scooter, van, parked cars, garbage truck, trees, light and wet asphalt, everything at the same place and size.\r\n\r\nChange only the two men: they are no longer beside the truck. Their orange high-visibility work clothes lie thrown on the wet ground behind the truck, where they stood. The two men have run across the street and now stand at the LEFT at the lamp-lit iron house door under the small lamp, pressed left and right of the door with their backs against the wall, seen small from head to shoes in the correct size for this distance: the first in a plain navy-blue field jacket and black trousers, the second in a plain charcoal-grey field jacket and dark trousers. No badges, no lettering on the clothes. Nobody else.\r\n\r\nReal 35mm film still, night, true blacks, visible grain, no glow, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.",
+  "basePrompt": "Edit picture 1. Keep EXACTLY the same camera, the same framing, the same street, house, door, awning, scooter, van, parked cars, garbage truck, trees, light and wet asphalt, everything at the same place and size.\r\n\r\nChange only the two men: they are no longer beside the truck. Their orange high-visibility work clothes lie thrown on the wet ground behind the truck, where they stood. The two men have run across the street and now stand at the LEFT at the lamp-lit iron house door under the small lamp, pressed left and right of the door with their backs against the wall, seen small from head to shoes in the correct size for this distance: the first in a plain navy-blue field jacket and black trousers, the second in a plain charcoal-grey field jacket and dark trousers. No badges, no lettering on the clothes. Nobody else.\r\n\r\nReal 35mm film still, night, true blacks, visible grain, no glow, no text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_myabvmmsphbze/u1"
+  ],
+  "sentRefs": [
+    "studio:ss_myabvmmsphbze/u1"
+  ],
+  "createdAt": "2026-12-30T16:08:02.510Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_160731_98ce5a58-2b14-4125-98dd-559854eace17.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T16:07:31.948098Z",
+      "display_name": "Seedream 5.5",
+      "id": "98ce5a58-2b14-4125-98dd-559854eace17",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/a29913be-e43a-4a5b-843e-1e0bed9eb63d.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "25487148-cf73-4d31-9186-2255e1eab93d",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/25487148-cf73-4d31-9186-2255e1eab93d.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Edit picture 1. Keep EXACTLY the same camera, the same framing, the same street, house, door, awning, scooter, van, parked cars, garbage truck, trees, light and wet asphalt, everything at the same place and size.\r\n\r\nChange only the two men: they are no longer beside the truck. Their orange high-visibility work clothes lie thrown on the wet ground behind the truck, where they stood. The two men have run across the street and now stand at the LEFT at the lamp-lit iron house door under the small lamp, pressed left and right of the door with their backs against the wall, seen small from head to shoes in the correct size for this distance: the first in a plain navy-blue field jacket and black trousers, the second in a plain charcoal-grey field jacket and dark trousers. No badges, no lettering on the clothes. Nobody else.\r\n\r\nReal 35mm film still, night, true blacks, visible grain, no glow, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_160731_98ce5a58-2b14-4125-98dd-559854eace17.png",
+      "status": "completed"
+    }
+  ]
+}

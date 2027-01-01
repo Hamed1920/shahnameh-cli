@@ -1,0 +1,55 @@
+{
+  "jobId": "J-20261228-BRF",
+  "parentJobId": null,
+  "hfJobId": "01a2bdb6-6a56-7fa0-bb48-2592b982d5b3",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 10C_v2",
+  "target": "PP-EP002-SC027-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 10C_v2 | THEY GO IN\nDURATION 5 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nField officer A, navy jacket — <<<image_1>>>\nField officer B, charcoal jacket — <<<image_2>>>\n\nPLACES\nThe corridor, only for the position of the two doors — <<<image_3>>>\n\nSTART BLOCK\n\nCAMERA\nHandheld for the whole block, by an operator who is physically inside the scene and under the same stress as the people. The camera is on his shoulder, it breathes, walks, runs, bumps, arrives a moment late, loses a face and finds it again, reframes and refocuses by itself, pans quickly from one person to the other when something happens. It is always close, in the middle of the people, never watching from outside. No tripod, no locked frame, no gimbal float, no slow motion. Different lenses from shot to shot as written.\n\nACTING\nThis is a real secret police operation and everybody knows that people can die in the next minutes. Fast shallow breath, sweat, eyes that check doors and stairs, quick unfinished gestures, whispered or swallowed words, hands that are not quite steady. Everybody does something in every second. Nobody strolls, nobody poses, nobody stands and waits, nobody looks into the lens.\n\nDARKNESS\nIt is deep night, also outside. The electricity of the whole house has been cut. Not one lamp works: every ceiling lamp and wall lamp is dead glass, no window glows, no light under a door. The pictures of the place only tell where walls, stairs and doors are; the film is far darker than any of them. The ONLY light is the hand torches of the people, white, narrow and restless, with thin smoke in the beams. Everything outside the beam is really black. Faces appear and disappear as the beams move.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nSHOTS\nOne unbroken shot.\n\nSHOT 10C-01 | 00–05s | IN\n24mm, one unbroken run. The camera is the third man: it runs directly behind officer A and officer B through black smoke, two beams jump over walls and floor. A throws himself with his shoulder against the right door, it flies inward, B squeezes past him, the camera is pulled into the black flat behind them. Shouting, a beam hits a face, cut.\n\nSOUND\nRunning boots, a radio voice without words, wood bursting, shouts. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 10C_v2 | THEY GO IN\nDURATION 5 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nField officer A, navy jacket — @CHR-009/V02\nField officer B, charcoal jacket — @CHR-010/V02\n\nPLACES\nThe corridor, only for the position of the two doors — @LOC-005/V02\n\nSTART BLOCK\n\nCAMERA\nHandheld for the whole block, by an operator who is physically inside the scene and under the same stress as the people. The camera is on his shoulder, it breathes, walks, runs, bumps, arrives a moment late, loses a face and finds it again, reframes and refocuses by itself, pans quickly from one person to the other when something happens. It is always close, in the middle of the people, never watching from outside. No tripod, no locked frame, no gimbal float, no slow motion. Different lenses from shot to shot as written.\n\nACTING\nThis is a real secret police operation and everybody knows that people can die in the next minutes. Fast shallow breath, sweat, eyes that check doors and stairs, quick unfinished gestures, whispered or swallowed words, hands that are not quite steady. Everybody does something in every second. Nobody strolls, nobody poses, nobody stands and waits, nobody looks into the lens.\n\nDARKNESS\nIt is deep night, also outside. The electricity of the whole house has been cut. Not one lamp works: every ceiling lamp and wall lamp is dead glass, no window glows, no light under a door. The pictures of the place only tell where walls, stairs and doors are; the film is far darker than any of them. The ONLY light is the hand torches of the people, white, narrow and restless, with thin smoke in the beams. Everything outside the beam is really black. Faces appear and disappear as the beams move.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nSHOTS\nOne unbroken shot.\n\nSHOT 10C-01 | 00–05s | IN\n24mm, one unbroken run. The camera is the third man: it runs directly behind officer A and officer B through black smoke, two beams jump over walls and floor. A throws himself with his shoulder against the right door, it flies inward, B squeezes past him, the camera is pulled into the black flat behind them. Shouting, a beam hits a face, cut.\n\nSOUND\nRunning boots, a radio voice without words, wood bursting, shouts. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 5,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-009/V02",
+    "@CHR-010/V02",
+    "@LOC-005/V02"
+  ],
+  "sentRefs": [
+    "@CHR-009/V02",
+    "@CHR-010/V02",
+    "@LOC-005/V02"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-04T17:34:07.919Z",
+  "createdAt": "2026-12-28T17:34:11.784Z",
+  "costCredits": null,
+  "costUsd": 0.5885,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bdb6-6a56-7fa0-bb48-2592b982d5b3/b42712f1-4141-4650-b282-027b11b7c494.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bdb6-6a56-7fa0-bb48-2592b982d5b3",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bdb6-6a56-7fa0-bb48-2592b982d5b3/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bdb6-6a56-7fa0-bb48-2592b982d5b3/cancel",
+    "expires_at": "2027-01-04T17:34:07.919451+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bdb6-6a56-7fa0-bb48-2592b982d5b3/b42712f1-4141-4650-b282-027b11b7c494.mp4"
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "jobId": "J-20261230-ELJ",
+  "parentJobId": null,
+  "hfJobId": "f7baeabb-6baa-4d1f-94da-106252bad3c8",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · First Alley",
+  "target": "PP-LOC-026-FIRST-ALLEY",
+  "isShot": false,
+  "outputFolder": "03_LOCATIONS",
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my9vqkylpcrdm",
+    "genId": "gmy9vvkbydgm"
+  },
+  "model": "seedream_5_5",
+  "prompt": "Picture 1 is the real location of our film, seen from high above. Show the SAME place at the same moment from a new camera position. Keep every fact of it: the narrow side street on the left, the old corner house with the short red awning over one shutter and the lamp-lit iron door beside it, the grey old apartment houses after it, a row of parked cars farther down at the LEFT curb, the garden wall, brick pavement and bare trees on the RIGHT side, the black sedan parked at the RIGHT curb, one silver car parked in front of it, the grey-blue garbage truck far away at the same RIGHT curb, white street lamps, wet asphalt after rain, black night. NEW CAMERA: very low, the lens almost on the wet asphalt in the roadway, six meters behind the garbage truck, 18mm, looking in the same direction down the alley. The WHOLE back of the truck of picture 2 towers in the right half at the right curb beside the garden wall: dull dark grey-blue steel with dirt and a little rust at the bottom edge, open loading mouth with black bags, red tail lights, one small orange warning lamp on the roof. Two garbage men work behind it, busy, seen from head to foot, not looking at the camera: on the left the older man of picture 3, orange and navy jacket, NAVY trousers, pushing a big wheeled bin; on the right the younger man of picture 4, orange vest over dark grey-green jacket, dark grey-green trousers, lifting a black bag. On the left the alley runs deep into the distance, parked cars in front of old houses, small street lamps. The sedan and the silver car are behind the camera, not in the picture. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.\n<<<image_4>>> is an attached reference picture; follow it.",
+  "basePrompt": "Picture 1 is the real location of our film, seen from high above. Show the SAME place at the same moment from a new camera position. Keep every fact of it: the narrow side street on the left, the old corner house with the short red awning over one shutter and the lamp-lit iron door beside it, the grey old apartment houses after it, a row of parked cars farther down at the LEFT curb, the garden wall, brick pavement and bare trees on the RIGHT side, the black sedan parked at the RIGHT curb, one silver car parked in front of it, the grey-blue garbage truck far away at the same RIGHT curb, white street lamps, wet asphalt after rain, black night. NEW CAMERA: very low, the lens almost on the wet asphalt in the roadway, six meters behind the garbage truck, 18mm, looking in the same direction down the alley. The WHOLE back of the truck of picture 2 towers in the right half at the right curb beside the garden wall: dull dark grey-blue steel with dirt and a little rust at the bottom edge, open loading mouth with black bags, red tail lights, one small orange warning lamp on the roof. Two garbage men work behind it, busy, seen from head to foot, not looking at the camera: on the left the older man of picture 3, orange and navy jacket, NAVY trousers, pushing a big wheeled bin; on the right the younger man of picture 4, orange vest over dark grey-green jacket, dark grey-green trousers, lifting a black bag. On the left the alley runs deep into the distance, parked cars in front of old houses, small street lamps. The sedan and the silver car are behind the camera, not in the picture. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_my9vqkylpcrdm/u6",
+    "studio:ss_my9vqkylpcrdm/u7",
+    "studio:ss_my9vqkylpcrdm/u8",
+    "studio:ss_my9vqkylpcrdm/u9"
+  ],
+  "sentRefs": [
+    "studio:ss_my9vqkylpcrdm/u6",
+    "studio:ss_my9vqkylpcrdm/u7",
+    "studio:ss_my9vqkylpcrdm/u8",
+    "studio:ss_my9vqkylpcrdm/u9"
+  ],
+  "createdAt": "2026-12-30T08:40:22.462Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_083941_f7baeabb-6baa-4d1f-94da-106252bad3c8.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T08:39:41.344915Z",
+      "display_name": "Seedream 5.5",
+      "id": "f7baeabb-6baa-4d1f-94da-106252bad3c8",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/c17bf4c1-d9f7-43e0-af26-2a86c954a07d.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "7fe9b25c-946a-4482-aad4-fbcfefc8f5b4",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/7fe9b25c-946a-4482-aad4-fbcfefc8f5b4.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "65921bf1-45bc-49c4-abf2-e9a5d5ed4599",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/65921bf1-45bc-49c4-abf2-e9a5d5ed4599.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "53a610cf-c97f-4298-8a6b-7a993eb487fe",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/53a610cf-c97f-4298-8a6b-7a993eb487fe.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "a5b70482-47d2-467f-aaf0-208b8821055b",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/a5b70482-47d2-467f-aaf0-208b8821055b.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Picture 1 is the real location of our film, seen from high above. Show the SAME place at the same moment from a new camera position. Keep every fact of it: the narrow side street on the left, the old corner house with the short red awning over one shutter and the lamp-lit iron door beside it, the grey old apartment houses after it, a row of parked cars farther down at the LEFT curb, the garden wall, brick pavement and bare trees on the RIGHT side, the black sedan parked at the RIGHT curb, one silver car parked in front of it, the grey-blue garbage truck far away at the same RIGHT curb, white street lamps, wet asphalt after rain, black night. NEW CAMERA: very low, the lens almost on the wet asphalt in the roadway, six meters behind the garbage truck, 18mm, looking in the same direction down the alley. The WHOLE back of the truck of picture 2 towers in the right half at the right curb beside the garden wall: dull dark grey-blue steel with dirt and a little rust at the bottom edge, open loading mouth with black bags, red tail lights, one small orange warning lamp on the roof. Two garbage men work behind it, busy, seen from head to foot, not looking at the camera: on the left the older man of picture 3, orange and navy jacket, NAVY trousers, pushing a big wheeled bin; on the right the younger man of picture 4, orange vest over dark grey-green jacket, dark grey-green trousers, lifting a black bag. On the left the alley runs deep into the distance, parked cars in front of old houses, small street lamps. The sedan and the silver car are behind the camera, not in the picture. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.\n<<<image_4>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_083941_f7baeabb-6baa-4d1f-94da-106252bad3c8.png",
+      "status": "completed"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "jobId": "J-20261230-776",
+  "parentJobId": null,
+  "hfJobId": "b37f0526-af4d-4668-885d-22208b54422c",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Officers And Car Leaving",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_myacroyevnhn3",
+    "genId": "gmyad60n1vu9",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Officers And Car Leaving",
+      "description": "Two officers take off the garbage clothes each in his own way, and the chief car leaving behind the running children"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Edit picture 1. Keep EXACTLY the same camera, the same corridor, walls, floor, lamps, the staircase at the end, the woman who comes down, same size, same pose, the same CLOSED brown-red door in the right foreground, the same light.\r\n\r\nChange only the shoes: the pair of small pink floral children's shoes with velcro stands directly in front of the closed door, side by side and parallel, turned by 90 degrees: their TOES POINT TO THE DOOR and nearly touch it, the heels point away from the door into the corridor. We see them from the side and a little from behind.\r\n\r\nReal 35mm film still, night, true blacks, visible grain, no glow, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.",
+  "basePrompt": "Edit picture 1. Keep EXACTLY the same camera, the same corridor, walls, floor, lamps, the staircase at the end, the woman who comes down, same size, same pose, the same CLOSED brown-red door in the right foreground, the same light.\r\n\r\nChange only the shoes: the pair of small pink floral children's shoes with velcro stands directly in front of the closed door, side by side and parallel, turned by 90 degrees: their TOES POINT TO THE DOOR and nearly touch it, the heels point away from the door into the corridor. We see them from the side and a little from behind.\r\n\r\nReal 35mm film still, night, true blacks, visible grain, no glow, no text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_myacroyevnhn3/u23"
+  ],
+  "sentRefs": [
+    "studio:ss_myacroyevnhn3/u23"
+  ],
+  "createdAt": "2026-12-30T16:43:51.127Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_164325_b37f0526-af4d-4668-885d-22208b54422c.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T16:43:25.672174Z",
+      "display_name": "Seedream 5.5",
+      "id": "b37f0526-af4d-4668-885d-22208b54422c",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/fe23e4a6-1bc0-417d-9dd5-464fa6d1df75.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "fc659c08-aa8f-48f3-8d74-30ba64084217",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/fc659c08-aa8f-48f3-8d74-30ba64084217.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Edit picture 1. Keep EXACTLY the same camera, the same corridor, walls, floor, lamps, the staircase at the end, the woman who comes down, same size, same pose, the same CLOSED brown-red door in the right foreground, the same light.\r\n\r\nChange only the shoes: the pair of small pink floral children's shoes with velcro stands directly in front of the closed door, side by side and parallel, turned by 90 degrees: their TOES POINT TO THE DOOR and nearly touch it, the heels point away from the door into the corridor. We see them from the side and a little from behind.\r\n\r\nReal 35mm film still, night, true blacks, visible grain, no glow, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_164325_b37f0526-af4d-4668-885d-22208b54422c.png",
+      "status": "completed"
+    }
+  ]
+}

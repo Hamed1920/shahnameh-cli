@@ -1,0 +1,63 @@
+{
+  "jobId": "J-20261228-II9",
+  "parentJobId": null,
+  "hfJobId": "01a2bd2b-4286-7db0-b3b4-f32a518d1e06",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 07C_v1",
+  "target": "PP-EP002-SC018-SH0020",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 07C_v1 | NOT A COURIER\nDURATION 13 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture shows how that shot looks. Film it as living, moving film: the same camera position, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 07C-01 — <<<image_6>>>\nSHOT 07C-02 — <<<image_7>>>\nSHOT 07C-03 — <<<image_7>>>\n\nCHARACTER REFERENCES\nThe agent, disguised as a courier — <<<image_1>>>\nThe agent without the disguise — <<<image_2>>>\n\nLOCATION REFERENCES\nThe entrance hall — <<<image_3>>>\nThe upper landing — <<<image_4>>>\n\nPROP REFERENCES\nThe pizza box — <<<image_5>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nWe see clearly that the pizza courier is a policewoman. She is the same woman in all three shots, her face visible. First she wears the black courier jacket and carries the helmet and the pizza box. On the landing she takes the courier clothes off and leaves them there with the pizza. Under the jacket she wears a graphite knitted sweater and a small earpiece. After that she never has the jacket, the helmet or the pizza any more. She has come to save people: quick, quiet, careful, never threatening. No weapon.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nNight. Weak ceiling lamps, tired yellowish walls, marble. Neutral dark grade, deep translucent blacks, restrained color, fine-to-medium grain, no lens flare, no glow. Normal 40mm-equivalent lens, faces always readable.\nExposure stays fixed inside each shot.\n\nCAMERA RHYTHM\n3 shots, 2 hard cuts, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 07C-01 | 00–03s | INSIDE\nREFS: <<<image_6>>>, <<<image_1>>>, <<<image_3>>>, <<<image_5>>>\nThe picture is used only for the hall and the camera direction: looking toward the iron-grille street door, mailboxes on the right wall. Its people are not in this shot and the lamp is on. The street door opens, the courier comes in from the night with the pizza box, helmet under her arm, walks toward us and past the lens. The door falls shut. Her face changes: the courier is gone, she is alert.\n\nSHOT 07C-02 | 03–09s | THE CHANGE\nREFS: <<<image_7>>>, <<<image_1>>>, <<<image_2>>>, <<<image_4>>>, <<<image_5>>>\nMedium shot on the upper landing. She sets the pizza box down on the floor beside the wall and puts the helmet on it. She opens the zipper, pulls the black courier jacket off her shoulders and arms and drops it on the box. Now she stands there in the graphite sweater, pushes the earpiece into her ear and listens for one second down the stairs.\n\nSHOT 07C-03 | 09–13s | THE KNOCK\nREFS: <<<image_7>>>, <<<image_2>>>, <<<image_4>>>\nMedium close, side view at the brown apartment door. In her sweater she steps to the door, knocks very softly, twice, with one knuckle, puts her palm flat on the wood and waits, her face close to the door, worried for the people behind it. A lock turns. Cut.\n\nSOUND\nAn iron door, steps on marble, a box on stone, one long zipper, a jacket falling, two soft knocks, a lock. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 07C_v1 | NOT A COURIER\nDURATION 13 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture shows how that shot looks. Film it as living, moving film: the same camera position, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 07C-01 — @REF-002/V38\nSHOT 07C-02 — @REF-004/V21\nSHOT 07C-03 — @REF-004/V21\n\nCHARACTER REFERENCES\nThe agent, disguised as a courier — @CHR-002/V01\nThe agent without the disguise — @CHR-002/V02\n\nLOCATION REFERENCES\nThe entrance hall — @LOC-003/V01\nThe upper landing — @LOC-006/V01\n\nPROP REFERENCES\nThe pizza box — @PRP-005/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nWe see clearly that the pizza courier is a policewoman. She is the same woman in all three shots, her face visible. First she wears the black courier jacket and carries the helmet and the pizza box. On the landing she takes the courier clothes off and leaves them there with the pizza. Under the jacket she wears a graphite knitted sweater and a small earpiece. After that she never has the jacket, the helmet or the pizza any more. She has come to save people: quick, quiet, careful, never threatening. No weapon.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nNight. Weak ceiling lamps, tired yellowish walls, marble. Neutral dark grade, deep translucent blacks, restrained color, fine-to-medium grain, no lens flare, no glow. Normal 40mm-equivalent lens, faces always readable.\nExposure stays fixed inside each shot.\n\nCAMERA RHYTHM\n3 shots, 2 hard cuts, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 07C-01 | 00–03s | INSIDE\nREFS: @REF-002/V38, @CHR-002/V01, @LOC-003/V01, @PRP-005/V01\nThe picture is used only for the hall and the camera direction: looking toward the iron-grille street door, mailboxes on the right wall. Its people are not in this shot and the lamp is on. The street door opens, the courier comes in from the night with the pizza box, helmet under her arm, walks toward us and past the lens. The door falls shut. Her face changes: the courier is gone, she is alert.\n\nSHOT 07C-02 | 03–09s | THE CHANGE\nREFS: @REF-004/V21, @CHR-002/V01, @CHR-002/V02, @LOC-006/V01, @PRP-005/V01\nMedium shot on the upper landing. She sets the pizza box down on the floor beside the wall and puts the helmet on it. She opens the zipper, pulls the black courier jacket off her shoulders and arms and drops it on the box. Now she stands there in the graphite sweater, pushes the earpiece into her ear and listens for one second down the stairs.\n\nSHOT 07C-03 | 09–13s | THE KNOCK\nREFS: @REF-004/V21, @CHR-002/V02, @LOC-006/V01\nMedium close, side view at the brown apartment door. In her sweater she steps to the door, knocks very softly, twice, with one knuckle, puts her palm flat on the wood and waits, her face close to the door, worried for the people behind it. A lock turns. Cut.\n\nSOUND\nAn iron door, steps on marble, a box on stone, one long zipper, a jacket falling, two soft knocks, a lock. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 13,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-002/V01",
+    "@CHR-002/V02",
+    "@LOC-003/V01",
+    "@LOC-006/V01",
+    "@PRP-005/V01",
+    "@REF-002/V38",
+    "@REF-004/V21"
+  ],
+  "sentRefs": [
+    "@CHR-002/V01",
+    "@CHR-002/V02",
+    "@LOC-003/V01",
+    "@LOC-006/V01",
+    "@PRP-005/V01",
+    "@REF-002/V38",
+    "@REF-004/V21"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-04T15:02:25.174Z",
+  "createdAt": "2026-12-28T15:02:36.711Z",
+  "costCredits": null,
+  "costUsd": 1.5301,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd2b-4286-7db0-b3b4-f32a518d1e06/693aef69-c60a-45c3-979a-f3c8f2e62b67.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bd2b-4286-7db0-b3b4-f32a518d1e06",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bd2b-4286-7db0-b3b4-f32a518d1e06/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bd2b-4286-7db0-b3b4-f32a518d1e06/cancel",
+    "expires_at": "2027-01-04T15:02:25.174245+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd2b-4286-7db0-b3b4-f32a518d1e06/693aef69-c60a-45c3-979a-f3c8f2e62b67.mp4"
+    }
+  }
+}

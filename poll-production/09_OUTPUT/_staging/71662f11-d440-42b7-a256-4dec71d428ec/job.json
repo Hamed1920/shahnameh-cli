@@ -1,0 +1,75 @@
+{
+  "jobId": "J-20261230-QUI",
+  "parentJobId": null,
+  "hfJobId": "71662f11-d440-42b7-a256-4dec71d428ec",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Night Street Without People",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_myaih9yrhkin7",
+    "genId": "gmyaihkfi1o9",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Night Street Without People",
+      "description": "Map of the night street, empty, scooter and van"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Edit picture 1. Keep EXACTLY the same street, houses, red awning, lamp-lit iron door, wall, trees, lamps, wet asphalt, garbage truck, cars, camera and night light.\r\n\r\nChange only two things. First: NO PEOPLE anywhere, the street around the garbage truck is empty, nobody in orange. Second: at the left kerb, just behind the lamp-lit house door, a small delivery scooter with an orange box is parked, and behind it a dark van, then the other cars.\r\n\r\nReal 35mm film still, night, true blacks, visible grain, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.",
+  "basePrompt": "Edit picture 1. Keep EXACTLY the same street, houses, red awning, lamp-lit iron door, wall, trees, lamps, wet asphalt, garbage truck, cars, camera and night light.\r\n\r\nChange only two things. First: NO PEOPLE anywhere, the street around the garbage truck is empty, nobody in orange. Second: at the left kerb, just behind the lamp-lit house door, a small delivery scooter with an orange box is parked, and behind it a dark van, then the other cars.\r\n\r\nReal 35mm film still, night, true blacks, visible grain, no text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_myaih9yrhkin7/u1"
+  ],
+  "sentRefs": [
+    "studio:ss_myaih9yrhkin7/u1"
+  ],
+  "createdAt": "2026-12-30T19:12:55.115Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_191224_71662f11-d440-42b7-a256-4dec71d428ec.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T19:12:24.780253Z",
+      "display_name": "Seedream 5.5",
+      "id": "71662f11-d440-42b7-a256-4dec71d428ec",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/e20eef1b-4046-43ff-8f25-e6aa31c0d3d5.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "c7658ae0-7b89-4636-90a3-7ca224fa58e8",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/c7658ae0-7b89-4636-90a3-7ca224fa58e8.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Edit picture 1. Keep EXACTLY the same street, houses, red awning, lamp-lit iron door, wall, trees, lamps, wet asphalt, garbage truck, cars, camera and night light.\r\n\r\nChange only two things. First: NO PEOPLE anywhere, the street around the garbage truck is empty, nobody in orange. Second: at the left kerb, just behind the lamp-lit house door, a small delivery scooter with an orange box is parked, and behind it a dark van, then the other cars.\r\n\r\nReal 35mm film still, night, true blacks, visible grain, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_191224_71662f11-d440-42b7-a256-4dec71d428ec.png",
+      "status": "completed"
+    }
+  ]
+}

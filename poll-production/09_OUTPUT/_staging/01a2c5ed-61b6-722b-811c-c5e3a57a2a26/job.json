@@ -1,0 +1,59 @@
+{
+  "jobId": "J-20261230-CHY",
+  "parentJobId": null,
+  "hfJobId": "01a2c5ed-61b6-722b-811c-c5e3a57a2a26",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "OPENING 1 v5",
+  "target": "PP-EP002-SC001-SH0020",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN OPENING 1 v5 | THE WHOLE NEIGHBORHOOD\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are only for continuity: who the people are, what they wear, how the alley, the cars and the objects look. Do NOT copy their framing, camera position, lens or moment. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nField Officer A as garbage man: weathered man with short grey-brown hair and stubble. EXACTLY the clothes of the picture: work jacket with ORANGE shoulders and chest and DARK NAVY lower half, sleeves and collar, grey reflective stripes; DARK NAVY work trousers; black boots — <<<image_1>>>\nField Officer B as garbage man: younger man with short black hair. EXACTLY the clothes of the picture: worn ORANGE VEST with silver stripes over a DARK GREY-GREEN jacket, the dark sleeves are visible; DARK GREY-GREEN cargo trousers; black boots — <<<image_2>>>\nCLOTHES RULE: both men wear DARK trousers in every picture. Nobody wears orange trousers, nobody wears a full orange suit, no letters on their backs, no caps.\n\nVEHICLES\nThe black sedan of the chief, parked from the first frame on — <<<image_3>>>\n\nPLACES\nOur quarter and our alley from high above, at the beginning — <<<image_4>>>\nOur alley from roof height, exactly how the shot ENDS: whole truck, both men behind it, the black sedan parked in front of the truck — <<<image_5>>>\n\nSTART BLOCK\n\nSITUATION\nThe very first picture of the film. A calm, ordinary, sleeping neighborhood after midnight. The viewer must understand the whole place in one look: the roofs, the row of houses, the one alley between them, and far down in it the only thing that moves: a garbage truck with its small turning orange lamp and two tiny workers. The black sedan of the chief is already parked at the right curb, some distance up the alley beyond the truck, dark, in a row with other parked cars; nobody notices it.\nTHE PLACE, the same in every shot of the film: a narrow sloping Istanbul alley. On the left a long row of old four- and five-floor apartment houses; the old grey house with the red awning over the shutter and the lamp-lit iron door is among them. On the right a pavement, bare trees and a low garden wall, behind them roofs. Parked cars along the left curb.\nIMPORTANT: the black sedan, the dark van and the scooter are NOT in the alley yet. There is no black car anywhere.\n\nLOOK\nReal 35mm film footage: night after rain, wet asphalt, warm sodium street lamps, a few warm windows, true blacks, natural restrained color, visible grain, real skin and real dirt, uneven real light. Exposure fixed inside each shot. No clean digital picture, no glow effects, no lens flare effects, no text, no captions, no readable signs or number plates.\n\nCAMERA\nVery high establishing shot, wide lens, deep focus. The camera is far ABOVE the roofs and looks down at an angle: on both sides roofs with chimneys and satellite dishes, between them the one long alley from the bottom of the picture up to its far end. Everything can be understood in one look. One calm heavy crane movement forward and down, with a tiny living tremble. No roof edge or chimney blocks the view.\n\nSHOTS\nOne unbroken shot.\n\nSHOT O1-01 | 00–10s | SLEEP\n00–05s: high above the roofs, like in the first picture. Cones of light on wet asphalt, warm windows, thin smoke from a chimney. In the alley, small but clear, the orange garbage truck works with its one white cab pointing UP the alley, away from us, and its open loading back toward us; behind this back the two tiny workers move, their orange lamp turns over the house walls. The truck is the same truck during the whole shot, it does not change its shape.\n05–10s: the camera sinks slowly and turns gently into the direction of the alley until it hangs at roof height like in the second picture: houses on the left with the lamp-lit iron door and the red awning, the alley running into the distance, on the right the WHOLE garbage truck seen from behind and BOTH workers at its open back, clearly visible from head to foot in the lower right of the picture. One worker pulls a bin, the other one throws a bag. Their trousers are dark, only jacket and vest are orange. The black sedan stands parked at the right curb just beyond the truck, dark and still. Nothing drives: no van, no scooter, nobody else in the street. A light goes out in one window.\n\nSOUND\nWind over roofs, a distant engine idling, the far hum and metal knock of the garbage press, one dog far away. NO MUSIC. NO DIALOGUE, NO VOICES.\n\nEND BLOCK",
+  "basePrompt": "PLAN OPENING 1 v5 | THE WHOLE NEIGHBORHOOD\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are only for continuity: who the people are, what they wear, how the alley, the cars and the objects look. Do NOT copy their framing, camera position, lens or moment. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nField Officer A as garbage man: weathered man with short grey-brown hair and stubble. EXACTLY the clothes of the picture: work jacket with ORANGE shoulders and chest and DARK NAVY lower half, sleeves and collar, grey reflective stripes; DARK NAVY work trousers; black boots — @CHR-009/V01\nField Officer B as garbage man: younger man with short black hair. EXACTLY the clothes of the picture: worn ORANGE VEST with silver stripes over a DARK GREY-GREEN jacket, the dark sleeves are visible; DARK GREY-GREEN cargo trousers; black boots — @CHR-010/V01\nCLOTHES RULE: both men wear DARK trousers in every picture. Nobody wears orange trousers, nobody wears a full orange suit, no letters on their backs, no caps.\n\nVEHICLES\nThe black sedan of the chief, parked from the first frame on — @VEH-001/V01\n\nPLACES\nOur quarter and our alley from high above, at the beginning — @REF-005/V12\nOur alley from roof height, exactly how the shot ENDS: whole truck, both men behind it, the black sedan parked in front of the truck — @REF-005/V09\n\nSTART BLOCK\n\nSITUATION\nThe very first picture of the film. A calm, ordinary, sleeping neighborhood after midnight. The viewer must understand the whole place in one look: the roofs, the row of houses, the one alley between them, and far down in it the only thing that moves: a garbage truck with its small turning orange lamp and two tiny workers. The black sedan of the chief is already parked at the right curb, some distance up the alley beyond the truck, dark, in a row with other parked cars; nobody notices it.\nTHE PLACE, the same in every shot of the film: a narrow sloping Istanbul alley. On the left a long row of old four- and five-floor apartment houses; the old grey house with the red awning over the shutter and the lamp-lit iron door is among them. On the right a pavement, bare trees and a low garden wall, behind them roofs. Parked cars along the left curb.\nIMPORTANT: the black sedan, the dark van and the scooter are NOT in the alley yet. There is no black car anywhere.\n\nLOOK\nReal 35mm film footage: night after rain, wet asphalt, warm sodium street lamps, a few warm windows, true blacks, natural restrained color, visible grain, real skin and real dirt, uneven real light. Exposure fixed inside each shot. No clean digital picture, no glow effects, no lens flare effects, no text, no captions, no readable signs or number plates.\n\nCAMERA\nVery high establishing shot, wide lens, deep focus. The camera is far ABOVE the roofs and looks down at an angle: on both sides roofs with chimneys and satellite dishes, between them the one long alley from the bottom of the picture up to its far end. Everything can be understood in one look. One calm heavy crane movement forward and down, with a tiny living tremble. No roof edge or chimney blocks the view.\n\nSHOTS\nOne unbroken shot.\n\nSHOT O1-01 | 00–10s | SLEEP\n00–05s: high above the roofs, like in the first picture. Cones of light on wet asphalt, warm windows, thin smoke from a chimney. In the alley, small but clear, the orange garbage truck works with its one white cab pointing UP the alley, away from us, and its open loading back toward us; behind this back the two tiny workers move, their orange lamp turns over the house walls. The truck is the same truck during the whole shot, it does not change its shape.\n05–10s: the camera sinks slowly and turns gently into the direction of the alley until it hangs at roof height like in the second picture: houses on the left with the lamp-lit iron door and the red awning, the alley running into the distance, on the right the WHOLE garbage truck seen from behind and BOTH workers at its open back, clearly visible from head to foot in the lower right of the picture. One worker pulls a bin, the other one throws a bag. Their trousers are dark, only jacket and vest are orange. The black sedan stands parked at the right curb just beyond the truck, dark and still. Nothing drives: no van, no scooter, nobody else in the street. A light goes out in one window.\n\nSOUND\nWind over roofs, a distant engine idling, the far hum and metal knock of the garbage press, one dog far away. NO MUSIC. NO DIALOGUE, NO VOICES.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 10,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-009/V01",
+    "@CHR-010/V01",
+    "@VEH-001/V01",
+    "@REF-005/V12",
+    "@REF-005/V09"
+  ],
+  "sentRefs": [
+    "@CHR-009/V01",
+    "@CHR-010/V01",
+    "@VEH-001/V01",
+    "@REF-005/V12",
+    "@REF-005/V09"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-06T07:51:28.834Z",
+  "createdAt": "2026-12-30T07:51:37.072Z",
+  "costCredits": null,
+  "costUsd": 1.177,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c5ed-61b6-722b-811c-c5e3a57a2a26/c3a774c3-999d-4b07-b36a-43fbd282f1f5.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c5ed-61b6-722b-811c-c5e3a57a2a26",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c5ed-61b6-722b-811c-c5e3a57a2a26/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c5ed-61b6-722b-811c-c5e3a57a2a26/cancel",
+    "expires_at": "2027-01-06T07:51:28.834378+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c5ed-61b6-722b-811c-c5e3a57a2a26/c3a774c3-999d-4b07-b36a-43fbd282f1f5.mp4"
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "jobId": "J-20261230-CMK",
+  "parentJobId": null,
+  "hfJobId": "b707f7da-c207-4998-b4bc-ed4e6b54c65e",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · First Arrivals",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_mya14sqpi74rz",
+    "genId": "gmya156w1fjs",
+    "proposal": {
+      "kind": "LOC",
+      "name": "First Arrivals",
+      "description": "Plates for the chief car passing the truck and the van passing behind the chief"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Picture 1 is the real place of our film: the garbage truck and the two garbage men at the end of the alley, at night after rain. Show the SAME place and moment from a new camera position. NEW CAMERA: standing at the LEFT rear corner of the truck, chest height, 32mm, looking down the alley in the same direction as in picture 1, a little to the left past the side of the truck.\r\nRIGHT third of the picture, near: the open back of the dull dark grey-blue truck of picture 2 with its red tail light, and the two men at work, seen from the side, from the knees up: nearer the older man of picture 3, orange and navy jacket, navy trousers, tipping a big wheeled bin; behind him the younger man of picture 4, orange vest over dark grey-green jacket and trousers, with a black bag. They do not look at the camera.\r\nLEFT two thirds: along the side of the truck the wet alley runs deep into the distance, a free lane wide enough for a car between the truck and the row of parked light cars at the left curb in front of the old houses, street lamps getting smaller, long reflections. The lane is EMPTY, no car on it. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.\n<<<image_4>>> is an attached reference picture; follow it.",
+  "basePrompt": "Picture 1 is the real place of our film: the garbage truck and the two garbage men at the end of the alley, at night after rain. Show the SAME place and moment from a new camera position. NEW CAMERA: standing at the LEFT rear corner of the truck, chest height, 32mm, looking down the alley in the same direction as in picture 1, a little to the left past the side of the truck.\r\nRIGHT third of the picture, near: the open back of the dull dark grey-blue truck of picture 2 with its red tail light, and the two men at work, seen from the side, from the knees up: nearer the older man of picture 3, orange and navy jacket, navy trousers, tipping a big wheeled bin; behind him the younger man of picture 4, orange vest over dark grey-green jacket and trousers, with a black bag. They do not look at the camera.\r\nLEFT two thirds: along the side of the truck the wet alley runs deep into the distance, a free lane wide enough for a car between the truck and the row of parked light cars at the left curb in front of the old houses, street lamps getting smaller, long reflections. The lane is EMPTY, no car on it. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_mya14sqpi74rz/u1",
+    "studio:ss_mya14sqpi74rz/u2",
+    "studio:ss_mya14sqpi74rz/u3",
+    "studio:ss_mya14sqpi74rz/u4"
+  ],
+  "sentRefs": [
+    "studio:ss_mya14sqpi74rz/u1",
+    "studio:ss_mya14sqpi74rz/u2",
+    "studio:ss_mya14sqpi74rz/u3",
+    "studio:ss_mya14sqpi74rz/u4"
+  ],
+  "createdAt": "2026-12-30T11:07:45.826Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_110705_b707f7da-c207-4998-b4bc-ed4e6b54c65e.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T11:07:05.171319Z",
+      "display_name": "Seedream 5.5",
+      "id": "b707f7da-c207-4998-b4bc-ed4e6b54c65e",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/e06bc725-591b-413a-a632-029fb26e88da.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "0aa8dd33-99f2-4983-ab0f-19e6d2b1ed0a",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/0aa8dd33-99f2-4983-ab0f-19e6d2b1ed0a.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "4c109746-ac2d-47b0-83e1-df95f3182de8",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/4c109746-ac2d-47b0-83e1-df95f3182de8.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "d8664db3-3cb0-43cd-92d3-5cd2381ad6dc",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/d8664db3-3cb0-43cd-92d3-5cd2381ad6dc.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "1e8f3d2a-c2a6-4c35-bf87-8f7e528df59b",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/1e8f3d2a-c2a6-4c35-bf87-8f7e528df59b.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Picture 1 is the real place of our film: the garbage truck and the two garbage men at the end of the alley, at night after rain. Show the SAME place and moment from a new camera position. NEW CAMERA: standing at the LEFT rear corner of the truck, chest height, 32mm, looking down the alley in the same direction as in picture 1, a little to the left past the side of the truck.\r\nRIGHT third of the picture, near: the open back of the dull dark grey-blue truck of picture 2 with its red tail light, and the two men at work, seen from the side, from the knees up: nearer the older man of picture 3, orange and navy jacket, navy trousers, tipping a big wheeled bin; behind him the younger man of picture 4, orange vest over dark grey-green jacket and trousers, with a black bag. They do not look at the camera.\r\nLEFT two thirds: along the side of the truck the wet alley runs deep into the distance, a free lane wide enough for a car between the truck and the row of parked light cars at the left curb in front of the old houses, street lamps getting smaller, long reflections. The lane is EMPTY, no car on it. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.\n<<<image_4>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_110705_b707f7da-c207-4998-b4bc-ed4e6b54c65e.png",
+      "status": "completed"
+    }
+  ]
+}

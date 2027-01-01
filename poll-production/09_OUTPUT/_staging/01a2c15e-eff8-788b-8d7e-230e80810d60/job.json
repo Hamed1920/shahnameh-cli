@@ -1,0 +1,62 @@
+{
+  "jobId": "J-20261229-G4J",
+  "parentJobId": "J-20261228-8FS",
+  "hfJobId": "01a2c15e-eff8-788b-8d7e-230e80810d60",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 08A_v2",
+  "target": "PP-EP002-SC021-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 08A_v2 | THERE IS A CHILD\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe policewoman, black hair tied back, graphite sweater — <<<image_1>>>\nField officer A, navy jacket — <<<image_2>>>\nField officer B, charcoal jacket — <<<image_3>>>\n\nPLACES\nThe corridor with the two doors — <<<image_4>>>\nThe stairs — <<<image_5>>>\n\nPROPS\nThe pink child shoes — <<<image_6>>>\n\nSTART BLOCK\n\nSITUATION\nEverybody is in position on the dark upper steps, one floor above the hiding place. In a few seconds they will storm it. Then she sees the small shoes in front of the door opposite: a child lives there. The electricity still works, one weak lamp below them.\n\nCAMERA\nHandheld for the whole block, by an operator who is physically inside the scene and under the same stress as the people. The camera is on his shoulder, it breathes, walks, runs, bumps, arrives a moment late, loses a face and finds it again, reframes and refocuses by itself, pans quickly from one person to the other when something happens. It is always close, in the middle of the people, never watching from outside. No tripod, no locked frame, no gimbal float, no slow motion. Different lenses from shot to shot as written.\n\nACTING\nThis is a real secret police operation and everybody knows that people can die in the next minutes. Fast shallow breath, sweat, eyes that check doors and stairs, quick unfinished gestures, whispered or swallowed words, hands that are not quite steady. Everybody does something in every second. Nobody strolls, nobody poses, nobody stands and waits, nobody looks into the lens.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nSHOTS\n3 shots, 2 hard cuts, in exactly this order and at these times.\n\nSHOT 08A-01 | 00–03s | SHE SEES THEM\n35mm to 85mm. The camera crawls with her along the railing, looks through the posts down into the corridor, slides over the right door, over the floor, and stops with a jolt on one pair of pink child shoes in front of the left door. Focus snaps.\n\nSHOT 08A-02 | 03–07s | SHE SAYS IT\n65mm, trembling, a breath from her face. Her eyes grow wide, she swallows, she lowers her mouth to the microphone at her collar and forces the line out. The camera sees her pulse in the neck.\n\nSHOT 08A-03 | 07–10s | THE MEN\n50mm, a fast pan from her to officer A: he closes his eyes for a second; on to officer B behind him, very young, sweat on his lip: he looks at her, and now? A radio crackles, all three look up.\n\nSOUND\nThree people trying to breathe without a sound, a lamp humming, a radio crackle. NO MUSIC. NO DIALOGUE EXCEPT ONE LINE, in SHOT 08A-02: the policewoman whispers in shock in Turkish: {Katta çocuk var!}\n\nEND BLOCK",
+  "basePrompt": "PLAN 08A_v2 | THERE IS A CHILD\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe policewoman, black hair tied back, graphite sweater — @CHR-002/V02\nField officer A, navy jacket — @CHR-009/V02\nField officer B, charcoal jacket — @CHR-010/V02\n\nPLACES\nThe corridor with the two doors — @LOC-005/V01\nThe stairs — @LOC-004/V01\n\nPROPS\nThe pink child shoes — @PRP-001/V01\n\nSTART BLOCK\n\nSITUATION\nEverybody is in position on the dark upper steps, one floor above the hiding place. In a few seconds they will storm it. Then she sees the small shoes in front of the door opposite: a child lives there. The electricity still works, one weak lamp below them.\n\nCAMERA\nHandheld for the whole block, by an operator who is physically inside the scene and under the same stress as the people. The camera is on his shoulder, it breathes, walks, runs, bumps, arrives a moment late, loses a face and finds it again, reframes and refocuses by itself, pans quickly from one person to the other when something happens. It is always close, in the middle of the people, never watching from outside. No tripod, no locked frame, no gimbal float, no slow motion. Different lenses from shot to shot as written.\n\nACTING\nThis is a real secret police operation and everybody knows that people can die in the next minutes. Fast shallow breath, sweat, eyes that check doors and stairs, quick unfinished gestures, whispered or swallowed words, hands that are not quite steady. Everybody does something in every second. Nobody strolls, nobody poses, nobody stands and waits, nobody looks into the lens.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nSHOTS\n3 shots, 2 hard cuts, in exactly this order and at these times.\n\nSHOT 08A-01 | 00–03s | SHE SEES THEM\n35mm to 85mm. The camera crawls with her along the railing, looks through the posts down into the corridor, slides over the right door, over the floor, and stops with a jolt on one pair of pink child shoes in front of the left door. Focus snaps.\n\nSHOT 08A-02 | 03–07s | SHE SAYS IT\n65mm, trembling, a breath from her face. Her eyes grow wide, she swallows, she lowers her mouth to the microphone at her collar and forces the line out. The camera sees her pulse in the neck.\n\nSHOT 08A-03 | 07–10s | THE MEN\n50mm, a fast pan from her to officer A: he closes his eyes for a second; on to officer B behind him, very young, sweat on his lip: he looks at her, and now? A radio crackles, all three look up.\n\nSOUND\nThree people trying to breathe without a sound, a lamp humming, a radio crackle. NO MUSIC. NO DIALOGUE EXCEPT ONE LINE, in SHOT 08A-02: the policewoman whispers in shock in Turkish: {Katta çocuk var!}\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 10,
+    "generate_audio": true,
+    "resolution": "1080p"
+  },
+  "refs": [
+    "@CHR-002/V02",
+    "@CHR-009/V02",
+    "@CHR-010/V02",
+    "@LOC-005/V01",
+    "@LOC-004/V01",
+    "@PRP-001/V01"
+  ],
+  "sentRefs": [
+    "@CHR-002/V02",
+    "@CHR-009/V02",
+    "@CHR-010/V02",
+    "@LOC-005/V01",
+    "@LOC-004/V01",
+    "@PRP-001/V01"
+  ],
+  "convertedFrom": "01a2bdb4-ee6d-7c64-b6cb-07a8720ec533",
+  "finalVersion": 1,
+  "fromAttempt": 2,
+  "createdAt": "2026-12-29T10:37:53.636Z",
+  "costCredits": null,
+  "costUsd": 4.563,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c15e-eff8-788b-8d7e-230e80810d60/1109ecf5-0b93-4149-9c37-33cdf0dce4ce.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c15e-eff8-788b-8d7e-230e80810d60",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c15e-eff8-788b-8d7e-230e80810d60/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c15e-eff8-788b-8d7e-230e80810d60/cancel",
+    "expires_at": "2027-01-05T10:37:50.269442+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c15e-eff8-788b-8d7e-230e80810d60/1109ecf5-0b93-4149-9c37-33cdf0dce4ce.mp4"
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "jobId": "J-20261230-FS4",
+  "parentJobId": null,
+  "hfJobId": "56aae8a9-6d7d-4e72-8370-c0e86912250c",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Drone Zoom On Suspect",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_mya3dm6629gc5",
+    "genId": "gmya3fvzxrwm",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Drone Zoom On Suspect",
+      "description": "Police drone picture of the suspect in the alley, his face, and the face on the control room monitor"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Real 35mm film still, night. The same police drone, the same steep high angle, now zoomed in completely with an extreme telephoto lens onto the FACE of the man who walks in the alley.\r\n\r\nTight close-up: head and the top of the shoulders, the face fills more than half of the picture height. We look down on him from the front, a high three-quarter angle, exactly the direction of picture 1: forehead and hair nearer to us, chin farther away. He does not know that he is watched: he looks ahead and slightly up along the street, past the camera, alert, tired, mouth closed. It is exactly the man of picture 2 and picture 3: lean man in his fifties, grey swept-back hair, deep lines, grey stubble, moustache shadow, tan-brown tweed jacket, olive shirt.\r\n\r\nBehind him only the wet dark asphalt of the alley, far out of focus and flattened by the long lens, with a little warm shine of the door lamp. Warm lamp light from the right side of the picture, cold weak street light from the left, half of the face in shadow.\r\n\r\nIt is a real zoom picture of a surveillance camera filmed on real film: a little soft, light heat shimmer, strong grain, slightly underexposed, natural restrained color. Real skin, pores, sweat. No beauty light, no clean digital look, no glow, no graphics, no frame, no marks, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+  "basePrompt": "Real 35mm film still, night. The same police drone, the same steep high angle, now zoomed in completely with an extreme telephoto lens onto the FACE of the man who walks in the alley.\r\n\r\nTight close-up: head and the top of the shoulders, the face fills more than half of the picture height. We look down on him from the front, a high three-quarter angle, exactly the direction of picture 1: forehead and hair nearer to us, chin farther away. He does not know that he is watched: he looks ahead and slightly up along the street, past the camera, alert, tired, mouth closed. It is exactly the man of picture 2 and picture 3: lean man in his fifties, grey swept-back hair, deep lines, grey stubble, moustache shadow, tan-brown tweed jacket, olive shirt.\r\n\r\nBehind him only the wet dark asphalt of the alley, far out of focus and flattened by the long lens, with a little warm shine of the door lamp. Warm lamp light from the right side of the picture, cold weak street light from the left, half of the face in shadow.\r\n\r\nIt is a real zoom picture of a surveillance camera filmed on real film: a little soft, light heat shimmer, strong grain, slightly underexposed, natural restrained color. Real skin, pores, sweat. No beauty light, no clean digital look, no glow, no graphics, no frame, no marks, no text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_mya3dm6629gc5/u4",
+    "studio:ss_mya3dm6629gc5/u5",
+    "studio:ss_mya3dm6629gc5/u6"
+  ],
+  "sentRefs": [
+    "studio:ss_mya3dm6629gc5/u4",
+    "studio:ss_mya3dm6629gc5/u5",
+    "studio:ss_mya3dm6629gc5/u6"
+  ],
+  "createdAt": "2026-12-30T12:11:55.040Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_121129_56aae8a9-6d7d-4e72-8370-c0e86912250c.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T12:11:29.53577Z",
+      "display_name": "Seedream 5.5",
+      "id": "56aae8a9-6d7d-4e72-8370-c0e86912250c",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/a14c6f18-fa2b-4f9f-bb95-9c8687e393e1.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "97c1f26b-e55a-4c8c-93b5-187798d92fb3",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/97c1f26b-e55a-4c8c-93b5-187798d92fb3.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "ce28a9a8-945f-487e-a14d-4711c27eeec6",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/ce28a9a8-945f-487e-a14d-4711c27eeec6.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "eb7c4481-e291-486c-b18c-61ff1a02607b",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/eb7c4481-e291-486c-b18c-61ff1a02607b.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Real 35mm film still, night. The same police drone, the same steep high angle, now zoomed in completely with an extreme telephoto lens onto the FACE of the man who walks in the alley.\r\n\r\nTight close-up: head and the top of the shoulders, the face fills more than half of the picture height. We look down on him from the front, a high three-quarter angle, exactly the direction of picture 1: forehead and hair nearer to us, chin farther away. He does not know that he is watched: he looks ahead and slightly up along the street, past the camera, alert, tired, mouth closed. It is exactly the man of picture 2 and picture 3: lean man in his fifties, grey swept-back hair, deep lines, grey stubble, moustache shadow, tan-brown tweed jacket, olive shirt.\r\n\r\nBehind him only the wet dark asphalt of the alley, far out of focus and flattened by the long lens, with a little warm shine of the door lamp. Warm lamp light from the right side of the picture, cold weak street light from the left, half of the face in shadow.\r\n\r\nIt is a real zoom picture of a surveillance camera filmed on real film: a little soft, light heat shimmer, strong grain, slightly underexposed, natural restrained color. Real skin, pores, sweat. No beauty light, no clean digital look, no glow, no graphics, no frame, no marks, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_121129_56aae8a9-6d7d-4e72-8370-c0e86912250c.png",
+      "status": "completed"
+    }
+  ]
+}

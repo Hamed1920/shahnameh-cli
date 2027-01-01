@@ -1,0 +1,80 @@
+{
+  "jobId": "J-20261230-429",
+  "parentJobId": null,
+  "hfJobId": "5ef88e5f-b618-4689-b064-a6c5ac5fb589",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · First Alley",
+  "target": "PP-LOC-026-FIRST-ALLEY",
+  "isShot": false,
+  "outputFolder": "03_LOCATIONS",
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my9vqkylpcrdm",
+    "genId": "gmy9vxs3oois"
+  },
+  "model": "seedream_5_5",
+  "prompt": "Edit picture 1. It is the real location of our film. Keep EVERYTHING exactly: camera, houses, side street, red awning, lamp-lit iron door, parked cars, garden wall, black sedan with the man in it, silver car, grey-blue garbage truck far down, lamps, wet asphalt, night light, grain.\r\nAdd only this: the dark van of picture 2 is parked at the LEFT curb in front of the corner house, a few steps BEYOND the lamp-lit iron door, in the free space before the row of parked cars, parallel to the pavement, seen from behind, its nose pointing down the alley, lights off. The iron door and the curb directly in front of the door stay free and fully visible. The van has the right small size for this distance. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.",
+  "basePrompt": "Edit picture 1. It is the real location of our film. Keep EVERYTHING exactly: camera, houses, side street, red awning, lamp-lit iron door, parked cars, garden wall, black sedan with the man in it, silver car, grey-blue garbage truck far down, lamps, wet asphalt, night light, grain.\r\nAdd only this: the dark van of picture 2 is parked at the LEFT curb in front of the corner house, a few steps BEYOND the lamp-lit iron door, in the free space before the row of parked cars, parallel to the pavement, seen from behind, its nose pointing down the alley, lights off. The iron door and the curb directly in front of the door stay free and fully visible. The van has the right small size for this distance. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_my9vqkylpcrdm/u17",
+    "studio:ss_my9vqkylpcrdm/u18"
+  ],
+  "sentRefs": [
+    "studio:ss_my9vqkylpcrdm/u17",
+    "studio:ss_my9vqkylpcrdm/u18"
+  ],
+  "createdAt": "2026-12-30T08:41:37.759Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_084111_5ef88e5f-b618-4689-b064-a6c5ac5fb589.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T08:41:11.984833Z",
+      "display_name": "Seedream 5.5",
+      "id": "5ef88e5f-b618-4689-b064-a6c5ac5fb589",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/e7b3ec8e-89e9-4c8c-9358-6885948ac07e.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "638e10c7-a0a1-49cb-b623-220a12663d5f",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/638e10c7-a0a1-49cb-b623-220a12663d5f.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "3d1287d6-f4a2-4745-8454-562d2205605c",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/3d1287d6-f4a2-4745-8454-562d2205605c.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Edit picture 1. It is the real location of our film. Keep EVERYTHING exactly: camera, houses, side street, red awning, lamp-lit iron door, parked cars, garden wall, black sedan with the man in it, silver car, grey-blue garbage truck far down, lamps, wet asphalt, night light, grain.\r\nAdd only this: the dark van of picture 2 is parked at the LEFT curb in front of the corner house, a few steps BEYOND the lamp-lit iron door, in the free space before the row of parked cars, parallel to the pavement, seen from behind, its nose pointing down the alley, lights off. The iron door and the curb directly in front of the door stay free and fully visible. The van has the right small size for this distance. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_084111_5ef88e5f-b618-4689-b064-a6c5ac5fb589.png",
+      "status": "completed"
+    }
+  ]
+}

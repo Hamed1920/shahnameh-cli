@@ -1,0 +1,85 @@
+{
+  "jobId": "J-20261230-UHJ",
+  "parentJobId": null,
+  "hfJobId": "490aa02d-ef2f-4cdc-b5c5-9b2bd601149c",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · First Chief Shadow",
+  "target": "studio:REF",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my9w0y4x6eevc",
+    "genId": "gmy9w15u0vx3",
+    "proposal": {
+      "kind": "REF",
+      "name": "First Chief Shadow",
+      "description": "Light on the chief in the car: eyes in black shadow"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Edit picture 1. Keep the camera, the composition, the car, the profile direction, the coat and the scarf. It is a frame of our real film.\r\nChange the light on the man: the hard shadow of the car roof falls over the whole upper part of his head. Hair, forehead, eyebrow, eye, temple and ear are in COMPLETE BLACK shadow, nothing of the eye can be seen, no glint, no outline of the eye. The straight lower edge of this shadow lies BELOW the eyes, across the middle of the nose. Only below this edge weak, cool street light touches the tip of the nose, the mouth, the grey stubble, the chin and a little of the scarf. The man can NOT be recognized.\r\nBehind him the wet left side window: outside our alley of picture 2, far out of focus, only soft shapes: the warm glow of the lamp over the iron door, a grey house wall, a few round lamps. No house number, no letters. It must look like a frame of the same real film as pictures 1 and 2: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.",
+  "basePrompt": "Edit picture 1. Keep the camera, the composition, the car, the profile direction, the coat and the scarf. It is a frame of our real film.\r\nChange the light on the man: the hard shadow of the car roof falls over the whole upper part of his head. Hair, forehead, eyebrow, eye, temple and ear are in COMPLETE BLACK shadow, nothing of the eye can be seen, no glint, no outline of the eye. The straight lower edge of this shadow lies BELOW the eyes, across the middle of the nose. Only below this edge weak, cool street light touches the tip of the nose, the mouth, the grey stubble, the chin and a little of the scarf. The man can NOT be recognized.\r\nBehind him the wet left side window: outside our alley of picture 2, far out of focus, only soft shapes: the warm glow of the lamp over the iron door, a grey house wall, a few round lamps. No house number, no letters. It must look like a frame of the same real film as pictures 1 and 2: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_my9w0y4x6eevc/u1",
+    "studio:ss_my9w0y4x6eevc/u2"
+  ],
+  "sentRefs": [
+    "studio:ss_my9w0y4x6eevc/u1",
+    "studio:ss_my9w0y4x6eevc/u2"
+  ],
+  "createdAt": "2026-12-30T08:44:21.504Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_084350_490aa02d-ef2f-4cdc-b5c5-9b2bd601149c.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T08:43:50.58624Z",
+      "display_name": "Seedream 5.5",
+      "id": "490aa02d-ef2f-4cdc-b5c5-9b2bd601149c",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/26d89f0d-f40b-42b4-8f1f-74c6f69c04b3.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "32ccb64a-593c-4501-abef-985c579a3888",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/32ccb64a-593c-4501-abef-985c579a3888.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "8ca8d130-9a16-4460-979b-902207774e65",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/8ca8d130-9a16-4460-979b-902207774e65.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Edit picture 1. Keep the camera, the composition, the car, the profile direction, the coat and the scarf. It is a frame of our real film.\r\nChange the light on the man: the hard shadow of the car roof falls over the whole upper part of his head. Hair, forehead, eyebrow, eye, temple and ear are in COMPLETE BLACK shadow, nothing of the eye can be seen, no glint, no outline of the eye. The straight lower edge of this shadow lies BELOW the eyes, across the middle of the nose. Only below this edge weak, cool street light touches the tip of the nose, the mouth, the grey stubble, the chin and a little of the scarf. The man can NOT be recognized.\r\nBehind him the wet left side window: outside our alley of picture 2, far out of focus, only soft shapes: the warm glow of the lamp over the iron door, a grey house wall, a few round lamps. No house number, no letters. It must look like a frame of the same real film as pictures 1 and 2: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_084350_490aa02d-ef2f-4cdc-b5c5-9b2bd601149c.png",
+      "status": "completed"
+    }
+  ]
+}

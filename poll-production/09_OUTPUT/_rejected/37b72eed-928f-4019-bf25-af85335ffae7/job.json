@@ -1,0 +1,95 @@
+{
+  "jobId": "J-20261230-L9W",
+  "parentJobId": null,
+  "hfJobId": "37b72eed-928f-4019-bf25-af85335ffae7",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Drone Zoom On Suspect",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_mya3dm6629gc5",
+    "genId": "gmya3mj0090l",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Drone Zoom On Suspect",
+      "description": "Police drone picture of the suspect in the alley, his face, and the face on the control room monitor"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Real 35mm film still, night. The eyes of a man who walks on the pavement close along the wall of an old Istanbul apartment house and looks steeply UP while he walks.\r\n\r\nThe same house, the same window and the same man behind the curtain as in picture 1, but from a MUCH LOWER and steeper angle: the camera is at the head height of a man, only two steps away from the wall, tilted up about 60 degrees. The wall rises like a cliff above us, all vertical lines run strongly together towards the top, the undersides of the balconies, of the window sills and of the stone ledge are clearly seen from below. 40mm lens.\r\n\r\nAt the lower left edge, very near and out of focus, the top of the white iron grille of a ground-floor window from picture 2. Dark leaves of the street tree hang out of focus into the upper right corner, a piece of black night sky at the top.\r\n\r\nThe window is on the third floor, in the middle of the picture, a little right, about one quarter of the picture wide, strongly foreshortened from below. Brown wooden frame, thin yellowed curtain, nearly dark room with a very weak dirty warm light far behind. In the gap of the curtain stands the man as a black shadow with curly hair and black sweater, he bends his head down and looks secretly at us, two fingers hold the curtain. Because we look from so far below we see him only from the chest up. His face is completely black, NOT recognizable, no eyes.\r\n\r\nWeak cold street light on the plaster, true blacks, underexposed, natural restrained color, visible film grain, real dirt. The window above it glows weakly warm. No blue wash, no glow, no text, no signs, no fisheye.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+  "basePrompt": "Real 35mm film still, night. The eyes of a man who walks on the pavement close along the wall of an old Istanbul apartment house and looks steeply UP while he walks.\r\n\r\nThe same house, the same window and the same man behind the curtain as in picture 1, but from a MUCH LOWER and steeper angle: the camera is at the head height of a man, only two steps away from the wall, tilted up about 60 degrees. The wall rises like a cliff above us, all vertical lines run strongly together towards the top, the undersides of the balconies, of the window sills and of the stone ledge are clearly seen from below. 40mm lens.\r\n\r\nAt the lower left edge, very near and out of focus, the top of the white iron grille of a ground-floor window from picture 2. Dark leaves of the street tree hang out of focus into the upper right corner, a piece of black night sky at the top.\r\n\r\nThe window is on the third floor, in the middle of the picture, a little right, about one quarter of the picture wide, strongly foreshortened from below. Brown wooden frame, thin yellowed curtain, nearly dark room with a very weak dirty warm light far behind. In the gap of the curtain stands the man as a black shadow with curly hair and black sweater, he bends his head down and looks secretly at us, two fingers hold the curtain. Because we look from so far below we see him only from the chest up. His face is completely black, NOT recognizable, no eyes.\r\n\r\nWeak cold street light on the plaster, true blacks, underexposed, natural restrained color, visible film grain, real dirt. The window above it glows weakly warm. No blue wash, no glow, no text, no signs, no fisheye.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_mya3dm6629gc5/u10",
+    "studio:ss_mya3dm6629gc5/u11",
+    "studio:ss_mya3dm6629gc5/u12"
+  ],
+  "sentRefs": [
+    "studio:ss_mya3dm6629gc5/u10",
+    "studio:ss_mya3dm6629gc5/u11",
+    "studio:ss_mya3dm6629gc5/u12"
+  ],
+  "createdAt": "2026-12-30T12:17:09.026Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_121638_37b72eed-928f-4019-bf25-af85335ffae7.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T12:16:38.517172Z",
+      "display_name": "Seedream 5.5",
+      "id": "37b72eed-928f-4019-bf25-af85335ffae7",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/1e2902fa-1196-4a45-ab9d-d287dee5b080.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "b8a5c93f-8647-47b0-9cf6-7aa5c9fdc459",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/b8a5c93f-8647-47b0-9cf6-7aa5c9fdc459.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "5984b48b-aa05-4db2-8f27-bfcf3f5b247d",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/5984b48b-aa05-4db2-8f27-bfcf3f5b247d.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "d202696e-85cf-4506-9b6d-14f1c018a40e",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/d202696e-85cf-4506-9b6d-14f1c018a40e.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Real 35mm film still, night. The eyes of a man who walks on the pavement close along the wall of an old Istanbul apartment house and looks steeply UP while he walks.\r\n\r\nThe same house, the same window and the same man behind the curtain as in picture 1, but from a MUCH LOWER and steeper angle: the camera is at the head height of a man, only two steps away from the wall, tilted up about 60 degrees. The wall rises like a cliff above us, all vertical lines run strongly together towards the top, the undersides of the balconies, of the window sills and of the stone ledge are clearly seen from below. 40mm lens.\r\n\r\nAt the lower left edge, very near and out of focus, the top of the white iron grille of a ground-floor window from picture 2. Dark leaves of the street tree hang out of focus into the upper right corner, a piece of black night sky at the top.\r\n\r\nThe window is on the third floor, in the middle of the picture, a little right, about one quarter of the picture wide, strongly foreshortened from below. Brown wooden frame, thin yellowed curtain, nearly dark room with a very weak dirty warm light far behind. In the gap of the curtain stands the man as a black shadow with curly hair and black sweater, he bends his head down and looks secretly at us, two fingers hold the curtain. Because we look from so far below we see him only from the chest up. His face is completely black, NOT recognizable, no eyes.\r\n\r\nWeak cold street light on the plaster, true blacks, underexposed, natural restrained color, visible film grain, real dirt. The window above it glows weakly warm. No blue wash, no glow, no text, no signs, no fisheye.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_121638_37b72eed-928f-4019-bf25-af85335ffae7.png",
+      "status": "completed"
+    }
+  ]
+}

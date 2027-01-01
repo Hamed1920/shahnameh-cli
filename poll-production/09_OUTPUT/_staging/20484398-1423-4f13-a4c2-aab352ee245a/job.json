@@ -1,0 +1,104 @@
+{
+  "jobId": "J-20261228-26L",
+  "parentJobId": null,
+  "hfJobId": "20484398-1423-4f13-a4c2-aab352ee245a",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Revision Plates",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my7d3mcs9a894",
+    "genId": "gmy7e69kxeen",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Revision Plates"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Night, the upper-floor landing of the old apartment building of the first picture: yellowish wall, brown apartment door, window, marble floor, stairs with metal railing, weak ceiling lamp. The woman of the character sheets, same face, dark hair tied back, is changing her clothes: she pulls the black courier jacket off her shoulders, one arm already free, underneath she wears the graphite knitted sweater and a small earpiece. On the marble floor beside the door a closed plain brown pizza box, the black helmet standing on it. Medium shot at chest height, her face clearly visible, concentrated, alert, kind. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.\n<<<image_4>>> is an attached reference picture; follow it.",
+  "basePrompt": "Night, the upper-floor landing of the old apartment building of the first picture: yellowish wall, brown apartment door, window, marble floor, stairs with metal railing, weak ceiling lamp. The woman of the character sheets, same face, dark hair tied back, is changing her clothes: she pulls the black courier jacket off her shoulders, one arm already free, underneath she wears the graphite knitted sweater and a small earpiece. On the marble floor beside the door a closed plain brown pizza box, the black helmet standing on it. Medium shot at chest height, her face clearly visible, concentrated, alert, kind. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_my7d3mcs9a894/u120",
+    "studio:ss_my7d3mcs9a894/u121",
+    "studio:ss_my7d3mcs9a894/u122",
+    "studio:ss_my7d3mcs9a894/u123"
+  ],
+  "sentRefs": [
+    "studio:ss_my7d3mcs9a894/u120",
+    "studio:ss_my7d3mcs9a894/u121",
+    "studio:ss_my7d3mcs9a894/u122",
+    "studio:ss_my7d3mcs9a894/u123"
+  ],
+  "createdAt": "2026-12-28T14:50:31.408Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261228_145000_20484398-1423-4f13-a4c2-aab352ee245a.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-28T14:50:00.90504Z",
+      "display_name": "Seedream 5.5",
+      "id": "20484398-1423-4f13-a4c2-aab352ee245a",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/78a83249-e27f-4742-8e72-7b6635e3844e.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "15e194a0-d0a1-46ab-a433-13d6f6cd7001",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/15e194a0-d0a1-46ab-a433-13d6f6cd7001.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "dff1f841-cd8e-4191-9b53-7424ee187ea9",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/dff1f841-cd8e-4191-9b53-7424ee187ea9.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "43256210-a4cc-4534-b3fc-71441b843d72",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/43256210-a4cc-4534-b3fc-71441b843d72.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "51aae2ae-6eeb-41f3-92cf-059af480c8c5",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/51aae2ae-6eeb-41f3-92cf-059af480c8c5.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Night, the upper-floor landing of the old apartment building of the first picture: yellowish wall, brown apartment door, window, marble floor, stairs with metal railing, weak ceiling lamp. The woman of the character sheets, same face, dark hair tied back, is changing her clothes: she pulls the black courier jacket off her shoulders, one arm already free, underneath she wears the graphite knitted sweater and a small earpiece. On the marble floor beside the door a closed plain brown pizza box, the black helmet standing on it. Medium shot at chest height, her face clearly visible, concentrated, alert, kind. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.\n<<<image_4>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261228_145000_20484398-1423-4f13-a4c2-aab352ee245a.png",
+      "status": "completed"
+    }
+  ]
+}

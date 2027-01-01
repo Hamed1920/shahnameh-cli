@@ -1,0 +1,105 @@
+{
+  "jobId": "J-20261230-1A4",
+  "parentJobId": null,
+  "hfJobId": "feb8aa20-5297-4170-b03a-6d11b88c46aa",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Officers And Car Leaving",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_myacroyevnhn3",
+    "genId": "gmyad0jvc51q",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Officers And Car Leaving",
+      "description": "Two officers take off the garbage clothes each in his own way, and the chief car leaving behind the running children"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Early morning after the night, exactly the street of picture 1 and picture 2: grey corner house with the dark red awning and the iron door at the LEFT, parked cars, wall with trees and a pavement with kerb at the RIGHT, wet asphalt, low sun ahead, haze. 18mm lens, the camera floats very near behind the right shoulder of the woman of picture 3 at head height: her ponytail, her ear and the shoulder of the black field jacket are large at the left third of the picture; she walks along the street close to the right kerb. Ahead of her, ten metres away, the black sedan of picture 4 is correctly PARKED AT THE KERB: exactly parallel to the kerb, its right wheels only a hand's width from the kerbstone, straight, rear towards us, in one line with the other parked cars in front of it. It does not stand in the street and not at an angle. Its rear side window is dark and tinted, closed. Nobody else. Real 35mm film still, natural light ONLY: low early sun from behind or from the side, open sky as the only fill, no artificial light. Ultra wide lens very near to the person, deep space, the feeling of a camera that floats beside a living human being. Soft morning haze, true skin with pores and tired eyes, natural restrained color, visible fine grain. No clean digital look, no glow effects, no text, no logos.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.\n<<<image_4>>> is an attached reference picture; follow it.",
+  "basePrompt": "Early morning after the night, exactly the street of picture 1 and picture 2: grey corner house with the dark red awning and the iron door at the LEFT, parked cars, wall with trees and a pavement with kerb at the RIGHT, wet asphalt, low sun ahead, haze. 18mm lens, the camera floats very near behind the right shoulder of the woman of picture 3 at head height: her ponytail, her ear and the shoulder of the black field jacket are large at the left third of the picture; she walks along the street close to the right kerb. Ahead of her, ten metres away, the black sedan of picture 4 is correctly PARKED AT THE KERB: exactly parallel to the kerb, its right wheels only a hand's width from the kerbstone, straight, rear towards us, in one line with the other parked cars in front of it. It does not stand in the street and not at an angle. Its rear side window is dark and tinted, closed. Nobody else. Real 35mm film still, natural light ONLY: low early sun from behind or from the side, open sky as the only fill, no artificial light. Ultra wide lens very near to the person, deep space, the feeling of a camera that floats beside a living human being. Soft morning haze, true skin with pores and tired eyes, natural restrained color, visible fine grain. No clean digital look, no glow effects, no text, no logos.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_myacroyevnhn3/u15",
+    "studio:ss_myacroyevnhn3/u16",
+    "studio:ss_myacroyevnhn3/u17",
+    "studio:ss_myacroyevnhn3/u18"
+  ],
+  "sentRefs": [
+    "studio:ss_myacroyevnhn3/u15",
+    "studio:ss_myacroyevnhn3/u16",
+    "studio:ss_myacroyevnhn3/u17",
+    "studio:ss_myacroyevnhn3/u18"
+  ],
+  "createdAt": "2026-12-30T16:40:12.023Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_163941_feb8aa20-5297-4170-b03a-6d11b88c46aa.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T16:39:41.941187Z",
+      "display_name": "Seedream 5.5",
+      "id": "feb8aa20-5297-4170-b03a-6d11b88c46aa",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/92a8dea4-048b-4906-8757-f7022f64dd6a.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "d21da8f5-c53d-46d2-ba01-aebd1aa3daec",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/d21da8f5-c53d-46d2-ba01-aebd1aa3daec.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "4fd7076e-06d3-448a-ac0f-d1280b7472c1",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/4fd7076e-06d3-448a-ac0f-d1280b7472c1.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "53b1c108-29a9-40d2-9edb-d9c7e7b2ea03",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/53b1c108-29a9-40d2-9edb-d9c7e7b2ea03.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "45a27681-8042-4994-9e85-499ae51dd732",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/45a27681-8042-4994-9e85-499ae51dd732.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Early morning after the night, exactly the street of picture 1 and picture 2: grey corner house with the dark red awning and the iron door at the LEFT, parked cars, wall with trees and a pavement with kerb at the RIGHT, wet asphalt, low sun ahead, haze. 18mm lens, the camera floats very near behind the right shoulder of the woman of picture 3 at head height: her ponytail, her ear and the shoulder of the black field jacket are large at the left third of the picture; she walks along the street close to the right kerb. Ahead of her, ten metres away, the black sedan of picture 4 is correctly PARKED AT THE KERB: exactly parallel to the kerb, its right wheels only a hand's width from the kerbstone, straight, rear towards us, in one line with the other parked cars in front of it. It does not stand in the street and not at an angle. Its rear side window is dark and tinted, closed. Nobody else. Real 35mm film still, natural light ONLY: low early sun from behind or from the side, open sky as the only fill, no artificial light. Ultra wide lens very near to the person, deep space, the feeling of a camera that floats beside a living human being. Soft morning haze, true skin with pores and tired eyes, natural restrained color, visible fine grain. No clean digital look, no glow effects, no text, no logos.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.\n<<<image_4>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_163941_feb8aa20-5297-4170-b03a-6d11b88c46aa.png",
+      "status": "completed"
+    }
+  ]
+}

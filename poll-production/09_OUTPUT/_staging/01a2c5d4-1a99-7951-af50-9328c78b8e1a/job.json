@@ -1,0 +1,57 @@
+{
+  "jobId": "J-20261230-PJC",
+  "parentJobId": null,
+  "hfJobId": "01a2c5d4-1a99-7951-af50-9328c78b8e1a",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "OPENING 2 v2",
+  "target": "PP-EP002-SC001-SH0030",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN OPENING 2 v2 | MEN AT WORK\nDURATION 12 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are only for continuity: who the people are, what they wear, how the alley, the cars and the objects look. Do NOT copy their framing, camera position, lens or moment. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nGarbage worker A, orange work clothes — <<<image_1>>>\nGarbage worker B, orange work clothes — <<<image_2>>>\n\nPLACES\nOur alley, empty, houses on the left, garden wall and trees on the right — <<<image_4>>>\n\nVEHICLES\nThe orange garbage truck — <<<image_3>>>\n\nSTART BLOCK\n\nSITUATION\nTwo garbage men do their ordinary night work in front of the old houses. They do it well and routinely; nobody would think that they are policemen. Only for half a second worker B looks along the alley and at the house, then he works on.\nTHE PLACE, the same in every shot of the film: a narrow sloping Istanbul alley. On the left a long row of old four- and five-floor apartment houses; the old grey house with the red awning over the shutter and the lamp-lit iron door is among them. On the right a pavement, bare trees and a low garden wall, behind them roofs. Parked cars along the left curb.\nThe truck stands in the alley with its open loading mouth toward us. The black sedan is NOT there yet.\n\nLOOK\nReal 35mm film footage: night after rain, wet asphalt, warm sodium street lamps, a few warm windows, true blacks, natural restrained color, visible grain, real skin and real dirt, uneven real light. Exposure fixed inside each shot. No clean digital picture, no glow effects, no lens flare effects, no text, no captions, no readable signs or number plates.\n\nCAMERA\nHandheld, on the shoulder of an operator who is really there: the camera breathes, sways with his steps, reframes and refocuses by itself, always moving a little. No tripod, no locked frame, no gimbal float, no slow motion, no rushing.\n\nACTING\nReal heavy work: tired bodies, breath in the cold air, weight in the arms, wet gloves. Nobody poses, nobody looks into the lens.\n\nSHOTS\n2 shots, 1 hard cut, in exactly this order and at these times.\n\nSHOT O2-01 | 00–06s | FROM BELOW\n18mm, very LOW ANGLE, the lens almost on the wet asphalt, about six meters behind the truck, a WIDE picture from the first frame on: the WHOLE back of the garbage truck stands in the left half, towering, from the wheels to the turning orange lamps on its roof, its loading mouth open; in the right half the alley runs deep into the distance, a long row of street lamps getting smaller, wet ground full of reflections, old houses, dark sky. We understand at once where we are. Worker A pushes a big wheeled bin from the right across the picture to the truck, worker B follows with a full black bag in each hand and swings them up into the mouth. Both men are seen from head to foot. The orange light runs over the house walls. The camera creeps very slowly toward them.\n\nSHOT O2-02 | 06–12s | CLOSE\n50mm, close, the camera between the two men at the height of their chests. In front, large and a little out of focus, worker A tips the bin with both hands; behind it worker B grabs the next bag from a pile at the house wall beside barred windows and an old door. The camera goes from the gloves to the bag, along the arm up to the face of worker B: sweat, breath, stubble. His eyes go down the alley for half a second, then he throws the bag.\n\nSOUND\nEngine, hydraulic press, plastic wheels on asphalt, bags, metal, breath. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "basePrompt": "PLAN OPENING 2 v2 | MEN AT WORK\nDURATION 12 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are only for continuity: who the people are, what they wear, how the alley, the cars and the objects look. Do NOT copy their framing, camera position, lens or moment. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nGarbage worker A, orange work clothes — @CHR-009/V01\nGarbage worker B, orange work clothes — @CHR-010/V01\n\nPLACES\nOur alley, empty, houses on the left, garden wall and trees on the right — @REF-005/V06\n\nVEHICLES\nThe orange garbage truck — @VEH-003/V01\n\nSTART BLOCK\n\nSITUATION\nTwo garbage men do their ordinary night work in front of the old houses. They do it well and routinely; nobody would think that they are policemen. Only for half a second worker B looks along the alley and at the house, then he works on.\nTHE PLACE, the same in every shot of the film: a narrow sloping Istanbul alley. On the left a long row of old four- and five-floor apartment houses; the old grey house with the red awning over the shutter and the lamp-lit iron door is among them. On the right a pavement, bare trees and a low garden wall, behind them roofs. Parked cars along the left curb.\nThe truck stands in the alley with its open loading mouth toward us. The black sedan is NOT there yet.\n\nLOOK\nReal 35mm film footage: night after rain, wet asphalt, warm sodium street lamps, a few warm windows, true blacks, natural restrained color, visible grain, real skin and real dirt, uneven real light. Exposure fixed inside each shot. No clean digital picture, no glow effects, no lens flare effects, no text, no captions, no readable signs or number plates.\n\nCAMERA\nHandheld, on the shoulder of an operator who is really there: the camera breathes, sways with his steps, reframes and refocuses by itself, always moving a little. No tripod, no locked frame, no gimbal float, no slow motion, no rushing.\n\nACTING\nReal heavy work: tired bodies, breath in the cold air, weight in the arms, wet gloves. Nobody poses, nobody looks into the lens.\n\nSHOTS\n2 shots, 1 hard cut, in exactly this order and at these times.\n\nSHOT O2-01 | 00–06s | FROM BELOW\n18mm, very LOW ANGLE, the lens almost on the wet asphalt, about six meters behind the truck, a WIDE picture from the first frame on: the WHOLE back of the garbage truck stands in the left half, towering, from the wheels to the turning orange lamps on its roof, its loading mouth open; in the right half the alley runs deep into the distance, a long row of street lamps getting smaller, wet ground full of reflections, old houses, dark sky. We understand at once where we are. Worker A pushes a big wheeled bin from the right across the picture to the truck, worker B follows with a full black bag in each hand and swings them up into the mouth. Both men are seen from head to foot. The orange light runs over the house walls. The camera creeps very slowly toward them.\n\nSHOT O2-02 | 06–12s | CLOSE\n50mm, close, the camera between the two men at the height of their chests. In front, large and a little out of focus, worker A tips the bin with both hands; behind it worker B grabs the next bag from a pile at the house wall beside barred windows and an old door. The camera goes from the gloves to the bag, along the arm up to the face of worker B: sweat, breath, stubble. His eyes go down the alley for half a second, then he throws the bag.\n\nSOUND\nEngine, hydraulic press, plastic wheels on asphalt, bags, metal, breath. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 12,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-009/V01",
+    "@CHR-010/V01",
+    "@VEH-003/V01",
+    "@REF-005/V06"
+  ],
+  "sentRefs": [
+    "@CHR-009/V01",
+    "@CHR-010/V01",
+    "@VEH-003/V01",
+    "@REF-005/V06"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-06T07:24:21.093Z",
+  "createdAt": "2026-12-30T07:24:23.723Z",
+  "costCredits": null,
+  "costUsd": 1.4124,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c5d4-1a99-7951-af50-9328c78b8e1a/2caa3ae7-9e7d-4dd8-9f78-b6c36d39f1ce.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c5d4-1a99-7951-af50-9328c78b8e1a",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c5d4-1a99-7951-af50-9328c78b8e1a/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c5d4-1a99-7951-af50-9328c78b8e1a/cancel",
+    "expires_at": "2027-01-06T07:24:21.093698+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c5d4-1a99-7951-af50-9328c78b8e1a/2caa3ae7-9e7d-4dd8-9f78-b6c36d39f1ce.mp4"
+    }
+  }
+}

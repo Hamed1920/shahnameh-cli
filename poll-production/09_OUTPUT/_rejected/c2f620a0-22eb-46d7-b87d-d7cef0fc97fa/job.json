@@ -1,0 +1,95 @@
+{
+  "jobId": "J-20261230-MZV",
+  "parentJobId": null,
+  "hfJobId": "c2f620a0-22eb-46d7-b87d-d7cef0fc97fa",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Drone Zoom On Suspect",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_mya3dm6629gc5",
+    "genId": "gmya3e321vy5",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Drone Zoom On Suspect",
+      "description": "Police drone picture of the suspect in the alley, his face, and the face on the control room monitor"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Real 35mm film still, night, seen from a police drone high above an old Istanbul alley, looking steeply down through a long telephoto lens.\r\n\r\nSame framing, same camera height, same angle and same positions as picture 1, only clean and sharp like picture 2: the dark blue-black van parked at the left, the wet asphalt running diagonally, the kerb, the closed roller shutter, the dark red awning at the top, the house door with the warm lamp above it at the right. In the middle of the picture the man walks towards the lower right: grey hair, tan-brown tweed jacket, olive shirt, dark brown trousers, black heavy bag in his right hand, long shadow. His face from picture 3 is visible as far as the distance allows, looking ahead.\r\n\r\nREMOVE from picture 1: the white square frame around the man, the white corner marks, the numbers and text at the left edge. Nothing of them stays. No graphics at all, no text.\r\n\r\nWarm lamp light and weak cold street light, true blacks, natural restrained color, visible film grain, real wet dirty asphalt. No clean digital look, no glow, no extra people, no extra cars.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+  "basePrompt": "Real 35mm film still, night, seen from a police drone high above an old Istanbul alley, looking steeply down through a long telephoto lens.\r\n\r\nSame framing, same camera height, same angle and same positions as picture 1, only clean and sharp like picture 2: the dark blue-black van parked at the left, the wet asphalt running diagonally, the kerb, the closed roller shutter, the dark red awning at the top, the house door with the warm lamp above it at the right. In the middle of the picture the man walks towards the lower right: grey hair, tan-brown tweed jacket, olive shirt, dark brown trousers, black heavy bag in his right hand, long shadow. His face from picture 3 is visible as far as the distance allows, looking ahead.\r\n\r\nREMOVE from picture 1: the white square frame around the man, the white corner marks, the numbers and text at the left edge. Nothing of them stays. No graphics at all, no text.\r\n\r\nWarm lamp light and weak cold street light, true blacks, natural restrained color, visible film grain, real wet dirty asphalt. No clean digital look, no glow, no extra people, no extra cars.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_mya3dm6629gc5/u1",
+    "studio:ss_mya3dm6629gc5/u2",
+    "studio:ss_mya3dm6629gc5/u3"
+  ],
+  "sentRefs": [
+    "studio:ss_mya3dm6629gc5/u1",
+    "studio:ss_mya3dm6629gc5/u2",
+    "studio:ss_mya3dm6629gc5/u3"
+  ],
+  "createdAt": "2026-12-30T12:10:36.884Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_121001_c2f620a0-22eb-46d7-b87d-d7cef0fc97fa.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T12:10:01.440411Z",
+      "display_name": "Seedream 5.5",
+      "id": "c2f620a0-22eb-46d7-b87d-d7cef0fc97fa",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/44168392-d777-42ec-be9b-062102dbc862.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "9ed53b1e-d334-4fe6-b095-2727d4c0aac6",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/9ed53b1e-d334-4fe6-b095-2727d4c0aac6.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "cb1915c8-4892-447f-82d5-340075fce9ed",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/cb1915c8-4892-447f-82d5-340075fce9ed.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "25152ce4-1dfc-4815-9749-b786e6cd9dfd",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/25152ce4-1dfc-4815-9749-b786e6cd9dfd.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Real 35mm film still, night, seen from a police drone high above an old Istanbul alley, looking steeply down through a long telephoto lens.\r\n\r\nSame framing, same camera height, same angle and same positions as picture 1, only clean and sharp like picture 2: the dark blue-black van parked at the left, the wet asphalt running diagonally, the kerb, the closed roller shutter, the dark red awning at the top, the house door with the warm lamp above it at the right. In the middle of the picture the man walks towards the lower right: grey hair, tan-brown tweed jacket, olive shirt, dark brown trousers, black heavy bag in his right hand, long shadow. His face from picture 3 is visible as far as the distance allows, looking ahead.\r\n\r\nREMOVE from picture 1: the white square frame around the man, the white corner marks, the numbers and text at the left edge. Nothing of them stays. No graphics at all, no text.\r\n\r\nWarm lamp light and weak cold street light, true blacks, natural restrained color, visible film grain, real wet dirty asphalt. No clean digital look, no glow, no extra people, no extra cars.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_121001_c2f620a0-22eb-46d7-b87d-d7cef0fc97fa.png",
+      "status": "completed"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "jobId": "J-20261230-IJN",
+  "parentJobId": null,
+  "hfJobId": "01a2c5eb-bb8c-79b9-ad3d-32d558bc1562",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "OPENING 5 v4",
+  "target": "PP-EP002-SC001-SH0060",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN OPENING 5 v4 | THE COURIER PASSES\nDURATION 5 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are only for continuity: who the people are, what they wear, how the alley, the cars and the objects look. Do NOT copy their framing, camera position, lens or moment. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe pizza courier, black jacket with reflective stripes, black helmet — <<<image_1>>>\n\nVEHICLES\nThe delivery scooter with the orange box — <<<image_2>>>\nThe parked black sedan — <<<image_3>>>\n\nPLACES\nOur alley at night, houses on the left, garden wall and trees on the right — <<<image_4>>>\n\nSTART BLOCK\n\nSITUATION\nThe black sedan stands parked at the curb, dark, headlights off, it does not move. It is NOT alone: ordinary cars are parked close in front of it and close behind it in the same row, and another row of parked cars stands across the alley in front of the old houses. A courier on a scooter comes from behind it and races past it, close, on her way to the house.\n\nLOOK\nReal 35mm film footage: night after rain, wet asphalt, warm sodium street lamps, a few warm windows, true blacks, natural restrained color, visible grain, real skin and real dirt, uneven real light. Exposure fixed inside each shot. No clean digital picture, no glow effects, no lens flare effects, no text, no captions, no readable signs or number plates.\n\nCAMERA\nHandheld side view from the other side of the alley, 35mm, at the height of the wheels, exactly at a right angle to the car. The operator hears the scooter and whips along with it, a little late, with real motion blur.\n\nSHOTS\nOne unbroken shot.\n\nSHOT O5-01 | 00–05s | FAST\n28mm, very low, the camera is close beside the FRONT WHEEL of the black sedan, on the side of the roadway, and looks BACK along its long black flank into the depth of the alley. In the right half: front wheel, doors, mirror, dark windows, water drops on the paint. The nose of the car, its grille, badge and lights are OUTSIDE the picture. Directly behind the sedan more parked cars in the same line at the curb. On the left the long row of old apartment houses with balconies and a few warm windows, parked cars in front of them, street lamps getting smaller, wet ground, city lights far away. No empty wall behind the car, no empty street around it.\n00–01.5s: the sedan stands dark and still. Far behind, a single headlight comes fast down the alley.\n01.5–03.5s: the scooter races toward us and passes very close along the whole side of the sedan, the courier bent forward, the orange box behind her, water sprays from the tires, her light and her reflection fly over the black doors and windows. For a moment both are large in the picture, scooter and sedan side by side. The camera jerks a little with her, but it keeps looking in the SAME direction up the alley; it never turns around.\n03.5–05s: she leaves the picture past the lens at the LEFT edge. The camera sways back to the black sedan: drops run down its side, the wet paint shines and gets dark again, behind it our alley with the old houses is quiet again.\n\nSOUND\nA scooter engine from far to very near and away, water under tires, a gust of air. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "basePrompt": "PLAN OPENING 5 v4 | THE COURIER PASSES\nDURATION 5 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are only for continuity: who the people are, what they wear, how the alley, the cars and the objects look. Do NOT copy their framing, camera position, lens or moment. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe pizza courier, black jacket with reflective stripes, black helmet — @CHR-002/V01\n\nVEHICLES\nThe delivery scooter with the orange box — @VEH-006/V01\nThe parked black sedan — @VEH-001/V01\n\nPLACES\nOur alley at night, houses on the left, garden wall and trees on the right — @REF-005/V08\n\nSTART BLOCK\n\nSITUATION\nThe black sedan stands parked at the curb, dark, headlights off, it does not move. It is NOT alone: ordinary cars are parked close in front of it and close behind it in the same row, and another row of parked cars stands across the alley in front of the old houses. A courier on a scooter comes from behind it and races past it, close, on her way to the house.\n\nLOOK\nReal 35mm film footage: night after rain, wet asphalt, warm sodium street lamps, a few warm windows, true blacks, natural restrained color, visible grain, real skin and real dirt, uneven real light. Exposure fixed inside each shot. No clean digital picture, no glow effects, no lens flare effects, no text, no captions, no readable signs or number plates.\n\nCAMERA\nHandheld side view from the other side of the alley, 35mm, at the height of the wheels, exactly at a right angle to the car. The operator hears the scooter and whips along with it, a little late, with real motion blur.\n\nSHOTS\nOne unbroken shot.\n\nSHOT O5-01 | 00–05s | FAST\n28mm, very low, the camera is close beside the FRONT WHEEL of the black sedan, on the side of the roadway, and looks BACK along its long black flank into the depth of the alley. In the right half: front wheel, doors, mirror, dark windows, water drops on the paint. The nose of the car, its grille, badge and lights are OUTSIDE the picture. Directly behind the sedan more parked cars in the same line at the curb. On the left the long row of old apartment houses with balconies and a few warm windows, parked cars in front of them, street lamps getting smaller, wet ground, city lights far away. No empty wall behind the car, no empty street around it.\n00–01.5s: the sedan stands dark and still. Far behind, a single headlight comes fast down the alley.\n01.5–03.5s: the scooter races toward us and passes very close along the whole side of the sedan, the courier bent forward, the orange box behind her, water sprays from the tires, her light and her reflection fly over the black doors and windows. For a moment both are large in the picture, scooter and sedan side by side. The camera jerks a little with her, but it keeps looking in the SAME direction up the alley; it never turns around.\n03.5–05s: she leaves the picture past the lens at the LEFT edge. The camera sways back to the black sedan: drops run down its side, the wet paint shines and gets dark again, behind it our alley with the old houses is quiet again.\n\nSOUND\nA scooter engine from far to very near and away, water under tires, a gust of air. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 5,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-002/V01",
+    "@VEH-006/V01",
+    "@VEH-001/V01",
+    "@REF-005/V08"
+  ],
+  "sentRefs": [
+    "@CHR-002/V01",
+    "@VEH-006/V01",
+    "@VEH-001/V01",
+    "@REF-005/V08"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-06T07:49:10.951Z",
+  "createdAt": "2026-12-30T07:49:14.029Z",
+  "costCredits": null,
+  "costUsd": 0.5885,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c5eb-bb8c-79b9-ad3d-32d558bc1562/0fa6a52a-94e6-4f4f-b906-b124ac731bca.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c5eb-bb8c-79b9-ad3d-32d558bc1562",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c5eb-bb8c-79b9-ad3d-32d558bc1562/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c5eb-bb8c-79b9-ad3d-32d558bc1562/cancel",
+    "expires_at": "2027-01-06T07:49:10.951459+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c5eb-bb8c-79b9-ad3d-32d558bc1562/0fa6a52a-94e6-4f4f-b906-b124ac731bca.mp4"
+    }
+  }
+}

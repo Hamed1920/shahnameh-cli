@@ -1,0 +1,85 @@
+{
+  "jobId": "J-20261230-66X",
+  "parentJobId": null,
+  "hfJobId": "0514e50b-4f86-4b62-a757-4c5d0b3ff290",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · First Alley Drone",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_mya04vg7u2jn4",
+    "genId": "gmya052ww8nu",
+    "proposal": {
+      "kind": "LOC",
+      "name": "First Alley Drone",
+      "description": "Drone views of the First alley: whole place from high above, and closer over the truck"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Picture 1 is the real alley of our film, at night after rain. Make a new photograph of the SAME place from a DRONE, much HIGHER: about thirty-five meters above the street, 24mm, looking down the length of the alley and tilted steeply down, about forty-five degrees, so that the whole layout is read like a map.\r\nSame side for everything as in picture 1: LEFT the old grey corner house with the short red awning and the warm lamp over the iron door, seen with its flat dark ROOF, chimneys and antennas; on its near side the narrow SIDE STREET that runs away to the left; after the house the long row of roofs of old apartment houses with a few warm windows. In the middle the one wet alley, a dark shining band with pools of street lamp light. RIGHT the brick pavement, the garden wall and a dark garden with bare tree crowns seen from above.\r\nCars seen from above, in exactly these places: NEAR, lower right, at the RIGHT curb the black sedan, its roof and trunk, lights off, alone in light of a street lamp; one silver car directly in front of it; FARTHER down at the same RIGHT curb, well beyond the corner house, the grey-blue garbage truck of picture 2 with one small orange lamp and two tiny workers with orange vests behind it; farther down on the LEFT the row of parked light cars. The curb in front of the iron door is EMPTY. No van, no scooter, no other people, nothing drives. Far away between the roofs the small lights of the city. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.",
+  "basePrompt": "Picture 1 is the real alley of our film, at night after rain. Make a new photograph of the SAME place from a DRONE, much HIGHER: about thirty-five meters above the street, 24mm, looking down the length of the alley and tilted steeply down, about forty-five degrees, so that the whole layout is read like a map.\r\nSame side for everything as in picture 1: LEFT the old grey corner house with the short red awning and the warm lamp over the iron door, seen with its flat dark ROOF, chimneys and antennas; on its near side the narrow SIDE STREET that runs away to the left; after the house the long row of roofs of old apartment houses with a few warm windows. In the middle the one wet alley, a dark shining band with pools of street lamp light. RIGHT the brick pavement, the garden wall and a dark garden with bare tree crowns seen from above.\r\nCars seen from above, in exactly these places: NEAR, lower right, at the RIGHT curb the black sedan, its roof and trunk, lights off, alone in light of a street lamp; one silver car directly in front of it; FARTHER down at the same RIGHT curb, well beyond the corner house, the grey-blue garbage truck of picture 2 with one small orange lamp and two tiny workers with orange vests behind it; farther down on the LEFT the row of parked light cars. The curb in front of the iron door is EMPTY. No van, no scooter, no other people, nothing drives. Far away between the roofs the small lights of the city. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_mya04vg7u2jn4/u1",
+    "studio:ss_mya04vg7u2jn4/u2"
+  ],
+  "sentRefs": [
+    "studio:ss_mya04vg7u2jn4/u1",
+    "studio:ss_mya04vg7u2jn4/u2"
+  ],
+  "createdAt": "2026-12-30T10:39:49.961Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_103851_0514e50b-4f86-4b62-a757-4c5d0b3ff290.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T10:38:51.90949Z",
+      "display_name": "Seedream 5.5",
+      "id": "0514e50b-4f86-4b62-a757-4c5d0b3ff290",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/369a694b-bc67-46e6-859f-e2727bc81919.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "a4fcbc77-82d5-4eec-bf4a-8dde8df823e5",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/a4fcbc77-82d5-4eec-bf4a-8dde8df823e5.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "6893b270-b971-490b-957f-d5d7390fb075",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/6893b270-b971-490b-957f-d5d7390fb075.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Picture 1 is the real alley of our film, at night after rain. Make a new photograph of the SAME place from a DRONE, much HIGHER: about thirty-five meters above the street, 24mm, looking down the length of the alley and tilted steeply down, about forty-five degrees, so that the whole layout is read like a map.\r\nSame side for everything as in picture 1: LEFT the old grey corner house with the short red awning and the warm lamp over the iron door, seen with its flat dark ROOF, chimneys and antennas; on its near side the narrow SIDE STREET that runs away to the left; after the house the long row of roofs of old apartment houses with a few warm windows. In the middle the one wet alley, a dark shining band with pools of street lamp light. RIGHT the brick pavement, the garden wall and a dark garden with bare tree crowns seen from above.\r\nCars seen from above, in exactly these places: NEAR, lower right, at the RIGHT curb the black sedan, its roof and trunk, lights off, alone in light of a street lamp; one silver car directly in front of it; FARTHER down at the same RIGHT curb, well beyond the corner house, the grey-blue garbage truck of picture 2 with one small orange lamp and two tiny workers with orange vests behind it; farther down on the LEFT the row of parked light cars. The curb in front of the iron door is EMPTY. No van, no scooter, no other people, nothing drives. Far away between the roofs the small lights of the city. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_103851_0514e50b-4f86-4b62-a757-4c5d0b3ff290.png",
+      "status": "completed"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "jobId": "J-20261230-NG0",
+  "parentJobId": null,
+  "hfJobId": "01a2c5cd-2ead-7316-9f91-3fa194881ecf",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "OPENING 4",
+  "target": "PP-EP002-SC001-SH0050",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN OPENING 4 | THE MAN IN THE CAR\nDURATION 14 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are only for continuity: who the people are, what they wear, how the alley, the cars and the objects look. Do NOT copy their framing, camera position, lens or moment. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe old man, white hair, dark tweed coat over a black turtleneck — <<<image_1>>>\n\nVEHICLES\nThe black sedan from outside — <<<image_2>>>\nInside the black sedan — <<<image_3>>>\n\nPLACES\nThe alley at night, only far out of focus — <<<image_4>>>\n\nSTART BLOCK\n\nSITUATION\nThe old man sits alone in the back seat of the parked black sedan and watches the old house. He carries the whole operation on his shoulders and waits. The car is dark, no light inside, the engine is off. Raindrops on the glass.\nThe street around the car is only soft shapes: very shallow depth of field, the background is melted into dark blur and round spots of light. No house, door or street corner can be recognized.\n\nLOOK\nReal 35mm film footage: night after rain, wet asphalt, warm sodium street lamps, a few warm windows, true blacks, natural restrained color, visible grain, real skin and real dirt, uneven real light. Exposure fixed inside each shot. No clean digital picture, no glow effects, no lens flare effects, no text, no captions, no readable signs or number plates.\n\nCAMERA\nHandheld but very quiet, on the shoulder of an operator who sneaks up to the car and holds his breath: a slow continuous movement with a tiny living tremble. No tripod, no locked frame, no gimbal float, no zoom jump.\n\nACTING\nAlmost nothing, but alive: slow breath, the jaw works once, the eyes move from floor to floor of the house outside, one slow blink. He does not look into the lens.\n\nSHOTS\n2 shots, 1 hard cut, in exactly this order and at these times.\n\nSHOT O4-01 | 00–07s | FROM BEHIND\n40mm. The camera is behind the parked sedan at the height of the trunk. First the wet black trunk lid with drops and the whole rear window, reflections of street lamps on the glass; through the rear window we see the white-haired back of the head and the shoulders of the old man in the back seat, a dark shape. The camera pushes in slowly and steadily over the trunk toward the glass until his head and shoulders fill the window; he turns his head slowly to the left, toward the house, we see the edge of his cheek.\n\nSHOT O4-02 | 07–14s | IN THE SHADOW\n85mm at the widest aperture, inside the car beside him, very close, his face in profile on the LEFT third of the picture, looking to the RIGHT out of the side window. The roof of the car throws a deep black shadow over his forehead and eyes; only the nose, the mouth and the chin catch a little warm light from a street lamp, the eyes are two small wet points in the dark. The right two thirds are the side window: outside everything is far out of focus, one large soft round street lamp, two or three blurred yellow window spots, drops running down the glass. The camera creeps a little nearer. He breathes out, the glass fogs a little.\n\nSOUND\nClosed quiet of a car, slow breath, leather, single drops on the roof, the garbage truck far away and muffled. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "basePrompt": "PLAN OPENING 4 | THE MAN IN THE CAR\nDURATION 14 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are only for continuity: who the people are, what they wear, how the alley, the cars and the objects look. Do NOT copy their framing, camera position, lens or moment. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe old man, white hair, dark tweed coat over a black turtleneck — @CHR-001/V01\n\nVEHICLES\nThe black sedan from outside — @VEH-001/V01\nInside the black sedan — @VEH-001/V03\n\nPLACES\nThe alley at night, only far out of focus — @REF-005/V04\n\nSTART BLOCK\n\nSITUATION\nThe old man sits alone in the back seat of the parked black sedan and watches the old house. He carries the whole operation on his shoulders and waits. The car is dark, no light inside, the engine is off. Raindrops on the glass.\nThe street around the car is only soft shapes: very shallow depth of field, the background is melted into dark blur and round spots of light. No house, door or street corner can be recognized.\n\nLOOK\nReal 35mm film footage: night after rain, wet asphalt, warm sodium street lamps, a few warm windows, true blacks, natural restrained color, visible grain, real skin and real dirt, uneven real light. Exposure fixed inside each shot. No clean digital picture, no glow effects, no lens flare effects, no text, no captions, no readable signs or number plates.\n\nCAMERA\nHandheld but very quiet, on the shoulder of an operator who sneaks up to the car and holds his breath: a slow continuous movement with a tiny living tremble. No tripod, no locked frame, no gimbal float, no zoom jump.\n\nACTING\nAlmost nothing, but alive: slow breath, the jaw works once, the eyes move from floor to floor of the house outside, one slow blink. He does not look into the lens.\n\nSHOTS\n2 shots, 1 hard cut, in exactly this order and at these times.\n\nSHOT O4-01 | 00–07s | FROM BEHIND\n40mm. The camera is behind the parked sedan at the height of the trunk. First the wet black trunk lid with drops and the whole rear window, reflections of street lamps on the glass; through the rear window we see the white-haired back of the head and the shoulders of the old man in the back seat, a dark shape. The camera pushes in slowly and steadily over the trunk toward the glass until his head and shoulders fill the window; he turns his head slowly to the left, toward the house, we see the edge of his cheek.\n\nSHOT O4-02 | 07–14s | IN THE SHADOW\n85mm at the widest aperture, inside the car beside him, very close, his face in profile on the LEFT third of the picture, looking to the RIGHT out of the side window. The roof of the car throws a deep black shadow over his forehead and eyes; only the nose, the mouth and the chin catch a little warm light from a street lamp, the eyes are two small wet points in the dark. The right two thirds are the side window: outside everything is far out of focus, one large soft round street lamp, two or three blurred yellow window spots, drops running down the glass. The camera creeps a little nearer. He breathes out, the glass fogs a little.\n\nSOUND\nClosed quiet of a car, slow breath, leather, single drops on the roof, the garbage truck far away and muffled. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 14,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-001/V01",
+    "@VEH-001/V01",
+    "@VEH-001/V03",
+    "@REF-005/V04"
+  ],
+  "sentRefs": [
+    "@CHR-001/V01",
+    "@VEH-001/V01",
+    "@VEH-001/V03",
+    "@REF-005/V04"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-06T07:17:19.008Z",
+  "createdAt": "2026-12-30T07:17:28.504Z",
+  "costCredits": null,
+  "costUsd": 1.6478,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c5cd-2ead-7316-9f91-3fa194881ecf/412def9b-2970-4e2a-a9d3-b66c5858c37b.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c5cd-2ead-7316-9f91-3fa194881ecf",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c5cd-2ead-7316-9f91-3fa194881ecf/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c5cd-2ead-7316-9f91-3fa194881ecf/cancel",
+    "expires_at": "2027-01-06T07:17:19.008651+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c5cd-2ead-7316-9f91-3fa194881ecf/412def9b-2970-4e2a-a9d3-b66c5858c37b.mp4"
+    }
+  }
+}

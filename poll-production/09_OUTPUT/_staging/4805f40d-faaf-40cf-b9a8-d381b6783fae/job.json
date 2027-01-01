@@ -1,0 +1,61 @@
+{
+  "jobId": "J-20261228-2LB",
+  "parentJobId": null,
+  "hfJobId": "4805f40d-faaf-40cf-b9a8-d381b6783fae",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Revision Plates",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my7d3mcs9a894",
+    "genId": "gmy7e7zd903w",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Revision Plates"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Edit the first picture. Keep the room, the camera behind and between the shoulders of the two analysts, the desk, the phones and the dark grade exactly. Change only the pictures on the screens: the big main monitor shows the live aerial video of a police drone, exactly the second picture, with four thin white corner marks around the man in the tan jacket. The smaller monitors show the wider aerial view of the third picture. Bright but readable screens. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.",
+  "basePrompt": "Edit the first picture. Keep the room, the camera behind and between the shoulders of the two analysts, the desk, the phones and the dark grade exactly. Change only the pictures on the screens: the big main monitor shows the live aerial video of a police drone, exactly the second picture, with four thin white corner marks around the man in the tan jacket. The smaller monitors show the wider aerial view of the third picture. Bright but readable screens. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [],
+  "sentRefs": [],
+  "createdAt": "2026-12-28T14:50:52.357Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261228_145026_4805f40d-faaf-40cf-b9a8-d381b6783fae.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-28T14:50:26.113224Z",
+      "display_name": "Seedream 5.5",
+      "id": "4805f40d-faaf-40cf-b9a8-d381b6783fae",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/a09c05f7-d0e3-4a23-8317-2c2115b167e4.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [],
+        "prompt": "Edit the first picture. Keep the room, the camera behind and between the shoulders of the two analysts, the desk, the phones and the dark grade exactly. Change only the pictures on the screens: the big main monitor shows the live aerial video of a police drone, exactly the second picture, with four thin white corner marks around the man in the tan jacket. The smaller monitors show the wider aerial view of the third picture. Bright but readable screens. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261228_145026_4805f40d-faaf-40cf-b9a8-d381b6783fae.png",
+      "status": "completed"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "jobId": "J-20261228-K9J",
+  "parentJobId": null,
+  "hfJobId": "01a2bd28-6101-7441-8377-ca9280ec3240",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 05A_v2",
+  "target": "PP-EP002-SC013-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 05A_v2 | ONE MAN, FIVE CITIES\nDURATION 12 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture shows how that shot looks. Film it as living, moving film: the same camera position, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 05A-01 — <<<image_6>>>\nSHOT 05A-02 — <<<image_7>>>\nSHOT 05A-03 — <<<image_8>>>\nSHOT 05A-04 — <<<image_9>>>\nSHOT 05A-05 — <<<image_10>>>\n\nCHARACTER REFERENCES\nThe main suspect in Berlin — <<<image_1>>>\nThe main suspect in Moscow — <<<image_2>>>\nThe main suspect in London — <<<image_3>>>\nThe main suspect in Brussels — <<<image_4>>>\nThe main suspect in Istanbul — <<<image_5>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nReal surveillance footage of one man, shot secretly over years in five countries. Every city is recognizable at the first glance by its landmark, which is large in the picture behind him: Berlin the Brandenburg Gate, Moscow the domes of Saint Basil and the Kremlin tower, London Big Ben with a red double-decker bus, Brussels the gothic Town Hall tower and the golden guild houses of the Grand Place, Istanbul the ferry pier with the mosque. Real moving life around him: people, traffic, weather. He is always the same man, off center, doing something ordinary, partly covered for a moment by passers-by. He does not pose and does not know about the camera, except in the last shot. He belongs to the place: the same light, the same weather on his clothes, feet on the ground. No interface, no captions, no readable text.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nEach city has its own honest daylight: grey cold Berlin, white snow light in Moscow, dark rain in London, damp evening with first lamps in Brussels, golden morning in Istanbul. Long telephoto lenses, handheld from hiding places, slight grain, no beauty look.\nExposure stays fixed inside each shot.\n\nCAMERA RHYTHM\n5 shots, 4 hard cuts, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 05A-01 | 00–02s | BERLIN\nREFS: <<<image_6>>>, <<<image_1>>>\nFrom inside a parked car. He stands at the curb, collar up, looks left for traffic. The yellow bus drives through behind him, in front of the Brandenburg Gate. Freeze at the very end.\n\nSHOT 05A-02 | 02–05s | MOSCOW\nREFS: <<<image_7>>>, <<<image_2>>>\nSnow falls. He drinks from the paper cup at the kiosk, his breath steams, he lifts his head. The colored domes stand behind him. Freeze at the very end.\n\nSHOT 05A-03 | 05–07s | LONDON\nREFS: <<<image_8>>>, <<<image_3>>>\nHe walks fast through the rain, the red bus passes close behind him, Big Ben above. The camera pans with him. Freeze at the very end.\n\nSHOT 05A-04 | 07–09s | BRUSSELS\nREFS: <<<image_9>>>, <<<image_4>>>\nAt the cafe table he speaks quietly, stops and looks sideways. The tower of the Town Hall and the golden houses stand behind him. Freeze on his eyes.\n\nSHOT 05A-05 | 09–12s | HE FEELS IT\nREFS: <<<image_10>>>, <<<image_5>>>\nThe crowded pier in Istanbul. He walks among people, slows down as if he feels something on his neck, and turns his face until he looks almost directly into the lens. Hold, then freeze.\n\nSOUND\nReal street sound of each place: a bus, steps in snow, rain and traffic, cafe voices, gulls and a ferry horn. A camera shutter at the end of each shot, then silence. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 05A_v2 | ONE MAN, FIVE CITIES\nDURATION 12 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture shows how that shot looks. Film it as living, moving film: the same camera position, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 05A-01 — @REF-004/V17\nSHOT 05A-02 — @REF-004/V16\nSHOT 05A-03 — @REF-004/V15\nSHOT 05A-04 — @REF-004/V18\nSHOT 05A-05 — @REF-001/V36\n\nCHARACTER REFERENCES\nThe main suspect in Berlin — @CHR-012/V01\nThe main suspect in Moscow — @CHR-012/V02\nThe main suspect in London — @CHR-012/V03\nThe main suspect in Brussels — @CHR-012/V04\nThe main suspect in Istanbul — @CHR-012/V05\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nReal surveillance footage of one man, shot secretly over years in five countries. Every city is recognizable at the first glance by its landmark, which is large in the picture behind him: Berlin the Brandenburg Gate, Moscow the domes of Saint Basil and the Kremlin tower, London Big Ben with a red double-decker bus, Brussels the gothic Town Hall tower and the golden guild houses of the Grand Place, Istanbul the ferry pier with the mosque. Real moving life around him: people, traffic, weather. He is always the same man, off center, doing something ordinary, partly covered for a moment by passers-by. He does not pose and does not know about the camera, except in the last shot. He belongs to the place: the same light, the same weather on his clothes, feet on the ground. No interface, no captions, no readable text.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nEach city has its own honest daylight: grey cold Berlin, white snow light in Moscow, dark rain in London, damp evening with first lamps in Brussels, golden morning in Istanbul. Long telephoto lenses, handheld from hiding places, slight grain, no beauty look.\nExposure stays fixed inside each shot.\n\nCAMERA RHYTHM\n5 shots, 4 hard cuts, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 05A-01 | 00–02s | BERLIN\nREFS: @REF-004/V17, @CHR-012/V01\nFrom inside a parked car. He stands at the curb, collar up, looks left for traffic. The yellow bus drives through behind him, in front of the Brandenburg Gate. Freeze at the very end.\n\nSHOT 05A-02 | 02–05s | MOSCOW\nREFS: @REF-004/V16, @CHR-012/V02\nSnow falls. He drinks from the paper cup at the kiosk, his breath steams, he lifts his head. The colored domes stand behind him. Freeze at the very end.\n\nSHOT 05A-03 | 05–07s | LONDON\nREFS: @REF-004/V15, @CHR-012/V03\nHe walks fast through the rain, the red bus passes close behind him, Big Ben above. The camera pans with him. Freeze at the very end.\n\nSHOT 05A-04 | 07–09s | BRUSSELS\nREFS: @REF-004/V18, @CHR-012/V04\nAt the cafe table he speaks quietly, stops and looks sideways. The tower of the Town Hall and the golden houses stand behind him. Freeze on his eyes.\n\nSHOT 05A-05 | 09–12s | HE FEELS IT\nREFS: @REF-001/V36, @CHR-012/V05\nThe crowded pier in Istanbul. He walks among people, slows down as if he feels something on his neck, and turns his face until he looks almost directly into the lens. Hold, then freeze.\n\nSOUND\nReal street sound of each place: a bus, steps in snow, rain and traffic, cafe voices, gulls and a ferry horn. A camera shutter at the end of each shot, then silence. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 12,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-012/V01",
+    "@CHR-012/V02",
+    "@CHR-012/V03",
+    "@CHR-012/V04",
+    "@CHR-012/V05",
+    "@REF-004/V17",
+    "@REF-004/V16",
+    "@REF-004/V15",
+    "@REF-004/V18",
+    "@REF-001/V36"
+  ],
+  "sentRefs": [
+    "@CHR-012/V01",
+    "@CHR-012/V02",
+    "@CHR-012/V03",
+    "@CHR-012/V04",
+    "@CHR-012/V05",
+    "@REF-004/V17",
+    "@REF-004/V16",
+    "@REF-004/V15",
+    "@REF-004/V18",
+    "@REF-001/V36"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-04T14:59:44.170Z",
+  "createdAt": "2026-12-28T14:59:49.689Z",
+  "costCredits": null,
+  "costUsd": 1.4124,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd28-6101-7441-8377-ca9280ec3240/ae962ccf-7fa3-40b8-867e-7ef6878a8421.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bd28-6101-7441-8377-ca9280ec3240",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bd28-6101-7441-8377-ca9280ec3240/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bd28-6101-7441-8377-ca9280ec3240/cancel",
+    "expires_at": "2027-01-04T14:59:44.170969+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd28-6101-7441-8377-ca9280ec3240/ae962ccf-7fa3-40b8-867e-7ef6878a8421.mp4"
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "jobId": "J-20261228-I1G",
+  "parentJobId": null,
+  "hfJobId": "01a2bd33-7a32-7fef-9e88-8ef73472ead5",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 15_v2",
+  "target": "PP-EP002-SC040-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 15_v2 | A FLAG IN FRONT OF A HOME\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 15-01 — <<<image_6>>>, then <<<image_7>>>, then <<<image_8>>>\n\nCHARACTER REFERENCES\nThe eight-year-old girl — <<<image_1>>>\nThe eight-year-old girl's mother — <<<image_2>>>\n\nLOCATION REFERENCES\nThe apartment building in the morning, for the color and age of the wall — <<<image_3>>>\nThe room behind the glass — <<<image_4>>>\n\nPROP REFERENCES\nThe same sun drawing, finished — <<<image_5>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe window from outside: Two tall white wooden windows sit side by side in the old plaster wall, each with a narrow stone sill. The window on frame left is open inward and a sheer curtain moves in it. The window on frame right is closed and its glass is clean, with only a faint reflection of the sky at the top. Nothing is written on the wall.\nThe flag: A small Turkish flag, about the size of a pillowcase: plain red cotton with one white crescent and one white five-pointed star, slightly creased and faded from use. It hangs from a short wooden pole fixed to the wall just left of the open window. It is an ordinary flag that a family put outside its home, not a large official one.\nThe camera is outside in the air, level with the windows, looking at them slightly from the left. The girl stands inside behind the closed window, on the right half of frame, facing us, the drawing held in both hands at her chest. The mother is not yet visible. The flag pole is very close to the lens at the left edge of frame. At the start only a blurred red edge of the cloth is inside the frame.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nClear early morning, outside the grey plaster apartment building, level with its middle floor. Low sunlight comes from frame left and rakes across the wall and the windows. The room behind the glass is darker, so whoever stands at the window is clearly visible.\nNormal 50mm-equivalent lens with shallow focus, natural perspective. Low warm sun from frame left, soft shadow inside the room. The grade is warm and restrained, and the red of the cloth and the yellow of the drawing are the only two strong colors. Natural color, true blacks, detail held in highlights and shadows, fine film grain. No glow filter, no stylized grade.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\nOne shot, no cuts.\n\nSHOT 15-01 | 00–10s | ONE TAKE, NO CUTS\nREFS: <<<image_6>>>, <<<image_7>>>, <<<image_8>>>, <<<image_1>>>, <<<image_2>>>, <<<image_3>>>, <<<image_4>>>, <<<image_5>>>\nMedium shot, camera locked. Both tall windows are inside the frame, sills near the bottom edge, a strip of wall above them.\n00–04s: Focus on the girl. She holds the finished drawing flat against the inside of the closed window, the complete sun with all its rays facing out to us, and smiles, a wide happy smile that stays on her face the whole time. The mother stands behind her in the dark room, a hand on the girl's shoulder. Her mother smiles too. Both look out at the street below. The red cloth moves gently at the left edge.\n04–07s: A light wind carries the cloth from the left into the frame until it covers the left half. Focus leaves the girl and travels to the cloth.\n07–10s: The flag is sharp, folding and opening in the wind, the white crescent and star clear on the red. Behind it, on the right, the girl, the mother and the yellow sun of the drawing are soft shapes. Hold this picture to the last frame.\nLIGHT: Low warm sun from frame left on the wall and on the flag.\n\nSOUND\nLight wind, cloth moving close to us, the street far below, then only the cloth. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 15_v2 | A FLAG IN FRONT OF A HOME\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 15-01 — @REF-004/V27, then @REF-003/V37, then @REF-003/V38\n\nCHARACTER REFERENCES\nThe eight-year-old girl — @CHR-003/V01\nThe eight-year-old girl's mother — @CHR-004/V01\n\nLOCATION REFERENCES\nThe apartment building in the morning, for the color and age of the wall — @LOC-001/V04\nThe room behind the glass — @LOC-008/V04\n\nPROP REFERENCES\nThe same sun drawing, finished — @PRP-002/V02\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe window from outside: Two tall white wooden windows sit side by side in the old plaster wall, each with a narrow stone sill. The window on frame left is open inward and a sheer curtain moves in it. The window on frame right is closed and its glass is clean, with only a faint reflection of the sky at the top. Nothing is written on the wall.\nThe flag: A small Turkish flag, about the size of a pillowcase: plain red cotton with one white crescent and one white five-pointed star, slightly creased and faded from use. It hangs from a short wooden pole fixed to the wall just left of the open window. It is an ordinary flag that a family put outside its home, not a large official one.\nThe camera is outside in the air, level with the windows, looking at them slightly from the left. The girl stands inside behind the closed window, on the right half of frame, facing us, the drawing held in both hands at her chest. The mother is not yet visible. The flag pole is very close to the lens at the left edge of frame. At the start only a blurred red edge of the cloth is inside the frame.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nClear early morning, outside the grey plaster apartment building, level with its middle floor. Low sunlight comes from frame left and rakes across the wall and the windows. The room behind the glass is darker, so whoever stands at the window is clearly visible.\nNormal 50mm-equivalent lens with shallow focus, natural perspective. Low warm sun from frame left, soft shadow inside the room. The grade is warm and restrained, and the red of the cloth and the yellow of the drawing are the only two strong colors. Natural color, true blacks, detail held in highlights and shadows, fine film grain. No glow filter, no stylized grade.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\nOne shot, no cuts.\n\nSHOT 15-01 | 00–10s | ONE TAKE, NO CUTS\nREFS: @REF-004/V27, @REF-003/V37, @REF-003/V38, @CHR-003/V01, @CHR-004/V01, @LOC-001/V04, @LOC-008/V04, @PRP-002/V02\nMedium shot, camera locked. Both tall windows are inside the frame, sills near the bottom edge, a strip of wall above them.\n00–04s: Focus on the girl. She holds the finished drawing flat against the inside of the closed window, the complete sun with all its rays facing out to us, and smiles, a wide happy smile that stays on her face the whole time. The mother stands behind her in the dark room, a hand on the girl's shoulder. Her mother smiles too. Both look out at the street below. The red cloth moves gently at the left edge.\n04–07s: A light wind carries the cloth from the left into the frame until it covers the left half. Focus leaves the girl and travels to the cloth.\n07–10s: The flag is sharp, folding and opening in the wind, the white crescent and star clear on the red. Behind it, on the right, the girl, the mother and the yellow sun of the drawing are soft shapes. Hold this picture to the last frame.\nLIGHT: Low warm sun from frame left on the wall and on the flag.\n\nSOUND\nLight wind, cloth moving close to us, the street far below, then only the cloth. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 10,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-003/V01",
+    "@CHR-004/V01",
+    "@LOC-001/V04",
+    "@LOC-008/V04",
+    "@PRP-002/V02",
+    "@REF-004/V27",
+    "@REF-003/V37",
+    "@REF-003/V38"
+  ],
+  "sentRefs": [
+    "@CHR-003/V01",
+    "@CHR-004/V01",
+    "@LOC-001/V04",
+    "@LOC-008/V04",
+    "@PRP-002/V02",
+    "@REF-004/V27",
+    "@REF-003/V37",
+    "@REF-003/V38"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-04T15:11:20.097Z",
+  "createdAt": "2026-12-28T15:11:22.501Z",
+  "costCredits": null,
+  "costUsd": 1.177,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd33-7a32-7fef-9e88-8ef73472ead5/ea5ddfea-5dd8-4e79-8d5e-44114fc29a87.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bd33-7a32-7fef-9e88-8ef73472ead5",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bd33-7a32-7fef-9e88-8ef73472ead5/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bd33-7a32-7fef-9e88-8ef73472ead5/cancel",
+    "expires_at": "2027-01-04T15:11:20.097839+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd33-7a32-7fef-9e88-8ef73472ead5/ea5ddfea-5dd8-4e79-8d5e-44114fc29a87.mp4"
+    }
+  }
+}

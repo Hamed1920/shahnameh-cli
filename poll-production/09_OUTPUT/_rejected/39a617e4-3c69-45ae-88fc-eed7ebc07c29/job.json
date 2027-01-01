@@ -1,0 +1,75 @@
+{
+  "jobId": "J-20261230-GTI",
+  "parentJobId": null,
+  "hfJobId": "39a617e4-3c69-45ae-88fc-eed7ebc07c29",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Client Edits",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_myaa9jwx4i3wb",
+    "genId": "gmyab9om03d6",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Client Edits",
+      "description": "First frames for the shots the client asked for: stairs, landing, shoes, guard, exchange, street, morning"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Edit picture 1. Keep exactly the same drone view, the same city, the same hill, the same water, the same sky, the same low sun, the same haze and god rays, the same light.\r\n\r\nChange only the pole and the flag to REAL proportions: the white pole becomes slimmer and much TALLER, it stands on the hill at the same place and reaches nearly to the upper edge of the picture. The Turkish flag at its top becomes only HALF as large as in picture 1: its height is about one quarter of the length of the pole, it is one and a half times as wide as high. The low sun stands directly BEHIND the flag, so that the red cloth glows translucent, bright golden rim, soft real god rays spread around the flag through the morning mist. White crescent and star correct and clean, big slow folds in the wind.\r\n\r\nExactly one flag, one pole. Real 35mm film still, bright glowing early morning, visible grain, no artificial lens flare, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.",
+  "basePrompt": "Edit picture 1. Keep exactly the same drone view, the same city, the same hill, the same water, the same sky, the same low sun, the same haze and god rays, the same light.\r\n\r\nChange only the pole and the flag to REAL proportions: the white pole becomes slimmer and much TALLER, it stands on the hill at the same place and reaches nearly to the upper edge of the picture. The Turkish flag at its top becomes only HALF as large as in picture 1: its height is about one quarter of the length of the pole, it is one and a half times as wide as high. The low sun stands directly BEHIND the flag, so that the red cloth glows translucent, bright golden rim, soft real god rays spread around the flag through the morning mist. White crescent and star correct and clean, big slow folds in the wind.\r\n\r\nExactly one flag, one pole. Real 35mm film still, bright glowing early morning, visible grain, no artificial lens flare, no text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_myaa9jwx4i3wb/u61"
+  ],
+  "sentRefs": [
+    "studio:ss_myaa9jwx4i3wb/u61"
+  ],
+  "createdAt": "2026-12-30T15:50:49.764Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_155019_39a617e4-3c69-45ae-88fc-eed7ebc07c29.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T15:50:19.256606Z",
+      "display_name": "Seedream 5.5",
+      "id": "39a617e4-3c69-45ae-88fc-eed7ebc07c29",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/b77b5c2d-b8a8-4849-8b25-308ef691b2ed.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "c39e762c-5218-4265-afc8-26fa4a81edea",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/c39e762c-5218-4265-afc8-26fa4a81edea.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Edit picture 1. Keep exactly the same drone view, the same city, the same hill, the same water, the same sky, the same low sun, the same haze and god rays, the same light.\r\n\r\nChange only the pole and the flag to REAL proportions: the white pole becomes slimmer and much TALLER, it stands on the hill at the same place and reaches nearly to the upper edge of the picture. The Turkish flag at its top becomes only HALF as large as in picture 1: its height is about one quarter of the length of the pole, it is one and a half times as wide as high. The low sun stands directly BEHIND the flag, so that the red cloth glows translucent, bright golden rim, soft real god rays spread around the flag through the morning mist. White crescent and star correct and clean, big slow folds in the wind.\r\n\r\nExactly one flag, one pole. Real 35mm film still, bright glowing early morning, visible grain, no artificial lens flare, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_155019_39a617e4-3c69-45ae-88fc-eed7ebc07c29.png",
+      "status": "completed"
+    }
+  ]
+}

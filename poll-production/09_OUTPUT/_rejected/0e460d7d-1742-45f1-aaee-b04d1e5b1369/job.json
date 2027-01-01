@@ -1,0 +1,85 @@
+{
+  "jobId": "J-20261230-7A0",
+  "parentJobId": null,
+  "hfJobId": "0e460d7d-1742-45f1-aaee-b04d1e5b1369",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · First Window High Floor",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my9x5pvw6llvv",
+    "genId": "gmy9x8h20pfd",
+    "proposal": {
+      "kind": "LOC",
+      "name": "First Window High Floor",
+      "description": "View from the girls window on the fourth floor down to the chief car"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Picture 1 is the real alley of our film, seen from high above, at night after rain. Picture 2 is the black sedan. \r\nMake a new photograph of the SAME alley from the FOURTH-FLOOR WINDOW of the old house on the left side of picture 1: a HIGH, STEEP VIEW DOWN across the narrow street to the opposite curb, like a person who leans to the window glass and looks down. The camera is thirteen meters above the road and is tilted down fifty degrees. 50mm lens.\r\nWhat we see from this height: the ROOFS of the cars. In the middle of the picture the black sedan at the far curb, seen from ABOVE and from its side at once: its whole black roof, hood, trunk and windshield are visible, lights off, wet, with a thin reflection of the lamp. Far to the left of it the roof of one light car, far to the right the roof of another light car, wide empty curb between them. In front of them, filling the lower half, the wet dark asphalt far below us with long reflections. Behind the cars the brick pavement seen from above, then the TOP of the garden wall as a thin line, and behind it we look down into the dark garden with the crowns of bare trees below us. NO sky, NO horizon, no houses in the background.\r\nIn front, very near and out of focus: the dark old wooden window frame at the left and right edge and the window sill along the bottom edge, a bit of lace curtain at the left, a few plant leaves at the lower right, rain drops on the glass.\r\nNo van, no scooter, no people. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.",
+  "basePrompt": "Picture 1 is the real alley of our film, seen from high above, at night after rain. Picture 2 is the black sedan. \r\nMake a new photograph of the SAME alley from the FOURTH-FLOOR WINDOW of the old house on the left side of picture 1: a HIGH, STEEP VIEW DOWN across the narrow street to the opposite curb, like a person who leans to the window glass and looks down. The camera is thirteen meters above the road and is tilted down fifty degrees. 50mm lens.\r\nWhat we see from this height: the ROOFS of the cars. In the middle of the picture the black sedan at the far curb, seen from ABOVE and from its side at once: its whole black roof, hood, trunk and windshield are visible, lights off, wet, with a thin reflection of the lamp. Far to the left of it the roof of one light car, far to the right the roof of another light car, wide empty curb between them. In front of them, filling the lower half, the wet dark asphalt far below us with long reflections. Behind the cars the brick pavement seen from above, then the TOP of the garden wall as a thin line, and behind it we look down into the dark garden with the crowns of bare trees below us. NO sky, NO horizon, no houses in the background.\r\nIn front, very near and out of focus: the dark old wooden window frame at the left and right edge and the window sill along the bottom edge, a bit of lace curtain at the left, a few plant leaves at the lower right, rain drops on the glass.\r\nNo van, no scooter, no people. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_my9x5pvw6llvv/u5",
+    "studio:ss_my9x5pvw6llvv/u6"
+  ],
+  "sentRefs": [
+    "studio:ss_my9x5pvw6llvv/u5",
+    "studio:ss_my9x5pvw6llvv/u6"
+  ],
+  "createdAt": "2026-12-30T09:18:03.723Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_091727_0e460d7d-1742-45f1-aaee-b04d1e5b1369.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T09:17:27.995073Z",
+      "display_name": "Seedream 5.5",
+      "id": "0e460d7d-1742-45f1-aaee-b04d1e5b1369",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/0e901f3a-52db-4aa7-98fd-11a3f4a21c3d.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "6fc80972-8f30-42fe-8366-5712586e6000",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/6fc80972-8f30-42fe-8366-5712586e6000.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "9f8c1d6b-2af8-4c81-92b7-e8650e601b5d",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/9f8c1d6b-2af8-4c81-92b7-e8650e601b5d.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Picture 1 is the real alley of our film, seen from high above, at night after rain. Picture 2 is the black sedan. \r\nMake a new photograph of the SAME alley from the FOURTH-FLOOR WINDOW of the old house on the left side of picture 1: a HIGH, STEEP VIEW DOWN across the narrow street to the opposite curb, like a person who leans to the window glass and looks down. The camera is thirteen meters above the road and is tilted down fifty degrees. 50mm lens.\r\nWhat we see from this height: the ROOFS of the cars. In the middle of the picture the black sedan at the far curb, seen from ABOVE and from its side at once: its whole black roof, hood, trunk and windshield are visible, lights off, wet, with a thin reflection of the lamp. Far to the left of it the roof of one light car, far to the right the roof of another light car, wide empty curb between them. In front of them, filling the lower half, the wet dark asphalt far below us with long reflections. Behind the cars the brick pavement seen from above, then the TOP of the garden wall as a thin line, and behind it we look down into the dark garden with the crowns of bare trees below us. NO sky, NO horizon, no houses in the background.\r\nIn front, very near and out of focus: the dark old wooden window frame at the left and right edge and the window sill along the bottom edge, a bit of lace curtain at the left, a few plant leaves at the lower right, rain drops on the glass.\r\nNo van, no scooter, no people. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_091727_0e460d7d-1742-45f1-aaee-b04d1e5b1369.png",
+      "status": "completed"
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "jobId": "J-20261228-VCR",
+  "parentJobId": null,
+  "hfJobId": "69137675-74aa-40c5-8190-f06fb155376d",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Revision Plates",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my7d3mcs9a894",
+    "genId": "gmy7ec8j7xmx",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Revision Plates"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Night after rain in the alley of the first picture, on the asphalt at the rear corner of the orange garbage truck. The two men of the character sheets, same faces, take off their orange garbage collector clothes: the older one with stubble pulls the orange jacket off his arms, under it his navy field jacket is already visible; the younger one with black hair throws his orange vest into the open side compartment of the truck, under it he wears a charcoal field jacket. Orange clothes and gloves lie inside the compartment. Both faces clearly visible under the street lamp, quiet, fast, professional. Behind them across the alley the grey house with the red awning and the lamp-lit iron door. Medium shot at chest height. No weapons. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.\n<<<image_4>>> is an attached reference picture; follow it.\n<<<image_5>>> is an attached reference picture; follow it.\n<<<image_6>>> is an attached reference picture; follow it.",
+  "basePrompt": "Night after rain in the alley of the first picture, on the asphalt at the rear corner of the orange garbage truck. The two men of the character sheets, same faces, take off their orange garbage collector clothes: the older one with stubble pulls the orange jacket off his arms, under it his navy field jacket is already visible; the younger one with black hair throws his orange vest into the open side compartment of the truck, under it he wears a charcoal field jacket. Orange clothes and gloves lie inside the compartment. Both faces clearly visible under the street lamp, quiet, fast, professional. Behind them across the alley the grey house with the red awning and the lamp-lit iron door. Medium shot at chest height. No weapons. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_my7d3mcs9a894/u133",
+    "studio:ss_my7d3mcs9a894/u134",
+    "studio:ss_my7d3mcs9a894/u135",
+    "studio:ss_my7d3mcs9a894/u136",
+    "studio:ss_my7d3mcs9a894/u137",
+    "studio:ss_my7d3mcs9a894/u138"
+  ],
+  "sentRefs": [
+    "studio:ss_my7d3mcs9a894/u133",
+    "studio:ss_my7d3mcs9a894/u134",
+    "studio:ss_my7d3mcs9a894/u135",
+    "studio:ss_my7d3mcs9a894/u136",
+    "studio:ss_my7d3mcs9a894/u137",
+    "studio:ss_my7d3mcs9a894/u138"
+  ],
+  "createdAt": "2026-12-28T14:56:41.130Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261228_145430_69137675-74aa-40c5-8190-f06fb155376d.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-28T14:54:30.324403Z",
+      "display_name": "Seedream 5.5",
+      "id": "69137675-74aa-40c5-8190-f06fb155376d",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/7e8e4a84-602a-4492-a710-87b2c8174f09.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "97a4dc0b-07a9-4224-af68-9f34884a6bba",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/97a4dc0b-07a9-4224-af68-9f34884a6bba.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "bd83082b-3c73-4cbe-a71e-846479804f00",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/bd83082b-3c73-4cbe-a71e-846479804f00.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "15476c0f-2e33-4612-ac83-20e216793821",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/15476c0f-2e33-4612-ac83-20e216793821.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "0d455ee3-7d42-427a-a8d7-803981e5f5fb",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/0d455ee3-7d42-427a-a8d7-803981e5f5fb.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "e38c5a26-db3e-4fd4-84ae-ca0d9330e087",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/e38c5a26-db3e-4fd4-84ae-ca0d9330e087.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "42d58420-8e0b-473d-b4f1-af1573fb3056",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/42d58420-8e0b-473d-b4f1-af1573fb3056.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Night after rain in the alley of the first picture, on the asphalt at the rear corner of the orange garbage truck. The two men of the character sheets, same faces, take off their orange garbage collector clothes: the older one with stubble pulls the orange jacket off his arms, under it his navy field jacket is already visible; the younger one with black hair throws his orange vest into the open side compartment of the truck, under it he wears a charcoal field jacket. Orange clothes and gloves lie inside the compartment. Both faces clearly visible under the street lamp, quiet, fast, professional. Behind them across the alley the grey house with the red awning and the lamp-lit iron door. Medium shot at chest height. No weapons. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.\n<<<image_4>>> is an attached reference picture; follow it.\n<<<image_5>>> is an attached reference picture; follow it.\n<<<image_6>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261228_145430_69137675-74aa-40c5-8190-f06fb155376d.png",
+      "status": "completed"
+    }
+  ]
+}

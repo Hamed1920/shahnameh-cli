@@ -1,0 +1,94 @@
+{
+  "jobId": "J-20261228-AEP",
+  "parentJobId": null,
+  "hfJobId": "4bef2d45-c79a-4394-bc50-97b4fa6e3ba2",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Revision Plates",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my7d3mcs9a894",
+    "genId": "gmy7e5fugm5m",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Revision Plates"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Early dawn after rain, inside the back seat of the parked black sedan. The old man of the character sheet, same face, white hair, dark tweed overcoat over a black turtleneck, sits in the back seat. The camera is close in front of him and slightly to his left, medium close-up, three-quarter view, tired and heavy, his eyes look to the open door on frame right. A small handheld radio in his left hand low in frame. Through the windows behind him, soft but clearly recognizable, the alley of the first picture in pale dawn light: the grey plaster house with the red awning and the iron-grille door at an angle, parked cars, wet asphalt. The exposure holds the background. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+  "basePrompt": "Early dawn after rain, inside the back seat of the parked black sedan. The old man of the character sheet, same face, white hair, dark tweed overcoat over a black turtleneck, sits in the back seat. The camera is close in front of him and slightly to his left, medium close-up, three-quarter view, tired and heavy, his eyes look to the open door on frame right. A small handheld radio in his left hand low in frame. Through the windows behind him, soft but clearly recognizable, the alley of the first picture in pale dawn light: the grey plaster house with the red awning and the iron-grille door at an angle, parked cars, wet asphalt. The exposure holds the background. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_my7d3mcs9a894/u117",
+    "studio:ss_my7d3mcs9a894/u118",
+    "studio:ss_my7d3mcs9a894/u119"
+  ],
+  "sentRefs": [
+    "studio:ss_my7d3mcs9a894/u117",
+    "studio:ss_my7d3mcs9a894/u118",
+    "studio:ss_my7d3mcs9a894/u119"
+  ],
+  "createdAt": "2026-12-28T14:49:43.440Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261228_144913_4bef2d45-c79a-4394-bc50-97b4fa6e3ba2.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-28T14:49:13.098044Z",
+      "display_name": "Seedream 5.5",
+      "id": "4bef2d45-c79a-4394-bc50-97b4fa6e3ba2",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/c653d844-078f-4f5a-8d0e-ffa112eea05e.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "f79cd276-b10a-4720-957e-55561f2e9ecb",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/f79cd276-b10a-4720-957e-55561f2e9ecb.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "defcd225-2544-442d-9aae-ce3b331b1e11",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/defcd225-2544-442d-9aae-ce3b331b1e11.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "605aa778-bd5e-4d8f-82de-723a40cf8c33",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/605aa778-bd5e-4d8f-82de-723a40cf8c33.png"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Early dawn after rain, inside the back seat of the parked black sedan. The old man of the character sheet, same face, white hair, dark tweed overcoat over a black turtleneck, sits in the back seat. The camera is close in front of him and slightly to his left, medium close-up, three-quarter view, tired and heavy, his eyes look to the open door on frame right. A small handheld radio in his left hand low in frame. Through the windows behind him, soft but clearly recognizable, the alley of the first picture in pale dawn light: the grey plaster house with the red awning and the iron-grille door at an angle, parked cars, wet asphalt. The exposure holds the background. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261228_144913_4bef2d45-c79a-4394-bc50-97b4fa6e3ba2.png",
+      "status": "completed"
+    }
+  ]
+}

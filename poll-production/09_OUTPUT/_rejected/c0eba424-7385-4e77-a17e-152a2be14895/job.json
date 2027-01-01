@@ -1,0 +1,85 @@
+{
+  "jobId": "J-20261230-MTK",
+  "parentJobId": null,
+  "hfJobId": "c0eba424-7385-4e77-a17e-152a2be14895",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · R1 Window With Van",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_mya1ys929ueqc",
+    "genId": "gmya1z0cidup",
+    "proposal": {
+      "kind": "LOC",
+      "name": "R1 Window With Van",
+      "description": "The chief from behind in his car, the van parked across the street, out of focus"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Edit picture 1. It is a frame of our real film. Keep the INSIDE of the car EXACTLY as it is, pixel for pixel: camera, framing, the old man from behind at the left, his hair, ear, scarf and coat, the black car, the door panel, the window frame, the sharp rain drops on the glass, the darkness.\r\nChange only what is OUTSIDE behind the glass:\r\n1. Everything outside is MUCH MORE OUT OF FOCUS, like a 85mm lens at its widest aperture focused on the man's ear: the house front, balconies, awning, the row of parked cars and the trees become soft shapes without any edges or details, the lamps and the lit window become big soft round discs of light. The place is still felt, but no detail can be read.\r\n2. Across the street, at the curb in front of the house, between the warm lamp over the door and the row of parked cars, stands the dark van of picture 2, PARKED, its BACK TOWARD US: we see its rear doors, its high boxy shape and its two dark tail lights, lights off, nobody in it. It stands above the window sill, well inside the picture, clearly bigger than the parked cars behind it. It is out of focus like the house, but its shape is easily recognized as the back of a van.\r\nNo scooter, no people, no letters, no number plate. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.",
+  "basePrompt": "Edit picture 1. It is a frame of our real film. Keep the INSIDE of the car EXACTLY as it is, pixel for pixel: camera, framing, the old man from behind at the left, his hair, ear, scarf and coat, the black car, the door panel, the window frame, the sharp rain drops on the glass, the darkness.\r\nChange only what is OUTSIDE behind the glass:\r\n1. Everything outside is MUCH MORE OUT OF FOCUS, like a 85mm lens at its widest aperture focused on the man's ear: the house front, balconies, awning, the row of parked cars and the trees become soft shapes without any edges or details, the lamps and the lit window become big soft round discs of light. The place is still felt, but no detail can be read.\r\n2. Across the street, at the curb in front of the house, between the warm lamp over the door and the row of parked cars, stands the dark van of picture 2, PARKED, its BACK TOWARD US: we see its rear doors, its high boxy shape and its two dark tail lights, lights off, nobody in it. It stands above the window sill, well inside the picture, clearly bigger than the parked cars behind it. It is out of focus like the house, but its shape is easily recognized as the back of a van.\r\nNo scooter, no people, no letters, no number plate. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_mya1ys929ueqc/u1",
+    "studio:ss_mya1ys929ueqc/u2"
+  ],
+  "sentRefs": [
+    "studio:ss_mya1ys929ueqc/u1",
+    "studio:ss_mya1ys929ueqc/u2"
+  ],
+  "createdAt": "2026-12-30T11:30:48.836Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_113013_c0eba424-7385-4e77-a17e-152a2be14895.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T11:30:13.245377Z",
+      "display_name": "Seedream 5.5",
+      "id": "c0eba424-7385-4e77-a17e-152a2be14895",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/50d01935-fbdc-44a7-a134-8e2b05462015.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "2f0e4a83-29d8-4893-9e26-f15af4114189",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/2f0e4a83-29d8-4893-9e26-f15af4114189.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "2d06df26-4ede-4b6d-84fe-7ed882e7e089",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/2d06df26-4ede-4b6d-84fe-7ed882e7e089.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Edit picture 1. It is a frame of our real film. Keep the INSIDE of the car EXACTLY as it is, pixel for pixel: camera, framing, the old man from behind at the left, his hair, ear, scarf and coat, the black car, the door panel, the window frame, the sharp rain drops on the glass, the darkness.\r\nChange only what is OUTSIDE behind the glass:\r\n1. Everything outside is MUCH MORE OUT OF FOCUS, like a 85mm lens at its widest aperture focused on the man's ear: the house front, balconies, awning, the row of parked cars and the trees become soft shapes without any edges or details, the lamps and the lit window become big soft round discs of light. The place is still felt, but no detail can be read.\r\n2. Across the street, at the curb in front of the house, between the warm lamp over the door and the row of parked cars, stands the dark van of picture 2, PARKED, its BACK TOWARD US: we see its rear doors, its high boxy shape and its two dark tail lights, lights off, nobody in it. It stands above the window sill, well inside the picture, clearly bigger than the parked cars behind it. It is out of focus like the house, but its shape is easily recognized as the back of a van.\r\nNo scooter, no people, no letters, no number plate. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_113013_c0eba424-7385-4e77-a17e-152a2be14895.png",
+      "status": "completed"
+    }
+  ]
+}

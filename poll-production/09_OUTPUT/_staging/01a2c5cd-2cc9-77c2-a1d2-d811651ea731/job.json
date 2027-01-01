@@ -1,0 +1,55 @@
+{
+  "jobId": "J-20261230-7XJ",
+  "parentJobId": null,
+  "hfJobId": "01a2c5cd-2cc9-77c2-a1d2-d811651ea731",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "OPENING 1",
+  "target": "PP-EP002-SC001-SH0020",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN OPENING 1 | THE WHOLE NEIGHBORHOOD\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are only for continuity: who the people are, what they wear, how the alley, the cars and the objects look. Do NOT copy their framing, camera position, lens or moment. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nPLACES\nThe alley at night — <<<image_3>>>\nThe district from the air at night, roofs and lights — <<<image_1>>>\n\nVEHICLES\nThe orange garbage truck — <<<image_2>>>\n\nSTART BLOCK\n\nSITUATION\nThe very first picture of the film. A calm, ordinary, sleeping neighborhood after midnight. The viewer must understand the whole place in one look: the roofs, the row of houses, the one alley between them, and far down in it the only thing that moves: a garbage truck with its small turning orange lamp and two tiny workers.\nTHE PLACE, the same in every shot of the film: a narrow sloping Istanbul alley. On the left a long row of old four- and five-floor apartment houses; the old grey house with the red awning over the shutter and the lamp-lit iron door is among them. On the right a pavement, bare trees and a low garden wall, behind them roofs. Parked cars along the left curb.\nIMPORTANT: the black sedan, the dark van and the scooter are NOT in the alley yet. There is no black car anywhere.\n\nLOOK\nReal 35mm film footage: night after rain, wet asphalt, warm sodium street lamps, a few warm windows, true blacks, natural restrained color, visible grain, real skin and real dirt, uneven real light. Exposure fixed inside each shot. No clean digital picture, no glow effects, no lens flare effects, no text, no captions, no readable signs or number plates.\n\nCAMERA\nVery high establishing shot, 24mm, looking down over the roof edges into the depth of the alley, like from a tall roof at the beginning of the street. Tiled roofs, chimneys, satellite dishes and the top floors of the houses fill the foreground on both sides and frame the alley like a canyon; the alley runs from the lower middle of the picture to far away. Deep focus. The camera glides slowly forward and sinks a little, heavy and calm, with a tiny living tremble. No fast drone flight.\n\nSHOTS\nOne unbroken shot.\n\nSHOT O1-01 | 00–10s | SLEEP\n00–04s: roofs in front, cones of light from the street lamps on wet asphalt, smoke from one chimney, a curtain moves behind a lit window. Far away in the alley the garbage truck is small but clear, exactly on the line of the alley, its orange lamp turns over the house walls, white exhaust in the cold air.\n04–10s: the camera slides past a chimney and sinks toward the alley. Far below one tiny worker in orange pulls a bin to the truck, the other one throws a bag. A light goes out in one window. The truck becomes a little larger, but stays far away.\n\nSOUND\nWind over roofs, a distant engine idling, the far hum and metal knock of the garbage press, one dog far away. NO MUSIC. NO DIALOGUE, NO VOICES.\n\nEND BLOCK",
+  "basePrompt": "PLAN OPENING 1 | THE WHOLE NEIGHBORHOOD\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are only for continuity: who the people are, what they wear, how the alley, the cars and the objects look. Do NOT copy their framing, camera position, lens or moment. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nPLACES\nThe alley at night — @REF-005/V04\nThe district from the air at night, roofs and lights — @LOC-024/V01\n\nVEHICLES\nThe orange garbage truck — @VEH-003/V01\n\nSTART BLOCK\n\nSITUATION\nThe very first picture of the film. A calm, ordinary, sleeping neighborhood after midnight. The viewer must understand the whole place in one look: the roofs, the row of houses, the one alley between them, and far down in it the only thing that moves: a garbage truck with its small turning orange lamp and two tiny workers.\nTHE PLACE, the same in every shot of the film: a narrow sloping Istanbul alley. On the left a long row of old four- and five-floor apartment houses; the old grey house with the red awning over the shutter and the lamp-lit iron door is among them. On the right a pavement, bare trees and a low garden wall, behind them roofs. Parked cars along the left curb.\nIMPORTANT: the black sedan, the dark van and the scooter are NOT in the alley yet. There is no black car anywhere.\n\nLOOK\nReal 35mm film footage: night after rain, wet asphalt, warm sodium street lamps, a few warm windows, true blacks, natural restrained color, visible grain, real skin and real dirt, uneven real light. Exposure fixed inside each shot. No clean digital picture, no glow effects, no lens flare effects, no text, no captions, no readable signs or number plates.\n\nCAMERA\nVery high establishing shot, 24mm, looking down over the roof edges into the depth of the alley, like from a tall roof at the beginning of the street. Tiled roofs, chimneys, satellite dishes and the top floors of the houses fill the foreground on both sides and frame the alley like a canyon; the alley runs from the lower middle of the picture to far away. Deep focus. The camera glides slowly forward and sinks a little, heavy and calm, with a tiny living tremble. No fast drone flight.\n\nSHOTS\nOne unbroken shot.\n\nSHOT O1-01 | 00–10s | SLEEP\n00–04s: roofs in front, cones of light from the street lamps on wet asphalt, smoke from one chimney, a curtain moves behind a lit window. Far away in the alley the garbage truck is small but clear, exactly on the line of the alley, its orange lamp turns over the house walls, white exhaust in the cold air.\n04–10s: the camera slides past a chimney and sinks toward the alley. Far below one tiny worker in orange pulls a bin to the truck, the other one throws a bag. A light goes out in one window. The truck becomes a little larger, but stays far away.\n\nSOUND\nWind over roofs, a distant engine idling, the far hum and metal knock of the garbage press, one dog far away. NO MUSIC. NO DIALOGUE, NO VOICES.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 10,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@LOC-024/V01",
+    "@VEH-003/V01",
+    "@REF-005/V04"
+  ],
+  "sentRefs": [
+    "@LOC-024/V01",
+    "@VEH-003/V01",
+    "@REF-005/V04"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-06T07:17:16.628Z",
+  "createdAt": "2026-12-30T07:17:19.834Z",
+  "costCredits": null,
+  "costUsd": 1.177,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c5cd-2cc9-77c2-a1d2-d811651ea731/6b679a33-8287-4384-aba8-67d4459803ed.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c5cd-2cc9-77c2-a1d2-d811651ea731",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c5cd-2cc9-77c2-a1d2-d811651ea731/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c5cd-2cc9-77c2-a1d2-d811651ea731/cancel",
+    "expires_at": "2027-01-06T07:17:16.628245+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c5cd-2cc9-77c2-a1d2-d811651ea731/6b679a33-8287-4384-aba8-67d4459803ed.mp4"
+    }
+  }
+}

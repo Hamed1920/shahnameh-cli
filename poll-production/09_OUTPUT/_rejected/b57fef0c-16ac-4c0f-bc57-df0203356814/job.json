@@ -1,0 +1,95 @@
+{
+  "jobId": "J-20261230-RXR",
+  "parentJobId": null,
+  "hfJobId": "b57fef0c-16ac-4c0f-bc57-df0203356814",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Chief Phone With Photo",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_mya4w907p2ejm",
+    "genId": "gmya4wm53o5p",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Chief Phone With Photo",
+      "description": "The chief holds his phone in the dark car, the black and white photo of the suspect fills the screen"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Real 35mm film still, night, close-up inside the dark back of a parked black car. The same scene as picture 1: the same old man's hand with the same skin and age, the same grey-brown wool coat sleeve over a black cuff, the same dark trousers, the same black phone, the same dark car door with its small lamps far out of focus. Same light, same darkness, same film look. No face, no head in the picture.\r\n\r\nChanged: the camera is a little higher and nearer, as if we look over his shoulder down onto the phone, 65mm lens. He holds the phone sideways, in landscape, above his knee; the phone lies nearly horizontal in the picture, tilted only a little, large, about half of the picture wide, and its screen is turned to us, so that we see the whole screen clearly. His fingers hold it at the left end, the thumb hovers just above the lower left edge of the screen and does not cover the face.\r\n\r\nOn the screen, full screen from edge to edge, upright and readable for us: exactly the black-and-white PHOTO of picture 2, the close-up of the grey-haired man, same face, same look, same crop, same wet asphalt and kerb behind him. Nothing else on the screen: no buttons, no text, no icons, no status bar. The photo is really shown BY the phone: correct perspective of the glass, a little brighter than the room, one weak reflection and a few fingerprints on the glass.\r\n\r\nLight: the main light is the neutral grey-white light of the photo on the screen, it touches the thumb, the fingers and the edge of the sleeve softly; no blue light. A very weak warm street light from the window at the right on the knee. True blacks, underexposed, natural restrained color, visible grain, real skin with veins, wrinkles and pores, real cloth. The screen is sharp, the rest falls softly out of focus. Exactly one hand with five fingers. No clean digital look, no glow, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+  "basePrompt": "Real 35mm film still, night, close-up inside the dark back of a parked black car. The same scene as picture 1: the same old man's hand with the same skin and age, the same grey-brown wool coat sleeve over a black cuff, the same dark trousers, the same black phone, the same dark car door with its small lamps far out of focus. Same light, same darkness, same film look. No face, no head in the picture.\r\n\r\nChanged: the camera is a little higher and nearer, as if we look over his shoulder down onto the phone, 65mm lens. He holds the phone sideways, in landscape, above his knee; the phone lies nearly horizontal in the picture, tilted only a little, large, about half of the picture wide, and its screen is turned to us, so that we see the whole screen clearly. His fingers hold it at the left end, the thumb hovers just above the lower left edge of the screen and does not cover the face.\r\n\r\nOn the screen, full screen from edge to edge, upright and readable for us: exactly the black-and-white PHOTO of picture 2, the close-up of the grey-haired man, same face, same look, same crop, same wet asphalt and kerb behind him. Nothing else on the screen: no buttons, no text, no icons, no status bar. The photo is really shown BY the phone: correct perspective of the glass, a little brighter than the room, one weak reflection and a few fingerprints on the glass.\r\n\r\nLight: the main light is the neutral grey-white light of the photo on the screen, it touches the thumb, the fingers and the edge of the sleeve softly; no blue light. A very weak warm street light from the window at the right on the knee. True blacks, underexposed, natural restrained color, visible grain, real skin with veins, wrinkles and pores, real cloth. The screen is sharp, the rest falls softly out of focus. Exactly one hand with five fingers. No clean digital look, no glow, no text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_mya4w907p2ejm/u1",
+    "studio:ss_mya4w907p2ejm/u2",
+    "studio:ss_mya4w907p2ejm/u3"
+  ],
+  "sentRefs": [
+    "studio:ss_mya4w907p2ejm/u1",
+    "studio:ss_mya4w907p2ejm/u2",
+    "studio:ss_mya4w907p2ejm/u3"
+  ],
+  "createdAt": "2026-12-30T12:52:49.503Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_125218_b57fef0c-16ac-4c0f-bc57-df0203356814.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T12:52:18.661773Z",
+      "display_name": "Seedream 5.5",
+      "id": "b57fef0c-16ac-4c0f-bc57-df0203356814",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/32bd102f-89c0-4bcd-adad-da9c244ca188.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "98382d11-9b40-4419-9c6f-b353170e5444",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/98382d11-9b40-4419-9c6f-b353170e5444.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "25b9e841-9591-4f1f-8240-015477459833",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/25b9e841-9591-4f1f-8240-015477459833.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "7e0d5a1b-d119-41d1-bcbb-b6104e04e568",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/7e0d5a1b-d119-41d1-bcbb-b6104e04e568.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Real 35mm film still, night, close-up inside the dark back of a parked black car. The same scene as picture 1: the same old man's hand with the same skin and age, the same grey-brown wool coat sleeve over a black cuff, the same dark trousers, the same black phone, the same dark car door with its small lamps far out of focus. Same light, same darkness, same film look. No face, no head in the picture.\r\n\r\nChanged: the camera is a little higher and nearer, as if we look over his shoulder down onto the phone, 65mm lens. He holds the phone sideways, in landscape, above his knee; the phone lies nearly horizontal in the picture, tilted only a little, large, about half of the picture wide, and its screen is turned to us, so that we see the whole screen clearly. His fingers hold it at the left end, the thumb hovers just above the lower left edge of the screen and does not cover the face.\r\n\r\nOn the screen, full screen from edge to edge, upright and readable for us: exactly the black-and-white PHOTO of picture 2, the close-up of the grey-haired man, same face, same look, same crop, same wet asphalt and kerb behind him. Nothing else on the screen: no buttons, no text, no icons, no status bar. The photo is really shown BY the phone: correct perspective of the glass, a little brighter than the room, one weak reflection and a few fingerprints on the glass.\r\n\r\nLight: the main light is the neutral grey-white light of the photo on the screen, it touches the thumb, the fingers and the edge of the sleeve softly; no blue light. A very weak warm street light from the window at the right on the knee. True blacks, underexposed, natural restrained color, visible grain, real skin with veins, wrinkles and pores, real cloth. The screen is sharp, the rest falls softly out of focus. Exactly one hand with five fingers. No clean digital look, no glow, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_125218_b57fef0c-16ac-4c0f-bc57-df0203356814.png",
+      "status": "completed"
+    }
+  ]
+}

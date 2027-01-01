@@ -1,0 +1,62 @@
+{
+  "jobId": "J-20261229-GOZ",
+  "parentJobId": "J-20261228-64V",
+  "hfJobId": "01a2c14b-cb4c-7cb5-9490-5b9e09dfd26f",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 16_v1",
+  "target": "PP-EP002-SC040-SH0020",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 16_v1 | OVER THE CITY\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture shows how that shot looks. Film it as living, moving film: the same camera position, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 16-01 — <<<image_6>>>, then <<<image_3>>>, then <<<image_4>>>\n\nCHARACTER REFERENCES\nThe eight-year-old girl — <<<image_1>>>\nThe girl's mother — <<<image_2>>>\n\nLOCATION REFERENCES\nThe alley of the film in the morning — <<<image_3>>>\nThe city with the great flag — <<<image_4>>>\n\nPROP REFERENCES\nThe finished sun drawing — <<<image_5>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe last shot of the film, one single rising drone move without any cut. First picture: the start at the window. Second picture: the alley during the climb. Third picture: the end, high above the city. The flag is the Turkish flag: plain red, one white crescent and one white five-pointed star in correct proportions. It is enormous, as large as a building, on a very tall white pole on the hill above the city, and waves slowly and heavily. No second giant flag.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nClear calm morning, low warm sun from the side, light haze over the city, honest natural color, true blacks, detail in the sky, fine film grain, no glow filter. Smooth heavy drone movement, 28mm-equivalent lens.\nExposure stays fixed inside each shot.\n\nCAMERA RHYTHM\nOne shot, no cuts.\n\nSHOT 16-01 | 00–15s | THE CAMERA RISES\nREFS: <<<image_6>>>, <<<image_3>>>, <<<image_4>>>, <<<image_1>>>, <<<image_2>>>, <<<image_5>>>\nOne continuous take.\n00–03s: The window of the old grey house from outside: the girl with her finished sun drawing and her mother behind the glass, smiling. The camera begins to float slowly back and up.\n03–08s: It climbs along the wall and over the balconies. The peaceful alley opens below: open shops, people, the bread van, sunlight on the wet ground. The roofs come into view.\n08–12s: It rises over the tiled roofs of the district, the whole city spreads out to the sea, birds pass below.\n12–15s: On the hill a little farther away the gigantic red flag comes into the picture and unfolds slowly in the wind, high above the city. The camera settles with the flag large against the pale sky. Hold.\n\nSOUND\nThe street sounds get smaller and smaller, wind, gulls, then only the deep slow beat of the great cloth in the wind. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 16_v1 | OVER THE CITY\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture shows how that shot looks. Film it as living, moving film: the same camera position, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 16-01 — @REF-004/V27, then @LOC-018/V03, then @LOC-024/V02\n\nCHARACTER REFERENCES\nThe eight-year-old girl — @CHR-003/V01\nThe girl's mother — @CHR-004/V01\n\nLOCATION REFERENCES\nThe alley of the film in the morning — @LOC-018/V03\nThe city with the great flag — @LOC-024/V02\n\nPROP REFERENCES\nThe finished sun drawing — @PRP-002/V02\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe last shot of the film, one single rising drone move without any cut. First picture: the start at the window. Second picture: the alley during the climb. Third picture: the end, high above the city. The flag is the Turkish flag: plain red, one white crescent and one white five-pointed star in correct proportions. It is enormous, as large as a building, on a very tall white pole on the hill above the city, and waves slowly and heavily. No second giant flag.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nClear calm morning, low warm sun from the side, light haze over the city, honest natural color, true blacks, detail in the sky, fine film grain, no glow filter. Smooth heavy drone movement, 28mm-equivalent lens.\nExposure stays fixed inside each shot.\n\nCAMERA RHYTHM\nOne shot, no cuts.\n\nSHOT 16-01 | 00–15s | THE CAMERA RISES\nREFS: @REF-004/V27, @LOC-018/V03, @LOC-024/V02, @CHR-003/V01, @CHR-004/V01, @PRP-002/V02\nOne continuous take.\n00–03s: The window of the old grey house from outside: the girl with her finished sun drawing and her mother behind the glass, smiling. The camera begins to float slowly back and up.\n03–08s: It climbs along the wall and over the balconies. The peaceful alley opens below: open shops, people, the bread van, sunlight on the wet ground. The roofs come into view.\n08–12s: It rises over the tiled roofs of the district, the whole city spreads out to the sea, birds pass below.\n12–15s: On the hill a little farther away the gigantic red flag comes into the picture and unfolds slowly in the wind, high above the city. The camera settles with the flag large against the pale sky. Hold.\n\nSOUND\nThe street sounds get smaller and smaller, wind, gulls, then only the deep slow beat of the great cloth in the wind. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "1080p"
+  },
+  "refs": [
+    "@CHR-003/V01",
+    "@CHR-004/V01",
+    "@LOC-018/V03",
+    "@LOC-024/V02",
+    "@PRP-002/V02",
+    "@REF-004/V27"
+  ],
+  "sentRefs": [
+    "@CHR-003/V01",
+    "@CHR-004/V01",
+    "@LOC-018/V03",
+    "@LOC-024/V02",
+    "@PRP-002/V02",
+    "@REF-004/V27"
+  ],
+  "convertedFrom": "01a2bd33-7baa-7779-bea4-490f2c86a071",
+  "finalVersion": 1,
+  "fromAttempt": 2,
+  "createdAt": "2026-12-29T10:17:09.548Z",
+  "costCredits": null,
+  "costUsd": 6.844,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c14b-cb4c-7cb5-9490-5b9e09dfd26f/45bdd3be-8e7f-49ab-bc57-b246428965ff.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c14b-cb4c-7cb5-9490-5b9e09dfd26f",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c14b-cb4c-7cb5-9490-5b9e09dfd26f/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c14b-cb4c-7cb5-9490-5b9e09dfd26f/cancel",
+    "expires_at": "2027-01-05T10:17:08.329805+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c14b-cb4c-7cb5-9490-5b9e09dfd26f/45bdd3be-8e7f-49ab-bc57-b246428965ff.mp4"
+    }
+  }
+}

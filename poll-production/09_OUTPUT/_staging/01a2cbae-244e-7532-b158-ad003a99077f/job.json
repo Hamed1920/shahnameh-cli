@@ -1,0 +1,60 @@
+{
+  "jobId": "J-20261231-ZB4",
+  "parentJobId": "J-20261230-NS3",
+  "hfJobId": "01a2cbae-244e-7532-b158-ad003a99077f",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 07A_v4",
+  "target": "PP-EP002-SC019-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 07A_v4 | COME WITH ME\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe policewoman without disguise: dark hair tied back, graphite ribbed sweater, small black earpiece — <<<image_1>>>\nThe husband: round glasses, moustache, faded blue work jacket — <<<image_2>>>\nThe wife: floral headscarf, rust-brown cardigan — <<<image_3>>>\n\nPLACES AND FRAMES\nThe landing with the brown door — <<<image_4>>>\nThe staircase — <<<image_5>>>\n\nSTART BLOCK\n\nSITUATION\nNight. The policewoman has to bring an old couple out of the house without any noise. They are frightened. She shows no badge and no card and does not say who she is; only her calm voice and her hand convince them. Her hands are EMPTY: no badge, no wallet, no phone, no weapon.\n\nCAMERA\nHandheld on the shoulder of an operator who is really there: the camera breathes, walks, reframes and refocuses by itself, always moving. No locked frame, no gimbal float, no slow motion, no extra cuts. Very close, in the middle of the three.\n\nLOOK\nReal 35mm film footage, night: true blacks, underexposed, natural restrained color, visible grain, real skin with pores and sweat, creased worn cloth, uneven real light. No clean digital picture, no beauty light, no glow, no blue wash, no lens flare, no text, no captions.\n\nSHOTS\n3 shots, 2 hard cuts, in exactly this order.\nSHOT 1 | 00–04.5s: 40mm, at the open flat door, close on her face, warm and serious, fast breath. She raises one empty open hand softly, palm to them: calm. She says her line quietly. The camera slides to the husband and the wife: fear, then trust. The wife nods.\nSHOT 2 | 04.5–07s: 28mm, in the doorway. She takes the hand of the wife, the wife pulls her husband by the sleeve. They come out of the flat, so near that they brush the lens; the camera turns and follows them.\nSHOT 3 | 07–10s: 24mm on the stairs, the camera goes backward down in front of them. She leads, looks back to them again and again, one finger on her lips, holds the hand of the wife. The couple hurries down behind her in house slippers.\n\nSOUND\nFast breath, cloth, slippers and quick steps on marble. NO MUSIC. NO DIALOGUE EXCEPT ONE LINE in SHOT 1: the policewoman says softly in natural Istanbul Turkish: {Korkmayın. Benimle gelin, hadi.}\n\nEND BLOCK",
+  "basePrompt": "PLAN 07A_v4 | COME WITH ME\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe policewoman without disguise: dark hair tied back, graphite ribbed sweater, small black earpiece — @CHR-002/V02\nThe husband: round glasses, moustache, faded blue work jacket — @CHR-015/V01\nThe wife: floral headscarf, rust-brown cardigan — @CHR-016/V01\n\nPLACES AND FRAMES\nThe landing with the brown door — @LOC-006/V01\nThe staircase — @LOC-004/V01\n\nSTART BLOCK\n\nSITUATION\nNight. The policewoman has to bring an old couple out of the house without any noise. They are frightened. She shows no badge and no card and does not say who she is; only her calm voice and her hand convince them. Her hands are EMPTY: no badge, no wallet, no phone, no weapon.\n\nCAMERA\nHandheld on the shoulder of an operator who is really there: the camera breathes, walks, reframes and refocuses by itself, always moving. No locked frame, no gimbal float, no slow motion, no extra cuts. Very close, in the middle of the three.\n\nLOOK\nReal 35mm film footage, night: true blacks, underexposed, natural restrained color, visible grain, real skin with pores and sweat, creased worn cloth, uneven real light. No clean digital picture, no beauty light, no glow, no blue wash, no lens flare, no text, no captions.\n\nSHOTS\n3 shots, 2 hard cuts, in exactly this order.\nSHOT 1 | 00–04.5s: 40mm, at the open flat door, close on her face, warm and serious, fast breath. She raises one empty open hand softly, palm to them: calm. She says her line quietly. The camera slides to the husband and the wife: fear, then trust. The wife nods.\nSHOT 2 | 04.5–07s: 28mm, in the doorway. She takes the hand of the wife, the wife pulls her husband by the sleeve. They come out of the flat, so near that they brush the lens; the camera turns and follows them.\nSHOT 3 | 07–10s: 24mm on the stairs, the camera goes backward down in front of them. She leads, looks back to them again and again, one finger on her lips, holds the hand of the wife. The couple hurries down behind her in house slippers.\n\nSOUND\nFast breath, cloth, slippers and quick steps on marble. NO MUSIC. NO DIALOGUE EXCEPT ONE LINE in SHOT 1: the policewoman says softly in natural Istanbul Turkish: {Korkmayın. Benimle gelin, hadi.}\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 10,
+    "generate_audio": true,
+    "resolution": "1080p"
+  },
+  "refs": [
+    "@CHR-002/V02",
+    "@CHR-015/V01",
+    "@CHR-016/V01",
+    "@LOC-006/V01",
+    "@LOC-004/V01"
+  ],
+  "sentRefs": [
+    "@CHR-002/V02",
+    "@CHR-015/V01",
+    "@CHR-016/V01",
+    "@LOC-006/V01",
+    "@LOC-004/V01"
+  ],
+  "convertedFrom": "01a2c7ab-57d0-7ae5-a27a-ad61312b29ca",
+  "finalVersion": 1,
+  "fromAttempt": 7,
+  "createdAt": "2026-12-31T10:40:39.366Z",
+  "costCredits": null,
+  "costUsd": 4.563,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2cbae-244e-7532-b158-ad003a99077f/917a1b6d-0842-4f29-97c5-51cfa0ad5be6.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2cbae-244e-7532-b158-ad003a99077f",
+    "status_url": "https://api.higgsfield.ai/requests/01a2cbae-244e-7532-b158-ad003a99077f/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2cbae-244e-7532-b158-ad003a99077f/cancel",
+    "expires_at": "2027-01-07T10:40:33.425758+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2cbae-244e-7532-b158-ad003a99077f/917a1b6d-0842-4f29-97c5-51cfa0ad5be6.mp4"
+    }
+  }
+}

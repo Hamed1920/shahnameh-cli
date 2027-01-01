@@ -1,0 +1,75 @@
+{
+  "jobId": "J-20261230-YSR",
+  "parentJobId": null,
+  "hfJobId": "62cdc3f8-9a54-40cd-8d8a-f6e914b9773f",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · First Alley Drone",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_mya04vg7u2jn4",
+    "genId": "gmya07sxhvq3",
+    "proposal": {
+      "kind": "LOC",
+      "name": "First Alley Drone",
+      "description": "Drone views of the First alley: whole place from high above, and closer over the truck"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Edit picture 1. Remove ONLY the black car at the left curb, the nearest one, in front of the house. There the curb is now EMPTY: wet asphalt, curb stone, pavement and the grey house wall. The row of parked cars begins with the light car. Keep EVERYTHING else exactly as it is: drone view, houses, awning, lamp-lit iron door, light parked cars, the grey-blue garbage truck, the two workers and their clothes, garden wall, trees, lamps, reflections, grain. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.\n\n<<<image_1>>> is an attached reference picture; follow it.",
+  "basePrompt": "Edit picture 1. Remove ONLY the black car at the left curb, the nearest one, in front of the house. There the curb is now EMPTY: wet asphalt, curb stone, pavement and the grey house wall. The row of parked cars begins with the light car. Keep EVERYTHING else exactly as it is: drone view, houses, awning, lamp-lit iron door, light parked cars, the grey-blue garbage truck, the two workers and their clothes, garden wall, trees, lamps, reflections, grain. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_mya04vg7u2jn4/u7"
+  ],
+  "sentRefs": [
+    "studio:ss_mya04vg7u2jn4/u7"
+  ],
+  "createdAt": "2026-12-30T10:41:27.749Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_104056_62cdc3f8-9a54-40cd-8d8a-f6e914b9773f.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T10:40:56.542704Z",
+      "display_name": "Seedream 5.5",
+      "id": "62cdc3f8-9a54-40cd-8d8a-f6e914b9773f",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/cd122956-4c95-4c2b-9592-3bd487136ae1.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "bca1bb5d-fa52-45b6-b4fa-e0e2dbfe3a26",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/bca1bb5d-fa52-45b6-b4fa-e0e2dbfe3a26.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Edit picture 1. Remove ONLY the black car at the left curb, the nearest one, in front of the house. There the curb is now EMPTY: wet asphalt, curb stone, pavement and the grey house wall. The row of parked cars begins with the light car. Keep EVERYTHING else exactly as it is: drone view, houses, awning, lamp-lit iron door, light parked cars, the grey-blue garbage truck, the two workers and their clothes, garden wall, trees, lamps, reflections, grain. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.\n\n<<<image_1>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_104056_62cdc3f8-9a54-40cd-8d8a-f6e914b9773f.png",
+      "status": "completed"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "jobId": "J-20261228-11G",
+  "parentJobId": null,
+  "hfJobId": "01a2bdb7-99f2-70dc-bd7a-47feca819428",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 12_v3",
+  "target": "PP-EP002-SC035-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 12_v3 | IS EVERYONE SAFE\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe old man, white hair, dark tweed coat — <<<image_1>>>\nThe policewoman, dark jacket, hair tied back — <<<image_2>>>\n\nPLACES\nThe front of the house with the red awning — <<<image_3>>>\n\nVEHICLES\nInside the black sedan — <<<image_4>>>\n\nALREADY FILMED, for continuity only\nCar, old man, woman and alley, their positions — <<<image_5>>>\n\nSTART BLOCK\n\nSITUATION\nSunrise. The black sedan stands where it has stood all night, at the right curb of the alley; across from it the grey house with the red awning over the shutter and the iron door, a row of parked cars. The old man has waited in the back seat since the evening and carries the responsibility for everybody. The policewoman comes to him, exhausted, dust on her jacket.\n\nCAMERA AND LIGHT\nOne wide lens, 18 to 24 mm, kept a hand's width to one meter from the people, moving all the time in one soft unbroken flow: it glides around them, slips past a shoulder, goes from a face to the hands and to the sky and back, passes from one person to the next. Only natural light: the low early sun is behind or beside the people, warm rims in the hair, sun stars between leaves and roofs, soft bounced light on faces, haze and breath in the air. Deep focus, big sky, wind in hair, cloth and leaves. No tripod, no static frame, no zoom, no artificial light. Quiet, tender, alive.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nSHOTS\nOne unbroken shot.\n\nSHOT 12-01 | 00–15s | HERKES\n18mm, one unbroken floating shot. It begins in the alley behind the policewoman: the camera glides after her through cold clear air and long sunbeams, wet asphalt glitters, a bird flies up. She opens the rear door; the camera slips past her arm into the car and comes very near to the old man, the first sun lies on his white hair and every line of his face. He looks up, waits a second, asks. The camera floats around him and looks up past his cheek at her: sky, the grey house with the red awning and warm rim light behind her. She holds his look, answers with one word, her shoulders sink, her eyes fill. The camera drifts back to him: he closes his eyes, breathes out for a long time, the radio slides out of his hand. Then the camera rises past his face to the light in the window.\n\nSOUND\nBirds, her steps, a car door, cloth, a long breath, a very light wind. NO MUSIC. NO DIALOGUE EXCEPT TWO LINES, both in Turkish: the old man asks low and tired: {Herkes sağ salim mi?} The policewoman answers quietly: {Herkes.}\n\nEND BLOCK",
+  "basePrompt": "PLAN 12_v3 | IS EVERYONE SAFE\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe old man, white hair, dark tweed coat — @CHR-001/V01\nThe policewoman, dark jacket, hair tied back — @CHR-002/V03\n\nPLACES\nThe front of the house with the red awning — @LOC-002/V01\n\nVEHICLES\nInside the black sedan — @VEH-001/V03\n\nALREADY FILMED, for continuity only\nCar, old man, woman and alley, their positions — @REF-005/V02\n\nSTART BLOCK\n\nSITUATION\nSunrise. The black sedan stands where it has stood all night, at the right curb of the alley; across from it the grey house with the red awning over the shutter and the iron door, a row of parked cars. The old man has waited in the back seat since the evening and carries the responsibility for everybody. The policewoman comes to him, exhausted, dust on her jacket.\n\nCAMERA AND LIGHT\nOne wide lens, 18 to 24 mm, kept a hand's width to one meter from the people, moving all the time in one soft unbroken flow: it glides around them, slips past a shoulder, goes from a face to the hands and to the sky and back, passes from one person to the next. Only natural light: the low early sun is behind or beside the people, warm rims in the hair, sun stars between leaves and roofs, soft bounced light on faces, haze and breath in the air. Deep focus, big sky, wind in hair, cloth and leaves. No tripod, no static frame, no zoom, no artificial light. Quiet, tender, alive.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nSHOTS\nOne unbroken shot.\n\nSHOT 12-01 | 00–15s | HERKES\n18mm, one unbroken floating shot. It begins in the alley behind the policewoman: the camera glides after her through cold clear air and long sunbeams, wet asphalt glitters, a bird flies up. She opens the rear door; the camera slips past her arm into the car and comes very near to the old man, the first sun lies on his white hair and every line of his face. He looks up, waits a second, asks. The camera floats around him and looks up past his cheek at her: sky, the grey house with the red awning and warm rim light behind her. She holds his look, answers with one word, her shoulders sink, her eyes fill. The camera drifts back to him: he closes his eyes, breathes out for a long time, the radio slides out of his hand. Then the camera rises past his face to the light in the window.\n\nSOUND\nBirds, her steps, a car door, cloth, a long breath, a very light wind. NO MUSIC. NO DIALOGUE EXCEPT TWO LINES, both in Turkish: the old man asks low and tired: {Herkes sağ salim mi?} The policewoman answers quietly: {Herkes.}\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-001/V01",
+    "@CHR-002/V03",
+    "@LOC-002/V01",
+    "@VEH-001/V03",
+    "@REF-005/V02"
+  ],
+  "sentRefs": [
+    "@CHR-001/V01",
+    "@CHR-002/V03",
+    "@LOC-002/V01",
+    "@VEH-001/V03",
+    "@REF-005/V02"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-04T17:45:31.608Z",
+  "createdAt": "2026-12-28T17:45:37.639Z",
+  "costCredits": null,
+  "costUsd": 1.7655,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bdb7-99f2-70dc-bd7a-47feca819428/2fac0ff1-28c4-458c-8235-77ea7b47d716.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bdb7-99f2-70dc-bd7a-47feca819428",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bdb7-99f2-70dc-bd7a-47feca819428/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bdb7-99f2-70dc-bd7a-47feca819428/cancel",
+    "expires_at": "2027-01-04T17:45:31.608864+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bdb7-99f2-70dc-bd7a-47feca819428/2fac0ff1-28c4-458c-8235-77ea7b47d716.mp4"
+    }
+  }
+}

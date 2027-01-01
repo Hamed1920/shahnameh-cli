@@ -1,0 +1,59 @@
+{
+  "jobId": "J-20261230-9YJ",
+  "parentJobId": null,
+  "hfJobId": "01a2c6a7-2fc4-744b-98f7-fbd4660df52e",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "FIRST 7",
+  "target": "PP-EP002-SC030-SH0070",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN FIRST 7 | THE CHIEF ARRIVES\nDURATION 8 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity: the place, the exact positions of all cars, the people and their clothes, the objects. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nField Officer A as garbage man: weathered man with short grey-brown hair and stubble; jacket with ORANGE shoulders and chest and DARK NAVY lower half, sleeves and collar, grey stripes; DARK NAVY trousers — <<<image_1>>>\nField Officer B as garbage man: younger man with short black hair; ORANGE VEST with silver stripes over a DARK GREY-GREEN jacket; DARK GREY-GREEN trousers — <<<image_2>>>\nCLOTHES RULE: dark trousers in every picture. No full orange suit, no orange trousers, no letters on the backs, no caps.\n\nVEHICLES\nThe garbage truck: dull dark grey-blue body, white cab, dirty. It is NEVER orange — <<<image_4>>>\nThe black sedan of the chief, the ONLY vehicle that drives in this shot — <<<image_5>>>\n\nPLACES\nExactly this place, this camera position and this free lane beside the truck; the one true layout of the shot — <<<image_3>>>\n\nSTART BLOCK\n\nSITUATION\nTwo garbage men, in truth policemen, empty bins behind their truck. A black sedan comes down the alley and passes close beside them. It is their chief. They know it and show nothing.\nTHE PLACE: an old narrow alley at night after rain. The grey-blue truck stands at the RIGHT curb beside the garden wall. On the LEFT a row of parked light cars in front of old houses. Between them one free wet lane.\nTHE WORLD IS SOLID: the truck, the parked cars, the houses, the lamps and the wall are fixed and never move, slide or stretch. Only the two men, the sedan and a little the camera move.\n\nLOOK\nReal 35mm film footage: night after rain, wet asphalt, white and warm street lamps, a few warm windows, true blacks, natural restrained color, visible grain, real skin and real dirt, uneven real light. Exposure fixed inside each shot. No clean digital picture, no glow effects, no lens flare effects, no text, no captions, no readable signs or number plates, no car badges.\n\nCAMERA\nOn the shoulder of an operator who is really there: the camera breathes, moves with intention, reframes and refocuses by itself, always moving a little. No locked frame, no slow motion, no rushing. No extra cuts.\n\nACTING\nReal heavy work, weight in the arms, breath in the cold air. Nobody looks into the lens, nobody greets, nobody stops working.\n\nSHOTS\nOne unbroken shot.\n\nSHOT F7-01 | 00–08s | IT PASSES\n32mm, chest height, at the left rear corner of the truck, the operator stands on the road, almost in one place.\n00–02.5s: worker A tips the wheeled bin to the open mouth of the truck, worker B swings a black bag in. Far down the empty lane two small white headlights turn in and come toward us, their light runs over the wet asphalt.\n02.5–5.5s: the sedan comes nearer on the lane at a calm, even speed, low and heavy, the headlights grow, their light slides along the grey-blue side of the truck and over the silver stripes of the vests. It passes close beside the two men, between them and the parked cars on the left: black hood, wet black doors, dark side windows; in the back seat for a moment only the black outline of a man, no face. Water hisses under the tires.\n05.5–08s: the sedan leaves the picture at the LEFT edge past the camera. Its red tail light glides over the wet ground and over the bin and is gone. Worker B's eyes follow it for half a second, without turning his head; then he grabs the next bag. The lane is empty again.\nThe camera breathes and turns only a little to the left with the car, then comes back to the men.\n\nSOUND\nHydraulic press, bin wheels, bags; a quiet heavy engine and tires on wet asphalt that come from far, pass very near and go away.\nNO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "basePrompt": "PLAN FIRST 7 | THE CHIEF ARRIVES\nDURATION 8 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity: the place, the exact positions of all cars, the people and their clothes, the objects. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nField Officer A as garbage man: weathered man with short grey-brown hair and stubble; jacket with ORANGE shoulders and chest and DARK NAVY lower half, sleeves and collar, grey stripes; DARK NAVY trousers — @CHR-009/V01\nField Officer B as garbage man: younger man with short black hair; ORANGE VEST with silver stripes over a DARK GREY-GREEN jacket; DARK GREY-GREEN trousers — @CHR-010/V01\nCLOTHES RULE: dark trousers in every picture. No full orange suit, no orange trousers, no letters on the backs, no caps.\n\nVEHICLES\nThe garbage truck: dull dark grey-blue body, white cab, dirty. It is NEVER orange — @VEH-003/V02\nThe black sedan of the chief, the ONLY vehicle that drives in this shot — @VEH-001/V01\n\nPLACES\nExactly this place, this camera position and this free lane beside the truck; the one true layout of the shot — @LOC-031/V01\n\nSTART BLOCK\n\nSITUATION\nTwo garbage men, in truth policemen, empty bins behind their truck. A black sedan comes down the alley and passes close beside them. It is their chief. They know it and show nothing.\nTHE PLACE: an old narrow alley at night after rain. The grey-blue truck stands at the RIGHT curb beside the garden wall. On the LEFT a row of parked light cars in front of old houses. Between them one free wet lane.\nTHE WORLD IS SOLID: the truck, the parked cars, the houses, the lamps and the wall are fixed and never move, slide or stretch. Only the two men, the sedan and a little the camera move.\n\nLOOK\nReal 35mm film footage: night after rain, wet asphalt, white and warm street lamps, a few warm windows, true blacks, natural restrained color, visible grain, real skin and real dirt, uneven real light. Exposure fixed inside each shot. No clean digital picture, no glow effects, no lens flare effects, no text, no captions, no readable signs or number plates, no car badges.\n\nCAMERA\nOn the shoulder of an operator who is really there: the camera breathes, moves with intention, reframes and refocuses by itself, always moving a little. No locked frame, no slow motion, no rushing. No extra cuts.\n\nACTING\nReal heavy work, weight in the arms, breath in the cold air. Nobody looks into the lens, nobody greets, nobody stops working.\n\nSHOTS\nOne unbroken shot.\n\nSHOT F7-01 | 00–08s | IT PASSES\n32mm, chest height, at the left rear corner of the truck, the operator stands on the road, almost in one place.\n00–02.5s: worker A tips the wheeled bin to the open mouth of the truck, worker B swings a black bag in. Far down the empty lane two small white headlights turn in and come toward us, their light runs over the wet asphalt.\n02.5–5.5s: the sedan comes nearer on the lane at a calm, even speed, low and heavy, the headlights grow, their light slides along the grey-blue side of the truck and over the silver stripes of the vests. It passes close beside the two men, between them and the parked cars on the left: black hood, wet black doors, dark side windows; in the back seat for a moment only the black outline of a man, no face. Water hisses under the tires.\n05.5–08s: the sedan leaves the picture at the LEFT edge past the camera. Its red tail light glides over the wet ground and over the bin and is gone. Worker B's eyes follow it for half a second, without turning his head; then he grabs the next bag. The lane is empty again.\nThe camera breathes and turns only a little to the left with the car, then comes back to the men.\n\nSOUND\nHydraulic press, bin wheels, bags; a quiet heavy engine and tires on wet asphalt that come from far, pass very near and go away.\nNO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 8,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-009/V01",
+    "@CHR-010/V01",
+    "@LOC-031/V01",
+    "@VEH-003/V02",
+    "@VEH-001/V01"
+  ],
+  "sentRefs": [
+    "@CHR-009/V01",
+    "@CHR-010/V01",
+    "@LOC-031/V01",
+    "@VEH-003/V02",
+    "@VEH-001/V01"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-06T11:14:16.821Z",
+  "createdAt": "2026-12-30T11:14:18.599Z",
+  "costCredits": null,
+  "costUsd": 0.9416,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c6a7-2fc4-744b-98f7-fbd4660df52e/c92a58b4-8307-4373-8607-428e7fa7a791.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c6a7-2fc4-744b-98f7-fbd4660df52e",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c6a7-2fc4-744b-98f7-fbd4660df52e/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c6a7-2fc4-744b-98f7-fbd4660df52e/cancel",
+    "expires_at": "2027-01-06T11:14:16.821715+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c6a7-2fc4-744b-98f7-fbd4660df52e/c92a58b4-8307-4373-8607-428e7fa7a791.mp4"
+    }
+  }
+}

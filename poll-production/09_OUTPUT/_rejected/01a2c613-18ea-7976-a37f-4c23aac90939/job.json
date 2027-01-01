@@ -1,0 +1,59 @@
+{
+  "jobId": "J-20261230-RFB",
+  "parentJobId": null,
+  "hfJobId": "01a2c613-18ea-7976-a37f-4c23aac90939",
+  "provider": "api",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · First Alley Master",
+  "target": "PP-LOC-025-FIRST-ALLEY-MASTER",
+  "isShot": false,
+  "outputFolder": "03_LOCATIONS",
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my9vgupdhqiez",
+    "genId": "gmy9vkmo9grx"
+  },
+  "model": "grok_image_2_0",
+  "prompt": "Picture 1 is the real location of our film, seen from high above. Build the SAME place from a new camera position. Keep every fact of it: the narrow side street on the left, the old corner house with the red awning over two shutters and the lamp-lit black iron door beside them, grey old apartment houses with balconies after it, a row of parked cars farther down on the left, the garden wall, pavement and bare trees on the RIGHT side, the black sedan parked at the RIGHT curb, one silver car parked in front of it, the grey-blue garbage truck farther down at the same RIGHT curb, white street lamps, wet asphalt after rain, black night. Same light, same colors, true blacks, film grain. NEW CAMERA: very low, the lens almost on the wet asphalt in the middle of the alley, six meters behind the garbage truck, 18mm, looking in the same direction down the alley. The WHOLE back of the truck of picture 2 towers in the right half of the picture at the right curb beside the garden wall: dull dark grey-blue steel, rust and dirt at the bottom edge, open loading mouth with black bags, red tail lights, one orange warning lamp on the roof. Two garbage men work behind it, seen from head to foot: left the older man of picture 3 in his orange and navy jacket and NAVY trousers with a big wheeled bin; right the younger man of picture 4 in his orange vest over dark grey-green jacket and dark grey-green trousers with a black bag. On the left the alley runs deep into the distance with the row of parked cars in front of the old houses and small street lamps. The black sedan and the silver car are behind the camera, not in the picture. No orange truck. No letters, no signs. Photorealistic frame of a 35mm film.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.\n<<<image_4>>> is an attached reference picture; follow it.",
+  "basePrompt": "Picture 1 is the real location of our film, seen from high above. Build the SAME place from a new camera position. Keep every fact of it: the narrow side street on the left, the old corner house with the red awning over two shutters and the lamp-lit black iron door beside them, grey old apartment houses with balconies after it, a row of parked cars farther down on the left, the garden wall, pavement and bare trees on the RIGHT side, the black sedan parked at the RIGHT curb, one silver car parked in front of it, the grey-blue garbage truck farther down at the same RIGHT curb, white street lamps, wet asphalt after rain, black night. Same light, same colors, true blacks, film grain. NEW CAMERA: very low, the lens almost on the wet asphalt in the middle of the alley, six meters behind the garbage truck, 18mm, looking in the same direction down the alley. The WHOLE back of the truck of picture 2 towers in the right half of the picture at the right curb beside the garden wall: dull dark grey-blue steel, rust and dirt at the bottom edge, open loading mouth with black bags, red tail lights, one orange warning lamp on the roof. Two garbage men work behind it, seen from head to foot: left the older man of picture 3 in his orange and navy jacket and NAVY trousers with a big wheeled bin; right the younger man of picture 4 in his orange vest over dark grey-green jacket and dark grey-green trousers with a black bag. On the left the alley runs deep into the distance with the row of parked cars in front of the old houses and small street lamps. The black sedan and the silver car are behind the camera, not in the picture. No orange truck. No letters, no signs. Photorealistic frame of a 35mm film.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "resolution": "2k"
+  },
+  "refs": [
+    "studio:ss_my9vgupdhqiez/u6",
+    "studio:ss_my9vgupdhqiez/u7",
+    "studio:ss_my9vgupdhqiez/u8",
+    "studio:ss_my9vgupdhqiez/u9"
+  ],
+  "sentRefs": [
+    "studio:ss_my9vgupdhqiez/u6",
+    "studio:ss_my9vgupdhqiez/u7",
+    "studio:ss_my9vgupdhqiez/u8",
+    "studio:ss_my9vgupdhqiez/u9"
+  ],
+  "createdAt": "2026-12-30T08:31:40.890Z",
+  "costCredits": null,
+  "costUsd": 0.084,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c613-18ea-7976-a37f-4c23aac90939/717c7a88-e683-4b27-a7cf-b6f6f94a1c16.png"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c613-18ea-7976-a37f-4c23aac90939",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c613-18ea-7976-a37f-4c23aac90939/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c613-18ea-7976-a37f-4c23aac90939/cancel",
+    "expires_at": "2027-01-06T08:31:36.158960+00:00",
+    "images": [
+      {
+        "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c613-18ea-7976-a37f-4c23aac90939/717c7a88-e683-4b27-a7cf-b6f6f94a1c16.png"
+      }
+    ]
+  }
+}

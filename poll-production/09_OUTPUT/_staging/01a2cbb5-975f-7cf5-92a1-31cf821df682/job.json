@@ -1,0 +1,56 @@
+{
+  "jobId": "J-20261231-S9L",
+  "parentJobId": "J-20261230-V8J",
+  "hfJobId": "01a2cbb5-975f-7cf5-92a1-31cf821df682",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 05F_v1",
+  "target": "PP-EP002-SC012-SH0030",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 05F_v1 | THE CHIEF CONFIRMS\nDURATION 8 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a sheet or grid.\n\nCHARACTERS\nThe chief, old man, silver-white hair, dark wool coat, dark scarf. ONLY for hair, coat and age. His face and his eyes are never seen — <<<image_1>>>\n\nVEHICLES\nInside his parked black sedan — <<<image_3>>>\n\nPLACES\nExactly this picture: the framing, the shoulder, the hand, the upright phone with the black-and-white photo, the window, the lights — <<<image_2>>>\n\nSTART BLOCK\n\nSITUATION\nNight, rain. The control center has just sent the photo of the suspect to the chief. He looks at it. It is the man he has waited for. He confirms.\n\nCAMERA\nClose behind his right shoulder, 50mm at the widest aperture, on the shoulder of an operator inside the car: it breathes, and creeps slowly nearer to the phone, past the soft dark shoulder. Three layers of depth the whole time: his hair, ear and shoulder in front, large, dark and far out of focus; the hand and the phone tack sharp; the rainy window with the round street lights far behind, strongly out of focus. The focus stays on the phone. No cut.\n\nTHE PHONE\nHeld upright in the normal way in his right hand. On the screen the black-and-white photo of the grey-haired man, exactly as in the picture. The photo is a still photo: it never moves, never changes, never becomes a video, always neutral black-and-white. No text, no buttons, no icons.\n\nPERFORMANCE\nAn old, calm, heavy man. The hand is quiet, only the smallest natural tremble and the breath in the shoulder.\n\nSHOT 05F-01 | 00–08s | IT IS HIM\n00–01s: the phone in his hand is dark, only the street lights shine on the glass. It vibrates once, short.\nAt 01s the photo appears at once on the screen, its light falls softly on the thumb and the fingers.\n01–04.5s: he looks. Nothing moves except his slow breath and the raindrops on the window. He brings the phone a hand's width nearer.\n04.5–06s: his head, still out of focus and only from behind, nods once, slow and small.\n06–07s: his thumb comes down on the lower part of the glass, one firm short press, and lifts again. Confirmed.\n07–08s: the screen goes black. The hand with the dark phone sinks slowly.\n\nLIGHT\nDark car. Only the neutral grey-white light of the photo on fingers and scarf, and a thin edge of street light on hair and shoulder. True blacks, underexposed, exposure fixed.\n\nLOOK\nReal 35mm film footage: natural restrained color, visible grain, real skin with veins and wrinkles, real cloth. One hand with five fingers. No clean digital picture, no glow, no blue light, no lens flare, no captions.\n\nSOUND\nLight rain on the roof, one short vibration, his breath, one soft tap. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "basePrompt": "PLAN 05F_v1 | THE CHIEF CONFIRMS\nDURATION 8 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a sheet or grid.\n\nCHARACTERS\nThe chief, old man, silver-white hair, dark wool coat, dark scarf. ONLY for hair, coat and age. His face and his eyes are never seen — @CHR-001/V01\n\nVEHICLES\nInside his parked black sedan — @VEH-001/V03\n\nPLACES\nExactly this picture: the framing, the shoulder, the hand, the upright phone with the black-and-white photo, the window, the lights — @LOC-036/V04\n\nSTART BLOCK\n\nSITUATION\nNight, rain. The control center has just sent the photo of the suspect to the chief. He looks at it. It is the man he has waited for. He confirms.\n\nCAMERA\nClose behind his right shoulder, 50mm at the widest aperture, on the shoulder of an operator inside the car: it breathes, and creeps slowly nearer to the phone, past the soft dark shoulder. Three layers of depth the whole time: his hair, ear and shoulder in front, large, dark and far out of focus; the hand and the phone tack sharp; the rainy window with the round street lights far behind, strongly out of focus. The focus stays on the phone. No cut.\n\nTHE PHONE\nHeld upright in the normal way in his right hand. On the screen the black-and-white photo of the grey-haired man, exactly as in the picture. The photo is a still photo: it never moves, never changes, never becomes a video, always neutral black-and-white. No text, no buttons, no icons.\n\nPERFORMANCE\nAn old, calm, heavy man. The hand is quiet, only the smallest natural tremble and the breath in the shoulder.\n\nSHOT 05F-01 | 00–08s | IT IS HIM\n00–01s: the phone in his hand is dark, only the street lights shine on the glass. It vibrates once, short.\nAt 01s the photo appears at once on the screen, its light falls softly on the thumb and the fingers.\n01–04.5s: he looks. Nothing moves except his slow breath and the raindrops on the window. He brings the phone a hand's width nearer.\n04.5–06s: his head, still out of focus and only from behind, nods once, slow and small.\n06–07s: his thumb comes down on the lower part of the glass, one firm short press, and lifts again. Confirmed.\n07–08s: the screen goes black. The hand with the dark phone sinks slowly.\n\nLIGHT\nDark car. Only the neutral grey-white light of the photo on fingers and scarf, and a thin edge of street light on hair and shoulder. True blacks, underexposed, exposure fixed.\n\nLOOK\nReal 35mm film footage: natural restrained color, visible grain, real skin with veins and wrinkles, real cloth. One hand with five fingers. No clean digital picture, no glow, no blue light, no lens flare, no captions.\n\nSOUND\nLight rain on the roof, one short vibration, his breath, one soft tap. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 8,
+    "generate_audio": true,
+    "resolution": "1080p"
+  },
+  "refs": [
+    "@CHR-001/V01",
+    "@LOC-036/V04",
+    "@VEH-001/V03"
+  ],
+  "sentRefs": [
+    "@CHR-001/V01",
+    "@LOC-036/V04",
+    "@VEH-001/V03"
+  ],
+  "convertedFrom": "01a2c70a-b3f3-7f29-867c-85853fbc4ce4",
+  "finalVersion": 1,
+  "fromAttempt": 1,
+  "createdAt": "2026-12-31T10:48:00.805Z",
+  "costCredits": null,
+  "costUsd": 3.651,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2cbb5-975f-7cf5-92a1-31cf821df682/58c049f1-d200-4259-b9ec-dc20a0323d28.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2cbb5-975f-7cf5-92a1-31cf821df682",
+    "status_url": "https://api.higgsfield.ai/requests/01a2cbb5-975f-7cf5-92a1-31cf821df682/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2cbb5-975f-7cf5-92a1-31cf821df682/cancel",
+    "expires_at": "2027-01-07T10:48:00.237695+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2cbb5-975f-7cf5-92a1-31cf821df682/58c049f1-d200-4259-b9ec-dc20a0323d28.mp4"
+    }
+  }
+}

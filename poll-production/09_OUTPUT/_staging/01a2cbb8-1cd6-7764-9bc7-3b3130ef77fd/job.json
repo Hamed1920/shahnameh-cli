@@ -1,0 +1,54 @@
+{
+  "jobId": "J-20261231-75W",
+  "parentJobId": "J-20261230-UIA",
+  "hfJobId": "01a2cbb8-1cd6-7764-9bc7-3b3130ef77fd",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 11C_v2",
+  "target": "PP-EP002-SC032-SH0020",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 11C_v2 | INTO THE LENS\nDURATION 6 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe photographer: young man, short black hair, stubble, charcoal field jacket — <<<image_1>>>\n\nPLACES AND FRAMES\nExactly this frontal view into the camera lens, this distance, this light — <<<image_2>>>\n\nSTART BLOCK\n\nSITUATION\nNight, after the arrest. We are the one who is photographed. The police photographer points his camera straight at us and fires the flash again and again.\n\nCAMERA\nWe stand still in front of him and look into the lens, 50mm, frontal; only our own breath moves the picture a little. No cut.\n\nLOOK\nReal 35mm film footage, night: dark room, visible grain. IMPORTANT: between the flashes the light is ALWAYS the same as in the picture: camera, lens, hands and face stay clearly visible the whole time, the picture never goes black. Each flash is a hard white burst from the flash unit on the camera towards us that lasts a tenth of a second and fades within three frames back to the normal light of the picture. No text, no brand names.\n\nSHOTS\nOne unbroken shot.\n00–01s: the lens rests on us. The focus ring turns a little, the reflection slides over the round glass, the aperture blades move inside.\n01s: FLASH straight into our eyes. The normal light is back at once.\n01.3–02.8s: he steps a hand nearer, the lens grows, his finger on the button.\n02.8s: FLASH.\n03.1–04.4s: he tilts the camera a little, the lens stays pointed exactly at us.\n04.4s: FLASH, and directly after it at 04.8s one more FLASH.\n05–06s: he lowers the camera a hand width and looks over it at us, cold and calm. The lens still points at us.\n\nSOUND\nFour hard camera shutters with the pop of the flash, the thin rising whine of the flash charging, breath. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "basePrompt": "PLAN 11C_v2 | INTO THE LENS\nDURATION 6 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe photographer: young man, short black hair, stubble, charcoal field jacket — @CHR-010/V02\n\nPLACES AND FRAMES\nExactly this frontal view into the camera lens, this distance, this light — @LOC-037/V09\n\nSTART BLOCK\n\nSITUATION\nNight, after the arrest. We are the one who is photographed. The police photographer points his camera straight at us and fires the flash again and again.\n\nCAMERA\nWe stand still in front of him and look into the lens, 50mm, frontal; only our own breath moves the picture a little. No cut.\n\nLOOK\nReal 35mm film footage, night: dark room, visible grain. IMPORTANT: between the flashes the light is ALWAYS the same as in the picture: camera, lens, hands and face stay clearly visible the whole time, the picture never goes black. Each flash is a hard white burst from the flash unit on the camera towards us that lasts a tenth of a second and fades within three frames back to the normal light of the picture. No text, no brand names.\n\nSHOTS\nOne unbroken shot.\n00–01s: the lens rests on us. The focus ring turns a little, the reflection slides over the round glass, the aperture blades move inside.\n01s: FLASH straight into our eyes. The normal light is back at once.\n01.3–02.8s: he steps a hand nearer, the lens grows, his finger on the button.\n02.8s: FLASH.\n03.1–04.4s: he tilts the camera a little, the lens stays pointed exactly at us.\n04.4s: FLASH, and directly after it at 04.8s one more FLASH.\n05–06s: he lowers the camera a hand width and looks over it at us, cold and calm. The lens still points at us.\n\nSOUND\nFour hard camera shutters with the pop of the flash, the thin rising whine of the flash charging, breath. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 6,
+    "generate_audio": true,
+    "resolution": "1080p"
+  },
+  "refs": [
+    "@CHR-010/V02",
+    "@LOC-037/V09"
+  ],
+  "sentRefs": [
+    "@CHR-010/V02",
+    "@LOC-037/V09"
+  ],
+  "convertedFrom": "01a2c7b8-b700-75b1-b03d-8650798a4737",
+  "finalVersion": 1,
+  "fromAttempt": 2,
+  "createdAt": "2026-12-31T10:50:55.357Z",
+  "costCredits": null,
+  "costUsd": 2.738,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2cbb8-1cd6-7764-9bc7-3b3130ef77fd/ada73c48-7b1a-4bda-b111-d493633d895f.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2cbb8-1cd6-7764-9bc7-3b3130ef77fd",
+    "status_url": "https://api.higgsfield.ai/requests/01a2cbb8-1cd6-7764-9bc7-3b3130ef77fd/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2cbb8-1cd6-7764-9bc7-3b3130ef77fd/cancel",
+    "expires_at": "2027-01-07T10:50:45.457702+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2cbb8-1cd6-7764-9bc7-3b3130ef77fd/ada73c48-7b1a-4bda-b111-d493633d895f.mp4"
+    }
+  }
+}

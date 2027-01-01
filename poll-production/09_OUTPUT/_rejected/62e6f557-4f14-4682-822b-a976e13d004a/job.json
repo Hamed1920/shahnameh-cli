@@ -1,0 +1,85 @@
+{
+  "jobId": "J-20261230-9NK",
+  "parentJobId": null,
+  "hfJobId": "62e6f557-4f14-4682-822b-a976e13d004a",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · First Window High Floor",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my9x5pvw6llvv",
+    "genId": "gmy9x8s6f9ea",
+    "proposal": {
+      "kind": "LOC",
+      "name": "First Window High Floor",
+      "description": "View from the girls window on the fourth floor down to the chief car"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Edit picture 1: raise the camera. Now it shows the street from a low upper floor; it must be the FOURTH FLOOR, thirteen meters above the street, camera tilted steeply down. The black sedan and the two light cars are seen from ABOVE: their whole roofs, hoods and trunks are visible and the cars are smaller. The wet asphalt fills most of the window. The garden wall is seen from above as a narrow line near the top of the picture, behind it we look down on the crowns of dark bare trees. The sky, the lamp head and the houses in the background are NOT in the picture any more. Keep the window frame, the lace curtain, the plant, the quiet street with only two light cars far from the sedan, the wet light, the night and the grain. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.",
+  "basePrompt": "Edit picture 1: raise the camera. Now it shows the street from a low upper floor; it must be the FOURTH FLOOR, thirteen meters above the street, camera tilted steeply down. The black sedan and the two light cars are seen from ABOVE: their whole roofs, hoods and trunks are visible and the cars are smaller. The wet asphalt fills most of the window. The garden wall is seen from above as a narrow line near the top of the picture, behind it we look down on the crowns of dark bare trees. The sky, the lamp head and the houses in the background are NOT in the picture any more. Keep the window frame, the lace curtain, the plant, the quiet street with only two light cars far from the sedan, the wet light, the night and the grain. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_my9x5pvw6llvv/u7",
+    "studio:ss_my9x5pvw6llvv/u8"
+  ],
+  "sentRefs": [
+    "studio:ss_my9x5pvw6llvv/u7",
+    "studio:ss_my9x5pvw6llvv/u8"
+  ],
+  "createdAt": "2026-12-30T09:18:16.106Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_091747_62e6f557-4f14-4682-822b-a976e13d004a.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T09:17:47.95494Z",
+      "display_name": "Seedream 5.5",
+      "id": "62e6f557-4f14-4682-822b-a976e13d004a",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/0c070769-16bc-4779-a1b9-75d3d6f7c2db.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "801eee48-5a2a-4bff-aaa3-4b090ef6306a",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/801eee48-5a2a-4bff-aaa3-4b090ef6306a.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "e46775d0-f9f5-4cec-af1e-4cabb3a29d41",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/e46775d0-f9f5-4cec-af1e-4cabb3a29d41.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Edit picture 1: raise the camera. Now it shows the street from a low upper floor; it must be the FOURTH FLOOR, thirteen meters above the street, camera tilted steeply down. The black sedan and the two light cars are seen from ABOVE: their whole roofs, hoods and trunks are visible and the cars are smaller. The wet asphalt fills most of the window. The garden wall is seen from above as a narrow line near the top of the picture, behind it we look down on the crowns of dark bare trees. The sky, the lamp head and the houses in the background are NOT in the picture any more. Keep the window frame, the lace curtain, the plant, the quiet street with only two light cars far from the sedan, the wet light, the night and the grain. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_091747_62e6f557-4f14-4682-822b-a976e13d004a.png",
+      "status": "completed"
+    }
+  ]
+}

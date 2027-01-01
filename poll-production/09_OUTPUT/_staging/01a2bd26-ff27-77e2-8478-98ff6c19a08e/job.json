@@ -1,0 +1,61 @@
+{
+  "jobId": "J-20261228-8PP",
+  "parentJobId": null,
+  "hfJobId": "01a2bd26-ff27-77e2-8478-98ff6c19a08e",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 00_v1",
+  "target": "PP-EP002-SC001-SH0001",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 00_v1 | A QUIET NIGHT\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture shows how that shot looks. Film it as living, moving film: the same camera position, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 00-01 — <<<image_3>>>\n\nCHARACTER REFERENCES\nField officer A, disguised as a garbage collector — <<<image_1>>>\nField officer B, disguised as a garbage collector — <<<image_2>>>\n\nLOCATION REFERENCES\nThe alley of the film, wide — <<<image_3>>>\nThe house with the iron door — <<<image_4>>>\n\nVEHICLE REFERENCES\nThe garbage truck — <<<image_5>>>\nThe black sedan — <<<image_6>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nOne narrow old residential alley, always the same. Left side: the grey plaster apartment house with the dark red awning over a closed shutter and, beside it, the iron-grille street door with one warm lamp. Right side in front: the orange garbage truck. Right side farther down, under the street lamp: the long black sedan, parked parallel to the curb, lights off. The sedan never moves. The buildings stand on the same ground as the cars, real depth, never a flat backdrop. The curb in front of the iron door is empty. It is an ordinary calm night. Nobody is in a hurry, nobody hides, nothing is threatening.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nNight after rain. Street lamps, a few warm windows and the small lamp above the iron door are the only light. Neutral dark grade without blue wash, deep true blacks, restrained color, fine-to-medium film grain, no lens flare, no glow. Normal 35mm-equivalent lens from second-floor height, deep focus.\nExposure stays fixed inside each shot.\n\nCAMERA RHYTHM\nOne shot, no cuts.\n\nSHOT 00-01 | 00–10s | THE STREET\nREFS: <<<image_3>>>, <<<image_1>>>, <<<image_2>>>, <<<image_5>>>, <<<image_6>>>, <<<image_4>>>\nOne continuous establishing shot. The camera floats very slowly forward and a little down along the alley, so that we understand where everything is.\n00–04s: The two garbage collectors at the rear of the truck lift one bag after the other into it, without hurry. A curtain moves in a warm window.\n04–07s: The house with the red awning and the lamp-lit iron door on the left, the empty curb in front of it, the truck on the right and the black sedan farther down under the lamp are all clearly in the picture.\n07–10s: An old neighbor walks a small dog along the left pavement past the iron door. One window upstairs goes dark. Nobody looks at the sedan. Hold.\n\nSOUND\nA distant dog, the low engine of the truck, one bag landing, a television behind a window, drops from a gutter. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 00_v1 | A QUIET NIGHT\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture shows how that shot looks. Film it as living, moving film: the same camera position, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 00-01 — @LOC-018/V02\n\nCHARACTER REFERENCES\nField officer A, disguised as a garbage collector — @CHR-009/V01\nField officer B, disguised as a garbage collector — @CHR-010/V01\n\nLOCATION REFERENCES\nThe alley of the film, wide — @LOC-018/V02\nThe house with the iron door — @LOC-002/V01\n\nVEHICLE REFERENCES\nThe garbage truck — @VEH-003/V01\nThe black sedan — @VEH-001/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nOne narrow old residential alley, always the same. Left side: the grey plaster apartment house with the dark red awning over a closed shutter and, beside it, the iron-grille street door with one warm lamp. Right side in front: the orange garbage truck. Right side farther down, under the street lamp: the long black sedan, parked parallel to the curb, lights off. The sedan never moves. The buildings stand on the same ground as the cars, real depth, never a flat backdrop. The curb in front of the iron door is empty. It is an ordinary calm night. Nobody is in a hurry, nobody hides, nothing is threatening.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nNight after rain. Street lamps, a few warm windows and the small lamp above the iron door are the only light. Neutral dark grade without blue wash, deep true blacks, restrained color, fine-to-medium film grain, no lens flare, no glow. Normal 35mm-equivalent lens from second-floor height, deep focus.\nExposure stays fixed inside each shot.\n\nCAMERA RHYTHM\nOne shot, no cuts.\n\nSHOT 00-01 | 00–10s | THE STREET\nREFS: @LOC-018/V02, @CHR-009/V01, @CHR-010/V01, @VEH-003/V01, @VEH-001/V01, @LOC-002/V01\nOne continuous establishing shot. The camera floats very slowly forward and a little down along the alley, so that we understand where everything is.\n00–04s: The two garbage collectors at the rear of the truck lift one bag after the other into it, without hurry. A curtain moves in a warm window.\n04–07s: The house with the red awning and the lamp-lit iron door on the left, the empty curb in front of it, the truck on the right and the black sedan farther down under the lamp are all clearly in the picture.\n07–10s: An old neighbor walks a small dog along the left pavement past the iron door. One window upstairs goes dark. Nobody looks at the sedan. Hold.\n\nSOUND\nA distant dog, the low engine of the truck, one bag landing, a television behind a window, drops from a gutter. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 10,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-009/V01",
+    "@CHR-010/V01",
+    "@LOC-018/V02",
+    "@LOC-002/V01",
+    "@VEH-003/V01",
+    "@VEH-001/V01"
+  ],
+  "sentRefs": [
+    "@CHR-009/V01",
+    "@CHR-010/V01",
+    "@LOC-018/V02",
+    "@LOC-002/V01",
+    "@VEH-003/V01",
+    "@VEH-001/V01"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-04T14:57:40.944Z",
+  "createdAt": "2026-12-28T14:57:45.871Z",
+  "costCredits": null,
+  "costUsd": 1.177,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd26-ff27-77e2-8478-98ff6c19a08e/f3127cad-c54f-4a54-a45f-d8fbf7565773.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bd26-ff27-77e2-8478-98ff6c19a08e",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bd26-ff27-77e2-8478-98ff6c19a08e/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bd26-ff27-77e2-8478-98ff6c19a08e/cancel",
+    "expires_at": "2027-01-04T14:57:40.944743+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd26-ff27-77e2-8478-98ff6c19a08e/f3127cad-c54f-4a54-a45f-d8fbf7565773.mp4"
+    }
+  }
+}

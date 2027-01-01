@@ -1,0 +1,56 @@
+{
+  "jobId": "J-20270101-U6V",
+  "parentJobId": "J-20270101-2LA",
+  "hfJobId": "01a2d178-4007-70ae-aa08-88852ec170a7",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 05A_v4",
+  "target": "PP-EP002-SC013-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 05A_v4 | BRUSSELS, THROUGH THE CAFE WINDOW\nDURATION 4 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of this very shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color, and the same order of action. Never show them as photographs, never as a grid or a split screen, never freeze on them.\nThe shot — <<<image_2>>>\nA moment later — <<<image_3>>>\n\nIDENTITY REFERENCES (face, clothes, place and objects only, not the framing)\nThe main suspect in Brussels, face and clothes — <<<image_1>>>\n\nSTART BLOCK\n\nONE CONTINUOUS SHOT, NO CUT\n00–04s. Secret surveillance footage with a long telephoto lens from across the street. Through a cafe window with a red-brown wooden frame the man sits leaning forward at a small table, a cigarette held at his lips between two fingers, two white coffee cups in front of him, warm chandeliers and other guests out of focus behind him. He draws on the cigarette, his eyes move from left to right over the street, he lowers his chin a little. Dark blurred passers-by cross close in front of the lens from the first second. In the last half second the operator makes a fast snap zoom toward his face, and the picture smears into motion blur.\nCAMERA: 400mm look, handheld, small nervous corrections, then the snap zoom at the very end.\nLIGHT: warm interior light, grey daylight reflections on the glass.\n\nLOOK\nFilm look with deep translucent blacks, fine grain, real skin with pores, restrained natural color exactly as in the frame references. No lens flare, no glow, no blue wash, no captions, no readable text. Exposure stays fixed inside the shot. People are alive in every frame: they breathe, blink and move. The camera is handheld and always moves a little.\n\nSOUND\nMuffled cafe, passing steps, traffic. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 05A_v4 | BRUSSELS, THROUGH THE CAFE WINDOW\nDURATION 4 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of this very shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color, and the same order of action. Never show them as photographs, never as a grid or a split screen, never freeze on them.\nThe shot — @REF-008/V02\nA moment later — @REF-001/V35\n\nIDENTITY REFERENCES (face, clothes, place and objects only, not the framing)\nThe main suspect in Brussels, face and clothes — @CHR-012/V04\n\nSTART BLOCK\n\nONE CONTINUOUS SHOT, NO CUT\n00–04s. Secret surveillance footage with a long telephoto lens from across the street. Through a cafe window with a red-brown wooden frame the man sits leaning forward at a small table, a cigarette held at his lips between two fingers, two white coffee cups in front of him, warm chandeliers and other guests out of focus behind him. He draws on the cigarette, his eyes move from left to right over the street, he lowers his chin a little. Dark blurred passers-by cross close in front of the lens from the first second. In the last half second the operator makes a fast snap zoom toward his face, and the picture smears into motion blur.\nCAMERA: 400mm look, handheld, small nervous corrections, then the snap zoom at the very end.\nLIGHT: warm interior light, grey daylight reflections on the glass.\n\nLOOK\nFilm look with deep translucent blacks, fine grain, real skin with pores, restrained natural color exactly as in the frame references. No lens flare, no glow, no blue wash, no captions, no readable text. Exposure stays fixed inside the shot. People are alive in every frame: they breathe, blink and move. The camera is handheld and always moves a little.\n\nSOUND\nMuffled cafe, passing steps, traffic. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 4,
+    "generate_audio": true,
+    "resolution": "4k"
+  },
+  "refs": [
+    "@CHR-012/V04",
+    "@REF-008/V02",
+    "@REF-001/V35"
+  ],
+  "sentRefs": [
+    "@CHR-012/V04",
+    "@REF-008/V02",
+    "@REF-001/V35"
+  ],
+  "convertedFrom": "01a2d16a-447b-76df-abc1-27dc939f840c",
+  "finalVersion": 1,
+  "fromAttempt": 5,
+  "createdAt": "2027-01-01T13:39:18.725Z",
+  "costCredits": null,
+  "costUsd": 4.421,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2d178-4007-70ae-aa08-88852ec170a7/10fb5029-8f80-4233-9548-e7e22f038366.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2d178-4007-70ae-aa08-88852ec170a7",
+    "status_url": "https://api.higgsfield.ai/requests/01a2d178-4007-70ae-aa08-88852ec170a7/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2d178-4007-70ae-aa08-88852ec170a7/cancel",
+    "expires_at": "2027-01-08T13:39:14.193201+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2d178-4007-70ae-aa08-88852ec170a7/10fb5029-8f80-4233-9548-e7e22f038366.mp4"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "jobId": "J-20261230-I4A",
+  "parentJobId": null,
+  "hfJobId": "01a2c7ac-8e9f-77fd-a5fa-8a1acec9c602",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 12B_v1",
+  "target": "PP-EP002-SC035-SH0030",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 12B_v1 | THE MORNING COMES\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nPLACES AND FRAMES\nExactly this drone view, this house, this street, these cars; the light of the sunrise — <<<image_1>>>\n\nSTART BLOCK\n\nSITUATION\nThe operation is over. Over the same street, in which the night began, the sun rises.\n\nCAMERA\nA real drone, very slow and heavy: it glides forward and sinks a little, looking down the street, the houses pass with true parallax. One take, no cut, no time-lapse.\n\nLOOK\nReal 35mm film footage, sunrise: natural color, visible grain, cool blue shadow below, warm gold above, thin mist. All parked cars stand completely still at their places. No text.\n\nSHOTS\nOne unbroken shot.\n00–04s: just before sunrise: the street lies in cool blue shadow, the sky at the end of the street is orange. Smoke rises slowly from a chimney, a few birds fly up.\n04–10s: the sun comes over the roofs: warm light touches the top floors of the corner house first and wanders slowly down the wall, windows flash one after the other, the wet asphalt begins to shine. The street wakes up: one window is opened.\n\nSOUND\nBirds, a far call of a seagull, a window, a very quiet city. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "basePrompt": "PLAN 12B_v1 | THE MORNING COMES\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nPLACES AND FRAMES\nExactly this drone view, this house, this street, these cars; the light of the sunrise — @LOC-037/V15\n\nSTART BLOCK\n\nSITUATION\nThe operation is over. Over the same street, in which the night began, the sun rises.\n\nCAMERA\nA real drone, very slow and heavy: it glides forward and sinks a little, looking down the street, the houses pass with true parallax. One take, no cut, no time-lapse.\n\nLOOK\nReal 35mm film footage, sunrise: natural color, visible grain, cool blue shadow below, warm gold above, thin mist. All parked cars stand completely still at their places. No text.\n\nSHOTS\nOne unbroken shot.\n00–04s: just before sunrise: the street lies in cool blue shadow, the sky at the end of the street is orange. Smoke rises slowly from a chimney, a few birds fly up.\n04–10s: the sun comes over the roofs: warm light touches the top floors of the corner house first and wanders slowly down the wall, windows flash one after the other, the wet asphalt begins to shine. The street wakes up: one window is opened.\n\nSOUND\nBirds, a far call of a seagull, a window, a very quiet city. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 10,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@LOC-037/V15"
+  ],
+  "sentRefs": [
+    "@LOC-037/V15"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-06T15:59:34.245Z",
+  "createdAt": "2026-12-30T15:59:37.756Z",
+  "costCredits": null,
+  "costUsd": 1.177,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c7ac-8e9f-77fd-a5fa-8a1acec9c602/221d2af6-9060-4069-b143-8c01937dc52a.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c7ac-8e9f-77fd-a5fa-8a1acec9c602",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c7ac-8e9f-77fd-a5fa-8a1acec9c602/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c7ac-8e9f-77fd-a5fa-8a1acec9c602/cancel",
+    "expires_at": "2027-01-06T15:59:34.245743+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c7ac-8e9f-77fd-a5fa-8a1acec9c602/221d2af6-9060-4069-b143-8c01937dc52a.mp4"
+    }
+  }
+}

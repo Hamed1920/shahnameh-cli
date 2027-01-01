@@ -1,0 +1,95 @@
+{
+  "jobId": "J-20261230-QFZ",
+  "parentJobId": null,
+  "hfJobId": "29eb8111-dac0-475a-abba-50a396c735f7",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · First Chief From Behind",
+  "target": "studio:REF",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my9wk8b0b3sid",
+    "genId": "gmy9wkg1lmkq",
+    "proposal": {
+      "kind": "REF",
+      "name": "First Chief From Behind",
+      "description": "The chief in the back seat seen through the rear window, long silver hair"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Picture 1 is the real location of our film: the chief sits in the back seat of his parked black sedan. Picture 2 shows the same man from the side in the same night: look at his hair. Picture 3 is his character sheet.\r\nNEW CAMERA, same place, same moment: directly behind the sedan, very close, 50mm. Only the wet edge of the black roof and the rear window fill the lower two thirds of the picture; trunk lid, tail lights and badge are outside the picture. Through the glass with rain drops, in the BACK SEAT on the left side, sharp and near: the head and shoulders of the old man seen from BEHIND, black outline with a thin cold rim of light. His hair is FULL, THICK and swept back, silver-white, covers the back of the head completely, reaches over the ears and down to the collar. He is NOT bald, no shaved head, no short hair. Dark scarf, collar of a dark tweed coat. In front of him the dark backs of the two empty front seats. No steering wheel, no other people.\r\nOver the roof and through the car, out of focus: the wet alley, on the left the corner house with the red awning and the warm lamp over the iron door; the curb in front of the door is EMPTY, no van, no scooter; far away small round street lamps. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+  "basePrompt": "Picture 1 is the real location of our film: the chief sits in the back seat of his parked black sedan. Picture 2 shows the same man from the side in the same night: look at his hair. Picture 3 is his character sheet.\r\nNEW CAMERA, same place, same moment: directly behind the sedan, very close, 50mm. Only the wet edge of the black roof and the rear window fill the lower two thirds of the picture; trunk lid, tail lights and badge are outside the picture. Through the glass with rain drops, in the BACK SEAT on the left side, sharp and near: the head and shoulders of the old man seen from BEHIND, black outline with a thin cold rim of light. His hair is FULL, THICK and swept back, silver-white, covers the back of the head completely, reaches over the ears and down to the collar. He is NOT bald, no shaved head, no short hair. Dark scarf, collar of a dark tweed coat. In front of him the dark backs of the two empty front seats. No steering wheel, no other people.\r\nOver the roof and through the car, out of focus: the wet alley, on the left the corner house with the red awning and the warm lamp over the iron door; the curb in front of the door is EMPTY, no van, no scooter; far away small round street lamps. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_my9wk8b0b3sid/u1",
+    "studio:ss_my9wk8b0b3sid/u2",
+    "studio:ss_my9wk8b0b3sid/u3"
+  ],
+  "sentRefs": [
+    "studio:ss_my9wk8b0b3sid/u1",
+    "studio:ss_my9wk8b0b3sid/u2",
+    "studio:ss_my9wk8b0b3sid/u3"
+  ],
+  "createdAt": "2026-12-30T08:59:31.112Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_085900_29eb8111-dac0-475a-abba-50a396c735f7.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T08:59:00.132889Z",
+      "display_name": "Seedream 5.5",
+      "id": "29eb8111-dac0-475a-abba-50a396c735f7",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/408d4ed5-7c4f-474d-922f-3e7164274ed9.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "7f9239b1-9a41-493c-9d3c-505a0d459d97",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/7f9239b1-9a41-493c-9d3c-505a0d459d97.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "f58f87cb-f083-4cb0-bbb5-8e3a9dc05d9d",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/f58f87cb-f083-4cb0-bbb5-8e3a9dc05d9d.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "4a8f9ae9-1a15-47f4-bf1b-59f657b8b987",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/4a8f9ae9-1a15-47f4-bf1b-59f657b8b987.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Picture 1 is the real location of our film: the chief sits in the back seat of his parked black sedan. Picture 2 shows the same man from the side in the same night: look at his hair. Picture 3 is his character sheet.\r\nNEW CAMERA, same place, same moment: directly behind the sedan, very close, 50mm. Only the wet edge of the black roof and the rear window fill the lower two thirds of the picture; trunk lid, tail lights and badge are outside the picture. Through the glass with rain drops, in the BACK SEAT on the left side, sharp and near: the head and shoulders of the old man seen from BEHIND, black outline with a thin cold rim of light. His hair is FULL, THICK and swept back, silver-white, covers the back of the head completely, reaches over the ears and down to the collar. He is NOT bald, no shaved head, no short hair. Dark scarf, collar of a dark tweed coat. In front of him the dark backs of the two empty front seats. No steering wheel, no other people.\r\nOver the roof and through the car, out of focus: the wet alley, on the left the corner house with the red awning and the warm lamp over the iron door; the curb in front of the door is EMPTY, no van, no scooter; far away small round street lamps. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_085900_29eb8111-dac0-475a-abba-50a396c735f7.png",
+      "status": "completed"
+    }
+  ]
+}

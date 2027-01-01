@@ -1,0 +1,62 @@
+{
+  "jobId": "J-20270101-SEX",
+  "parentJobId": "J-20270101-2TK",
+  "hfJobId": "01a2d178-5512-7632-89e5-d0be1ed9c47b",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 07B_v4",
+  "target": "PP-EP002-SC020-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 07B_v4 | THE OLD COUPLE OUT TO THE STREET\nDURATION 4 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of this very shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color, and the same order of action. Never show them as photographs, never as a grid or a split screen, never freeze on them.\nShot A — <<<image_4>>>\nShot B, first moment — <<<image_5>>>\nShot B, a moment later — <<<image_6>>>\n\nIDENTITY REFERENCES (face, clothes, place and objects only, not the framing)\nThe old husband — <<<image_1>>>\nThe old wife, cream fringed shawl, flowered dark skirt — <<<image_2>>>\nField officer A, navy field jacket — <<<image_3>>>\n\nSTART BLOCK\n\nTWO SHOTS, ONE HARD CUT at 01.0s.\nSHOT A | 00–01.0s. Close, inside the entrance with its white iron door grille. The old husband is bent forward, his old wife presses against him with frightened eyes, and the field officer in the navy jacket holds them both with one arm and turns them toward the street. Everybody is moving.\nSHOT B | 01.0–04s. Night, from behind, full figures. The three go away from the camera along a closed grey roller shutter, pressed to the wall: the old wife in the cream fringed shawl on the right, the old husband in the middle, the officer with his arm around them on the wall side. They walk in small hurried steps, she stumbles once, the officer holds her. On the right the wet street shines under one lamp, parked dark cars, trees.\nCAMERA: handheld, following them from behind at a small distance, breathing.\nLIGHT: one street lamp far on the right, reflections on the wet ground, the shutter side dark.\n\nLOOK\nFilm look with deep translucent blacks, fine grain, real skin with pores, restrained natural color exactly as in the frame references. No lens flare, no glow, no blue wash, no captions, no readable text. Exposure stays fixed inside the shot. People are alive in every frame: they breathe, blink and move. The camera is handheld and always moves a little.\n\nSOUND\nHurried small steps, cloth, a short frightened breath. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 07B_v4 | THE OLD COUPLE OUT TO THE STREET\nDURATION 4 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of this very shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color, and the same order of action. Never show them as photographs, never as a grid or a split screen, never freeze on them.\nShot A — @REF-008/V12\nShot B, first moment — @REF-008/V13\nShot B, a moment later — @REF-008/V14\n\nIDENTITY REFERENCES (face, clothes, place and objects only, not the framing)\nThe old husband — @CHR-017/V01\nThe old wife, cream fringed shawl, flowered dark skirt — @CHR-018/V01\nField officer A, navy field jacket — @CHR-009/V02\n\nSTART BLOCK\n\nTWO SHOTS, ONE HARD CUT at 01.0s.\nSHOT A | 00–01.0s. Close, inside the entrance with its white iron door grille. The old husband is bent forward, his old wife presses against him with frightened eyes, and the field officer in the navy jacket holds them both with one arm and turns them toward the street. Everybody is moving.\nSHOT B | 01.0–04s. Night, from behind, full figures. The three go away from the camera along a closed grey roller shutter, pressed to the wall: the old wife in the cream fringed shawl on the right, the old husband in the middle, the officer with his arm around them on the wall side. They walk in small hurried steps, she stumbles once, the officer holds her. On the right the wet street shines under one lamp, parked dark cars, trees.\nCAMERA: handheld, following them from behind at a small distance, breathing.\nLIGHT: one street lamp far on the right, reflections on the wet ground, the shutter side dark.\n\nLOOK\nFilm look with deep translucent blacks, fine grain, real skin with pores, restrained natural color exactly as in the frame references. No lens flare, no glow, no blue wash, no captions, no readable text. Exposure stays fixed inside the shot. People are alive in every frame: they breathe, blink and move. The camera is handheld and always moves a little.\n\nSOUND\nHurried small steps, cloth, a short frightened breath. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 4,
+    "generate_audio": true,
+    "resolution": "4k"
+  },
+  "refs": [
+    "@CHR-017/V01",
+    "@CHR-018/V01",
+    "@CHR-009/V02",
+    "@REF-008/V12",
+    "@REF-008/V13",
+    "@REF-008/V14"
+  ],
+  "sentRefs": [
+    "@CHR-017/V01",
+    "@CHR-018/V01",
+    "@CHR-009/V02",
+    "@REF-008/V12",
+    "@REF-008/V13",
+    "@REF-008/V14"
+  ],
+  "convertedFrom": "01a2d16b-6dd7-708f-87fe-2aa123c9738c",
+  "finalVersion": 1,
+  "fromAttempt": 7,
+  "createdAt": "2027-01-01T13:39:10.133Z",
+  "costCredits": null,
+  "costUsd": 4.421,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2d178-5512-7632-89e5-d0be1ed9c47b/c04824dc-1ade-411a-ad9b-67b02c31dbd6.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2d178-5512-7632-89e5-d0be1ed9c47b",
+    "status_url": "https://api.higgsfield.ai/requests/01a2d178-5512-7632-89e5-d0be1ed9c47b/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2d178-5512-7632-89e5-d0be1ed9c47b/cancel",
+    "expires_at": "2027-01-08T13:39:09.444416+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2d178-5512-7632-89e5-d0be1ed9c47b/c04824dc-1ade-411a-ad9b-67b02c31dbd6.mp4"
+    }
+  }
+}

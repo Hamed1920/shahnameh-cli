@@ -1,0 +1,55 @@
+{
+  "jobId": "J-20261230-Z8U",
+  "parentJobId": null,
+  "hfJobId": "01a2c5d8-9aa7-7551-abdb-f1e27b11765d",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "OPENING 4 v3",
+  "target": "PP-EP002-SC001-SH0050",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN OPENING 4 v3 | THE MAN IN THE CAR\nDURATION 14 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are only for continuity: who the people are, what they wear, how the alley, the cars and the objects look. Do NOT copy their framing, camera position, lens or moment. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe old man, white hair, dark tweed coat over a black turtleneck — <<<image_1>>>\n\nVEHICLES\nInside the black sedan, back seat — <<<image_2>>>\n\nPLACES\nThe alley around the car: deep night, wet, street lamps. Only the darkness and the light, far out of focus — <<<image_3>>>\n\nSTART BLOCK\n\nSITUATION\nMiddle of the night, black sky, the only light comes from a few warm street lamps. No daylight, no twilight, no green or blue sky.\nThe old man sits alone in the back seat of the parked black sedan and watches the old house. He carries the whole operation on his shoulders and waits. He is alone, the front seats are empty. The car is deep BLACK, its paint reflects only cold dark street light. The car is dark, no light inside, no screens, no dashboard lights, the engine is off, no tail lights. Raindrops on the glass.\nThe street around the car is only soft shapes: very shallow depth of field, the background is melted into dark blur and round spots of light. No house, door or street corner can be recognized.\n\nLOOK\nReal 35mm film footage: night after rain, wet asphalt, warm sodium street lamps, a few warm windows, true blacks, natural restrained color, visible grain, real skin and real dirt, uneven real light. Exposure fixed inside each shot. No clean digital picture, no glow effects, no lens flare effects, no text, no captions, no readable signs or number plates.\n\nCAMERA\nHandheld but very quiet, on the shoulder of an operator who sneaks up to the car and holds his breath: a slow continuous movement with a tiny living tremble. No tripod, no locked frame, no gimbal float, no zoom jump.\n\nACTING\nAlmost nothing, but alive: slow breath, the jaw works once, the eyes move from floor to floor of the house outside, one slow blink. He does not look into the lens.\n\nSHOTS\n2 shots, 1 hard cut, in exactly this order and at these times.\n\nSHOT O4-01 | 00–07s | FROM BEHIND\n50mm, three-quarter view from behind, the camera stands close beside the left rear corner of the car at the height of the windows and looks diagonally through the rear window. In the picture there are ONLY: the wet black roof edge, the rear window with drops and reflections of two warm street lamps, the rear pillar, a small dark strip of the car body under the glass. The trunk lid, the bumper, the lights, any badge, letters and number plate are OUTSIDE the picture. Behind the glass, in the BACK SEAT, close to us, the dark shape of the old man from behind: white hair with a thin warm rim of light, collar of the tweed coat, shoulders. Around the car black night with a few big soft spots of light.\n00–05s: the camera pushes in slowly and steadily toward the glass until his head and shoulders fill the window and the drops are large and soft in front.\n05–07s: he turns his head slowly to the left, toward the house; we see the edge of his cheek and nose against a light.\n\nSHOT O4-02 | 07–14s | IN THE SHADOW\n85mm at the widest aperture, inside the car beside him, very close: his face in profile in the LEFT third of the picture, looking to the RIGHT out of the side window. LOW KEY, almost a silhouette: the roof of the car throws a hard black shadow over the whole upper half of his face, hair, forehead and eyes disappear completely in black; only the tip of the nose, the mouth, the chin and a little of the cheek catch weak warm light from a street lamp. For one second a small wet point of light shines in his eye. The right two thirds are the side window, dark: outside far out of focus one round soft street lamp, two blurred yellow window spots and their long reflection on wet ground, black around them. Drops run down the glass. The camera creeps a little nearer. He breathes out slowly.\n\nSOUND\nClosed quiet of a car, slow breath, leather, single drops on the roof, the garbage truck far away and muffled. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "basePrompt": "PLAN OPENING 4 v3 | THE MAN IN THE CAR\nDURATION 14 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are only for continuity: who the people are, what they wear, how the alley, the cars and the objects look. Do NOT copy their framing, camera position, lens or moment. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe old man, white hair, dark tweed coat over a black turtleneck — @CHR-001/V01\n\nVEHICLES\nInside the black sedan, back seat — @VEH-001/V03\n\nPLACES\nThe alley around the car: deep night, wet, street lamps. Only the darkness and the light, far out of focus — @REF-005/V06\n\nSTART BLOCK\n\nSITUATION\nMiddle of the night, black sky, the only light comes from a few warm street lamps. No daylight, no twilight, no green or blue sky.\nThe old man sits alone in the back seat of the parked black sedan and watches the old house. He carries the whole operation on his shoulders and waits. He is alone, the front seats are empty. The car is deep BLACK, its paint reflects only cold dark street light. The car is dark, no light inside, no screens, no dashboard lights, the engine is off, no tail lights. Raindrops on the glass.\nThe street around the car is only soft shapes: very shallow depth of field, the background is melted into dark blur and round spots of light. No house, door or street corner can be recognized.\n\nLOOK\nReal 35mm film footage: night after rain, wet asphalt, warm sodium street lamps, a few warm windows, true blacks, natural restrained color, visible grain, real skin and real dirt, uneven real light. Exposure fixed inside each shot. No clean digital picture, no glow effects, no lens flare effects, no text, no captions, no readable signs or number plates.\n\nCAMERA\nHandheld but very quiet, on the shoulder of an operator who sneaks up to the car and holds his breath: a slow continuous movement with a tiny living tremble. No tripod, no locked frame, no gimbal float, no zoom jump.\n\nACTING\nAlmost nothing, but alive: slow breath, the jaw works once, the eyes move from floor to floor of the house outside, one slow blink. He does not look into the lens.\n\nSHOTS\n2 shots, 1 hard cut, in exactly this order and at these times.\n\nSHOT O4-01 | 00–07s | FROM BEHIND\n50mm, three-quarter view from behind, the camera stands close beside the left rear corner of the car at the height of the windows and looks diagonally through the rear window. In the picture there are ONLY: the wet black roof edge, the rear window with drops and reflections of two warm street lamps, the rear pillar, a small dark strip of the car body under the glass. The trunk lid, the bumper, the lights, any badge, letters and number plate are OUTSIDE the picture. Behind the glass, in the BACK SEAT, close to us, the dark shape of the old man from behind: white hair with a thin warm rim of light, collar of the tweed coat, shoulders. Around the car black night with a few big soft spots of light.\n00–05s: the camera pushes in slowly and steadily toward the glass until his head and shoulders fill the window and the drops are large and soft in front.\n05–07s: he turns his head slowly to the left, toward the house; we see the edge of his cheek and nose against a light.\n\nSHOT O4-02 | 07–14s | IN THE SHADOW\n85mm at the widest aperture, inside the car beside him, very close: his face in profile in the LEFT third of the picture, looking to the RIGHT out of the side window. LOW KEY, almost a silhouette: the roof of the car throws a hard black shadow over the whole upper half of his face, hair, forehead and eyes disappear completely in black; only the tip of the nose, the mouth, the chin and a little of the cheek catch weak warm light from a street lamp. For one second a small wet point of light shines in his eye. The right two thirds are the side window, dark: outside far out of focus one round soft street lamp, two blurred yellow window spots and their long reflection on wet ground, black around them. Drops run down the glass. The camera creeps a little nearer. He breathes out slowly.\n\nSOUND\nClosed quiet of a car, slow breath, leather, single drops on the roof, the garbage truck far away and muffled. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 14,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-001/V01",
+    "@VEH-001/V03",
+    "@REF-005/V06"
+  ],
+  "sentRefs": [
+    "@CHR-001/V01",
+    "@VEH-001/V03",
+    "@REF-005/V06"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-06T07:28:56.814Z",
+  "createdAt": "2026-12-30T07:29:04.020Z",
+  "costCredits": null,
+  "costUsd": 1.6478,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c5d8-9aa7-7551-abdb-f1e27b11765d/064733e9-3bf7-420e-b819-b1f997da807e.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c5d8-9aa7-7551-abdb-f1e27b11765d",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c5d8-9aa7-7551-abdb-f1e27b11765d/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c5d8-9aa7-7551-abdb-f1e27b11765d/cancel",
+    "expires_at": "2027-01-06T07:28:56.814301+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c5d8-9aa7-7551-abdb-f1e27b11765d/064733e9-3bf7-420e-b819-b1f997da807e.mp4"
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "jobId": "J-20261230-8ZG",
+  "parentJobId": null,
+  "hfJobId": "8a3d00c9-1140-41f0-a23b-6aac31afd015",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · First Window High Floor",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my9x5pvw6llvv",
+    "genId": "gmy9x5zm6olz",
+    "proposal": {
+      "kind": "LOC",
+      "name": "First Window High Floor",
+      "description": "View from the girls window on the fourth floor down to the chief car"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Picture 1 is a frame of our real film: the view from the dark room through the old window. Its mistake: it looks as if the room were on the ground floor. The flat is on the FOURTH FLOOR. Make the same picture from the right HEIGHT.\r\nKeep from picture 1: the dark room, the old wooden window frame, the lace curtain on the left, the small plant on the right, the wet glass, the night light, the cold street lamp light, the grain, the quiet street and the same cars.\r\nNEW CAMERA: at the same window, but about twelve meters ABOVE the street, looking steeply DOWN through the glass to the other side of the alley, 40mm, angle about forty degrees down. The window sill crosses the bottom of the picture. We clearly look from above: we see the ROOF, the hood and the trunk of the black sedan of picture 3, small and whole, parked at the far curb in front of the garden wall, in the middle of the picture, lights off. The wet road lies below us like a wide dark surface with long reflections. We see the top edge of the garden wall and over it down into the dark garden; the crowns of the bare trees and the head of the street lamp are at the height of our eyes or below us. No sky directly behind the sedan, no horizon behind it.\r\nOnly two other light cars at the far curb, one well in front of the sedan (left) and one well behind it (right), with wide free gaps, also seen from above. At the left edge, farther down the alley, the roof of the grey-blue garbage truck of picture 4. Picture 2 shows the same alley and the same sedan from above, for the right look and size of the street. No van, no scooter, no people. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.\n<<<image_4>>> is an attached reference picture; follow it.",
+  "basePrompt": "Picture 1 is a frame of our real film: the view from the dark room through the old window. Its mistake: it looks as if the room were on the ground floor. The flat is on the FOURTH FLOOR. Make the same picture from the right HEIGHT.\r\nKeep from picture 1: the dark room, the old wooden window frame, the lace curtain on the left, the small plant on the right, the wet glass, the night light, the cold street lamp light, the grain, the quiet street and the same cars.\r\nNEW CAMERA: at the same window, but about twelve meters ABOVE the street, looking steeply DOWN through the glass to the other side of the alley, 40mm, angle about forty degrees down. The window sill crosses the bottom of the picture. We clearly look from above: we see the ROOF, the hood and the trunk of the black sedan of picture 3, small and whole, parked at the far curb in front of the garden wall, in the middle of the picture, lights off. The wet road lies below us like a wide dark surface with long reflections. We see the top edge of the garden wall and over it down into the dark garden; the crowns of the bare trees and the head of the street lamp are at the height of our eyes or below us. No sky directly behind the sedan, no horizon behind it.\r\nOnly two other light cars at the far curb, one well in front of the sedan (left) and one well behind it (right), with wide free gaps, also seen from above. At the left edge, farther down the alley, the roof of the grey-blue garbage truck of picture 4. Picture 2 shows the same alley and the same sedan from above, for the right look and size of the street. No van, no scooter, no people. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_my9x5pvw6llvv/u1",
+    "studio:ss_my9x5pvw6llvv/u2",
+    "studio:ss_my9x5pvw6llvv/u3",
+    "studio:ss_my9x5pvw6llvv/u4"
+  ],
+  "sentRefs": [
+    "studio:ss_my9x5pvw6llvv/u1",
+    "studio:ss_my9x5pvw6llvv/u2",
+    "studio:ss_my9x5pvw6llvv/u3",
+    "studio:ss_my9x5pvw6llvv/u4"
+  ],
+  "createdAt": "2026-12-30T09:16:28.783Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_091552_8a3d00c9-1140-41f0-a23b-6aac31afd015.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T09:15:52.932434Z",
+      "display_name": "Seedream 5.5",
+      "id": "8a3d00c9-1140-41f0-a23b-6aac31afd015",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/6b362ad0-3162-4ab8-b9d6-85c85b6c2bd4.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "7bd80a01-402c-458a-b4ca-2c9e4b08d050",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/7bd80a01-402c-458a-b4ca-2c9e4b08d050.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "ba55ae4a-ed0e-4638-b399-1fc21b540434",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/ba55ae4a-ed0e-4638-b399-1fc21b540434.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "d5c7fb8a-c427-40f5-89d3-fb2ac6226e4a",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/d5c7fb8a-c427-40f5-89d3-fb2ac6226e4a.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "9f2fea6b-01b8-4c73-82d7-119f9e80f363",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/9f2fea6b-01b8-4c73-82d7-119f9e80f363.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Picture 1 is a frame of our real film: the view from the dark room through the old window. Its mistake: it looks as if the room were on the ground floor. The flat is on the FOURTH FLOOR. Make the same picture from the right HEIGHT.\r\nKeep from picture 1: the dark room, the old wooden window frame, the lace curtain on the left, the small plant on the right, the wet glass, the night light, the cold street lamp light, the grain, the quiet street and the same cars.\r\nNEW CAMERA: at the same window, but about twelve meters ABOVE the street, looking steeply DOWN through the glass to the other side of the alley, 40mm, angle about forty degrees down. The window sill crosses the bottom of the picture. We clearly look from above: we see the ROOF, the hood and the trunk of the black sedan of picture 3, small and whole, parked at the far curb in front of the garden wall, in the middle of the picture, lights off. The wet road lies below us like a wide dark surface with long reflections. We see the top edge of the garden wall and over it down into the dark garden; the crowns of the bare trees and the head of the street lamp are at the height of our eyes or below us. No sky directly behind the sedan, no horizon behind it.\r\nOnly two other light cars at the far curb, one well in front of the sedan (left) and one well behind it (right), with wide free gaps, also seen from above. At the left edge, farther down the alley, the roof of the grey-blue garbage truck of picture 4. Picture 2 shows the same alley and the same sedan from above, for the right look and size of the street. No van, no scooter, no people. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.\n<<<image_4>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_091552_8a3d00c9-1140-41f0-a23b-6aac31afd015.png",
+      "status": "completed"
+    }
+  ]
+}

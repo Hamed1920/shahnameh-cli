@@ -1,0 +1,104 @@
+{
+  "jobId": "J-20261228-0II",
+  "parentJobId": null,
+  "hfJobId": "ac47f595-96c5-4953-b703-d66fa3388254",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Revision Plates",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my7d3mcs9a894",
+    "genId": "gmy7e7iqyy5e",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Revision Plates"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Night, the upper-floor landing of the old apartment building of the first picture, weak ceiling lamp. The policewoman of the character sheet, same face, dark hair tied back, graphite knitted sweater, in three-quarter view, her face fully visible, calm and warm: she looks a frightened middle-aged couple in the eyes, one hand on the wife's arm, the forefinger of the other hand on her own lips. The couple of the character sheets stands in their open brown apartment door in house clothes, he with curly hair and moustache, she in a flowered headscarf holding his sleeve; they begin to trust her. Medium shot, three faces readable. No weapons. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.\n<<<image_4>>> is an attached reference picture; follow it.",
+  "basePrompt": "Night, the upper-floor landing of the old apartment building of the first picture, weak ceiling lamp. The policewoman of the character sheet, same face, dark hair tied back, graphite knitted sweater, in three-quarter view, her face fully visible, calm and warm: she looks a frightened middle-aged couple in the eyes, one hand on the wife's arm, the forefinger of the other hand on her own lips. The couple of the character sheets stands in their open brown apartment door in house clothes, he with curly hair and moustache, she in a flowered headscarf holding his sleeve; they begin to trust her. Medium shot, three faces readable. No weapons. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_my7d3mcs9a894/u124",
+    "studio:ss_my7d3mcs9a894/u125",
+    "studio:ss_my7d3mcs9a894/u126",
+    "studio:ss_my7d3mcs9a894/u127"
+  ],
+  "sentRefs": [
+    "studio:ss_my7d3mcs9a894/u124",
+    "studio:ss_my7d3mcs9a894/u125",
+    "studio:ss_my7d3mcs9a894/u126",
+    "studio:ss_my7d3mcs9a894/u127"
+  ],
+  "createdAt": "2026-12-28T14:51:01.341Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261228_145030_ac47f595-96c5-4953-b703-d66fa3388254.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-28T14:50:30.646515Z",
+      "display_name": "Seedream 5.5",
+      "id": "ac47f595-96c5-4953-b703-d66fa3388254",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/8229f329-256d-4129-95cb-3c0bb5701b2d.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "e90e81a8-761c-4494-a373-ca3e5dc94923",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/e90e81a8-761c-4494-a373-ca3e5dc94923.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "2b3468b0-0d5d-4712-9f68-40cf4d5e479d",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/2b3468b0-0d5d-4712-9f68-40cf4d5e479d.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "3532c14d-4d70-4b2c-a8b0-b98d1fff0462",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/3532c14d-4d70-4b2c-a8b0-b98d1fff0462.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "feed2be9-3bab-49f1-be8f-39138eb2adb1",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/feed2be9-3bab-49f1-be8f-39138eb2adb1.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Night, the upper-floor landing of the old apartment building of the first picture, weak ceiling lamp. The policewoman of the character sheet, same face, dark hair tied back, graphite knitted sweater, in three-quarter view, her face fully visible, calm and warm: she looks a frightened middle-aged couple in the eyes, one hand on the wife's arm, the forefinger of the other hand on her own lips. The couple of the character sheets stands in their open brown apartment door in house clothes, he with curly hair and moustache, she in a flowered headscarf holding his sleeve; they begin to trust her. Medium shot, three faces readable. No weapons. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.\n<<<image_4>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261228_145030_ac47f595-96c5-4953-b703-d66fa3388254.png",
+      "status": "completed"
+    }
+  ]
+}

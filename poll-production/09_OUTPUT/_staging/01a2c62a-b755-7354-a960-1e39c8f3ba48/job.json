@@ -1,0 +1,63 @@
+{
+  "jobId": "J-20261230-AS2",
+  "parentJobId": null,
+  "hfJobId": "01a2c62a-b755-7354-a960-1e39c8f3ba48",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "FIRST 3 v2",
+  "target": "PP-EP002-SC030-SH0030",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN FIRST 3 v2 | THE VAN COMES\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity: the place, the exact positions of all cars, the people and their clothes, the objects. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe pizza courier, a woman, black jacket with reflective stripes, black trousers, black helmet — <<<image_1>>>\n\nVEHICLES\nHer delivery scooter with the orange box — <<<image_4>>>\nThe black van of the suspect, the ONLY vehicle that drives — <<<image_5>>>\nThe black sedan of the chief, parked, lights off — <<<image_6>>>\nThe garbage truck: dull dark grey-blue body, white cab, dirty. It is NEVER orange — <<<image_7>>>\n\nPLACES\nHow the shot BEGINS, the alley from behind the chief car: the courier and her scooter ALREADY stand in front of the iron door, no van — <<<image_2>>>\nHow the shot ENDS, the same view: the van is parked just beyond the iron door, the scooter still stands in front of the door — <<<image_3>>>\n\nSTART BLOCK\n\nSITUATION\nThe chief sits in his parked car and waits. The pizza courier has already stopped in front of the house. Now the van of the man he is waiting for comes into the alley, passes him and stops in front of the house.\nTHE PLACE, exactly the same in every shot of this series: an old narrow alley at night after rain. On the LEFT first the opening of a small side street, then on its corner the old grey house with the short red awning over a shutter and the lamp-lit iron door, then a long row of old houses with parked cars in front of them. On the RIGHT a brick pavement, bare trees and a garden wall. The chief's black sedan has been parked for a long time at the RIGHT curb, near the side street, in front of it a silver parked car; it NEVER moves. The grey-blue garbage truck stands far away at the same RIGHT curb, beyond the house.\n\nLOOK\nReal 35mm film footage: night after rain, wet asphalt, white and warm street lamps, a few warm windows, true blacks, natural restrained color, visible grain, real skin and real dirt, uneven real light. Exposure fixed inside each shot. No clean digital picture, no glow effects, no lens flare effects, no text, no captions, no readable signs or number plates, no car badges.\n\nCAMERA\nOn the shoulder of an operator who is really there: the camera breathes, moves with intention, reframes and refocuses by itself, always moving a little. No locked frame, no slow motion, no rushing. No extra cuts.\n\nSHOTS\nOne unbroken shot.\n\nSHOT F3-01 | 00–10s | IT STOPS AT THE HOUSE\n35mm, eye height, behind the parked black sedan, looking down the alley as in the first picture. The sedan stands dark on the right, only the outline of an old man's head in its back seat.\nFrom the first to the last frame the courier sits on her parked scooter with the orange box at the left curb directly in front of the lamp-lit iron door, engine and lights off, one foot on the ground; she only turns her head a little when the van passes.\n00–03s: nothing drives. From BEHIND the camera a pair of headlights grows: light slides over the wet asphalt, over the rear window and the roof of the sedan. The man in the car does not turn around.\n03–06s: the black van, high and boxy, enters the picture from the LEFT edge close to the camera, passes the parked sedan on the open road and rolls on down the alley, slowly, quietly. We see it from behind, its red tail lights on the wet ground.\n06–08.5s: it pulls over to the LEFT curb, passes the standing scooter and the lamp-lit iron door and stops a few steps beyond them, parallel to the pavement, its back toward us, in front of the row of parked cars. It is far from the garbage truck. The brake lights glow and dip the van.\n08.5–10s: brake lights and headlights go out. Only its dark shape stands beside the lit door. Nobody gets out.\nThe camera moves half a step to the left with the van and comes to rest beside the sedan. No other cars driving, no other people. The scooter never moves.\n\nSOUND\nRain drops, tires on wet asphalt from behind, a low engine that passes and is switched off, then silence.\nNO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "basePrompt": "PLAN FIRST 3 v2 | THE VAN COMES\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity: the place, the exact positions of all cars, the people and their clothes, the objects. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe pizza courier, a woman, black jacket with reflective stripes, black trousers, black helmet — @CHR-002/V01\n\nVEHICLES\nHer delivery scooter with the orange box — @VEH-006/V01\nThe black van of the suspect, the ONLY vehicle that drives — @VEH-002/V01\nThe black sedan of the chief, parked, lights off — @VEH-001/V01\nThe garbage truck: dull dark grey-blue body, white cab, dirty. It is NEVER orange — @VEH-003/V02\n\nPLACES\nHow the shot BEGINS, the alley from behind the chief car: the courier and her scooter ALREADY stand in front of the iron door, no van — @LOC-027/V01\nHow the shot ENDS, the same view: the van is parked just beyond the iron door, the scooter still stands in front of the door — @LOC-027/V02\n\nSTART BLOCK\n\nSITUATION\nThe chief sits in his parked car and waits. The pizza courier has already stopped in front of the house. Now the van of the man he is waiting for comes into the alley, passes him and stops in front of the house.\nTHE PLACE, exactly the same in every shot of this series: an old narrow alley at night after rain. On the LEFT first the opening of a small side street, then on its corner the old grey house with the short red awning over a shutter and the lamp-lit iron door, then a long row of old houses with parked cars in front of them. On the RIGHT a brick pavement, bare trees and a garden wall. The chief's black sedan has been parked for a long time at the RIGHT curb, near the side street, in front of it a silver parked car; it NEVER moves. The grey-blue garbage truck stands far away at the same RIGHT curb, beyond the house.\n\nLOOK\nReal 35mm film footage: night after rain, wet asphalt, white and warm street lamps, a few warm windows, true blacks, natural restrained color, visible grain, real skin and real dirt, uneven real light. Exposure fixed inside each shot. No clean digital picture, no glow effects, no lens flare effects, no text, no captions, no readable signs or number plates, no car badges.\n\nCAMERA\nOn the shoulder of an operator who is really there: the camera breathes, moves with intention, reframes and refocuses by itself, always moving a little. No locked frame, no slow motion, no rushing. No extra cuts.\n\nSHOTS\nOne unbroken shot.\n\nSHOT F3-01 | 00–10s | IT STOPS AT THE HOUSE\n35mm, eye height, behind the parked black sedan, looking down the alley as in the first picture. The sedan stands dark on the right, only the outline of an old man's head in its back seat.\nFrom the first to the last frame the courier sits on her parked scooter with the orange box at the left curb directly in front of the lamp-lit iron door, engine and lights off, one foot on the ground; she only turns her head a little when the van passes.\n00–03s: nothing drives. From BEHIND the camera a pair of headlights grows: light slides over the wet asphalt, over the rear window and the roof of the sedan. The man in the car does not turn around.\n03–06s: the black van, high and boxy, enters the picture from the LEFT edge close to the camera, passes the parked sedan on the open road and rolls on down the alley, slowly, quietly. We see it from behind, its red tail lights on the wet ground.\n06–08.5s: it pulls over to the LEFT curb, passes the standing scooter and the lamp-lit iron door and stops a few steps beyond them, parallel to the pavement, its back toward us, in front of the row of parked cars. It is far from the garbage truck. The brake lights glow and dip the van.\n08.5–10s: brake lights and headlights go out. Only its dark shape stands beside the lit door. Nobody gets out.\nThe camera moves half a step to the left with the van and comes to rest beside the sedan. No other cars driving, no other people. The scooter never moves.\n\nSOUND\nRain drops, tires on wet asphalt from behind, a low engine that passes and is switched off, then silence.\nNO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 10,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-002/V01",
+    "@LOC-027/V01",
+    "@LOC-027/V02",
+    "@VEH-006/V01",
+    "@VEH-002/V01",
+    "@VEH-001/V01",
+    "@VEH-003/V02"
+  ],
+  "sentRefs": [
+    "@CHR-002/V01",
+    "@LOC-027/V01",
+    "@LOC-027/V02",
+    "@VEH-006/V01",
+    "@VEH-002/V01",
+    "@VEH-001/V01",
+    "@VEH-003/V02"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-06T08:58:32.881Z",
+  "createdAt": "2026-12-30T08:58:35.601Z",
+  "costCredits": null,
+  "costUsd": 1.177,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c62a-b755-7354-a960-1e39c8f3ba48/2981d86a-519b-4bf1-b720-39fc93bbefcd.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c62a-b755-7354-a960-1e39c8f3ba48",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c62a-b755-7354-a960-1e39c8f3ba48/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c62a-b755-7354-a960-1e39c8f3ba48/cancel",
+    "expires_at": "2027-01-06T08:58:32.881263+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c62a-b755-7354-a960-1e39c8f3ba48/2981d86a-519b-4bf1-b720-39fc93bbefcd.mp4"
+    }
+  }
+}

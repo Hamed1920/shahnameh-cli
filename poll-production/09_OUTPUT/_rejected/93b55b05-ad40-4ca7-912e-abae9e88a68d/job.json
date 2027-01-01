@@ -1,0 +1,100 @@
+{
+  "jobId": "J-20261230-K60",
+  "parentJobId": null,
+  "hfJobId": "93b55b05-ad40-4ca7-912e-abae9e88a68d",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · First Alley",
+  "target": "PP-LOC-026-FIRST-ALLEY",
+  "isShot": false,
+  "outputFolder": "03_LOCATIONS",
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my9vqkylpcrdm",
+    "genId": "gmy9vwhqf4me"
+  },
+  "model": "seedream_5_5",
+  "prompt": "Picture 1 is the real alley of our film, seen from high above. Picture 2 is the table and the window in the ground-floor room of the corner house with the red awning in picture 1. NEW CAMERA: inside this dark room, close to the window, 50mm, looking OUT through the old window glass across the wet alley to the other side. Soft and dark in front: the edge of the wooden window frame, a bit of lace curtain on the left, a plant leaf on the right. Sharp outside, across the road, at the curb in front of the garden wall and bare trees: a row of parked cars standing close behind each other; in the middle of this row, clear and large, seen exactly from the side, the black sedan of picture 3, lights off, the dark outline of a man in its back seat; ordinary light cars directly in front of it and directly behind it. At the LEFT edge, farther away, a part of the back of the grey-blue garbage truck of picture 4. White street lamp, wet asphalt with reflections, black night. The sedan is not alone. No people in the street. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.\n<<<image_4>>> is an attached reference picture; follow it.",
+  "basePrompt": "Picture 1 is the real alley of our film, seen from high above. Picture 2 is the table and the window in the ground-floor room of the corner house with the red awning in picture 1. NEW CAMERA: inside this dark room, close to the window, 50mm, looking OUT through the old window glass across the wet alley to the other side. Soft and dark in front: the edge of the wooden window frame, a bit of lace curtain on the left, a plant leaf on the right. Sharp outside, across the road, at the curb in front of the garden wall and bare trees: a row of parked cars standing close behind each other; in the middle of this row, clear and large, seen exactly from the side, the black sedan of picture 3, lights off, the dark outline of a man in its back seat; ordinary light cars directly in front of it and directly behind it. At the LEFT edge, farther away, a part of the back of the grey-blue garbage truck of picture 4. White street lamp, wet asphalt with reflections, black night. The sedan is not alone. No people in the street. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_my9vqkylpcrdm/u13",
+    "studio:ss_my9vqkylpcrdm/u14",
+    "studio:ss_my9vqkylpcrdm/u15",
+    "studio:ss_my9vqkylpcrdm/u16"
+  ],
+  "sentRefs": [
+    "studio:ss_my9vqkylpcrdm/u13",
+    "studio:ss_my9vqkylpcrdm/u14",
+    "studio:ss_my9vqkylpcrdm/u15",
+    "studio:ss_my9vqkylpcrdm/u16"
+  ],
+  "createdAt": "2026-12-30T08:41:05.444Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_084033_93b55b05-ad40-4ca7-912e-abae9e88a68d.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T08:40:33.722327Z",
+      "display_name": "Seedream 5.5",
+      "id": "93b55b05-ad40-4ca7-912e-abae9e88a68d",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/0d4b3b39-8900-4b96-916a-6b3bc15ca236.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "ebf5af68-b3f7-441b-a5cb-1fff9ae672d2",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/ebf5af68-b3f7-441b-a5cb-1fff9ae672d2.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "2664949d-3c02-4f34-aee3-485d83bd2f7d",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/2664949d-3c02-4f34-aee3-485d83bd2f7d.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "34fa5e7b-2f0b-4e77-a4be-a940c857cc17",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/34fa5e7b-2f0b-4e77-a4be-a940c857cc17.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "40bf91e9-8397-4bcf-b4ed-8becd186aa63",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/40bf91e9-8397-4bcf-b4ed-8becd186aa63.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Picture 1 is the real alley of our film, seen from high above. Picture 2 is the table and the window in the ground-floor room of the corner house with the red awning in picture 1. NEW CAMERA: inside this dark room, close to the window, 50mm, looking OUT through the old window glass across the wet alley to the other side. Soft and dark in front: the edge of the wooden window frame, a bit of lace curtain on the left, a plant leaf on the right. Sharp outside, across the road, at the curb in front of the garden wall and bare trees: a row of parked cars standing close behind each other; in the middle of this row, clear and large, seen exactly from the side, the black sedan of picture 3, lights off, the dark outline of a man in its back seat; ordinary light cars directly in front of it and directly behind it. At the LEFT edge, farther away, a part of the back of the grey-blue garbage truck of picture 4. White street lamp, wet asphalt with reflections, black night. The sedan is not alone. No people in the street. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.\n<<<image_4>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_084033_93b55b05-ad40-4ca7-912e-abae9e88a68d.png",
+      "status": "completed"
+    }
+  ]
+}

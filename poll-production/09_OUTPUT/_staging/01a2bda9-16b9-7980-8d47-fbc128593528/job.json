@@ -1,0 +1,59 @@
+{
+  "jobId": "J-20261228-GF7",
+  "parentJobId": null,
+  "hfJobId": "01a2bda9-16b9-7980-8d47-fbc128593528",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 07A_v3",
+  "target": "PP-EP002-SC019-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 07A_v3 | I AM POLICE\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe policewoman, without her courier disguise — <<<image_1>>>\nThe husband upstairs — <<<image_2>>>\nThe wife upstairs — <<<image_3>>>\n\nPLACES\nThe upper landing — <<<image_4>>>\nThe stairs — <<<image_5>>>\n\nSTART BLOCK\n\nSITUATION\nThe policewoman has only a minute to get this couple out without a sound, two floors above armed men. She is under enormous pressure but warm to them: she needs their trust at once. The husband and the wife are in house clothes, just torn out of a quiet evening: disbelief, then fear, then they obey. The electricity still works, one weak ceiling lamp. No weapon in sight.\n\nCAMERA\nHandheld for the whole block, by an operator who is physically inside the scene and under the same stress as the people. The camera is on his shoulder, it breathes, walks, runs, bumps, arrives a moment late, loses a face and finds it again, reframes and refocuses by itself, pans quickly from one person to the other when something happens. It is always close, in the middle of the people, never watching from outside. No tripod, no locked frame, no gimbal float, no slow motion. Different lenses from shot to shot as written.\n\nACTING\nThis is a real secret police operation and everybody knows that people can die in the next minutes. Fast shallow breath, sweat, eyes that check doors and stairs, quick unfinished gestures, whispered or swallowed words, hands that are not quite steady. Everybody does something in every second. Nobody strolls, nobody poses, nobody stands and waits, nobody looks into the lens.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nSHOTS\n4 shots, 3 hard cuts, in exactly this order and at these times.\n\nSHOT 07A-01 | 00–06s | THE BADGE AND THE FACES\n40mm, very close, one unbroken shot. The camera is almost on her shoulder. Her face, wet at the temples, fast breath; she pulls a dark leather wallet with a metal police badge out and holds it up, whispers her line. The camera PANS hard from her face to the husband: his mouth falls open, he looks from the badge to her eyes. It slides on to the wife behind his shoulder: her hand goes to her mouth, her eyes fill. Then it whips back to the policewoman, who has a finger on her lips and shakes her head: not a sound. Her eyes jump to the stairs.\n\nSHOT 07A-02 | 06–09s | OUT\n28mm, in the doorway, in the middle of the three. She takes the wife by the hand, the wife grabs her husband by the sleeve, he turns back for something, the wife pulls. They push past the lens so close that they brush it, the camera turns with them and runs after them.\n\nSHOT 07A-03 | 09–12s | IN FRONT OF THEM\n24mm on the stairs, the camera goes backward down the steps right in front of the policewoman, her face large, the couple behind her. She looks back to them again and again, holds out her hand, whispers without a voice: come, come.\n\nSHOT 07A-04 | 12–15s | BEHIND THEM\n35mm, now behind the couple, at their shoulders, hurrying down after them. House slippers slap on marble. The husband slips, catches the rail, his wife holds him, the policewoman is there at once with her arm around both and pushes them on.\n\nSOUND\nFast breath very close, cloth, slippers and quick steps on marble, a hand sliding on the rail, a slip, a gasp held back. NO MUSIC. NO DIALOGUE EXCEPT ONE LINE, in SHOT 07A-01: the policewoman whispers urgently in Turkish: {Ben polisim. Ses çıkarmadan benimle gelin.}\n\nEND BLOCK",
+  "basePrompt": "PLAN 07A_v3 | I AM POLICE\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe policewoman, without her courier disguise — @CHR-002/V02\nThe husband upstairs — @CHR-015/V01\nThe wife upstairs — @CHR-016/V01\n\nPLACES\nThe upper landing — @LOC-006/V01\nThe stairs — @LOC-004/V01\n\nSTART BLOCK\n\nSITUATION\nThe policewoman has only a minute to get this couple out without a sound, two floors above armed men. She is under enormous pressure but warm to them: she needs their trust at once. The husband and the wife are in house clothes, just torn out of a quiet evening: disbelief, then fear, then they obey. The electricity still works, one weak ceiling lamp. No weapon in sight.\n\nCAMERA\nHandheld for the whole block, by an operator who is physically inside the scene and under the same stress as the people. The camera is on his shoulder, it breathes, walks, runs, bumps, arrives a moment late, loses a face and finds it again, reframes and refocuses by itself, pans quickly from one person to the other when something happens. It is always close, in the middle of the people, never watching from outside. No tripod, no locked frame, no gimbal float, no slow motion. Different lenses from shot to shot as written.\n\nACTING\nThis is a real secret police operation and everybody knows that people can die in the next minutes. Fast shallow breath, sweat, eyes that check doors and stairs, quick unfinished gestures, whispered or swallowed words, hands that are not quite steady. Everybody does something in every second. Nobody strolls, nobody poses, nobody stands and waits, nobody looks into the lens.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nSHOTS\n4 shots, 3 hard cuts, in exactly this order and at these times.\n\nSHOT 07A-01 | 00–06s | THE BADGE AND THE FACES\n40mm, very close, one unbroken shot. The camera is almost on her shoulder. Her face, wet at the temples, fast breath; she pulls a dark leather wallet with a metal police badge out and holds it up, whispers her line. The camera PANS hard from her face to the husband: his mouth falls open, he looks from the badge to her eyes. It slides on to the wife behind his shoulder: her hand goes to her mouth, her eyes fill. Then it whips back to the policewoman, who has a finger on her lips and shakes her head: not a sound. Her eyes jump to the stairs.\n\nSHOT 07A-02 | 06–09s | OUT\n28mm, in the doorway, in the middle of the three. She takes the wife by the hand, the wife grabs her husband by the sleeve, he turns back for something, the wife pulls. They push past the lens so close that they brush it, the camera turns with them and runs after them.\n\nSHOT 07A-03 | 09–12s | IN FRONT OF THEM\n24mm on the stairs, the camera goes backward down the steps right in front of the policewoman, her face large, the couple behind her. She looks back to them again and again, holds out her hand, whispers without a voice: come, come.\n\nSHOT 07A-04 | 12–15s | BEHIND THEM\n35mm, now behind the couple, at their shoulders, hurrying down after them. House slippers slap on marble. The husband slips, catches the rail, his wife holds him, the policewoman is there at once with her arm around both and pushes them on.\n\nSOUND\nFast breath very close, cloth, slippers and quick steps on marble, a hand sliding on the rail, a slip, a gasp held back. NO MUSIC. NO DIALOGUE EXCEPT ONE LINE, in SHOT 07A-01: the policewoman whispers urgently in Turkish: {Ben polisim. Ses çıkarmadan benimle gelin.}\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-002/V02",
+    "@CHR-015/V01",
+    "@CHR-016/V01",
+    "@LOC-006/V01",
+    "@LOC-004/V01"
+  ],
+  "sentRefs": [
+    "@CHR-002/V02",
+    "@CHR-015/V01",
+    "@CHR-016/V01",
+    "@LOC-006/V01",
+    "@LOC-004/V01"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-04T17:19:48.343Z",
+  "createdAt": "2026-12-28T17:19:49.604Z",
+  "costCredits": null,
+  "costUsd": 1.7655,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bda9-16b9-7980-8d47-fbc128593528/a2c70431-6853-48f3-a409-7719b881397b.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bda9-16b9-7980-8d47-fbc128593528",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bda9-16b9-7980-8d47-fbc128593528/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bda9-16b9-7980-8d47-fbc128593528/cancel",
+    "expires_at": "2027-01-04T17:19:48.343907+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bda9-16b9-7980-8d47-fbc128593528/a2c70431-6853-48f3-a409-7719b881397b.mp4"
+    }
+  }
+}

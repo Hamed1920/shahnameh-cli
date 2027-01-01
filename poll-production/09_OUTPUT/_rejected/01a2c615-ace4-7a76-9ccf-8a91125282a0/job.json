@@ -1,0 +1,55 @@
+{
+  "jobId": "J-20261230-9HF",
+  "parentJobId": null,
+  "hfJobId": "01a2c615-ace4-7a76-9ccf-8a91125282a0",
+  "provider": "api",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · First Alley Master",
+  "target": "PP-LOC-025-FIRST-ALLEY-MASTER",
+  "isShot": false,
+  "outputFolder": "03_LOCATIONS",
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my9vgupdhqiez",
+    "genId": "gmy9vosrhq24"
+  },
+  "model": "grok_image_2_0",
+  "prompt": "Edit picture 1. It is the real location of our film. Keep EVERYTHING in it exactly: camera, houses, red awning, lamp-lit iron door, parked cars, garden wall, black sedan in the lower right, silver car, grey-blue garbage truck far down with two small workers, lamps, wet asphalt, night light, grain.\r\nAdd only this: the dark van of picture 2 is now parked at the LEFT curb in front of the corner house, a few steps BEYOND the lamp-lit iron door, parallel to the pavement, its back toward us, its nose pointing down the alley, lights off, nobody in it. The iron door itself and the curb directly in front of the door stay free and fully visible. The van is clearly smaller in the picture than the sedan, because it stands farther away. No scooter, no other people, no letters, no signs. Photorealistic frame of a 35mm film.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.",
+  "basePrompt": "Edit picture 1. It is the real location of our film. Keep EVERYTHING in it exactly: camera, houses, red awning, lamp-lit iron door, parked cars, garden wall, black sedan in the lower right, silver car, grey-blue garbage truck far down with two small workers, lamps, wet asphalt, night light, grain.\r\nAdd only this: the dark van of picture 2 is now parked at the LEFT curb in front of the corner house, a few steps BEYOND the lamp-lit iron door, parallel to the pavement, its back toward us, its nose pointing down the alley, lights off, nobody in it. The iron door itself and the curb directly in front of the door stay free and fully visible. The van is clearly smaller in the picture than the sedan, because it stands farther away. No scooter, no other people, no letters, no signs. Photorealistic frame of a 35mm film.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "resolution": "2k"
+  },
+  "refs": [
+    "studio:ss_my9vgupdhqiez/u13",
+    "studio:ss_my9vgupdhqiez/u14"
+  ],
+  "sentRefs": [
+    "studio:ss_my9vgupdhqiez/u13",
+    "studio:ss_my9vgupdhqiez/u14"
+  ],
+  "createdAt": "2026-12-30T08:34:30.165Z",
+  "costCredits": null,
+  "costUsd": 0.07,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c615-ace4-7a76-9ccf-8a91125282a0/c562317a-63ee-49a0-9207-4fe2d1540b42.png"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c615-ace4-7a76-9ccf-8a91125282a0",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c615-ace4-7a76-9ccf-8a91125282a0/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c615-ace4-7a76-9ccf-8a91125282a0/cancel",
+    "expires_at": "2027-01-06T08:34:25.550077+00:00",
+    "images": [
+      {
+        "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c615-ace4-7a76-9ccf-8a91125282a0/c562317a-63ee-49a0-9207-4fe2d1540b42.png"
+      }
+    ]
+  }
+}

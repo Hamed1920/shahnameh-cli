@@ -1,0 +1,59 @@
+{
+  "jobId": "J-20261228-05R",
+  "parentJobId": null,
+  "hfJobId": "01a2bdb2-1df1-71fd-ba16-9bcf89778972",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 03A_v2",
+  "target": "PP-EP002-SC008-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 03A_v2 | THE DOOR ACROSS\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe main suspect, tan jacket — <<<image_1>>>\nThe second suspect — <<<image_2>>>\n\nPLACES\nThe corridor — <<<image_3>>>\n\nPROPS\nThe pink child shoes — <<<image_4>>>\nThe black bag — <<<image_5>>>\n\nSTART BLOCK\n\nSITUATION\nThe suspect reaches his hiding place on the middle floor. Two doors face each other: behind the right one his men, behind the left one a family. One pair of pink child shoes stands in front of the left door. The bag stays in his right hand. The electricity still works.\n\nCAMERA\nHandheld for the whole block, by an operator who is physically inside the scene and under the same stress as the people. The camera is on his shoulder, it breathes, walks, runs, bumps, arrives a moment late, loses a face and finds it again, reframes and refocuses by itself, pans quickly from one person to the other when something happens. It is always close, in the middle of the people, never watching from outside. No tripod, no locked frame, no gimbal float, no slow motion. Different lenses from shot to shot as written.\n\nACTING\nThis is a real secret police operation and everybody knows that people can die in the next minutes. Fast shallow breath, sweat, eyes that check doors and stairs, quick unfinished gestures, whispered or swallowed words, hands that are not quite steady. Everybody does something in every second. Nobody strolls, nobody poses, nobody stands and waits, nobody looks into the lens.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nSHOTS\n3 shots, 2 hard cuts, in exactly this order and at these times.\n\nSHOT 03A-02 | 00–04s | PAST THE SHOES\n24mm, handheld low at his heels. The camera chases his shoes and the swinging bag down the corridor. The bag brushes past the pink shoes by a finger; the camera stays on them for a heartbeat, then rushes up again to his face from below as he listens at the right door and looks back along the corridor.\n\nSHOT 03A-03 | 04–07s | QUICK\n40mm, over his shoulder, very close. He knocks once. The door is torn open a hand wide, the eye of the second suspect, a hand grabs his sleeve and pulls him and the bag inside. The camera is pushed back by the closing door.\n\nSHOT 03A-04 | 07–10s | THE OTHER DOOR\n35mm. The camera, still breathing hard, turns around to the left door, sinks to the floor and creeps toward the small shoes in the line of warm light.\n\nSOUND\nHard breath, quick shoes, straps, one knock, a chain, a door shut fast, a lock. Then only the scratching of a pencil behind the left door. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 03A_v2 | THE DOOR ACROSS\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe main suspect, tan jacket — @CHR-012/V05\nThe second suspect — @CHR-013/V01\n\nPLACES\nThe corridor — @LOC-005/V01\n\nPROPS\nThe pink child shoes — @PRP-001/V01\nThe black bag — @PRP-007/V01\n\nSTART BLOCK\n\nSITUATION\nThe suspect reaches his hiding place on the middle floor. Two doors face each other: behind the right one his men, behind the left one a family. One pair of pink child shoes stands in front of the left door. The bag stays in his right hand. The electricity still works.\n\nCAMERA\nHandheld for the whole block, by an operator who is physically inside the scene and under the same stress as the people. The camera is on his shoulder, it breathes, walks, runs, bumps, arrives a moment late, loses a face and finds it again, reframes and refocuses by itself, pans quickly from one person to the other when something happens. It is always close, in the middle of the people, never watching from outside. No tripod, no locked frame, no gimbal float, no slow motion. Different lenses from shot to shot as written.\n\nACTING\nThis is a real secret police operation and everybody knows that people can die in the next minutes. Fast shallow breath, sweat, eyes that check doors and stairs, quick unfinished gestures, whispered or swallowed words, hands that are not quite steady. Everybody does something in every second. Nobody strolls, nobody poses, nobody stands and waits, nobody looks into the lens.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nSHOTS\n3 shots, 2 hard cuts, in exactly this order and at these times.\n\nSHOT 03A-02 | 00–04s | PAST THE SHOES\n24mm, handheld low at his heels. The camera chases his shoes and the swinging bag down the corridor. The bag brushes past the pink shoes by a finger; the camera stays on them for a heartbeat, then rushes up again to his face from below as he listens at the right door and looks back along the corridor.\n\nSHOT 03A-03 | 04–07s | QUICK\n40mm, over his shoulder, very close. He knocks once. The door is torn open a hand wide, the eye of the second suspect, a hand grabs his sleeve and pulls him and the bag inside. The camera is pushed back by the closing door.\n\nSHOT 03A-04 | 07–10s | THE OTHER DOOR\n35mm. The camera, still breathing hard, turns around to the left door, sinks to the floor and creeps toward the small shoes in the line of warm light.\n\nSOUND\nHard breath, quick shoes, straps, one knock, a chain, a door shut fast, a lock. Then only the scratching of a pencil behind the left door. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 10,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-012/V05",
+    "@CHR-013/V01",
+    "@LOC-005/V01",
+    "@PRP-001/V01",
+    "@PRP-007/V01"
+  ],
+  "sentRefs": [
+    "@CHR-012/V05",
+    "@CHR-013/V01",
+    "@LOC-005/V01",
+    "@PRP-001/V01",
+    "@PRP-007/V01"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-04T17:30:07.937Z",
+  "createdAt": "2026-12-28T17:30:14.427Z",
+  "costCredits": null,
+  "costUsd": 1.177,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bdb2-1df1-71fd-ba16-9bcf89778972/a1283a02-bdc5-41e8-a588-0bea73eebe09.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bdb2-1df1-71fd-ba16-9bcf89778972",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bdb2-1df1-71fd-ba16-9bcf89778972/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bdb2-1df1-71fd-ba16-9bcf89778972/cancel",
+    "expires_at": "2027-01-04T17:30:07.937055+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bdb2-1df1-71fd-ba16-9bcf89778972/a1283a02-bdc5-41e8-a588-0bea73eebe09.mp4"
+    }
+  }
+}

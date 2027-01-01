@@ -1,0 +1,85 @@
+{
+  "jobId": "J-20261230-CZ7",
+  "parentJobId": null,
+  "hfJobId": "183d5b64-687f-4721-8401-c5ad3ade6b19",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Officers And Car Leaving",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_myacroyevnhn3",
+    "genId": "gmyad2ke9u5n",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Officers And Car Leaving",
+      "description": "Two officers take off the garbage clothes each in his own way, and the chief car leaving behind the running children"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Exactly the place of picture 1: the grey corner house with the red roof and balconies, the street with the parked cars, trees and wall. The same direction, but the drone hovers LOWER and nearer now, at the height of the second floor, 24mm lens, so that the ground floor of the corner house is clearly seen at the left: the dark red awning, under it the grey roller shutter of the small shop. It is the first quarter of an hour after sunrise: low golden sun touches only the upper floors, the street lies in cool blue shadow, thin haze, wet asphalt, the street is almost empty.\r\n\r\nLife just begins: ONE shopkeeper, the man of picture 2 with grey beard, checked shirt and olive apron, stands on the pavement in front of his shop and pushes the roller shutter up with both arms, it is half open, warm light falls from inside onto the wet pavement; beside him two crates of vegetables. All other shops and shutters in the street are still closed. Far away one single person with a bag walks along the houses. Nobody else, no traffic. Parked cars stand still.\r\n\r\nReal 35mm film still, natural light only, deep space, natural restrained color, fine visible grain, real dirt. No clean digital look, no glow, no text, no readable signs.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.",
+  "basePrompt": "Exactly the place of picture 1: the grey corner house with the red roof and balconies, the street with the parked cars, trees and wall. The same direction, but the drone hovers LOWER and nearer now, at the height of the second floor, 24mm lens, so that the ground floor of the corner house is clearly seen at the left: the dark red awning, under it the grey roller shutter of the small shop. It is the first quarter of an hour after sunrise: low golden sun touches only the upper floors, the street lies in cool blue shadow, thin haze, wet asphalt, the street is almost empty.\r\n\r\nLife just begins: ONE shopkeeper, the man of picture 2 with grey beard, checked shirt and olive apron, stands on the pavement in front of his shop and pushes the roller shutter up with both arms, it is half open, warm light falls from inside onto the wet pavement; beside him two crates of vegetables. All other shops and shutters in the street are still closed. Far away one single person with a bag walks along the houses. Nobody else, no traffic. Parked cars stand still.\r\n\r\nReal 35mm film still, natural light only, deep space, natural restrained color, fine visible grain, real dirt. No clean digital look, no glow, no text, no readable signs.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_myacroyevnhn3/u19",
+    "studio:ss_myacroyevnhn3/u20"
+  ],
+  "sentRefs": [
+    "studio:ss_myacroyevnhn3/u19",
+    "studio:ss_myacroyevnhn3/u20"
+  ],
+  "createdAt": "2026-12-30T16:41:29.638Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_164059_183d5b64-687f-4721-8401-c5ad3ade6b19.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T16:40:59.508538Z",
+      "display_name": "Seedream 5.5",
+      "id": "183d5b64-687f-4721-8401-c5ad3ade6b19",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/d7c82a63-a698-4c1f-a2ed-d8791768904c.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "1367a903-1ff4-4083-8b86-f5f9094ff012",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/1367a903-1ff4-4083-8b86-f5f9094ff012.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "999b02a7-e605-4435-96cf-0b84eac01c15",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/999b02a7-e605-4435-96cf-0b84eac01c15.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Exactly the place of picture 1: the grey corner house with the red roof and balconies, the street with the parked cars, trees and wall. The same direction, but the drone hovers LOWER and nearer now, at the height of the second floor, 24mm lens, so that the ground floor of the corner house is clearly seen at the left: the dark red awning, under it the grey roller shutter of the small shop. It is the first quarter of an hour after sunrise: low golden sun touches only the upper floors, the street lies in cool blue shadow, thin haze, wet asphalt, the street is almost empty.\r\n\r\nLife just begins: ONE shopkeeper, the man of picture 2 with grey beard, checked shirt and olive apron, stands on the pavement in front of his shop and pushes the roller shutter up with both arms, it is half open, warm light falls from inside onto the wet pavement; beside him two crates of vegetables. All other shops and shutters in the street are still closed. Far away one single person with a bag walks along the houses. Nobody else, no traffic. Parked cars stand still.\r\n\r\nReal 35mm film still, natural light only, deep space, natural restrained color, fine visible grain, real dirt. No clean digital look, no glow, no text, no readable signs.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_164059_183d5b64-687f-4721-8401-c5ad3ade6b19.png",
+      "status": "completed"
+    }
+  ]
+}

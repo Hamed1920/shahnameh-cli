@@ -1,0 +1,75 @@
+{
+  "jobId": "J-20261230-UJ9",
+  "parentJobId": null,
+  "hfJobId": "d1809dea-9b78-4fd4-a74b-913b2247cb59",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · First Arrivals",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_mya14sqpi74rz",
+    "genId": "gmya17qaytms",
+    "proposal": {
+      "kind": "LOC",
+      "name": "First Arrivals",
+      "description": "Plates for the chief car passing the truck and the van passing behind the chief"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Edit picture 1. Change ONLY the small blurred scooter outside: turn it around and move it a little farther to the right. Now its FRONT WHEEL and handlebar point to the RIGHT edge of the picture and its orange box is at its LEFT end, as if it had come from the left and stopped. It stands farther from the door, near the right edge of the window, in front of the grey wall, and it is smaller, dimmer and MORE out of focus than now. No rider. Keep EVERYTHING else exactly as it is: the man, the black shadow over his eyes, the light on his mouth and chin, the window frame, the rain drops, the warm lamp, the iron door, the awning. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.\n\n<<<image_1>>> is an attached reference picture; follow it.",
+  "basePrompt": "Edit picture 1. Change ONLY the small blurred scooter outside: turn it around and move it a little farther to the right. Now its FRONT WHEEL and handlebar point to the RIGHT edge of the picture and its orange box is at its LEFT end, as if it had come from the left and stopped. It stands farther from the door, near the right edge of the window, in front of the grey wall, and it is smaller, dimmer and MORE out of focus than now. No rider. Keep EVERYTHING else exactly as it is: the man, the black shadow over his eyes, the light on his mouth and chin, the window frame, the rain drops, the warm lamp, the iron door, the awning. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_mya14sqpi74rz/u7"
+  ],
+  "sentRefs": [
+    "studio:ss_mya14sqpi74rz/u7"
+  ],
+  "createdAt": "2026-12-30T11:09:14.245Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_110849_d1809dea-9b78-4fd4-a74b-913b2247cb59.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T11:08:49.093798Z",
+      "display_name": "Seedream 5.5",
+      "id": "d1809dea-9b78-4fd4-a74b-913b2247cb59",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/ef947401-1d13-4782-8f27-4d5c52ed746b.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "467c77bf-0ca9-4f4d-9b06-a186ffafebdf",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/467c77bf-0ca9-4f4d-9b06-a186ffafebdf.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Edit picture 1. Change ONLY the small blurred scooter outside: turn it around and move it a little farther to the right. Now its FRONT WHEEL and handlebar point to the RIGHT edge of the picture and its orange box is at its LEFT end, as if it had come from the left and stopped. It stands farther from the door, near the right edge of the window, in front of the grey wall, and it is smaller, dimmer and MORE out of focus than now. No rider. Keep EVERYTHING else exactly as it is: the man, the black shadow over his eyes, the light on his mouth and chin, the window frame, the rain drops, the warm lamp, the iron door, the awning. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.\n\n<<<image_1>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_110849_d1809dea-9b78-4fd4-a74b-913b2247cb59.png",
+      "status": "completed"
+    }
+  ]
+}

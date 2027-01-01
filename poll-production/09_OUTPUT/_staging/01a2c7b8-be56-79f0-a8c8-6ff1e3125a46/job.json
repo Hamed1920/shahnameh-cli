@@ -1,0 +1,61 @@
+{
+  "jobId": "J-20261230-0M7",
+  "parentJobId": null,
+  "hfJobId": "01a2c7b8-be56-79f0-a8c8-6ff1e3125a46",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 07D_v4",
+  "target": "PP-EP002-SC018-SH0030",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 07D_v4 | NOT GARBAGE MEN\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nFirst man, weathered, short grey-brown hair, stubble, at the beginning in the orange garbage work clothes — <<<image_1>>>\nThe same man under it: plain navy field jacket — <<<image_2>>>\nSecond man, young, short black hair, at the beginning in the garbage work clothes — <<<image_3>>>\nThe same man under it: plain charcoal jacket — <<<image_4>>>\n\nPLACES AND FRAMES\nFRAME A, exactly the first frame, WIDE: the whole street, the lamp-lit house door left, the scooter, the van, the truck right, the two men from head to shoes behind it — <<<image_5>>>\nFRAME B, where they arrive: exactly the same street, the two men at the lamp-lit door beside the red awning, their work clothes on the ground behind the truck — <<<image_6>>>\n\nSTART BLOCK\n\nSITUATION\nNight after rain. The order has come. In a few seconds the two garbage men become policemen: they tear off the work clothes, throw them on the ground and run across the street to the house door.\n\nCAMERA\nWIDE SHOT the whole time, 28mm, handheld on the shoulder: it breathes, trembles, reframes. The operator stays in the street where he is, he only turns with the men from the truck at the right to the house door at the left and goes a few quick steps after them. The men are ALWAYS seen from head to shoes, never larger than half of the picture; the street, the vehicles and the house are always in the picture. No close-up, no cut, no slow motion.\n\nLOOK\nReal 35mm film footage, night: true blacks, underexposed, natural restrained color, visible grain, real skin with pores and sweat, creased worn cloth, uneven real light. No clean digital picture, no beauty light, no glow, no blue wash, no lens flare, no text, no captions. The jackets are plain: no badge, no emblem, no lettering.\n\nSHOTS\nOne unbroken wide shot.\n00–04s: FRAME A. Behind the truck the two men tear off the orange jackets and the work trousers, one hops on one leg, they throw everything hard on the wet ground. Under it the plain navy and the plain charcoal field jacket.\n04–07.5s: they run. Diagonally over the wide wet street from the right to the LEFT, their backs and sides to us, in front of the parked van and the empty scooter, straight to the lamp-lit iron door directly beside the red awning.\n07.5–10s: FRAME B. They reach exactly this door and STOP there, press themselves left and right of it against the wall under the small lamp. One lays his hand on the door. At the right the truck stands alone, the orange clothes lie on the ground.\nThe door is the only destination, they never run past it. Truck, van, scooter and all cars stand completely still.\n\nSOUND\nZippers, wet cloth on asphalt, running steps in puddles, fast breath, the idle hum of the truck. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "basePrompt": "PLAN 07D_v4 | NOT GARBAGE MEN\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nFirst man, weathered, short grey-brown hair, stubble, at the beginning in the orange garbage work clothes — @CHR-009/V01\nThe same man under it: plain navy field jacket — @CHR-009/V02\nSecond man, young, short black hair, at the beginning in the garbage work clothes — @CHR-010/V01\nThe same man under it: plain charcoal jacket — @CHR-010/V02\n\nPLACES AND FRAMES\nFRAME A, exactly the first frame, WIDE: the whole street, the lamp-lit house door left, the scooter, the van, the truck right, the two men from head to shoes behind it — @LOC-037/V07\nFRAME B, where they arrive: exactly the same street, the two men at the lamp-lit door beside the red awning, their work clothes on the ground behind the truck — @LOC-038/V01\n\nSTART BLOCK\n\nSITUATION\nNight after rain. The order has come. In a few seconds the two garbage men become policemen: they tear off the work clothes, throw them on the ground and run across the street to the house door.\n\nCAMERA\nWIDE SHOT the whole time, 28mm, handheld on the shoulder: it breathes, trembles, reframes. The operator stays in the street where he is, he only turns with the men from the truck at the right to the house door at the left and goes a few quick steps after them. The men are ALWAYS seen from head to shoes, never larger than half of the picture; the street, the vehicles and the house are always in the picture. No close-up, no cut, no slow motion.\n\nLOOK\nReal 35mm film footage, night: true blacks, underexposed, natural restrained color, visible grain, real skin with pores and sweat, creased worn cloth, uneven real light. No clean digital picture, no beauty light, no glow, no blue wash, no lens flare, no text, no captions. The jackets are plain: no badge, no emblem, no lettering.\n\nSHOTS\nOne unbroken wide shot.\n00–04s: FRAME A. Behind the truck the two men tear off the orange jackets and the work trousers, one hops on one leg, they throw everything hard on the wet ground. Under it the plain navy and the plain charcoal field jacket.\n04–07.5s: they run. Diagonally over the wide wet street from the right to the LEFT, their backs and sides to us, in front of the parked van and the empty scooter, straight to the lamp-lit iron door directly beside the red awning.\n07.5–10s: FRAME B. They reach exactly this door and STOP there, press themselves left and right of it against the wall under the small lamp. One lays his hand on the door. At the right the truck stands alone, the orange clothes lie on the ground.\nThe door is the only destination, they never run past it. Truck, van, scooter and all cars stand completely still.\n\nSOUND\nZippers, wet cloth on asphalt, running steps in puddles, fast breath, the idle hum of the truck. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 10,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-009/V01",
+    "@CHR-009/V02",
+    "@CHR-010/V01",
+    "@CHR-010/V02",
+    "@LOC-037/V07",
+    "@LOC-038/V01"
+  ],
+  "sentRefs": [
+    "@CHR-009/V01",
+    "@CHR-009/V02",
+    "@CHR-010/V01",
+    "@CHR-010/V02",
+    "@LOC-037/V07",
+    "@LOC-038/V01"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-06T16:13:19.195Z",
+  "createdAt": "2026-12-30T16:13:19.348Z",
+  "costCredits": null,
+  "costUsd": 1.177,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c7b8-be56-79f0-a8c8-6ff1e3125a46/a7419a81-a51f-4e0a-8ae2-ce0fefd4934d.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c7b8-be56-79f0-a8c8-6ff1e3125a46",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c7b8-be56-79f0-a8c8-6ff1e3125a46/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c7b8-be56-79f0-a8c8-6ff1e3125a46/cancel",
+    "expires_at": "2027-01-06T16:13:19.195342+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c7b8-be56-79f0-a8c8-6ff1e3125a46/a7419a81-a51f-4e0a-8ae2-ce0fefd4934d.mp4"
+    }
+  }
+}

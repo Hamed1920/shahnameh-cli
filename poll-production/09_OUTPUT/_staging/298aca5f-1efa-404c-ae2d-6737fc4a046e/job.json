@@ -1,0 +1,84 @@
+{
+  "jobId": "J-20261228-VDG",
+  "parentJobId": null,
+  "hfJobId": "298aca5f-1efa-404c-ae2d-6737fc4a046e",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Revision Plates",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my7d3mcs9a894",
+    "genId": "gmy7e93lq1ay",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Revision Plates"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Edit the first picture. Keep the place, the light and the weather: the Grand Place in Brussels with the gothic Town Hall tower and the golden guild houses, wet cobblestones. Move the camera much closer with the long lens: the man at the cafe table is now large in the picture, seen from the chest up, off center, his face clearly readable. He is exactly the man of the character sheet, same face, brown jacket and beige sweater, an unlit cigarette between his fingers, eyes turned sideways. A blurred umbrella passes at the edge of the foreground. The tower and the golden houses stay large and readable behind him. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.",
+  "basePrompt": "Edit the first picture. Keep the place, the light and the weather: the Grand Place in Brussels with the gothic Town Hall tower and the golden guild houses, wet cobblestones. Move the camera much closer with the long lens: the man at the cafe table is now large in the picture, seen from the chest up, off center, his face clearly readable. He is exactly the man of the character sheet, same face, brown jacket and beige sweater, an unlit cigarette between his fingers, eyes turned sideways. A blurred umbrella passes at the edge of the foreground. The tower and the golden houses stay large and readable behind him. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_my7d3mcs9a894/u128",
+    "studio:ss_my7d3mcs9a894/u129"
+  ],
+  "sentRefs": [
+    "studio:ss_my7d3mcs9a894/u128",
+    "studio:ss_my7d3mcs9a894/u129"
+  ],
+  "createdAt": "2026-12-28T14:51:38.781Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261228_145108_298aca5f-1efa-404c-ae2d-6737fc4a046e.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-28T14:51:08.447381Z",
+      "display_name": "Seedream 5.5",
+      "id": "298aca5f-1efa-404c-ae2d-6737fc4a046e",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/83da15d8-887c-4f62-af4b-4e25767c213d.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "b4325cc8-c4af-4d85-bbb6-4d6f68583782",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/b4325cc8-c4af-4d85-bbb6-4d6f68583782.png"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "8b8ca147-123c-4205-b760-1e3150d0d098",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/8b8ca147-123c-4205-b760-1e3150d0d098.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Edit the first picture. Keep the place, the light and the weather: the Grand Place in Brussels with the gothic Town Hall tower and the golden guild houses, wet cobblestones. Move the camera much closer with the long lens: the man at the cafe table is now large in the picture, seen from the chest up, off center, his face clearly readable. He is exactly the man of the character sheet, same face, brown jacket and beige sweater, an unlit cigarette between his fingers, eyes turned sideways. A blurred umbrella passes at the edge of the foreground. The tower and the golden houses stay large and readable behind him. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261228_145108_298aca5f-1efa-404c-ae2d-6737fc4a046e.png",
+      "status": "completed"
+    }
+  ]
+}

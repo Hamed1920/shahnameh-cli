@@ -1,0 +1,85 @@
+{
+  "jobId": "J-20261230-453",
+  "parentJobId": null,
+  "hfJobId": "e2b1c461-77db-4ca5-9bc9-561c278bd400",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Client Edits Second",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_myabvmmsphbze",
+    "genId": "gmyabx5j46ab",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Client Edits Second",
+      "description": "Men at the door, street against the morning sun"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Edit picture 1. Keep exactly the same drone view, the same street, houses, balconies, laundry, shops, parked vehicles, trees and wall at the same places.\r\n\r\nChange only the light: bright glowing early morning AGAINST THE LIGHT, like in picture 2. The low sun has just risen and stands in front of us directly above the far end of the street, very bright, warm golden haze and thin mist in the street, long soft god rays between the houses and through the trees, the wet asphalt shines golden towards the sun, the house fronts are in cool half shadow with golden rims at the balconies, laundry and leaves glow translucent. Sky pale gold near the sun, soft blue above.\r\n\r\nReal 35mm film still, visible grain, no artificial lens flare, no text, no flags.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.",
+  "basePrompt": "Edit picture 1. Keep exactly the same drone view, the same street, houses, balconies, laundry, shops, parked vehicles, trees and wall at the same places.\r\n\r\nChange only the light: bright glowing early morning AGAINST THE LIGHT, like in picture 2. The low sun has just risen and stands in front of us directly above the far end of the street, very bright, warm golden haze and thin mist in the street, long soft god rays between the houses and through the trees, the wet asphalt shines golden towards the sun, the house fronts are in cool half shadow with golden rims at the balconies, laundry and leaves glow translucent. Sky pale gold near the sun, soft blue above.\r\n\r\nReal 35mm film still, visible grain, no artificial lens flare, no text, no flags.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_myabvmmsphbze/u2",
+    "studio:ss_myabvmmsphbze/u3"
+  ],
+  "sentRefs": [
+    "studio:ss_myabvmmsphbze/u2",
+    "studio:ss_myabvmmsphbze/u3"
+  ],
+  "createdAt": "2026-12-30T16:09:06.446Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_160836_e2b1c461-77db-4ca5-9bc9-561c278bd400.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T16:08:36.089457Z",
+      "display_name": "Seedream 5.5",
+      "id": "e2b1c461-77db-4ca5-9bc9-561c278bd400",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/879e2aca-5c6e-4e4f-b69f-5ecc6307cf0c.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "f4cab2d7-4bac-462d-9c6e-24ab475bd829",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/f4cab2d7-4bac-462d-9c6e-24ab475bd829.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "26701c17-dc99-4437-9364-db7869d65156",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/26701c17-dc99-4437-9364-db7869d65156.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Edit picture 1. Keep exactly the same drone view, the same street, houses, balconies, laundry, shops, parked vehicles, trees and wall at the same places.\r\n\r\nChange only the light: bright glowing early morning AGAINST THE LIGHT, like in picture 2. The low sun has just risen and stands in front of us directly above the far end of the street, very bright, warm golden haze and thin mist in the street, long soft god rays between the houses and through the trees, the wet asphalt shines golden towards the sun, the house fronts are in cool half shadow with golden rims at the balconies, laundry and leaves glow translucent. Sky pale gold near the sun, soft blue above.\r\n\r\nReal 35mm film still, visible grain, no artificial lens flare, no text, no flags.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_160836_e2b1c461-77db-4ca5-9bc9-561c278bd400.png",
+      "status": "completed"
+    }
+  ]
+}

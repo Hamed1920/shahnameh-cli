@@ -1,0 +1,57 @@
+{
+  "jobId": "J-20261230-Q7X",
+  "parentJobId": null,
+  "hfJobId": "01a2c7af-8bb1-7378-ac85-e67355d9e063",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 15_v5",
+  "target": "PP-EP002-SC040-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 15_v5 | HER SUN\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe girl, eight years old, dark shoulder-long hair — <<<image_1>>>\nHer mother, dark hair pinned up, burgundy cable-knit sweater — <<<image_2>>>\n\nPLACES AND FRAMES\nFRAME B, the last frame: exactly this window, the girl, the mother, the drawing, the wall — <<<image_3>>>\nThe drawing: yellow crayon sun on white paper — <<<image_4>>>\n\nSTART BLOCK\n\nSITUATION\nMorning. The girl has finished her sun. She sticks it to the window so that everybody in the street can see it.\n\nCAMERA\nHandheld outside in front of the window, 50mm. It begins very close at the glass and goes slowly and steadily BACKWARD until the whole window and a piece of the wall are seen. No cut, no zoom jump, no slow motion.\n\nLOOK\nReal 35mm film footage, early morning: natural restrained color, visible grain, real skin with pores and tired eyes, creased worn cloth, real dirt, uneven real light. No clean digital picture, no beauty light, no glow effects, no text, no captions. There is NO FLAG in this shot: no red cloth, no pole, no flag in a reflection, nothing red at the wall.\n\nSHOTS\nOne unbroken shot.\n00–03s: very close: the white paper with the yellow sun is pressed against the inside of the glass by two small open hands. Behind the paper her eyes appear over the edge.\n03–06.5s: the camera goes backward. She presses the paper flat, laughs. Her mother comes from behind, lays her arms around her and her cheek on her hair.\n06.5–10s: FRAME B: the whole window with a piece of the wall, both behind the glass, the sun drawing completely seen, warm morning light on the old window frame. Both look out into the morning. Hold.\n\nSOUND\nPaper on glass, muffled laughing behind the glass, birds, the quiet street. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "basePrompt": "PLAN 15_v5 | HER SUN\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe girl, eight years old, dark shoulder-long hair — @CHR-003/V01\nHer mother, dark hair pinned up, burgundy cable-knit sweater — @CHR-004/V01\n\nPLACES AND FRAMES\nFRAME B, the last frame: exactly this window, the girl, the mother, the drawing, the wall — @LOC-037/V17\nThe drawing: yellow crayon sun on white paper — @PRP-002/V02\n\nSTART BLOCK\n\nSITUATION\nMorning. The girl has finished her sun. She sticks it to the window so that everybody in the street can see it.\n\nCAMERA\nHandheld outside in front of the window, 50mm. It begins very close at the glass and goes slowly and steadily BACKWARD until the whole window and a piece of the wall are seen. No cut, no zoom jump, no slow motion.\n\nLOOK\nReal 35mm film footage, early morning: natural restrained color, visible grain, real skin with pores and tired eyes, creased worn cloth, real dirt, uneven real light. No clean digital picture, no beauty light, no glow effects, no text, no captions. There is NO FLAG in this shot: no red cloth, no pole, no flag in a reflection, nothing red at the wall.\n\nSHOTS\nOne unbroken shot.\n00–03s: very close: the white paper with the yellow sun is pressed against the inside of the glass by two small open hands. Behind the paper her eyes appear over the edge.\n03–06.5s: the camera goes backward. She presses the paper flat, laughs. Her mother comes from behind, lays her arms around her and her cheek on her hair.\n06.5–10s: FRAME B: the whole window with a piece of the wall, both behind the glass, the sun drawing completely seen, warm morning light on the old window frame. Both look out into the morning. Hold.\n\nSOUND\nPaper on glass, muffled laughing behind the glass, birds, the quiet street. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 10,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-003/V01",
+    "@CHR-004/V01",
+    "@LOC-037/V17",
+    "@PRP-002/V02"
+  ],
+  "sentRefs": [
+    "@CHR-003/V01",
+    "@CHR-004/V01",
+    "@LOC-037/V17",
+    "@PRP-002/V02"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-06T16:02:52.769Z",
+  "createdAt": "2026-12-30T16:02:55.058Z",
+  "costCredits": null,
+  "costUsd": 1.177,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c7af-8bb1-7378-ac85-e67355d9e063/544652f5-a88d-4c64-b9b1-cbac4c32e5b0.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c7af-8bb1-7378-ac85-e67355d9e063",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c7af-8bb1-7378-ac85-e67355d9e063/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c7af-8bb1-7378-ac85-e67355d9e063/cancel",
+    "expires_at": "2027-01-06T16:02:52.769969+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c7af-8bb1-7378-ac85-e67355d9e063/544652f5-a88d-4c64-b9b1-cbac4c32e5b0.mp4"
+    }
+  }
+}

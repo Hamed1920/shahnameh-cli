@@ -1,0 +1,58 @@
+{
+  "jobId": "J-20261231-1WU",
+  "parentJobId": "J-20261230-EO3",
+  "hfJobId": "01a2cbb5-69c4-7ae6-9182-0789f736e2ac",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "final",
+  "label": "FIRST 8",
+  "target": "PP-EP002-SC030-SH0080",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN FIRST 8 | THE VAN BEHIND HIM\nDURATION 8 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity: the place, the exact positions of all cars, the people and their clothes, the objects. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe chief, old man, full thick silver-white hair, dark coat, dark scarf. This picture is ONLY for hair, coat and age. His eyes are never seen and he must not be recognized — <<<image_1>>>\n\nVEHICLES\nInside his parked black sedan — <<<image_3>>>\nThe black van of the suspect, it drives past outside, far out of focus — <<<image_4>>>\n\nPLACES\nExactly this picture: the man, the light on him, the window and the street outside — <<<image_2>>>\n\nSTART BLOCK\n\nSITUATION\nThe chief sits alone in the back of his parked car. Behind him, outside the wet window, the van of the man he is waiting for drives past. He hears it before we see it. He does not turn around.\n\nLIGHT\nThe hard shadow of the car roof covers hair, forehead, brow, eye, temple and ear completely in black for the WHOLE shot; its straight edge lies below the eyes across the middle of the nose. Only the tip of the nose, the mouth, the grey stubble and the chin catch weak street light. Also when the headlights of the van pass, their light stays OUTSIDE on the glass and the drops and touches only his chin and his collar; it never climbs to the eyes. No glint in the eye, no outline of the eye.\n\nLOOK\nReal 35mm film footage: night after rain, wet asphalt, white and warm street lamps, a few warm windows, true blacks, natural restrained color, visible grain, real skin and real dirt, uneven real light. Exposure fixed inside each shot. No clean digital picture, no glow effects, no lens flare effects, no text, no captions, no readable signs or number plates, no car badges.\n\nCAMERA\nOn the shoulder of an operator who is really there: the camera breathes, moves with intention, reframes and refocuses by itself, always moving a little. No locked frame, no slow motion, no rushing. No extra cuts.\n\nSHOTS\nOne unbroken shot.\n\nSHOT F8-01 | 00–08s | IT PASSES BEHIND HIM\n85mm at the widest aperture, inside the car, very close: his profile in the left third, sharp, looking to the RIGHT. The side window behind him: the wet dark street, a few soft round lights far away.\n00–02.5s: stillness, slow breath. Then a white glow grows from the LEFT behind his head on the wet glass, the rain drops begin to shine.\n02.5–6s: the black van drives past outside, close behind the car, from LEFT to RIGHT, a big dark soft shape, high and boxy, far out of focus. It covers the round lights one after the other and fills almost the whole window for a moment, calm and slow. Its white headlight glow goes ahead, its red tail lights follow and leave a red shine on the drops and on the wet road.\n06–08s: it is gone to the right, the small lights are back, a last red reflection fades on the glass. The corner of his mouth tightens, he breathes out through the nose. His head turns only a finger's width to the right, after the van; his eyes stay in black shadow.\nThe focus stays on his mouth and chin all the time, the van never becomes sharp. The camera creeps a little nearer. No house front, no door, no scooter, no other car, no people outside.\n\nSOUND\nClosed quiet of a car, slow breath, single drops on the roof; from behind a low engine and tires on wet asphalt pass from left to right and go away.\nNO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "basePrompt": "PLAN FIRST 8 | THE VAN BEHIND HIM\nDURATION 8 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity: the place, the exact positions of all cars, the people and their clothes, the objects. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe chief, old man, full thick silver-white hair, dark coat, dark scarf. This picture is ONLY for hair, coat and age. His eyes are never seen and he must not be recognized — @CHR-001/V01\n\nVEHICLES\nInside his parked black sedan — @VEH-001/V03\nThe black van of the suspect, it drives past outside, far out of focus — @VEH-002/V01\n\nPLACES\nExactly this picture: the man, the light on him, the window and the street outside — @LOC-031/V02\n\nSTART BLOCK\n\nSITUATION\nThe chief sits alone in the back of his parked car. Behind him, outside the wet window, the van of the man he is waiting for drives past. He hears it before we see it. He does not turn around.\n\nLIGHT\nThe hard shadow of the car roof covers hair, forehead, brow, eye, temple and ear completely in black for the WHOLE shot; its straight edge lies below the eyes across the middle of the nose. Only the tip of the nose, the mouth, the grey stubble and the chin catch weak street light. Also when the headlights of the van pass, their light stays OUTSIDE on the glass and the drops and touches only his chin and his collar; it never climbs to the eyes. No glint in the eye, no outline of the eye.\n\nLOOK\nReal 35mm film footage: night after rain, wet asphalt, white and warm street lamps, a few warm windows, true blacks, natural restrained color, visible grain, real skin and real dirt, uneven real light. Exposure fixed inside each shot. No clean digital picture, no glow effects, no lens flare effects, no text, no captions, no readable signs or number plates, no car badges.\n\nCAMERA\nOn the shoulder of an operator who is really there: the camera breathes, moves with intention, reframes and refocuses by itself, always moving a little. No locked frame, no slow motion, no rushing. No extra cuts.\n\nSHOTS\nOne unbroken shot.\n\nSHOT F8-01 | 00–08s | IT PASSES BEHIND HIM\n85mm at the widest aperture, inside the car, very close: his profile in the left third, sharp, looking to the RIGHT. The side window behind him: the wet dark street, a few soft round lights far away.\n00–02.5s: stillness, slow breath. Then a white glow grows from the LEFT behind his head on the wet glass, the rain drops begin to shine.\n02.5–6s: the black van drives past outside, close behind the car, from LEFT to RIGHT, a big dark soft shape, high and boxy, far out of focus. It covers the round lights one after the other and fills almost the whole window for a moment, calm and slow. Its white headlight glow goes ahead, its red tail lights follow and leave a red shine on the drops and on the wet road.\n06–08s: it is gone to the right, the small lights are back, a last red reflection fades on the glass. The corner of his mouth tightens, he breathes out through the nose. His head turns only a finger's width to the right, after the van; his eyes stay in black shadow.\nThe focus stays on his mouth and chin all the time, the van never becomes sharp. The camera creeps a little nearer. No house front, no door, no scooter, no other car, no people outside.\n\nSOUND\nClosed quiet of a car, slow breath, single drops on the roof; from behind a low engine and tires on wet asphalt pass from left to right and go away.\nNO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 8,
+    "generate_audio": true,
+    "resolution": "1080p"
+  },
+  "refs": [
+    "@CHR-001/V01",
+    "@LOC-031/V02",
+    "@VEH-001/V03",
+    "@VEH-002/V01"
+  ],
+  "sentRefs": [
+    "@CHR-001/V01",
+    "@LOC-031/V02",
+    "@VEH-001/V03",
+    "@VEH-002/V01"
+  ],
+  "convertedFrom": "01a2c6a7-2f09-7f2a-b130-56b788b7bd0b",
+  "finalVersion": 1,
+  "fromAttempt": 1,
+  "createdAt": "2026-12-31T10:48:10.802Z",
+  "costCredits": null,
+  "costUsd": 3.651,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2cbb5-69c4-7ae6-9182-0789f736e2ac/e5094aae-545f-4e89-b344-a7442e957eea.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2cbb5-69c4-7ae6-9182-0789f736e2ac",
+    "status_url": "https://api.higgsfield.ai/requests/01a2cbb5-69c4-7ae6-9182-0789f736e2ac/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2cbb5-69c4-7ae6-9182-0789f736e2ac/cancel",
+    "expires_at": "2027-01-07T10:48:00.768412+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2cbb5-69c4-7ae6-9182-0789f736e2ac/e5094aae-545f-4e89-b344-a7442e957eea.mp4"
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "jobId": "J-20261230-IBS",
+  "parentJobId": null,
+  "hfJobId": "096fd083-06a4-450d-99b1-93fd101f1fbe",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Chief Low Angle With House",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_myakwcf3gqwau",
+    "genId": "gmyakwm4wzn9",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Chief Low Angle With House",
+      "description": "Low angle from the right seat, house opposite in the window"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Edit picture 1. Keep EXACTLY the same old man, his face, coat and position, the same seats, the same ceiling, the same closed door with one side window, the same soft morning light.\r\n\r\nTwo changes. First: the camera lies even LOWER, on the seat cushion, and looks clearly UP: strong low angle, more of the dark ceiling above his head, his chin and nose seen a little from below. The woman outside bends down to the window, near, her face inside the window beside his head, looking at HIM, not at the camera.\r\nSecond: behind the woman, through the window, we see the house from picture 2, directly on the other side of the street, seen from below and out of focus: a grey five-storey corner apartment house with balconies, windows, at its foot the red awning and the iron house door. No other houses, no tower blocks, no wall.\r\n\r\nReal 35mm film still, 24mm lens, natural light only, visible grain, natural restrained color, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.",
+  "basePrompt": "Edit picture 1. Keep EXACTLY the same old man, his face, coat and position, the same seats, the same ceiling, the same closed door with one side window, the same soft morning light.\r\n\r\nTwo changes. First: the camera lies even LOWER, on the seat cushion, and looks clearly UP: strong low angle, more of the dark ceiling above his head, his chin and nose seen a little from below. The woman outside bends down to the window, near, her face inside the window beside his head, looking at HIM, not at the camera.\r\nSecond: behind the woman, through the window, we see the house from picture 2, directly on the other side of the street, seen from below and out of focus: a grey five-storey corner apartment house with balconies, windows, at its foot the red awning and the iron house door. No other houses, no tower blocks, no wall.\r\n\r\nReal 35mm film still, 24mm lens, natural light only, visible grain, natural restrained color, no text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_myakwcf3gqwau/u1",
+    "studio:ss_myakwcf3gqwau/u2"
+  ],
+  "sentRefs": [
+    "studio:ss_myakwcf3gqwau/u1",
+    "studio:ss_myakwcf3gqwau/u2"
+  ],
+  "createdAt": "2026-12-30T20:20:49.489Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_202014_096fd083-06a4-450d-99b1-93fd101f1fbe.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T20:20:14.435222Z",
+      "display_name": "Seedream 5.5",
+      "id": "096fd083-06a4-450d-99b1-93fd101f1fbe",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/217bf7e3-1706-4f31-be4e-3a81175f3b09.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "8c96eb95-2091-47a0-a988-33baafc6f6ca",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/8c96eb95-2091-47a0-a988-33baafc6f6ca.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "96862dc2-5142-4fda-81b5-6c0c33e753a1",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/96862dc2-5142-4fda-81b5-6c0c33e753a1.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Edit picture 1. Keep EXACTLY the same old man, his face, coat and position, the same seats, the same ceiling, the same closed door with one side window, the same soft morning light.\r\n\r\nTwo changes. First: the camera lies even LOWER, on the seat cushion, and looks clearly UP: strong low angle, more of the dark ceiling above his head, his chin and nose seen a little from below. The woman outside bends down to the window, near, her face inside the window beside his head, looking at HIM, not at the camera.\r\nSecond: behind the woman, through the window, we see the house from picture 2, directly on the other side of the street, seen from below and out of focus: a grey five-storey corner apartment house with balconies, windows, at its foot the red awning and the iron house door. No other houses, no tower blocks, no wall.\r\n\r\nReal 35mm film still, 24mm lens, natural light only, visible grain, natural restrained color, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_202014_096fd083-06a4-450d-99b1-93fd101f1fbe.png",
+      "status": "completed"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "jobId": "J-20261230-H75",
+  "parentJobId": null,
+  "hfJobId": "01a2c6d8-392e-7d33-8001-075df1c4d4d4",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 01C_v1",
+  "target": "PP-EP002-SC004-SH0020",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 01C_v1 | SOMEONE IS WAITING UP THERE\nDURATION 8 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe man behind the curtain. This picture is ONLY for his curly dark hair, his build and the black sweater. He is only a shadow, his face is never seen and he must not be recognized — <<<image_1>>>\n\nPLACES\nExactly this picture is the first frame: the house wall, the window, the curtain, the man's position, the light, the low angle — <<<image_2>>>\n\nSTART BLOCK\n\nSITUATION\nPoint of view of a man who stands down on the pavement at the house wall and looks up. Up there, behind the curtain of a nearly dark window, a friend has been waiting for him and watches the street in secret. When he sees that the man has come, he lets the curtain fall.\n\nPERFORMANCE\nThe man behind the curtain is careful and patient, a real person, not a ghost. Small, natural movements only. He holds the edge of the curtain with two fingers. He never opens the window, never waves, never steps into the light.\n\nLIGHT\nThe room is nearly dark, only a very weak dirty warm light far behind him, so he stays a black shape. Face completely in shadow for the WHOLE shot: no eyes, no features, no glint. Weak cold street light on the plaster, true blacks, underexposed. Exposure fixed. The light in the room does not change.\n\nLOOK\nReal 35mm film footage, night: natural restrained color, visible grain, real dirt, uneven real light. No clean digital picture, no glow effects, no blue wash, no text, no signs, no captions.\n\nCAMERA\nThe eyes of the man below: steep low angle, 65mm lens, on the shoulder of an operator. The camera breathes, sways very slightly and creeps slowly nearer to the window. It stays low, looking UP all the time; the perspective of the house never changes. No cut, no zoom jump, no slow motion.\n\nSHOTS\nOne unbroken shot.\n\nSHOT 01C-01 | 00–08s | THE CURTAIN\n00–02.5s: the house wall and the window from far below. The dark leaves at the upper right move a little in the wind. The shape behind the curtain stands almost still; only the edge of the curtain trembles between his fingers. One almost overlooks him.\n02.5–05s: he leans a hand's width nearer to the glass and lowers his head: he has seen the man down on the street. He holds still, one breath.\n05–06.5s: without hurry he takes his fingers away. The curtain falls back and closes the gap; its folds swing.\n06.5–08s: the curtain is closed. Behind it his soft shadow steps back into the room and dissolves. The folds come to rest. The window looks like any other.\nNobody else is in the picture. No other window changes.\n\nSOUND\nQuiet night street, light wind in the leaves, a far car. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "basePrompt": "PLAN 01C_v1 | SOMEONE IS WAITING UP THERE\nDURATION 8 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe man behind the curtain. This picture is ONLY for his curly dark hair, his build and the black sweater. He is only a shadow, his face is never seen and he must not be recognized — @CHR-013/V01\n\nPLACES\nExactly this picture is the first frame: the house wall, the window, the curtain, the man's position, the light, the low angle — @LOC-032/V01\n\nSTART BLOCK\n\nSITUATION\nPoint of view of a man who stands down on the pavement at the house wall and looks up. Up there, behind the curtain of a nearly dark window, a friend has been waiting for him and watches the street in secret. When he sees that the man has come, he lets the curtain fall.\n\nPERFORMANCE\nThe man behind the curtain is careful and patient, a real person, not a ghost. Small, natural movements only. He holds the edge of the curtain with two fingers. He never opens the window, never waves, never steps into the light.\n\nLIGHT\nThe room is nearly dark, only a very weak dirty warm light far behind him, so he stays a black shape. Face completely in shadow for the WHOLE shot: no eyes, no features, no glint. Weak cold street light on the plaster, true blacks, underexposed. Exposure fixed. The light in the room does not change.\n\nLOOK\nReal 35mm film footage, night: natural restrained color, visible grain, real dirt, uneven real light. No clean digital picture, no glow effects, no blue wash, no text, no signs, no captions.\n\nCAMERA\nThe eyes of the man below: steep low angle, 65mm lens, on the shoulder of an operator. The camera breathes, sways very slightly and creeps slowly nearer to the window. It stays low, looking UP all the time; the perspective of the house never changes. No cut, no zoom jump, no slow motion.\n\nSHOTS\nOne unbroken shot.\n\nSHOT 01C-01 | 00–08s | THE CURTAIN\n00–02.5s: the house wall and the window from far below. The dark leaves at the upper right move a little in the wind. The shape behind the curtain stands almost still; only the edge of the curtain trembles between his fingers. One almost overlooks him.\n02.5–05s: he leans a hand's width nearer to the glass and lowers his head: he has seen the man down on the street. He holds still, one breath.\n05–06.5s: without hurry he takes his fingers away. The curtain falls back and closes the gap; its folds swing.\n06.5–08s: the curtain is closed. Behind it his soft shadow steps back into the room and dissolves. The folds come to rest. The window looks like any other.\nNobody else is in the picture. No other window changes.\n\nSOUND\nQuiet night street, light wind in the leaves, a far car. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 8,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-013/V01",
+    "@LOC-032/V01"
+  ],
+  "sentRefs": [
+    "@CHR-013/V01",
+    "@LOC-032/V01"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-06T12:07:48.942Z",
+  "createdAt": "2026-12-30T12:07:59.242Z",
+  "costCredits": null,
+  "costUsd": 0.9416,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c6d8-392e-7d33-8001-075df1c4d4d4/516eef32-bb5e-44e5-8b4c-9538ddbd641e.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c6d8-392e-7d33-8001-075df1c4d4d4",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c6d8-392e-7d33-8001-075df1c4d4d4/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c6d8-392e-7d33-8001-075df1c4d4d4/cancel",
+    "expires_at": "2027-01-06T12:07:48.942560+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c6d8-392e-7d33-8001-075df1c4d4d4/516eef32-bb5e-44e5-8b4c-9538ddbd641e.mp4"
+    }
+  }
+}

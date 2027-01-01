@@ -1,0 +1,53 @@
+{
+  "jobId": "J-20261230-EX1",
+  "parentJobId": null,
+  "hfJobId": "01a2c7e6-1cc7-79cb-a12a-b9022c91843d",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 14C_v3",
+  "target": "PP-EP002-SC039-SH0030",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 14C_v3 | THE CHIEF LEAVES\nDURATION 7 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nPLACES AND FRAMES\nFirst frame: exactly this street, the children running, the black car already turning towards the narrow lane at the left — <<<image_1>>>\nThe black sedan — <<<image_2>>>\n\nSTART BLOCK\n\nSITUATION\nBright early morning. Children run to school, and in the same moment, behind their backs, the black car that stood here the whole night drives away into a side lane. Nobody notices it.\n\nCAMERA\nOne long floating take, 16-18mm lens, very near: the camera is weightless and curious, it drifts, circles, comes so near that hair and cloth nearly touch the lens, breathes with the person, it NEVER stands still, not for one second. No cut, no zoom, no tripod, no slow motion. The operator walks backward a few steps in front of the children, on the same pavement, and pans gently to the LEFT, only so far that the car and the opening of the lane come into the middle of the picture. The street stays the same street, the white car at the left kerb stays where it is. One single continuous exposure from the first to the last frame.\n\nLOOK\nNatural light ONLY: the low early sun and the open sky, no artificial light, no fill. Mostly against the light or from the side, soft haze, the sun itself may stand in the picture. Ultra wide lens, very near to the people, deep living space, real skin with pores and tired eyes, creased cloth, breath in cold air, natural restrained color, fine grain of real film. No clean digital picture, no beauty light, no text, no captions.\n\nSHOTS\nOne unbroken take. FROM THE VERY FIRST FRAME EVERYTHING MOVES AT THE SAME TIME: the children run and the car drives. Nothing waits for anything.\n00–02s: the children run at full speed towards us, laughing. In the same seconds behind them the black car rolls forward in one smooth curve to the LEFT, nose first, towards the opening of the lane between the houses, indicator blinking.\n02–04s: the children stream past the lens at the right, one after the other, hair and backpacks very near; the camera pans gently left. Behind the last child the nose of the car is already in the lane.\n04–07s: the car drives through the opening into the sunny lane, its tail lights get smaller, it is gone. The street is empty, wet and golden, the voices of the children go away behind us.\nThe car never stands still and never brakes to a stop. All other cars are parked.\n\nSOUND\nRunning steps and laughter without words very near, tires on wet asphalt, the engine getting less, birds. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "basePrompt": "PLAN 14C_v3 | THE CHIEF LEAVES\nDURATION 7 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nPLACES AND FRAMES\nFirst frame: exactly this street, the children running, the black car already turning towards the narrow lane at the left — @LOC-040/V02\nThe black sedan — @VEH-001/V01\n\nSTART BLOCK\n\nSITUATION\nBright early morning. Children run to school, and in the same moment, behind their backs, the black car that stood here the whole night drives away into a side lane. Nobody notices it.\n\nCAMERA\nOne long floating take, 16-18mm lens, very near: the camera is weightless and curious, it drifts, circles, comes so near that hair and cloth nearly touch the lens, breathes with the person, it NEVER stands still, not for one second. No cut, no zoom, no tripod, no slow motion. The operator walks backward a few steps in front of the children, on the same pavement, and pans gently to the LEFT, only so far that the car and the opening of the lane come into the middle of the picture. The street stays the same street, the white car at the left kerb stays where it is. One single continuous exposure from the first to the last frame.\n\nLOOK\nNatural light ONLY: the low early sun and the open sky, no artificial light, no fill. Mostly against the light or from the side, soft haze, the sun itself may stand in the picture. Ultra wide lens, very near to the people, deep living space, real skin with pores and tired eyes, creased cloth, breath in cold air, natural restrained color, fine grain of real film. No clean digital picture, no beauty light, no text, no captions.\n\nSHOTS\nOne unbroken take. FROM THE VERY FIRST FRAME EVERYTHING MOVES AT THE SAME TIME: the children run and the car drives. Nothing waits for anything.\n00–02s: the children run at full speed towards us, laughing. In the same seconds behind them the black car rolls forward in one smooth curve to the LEFT, nose first, towards the opening of the lane between the houses, indicator blinking.\n02–04s: the children stream past the lens at the right, one after the other, hair and backpacks very near; the camera pans gently left. Behind the last child the nose of the car is already in the lane.\n04–07s: the car drives through the opening into the sunny lane, its tail lights get smaller, it is gone. The street is empty, wet and golden, the voices of the children go away behind us.\nThe car never stands still and never brakes to a stop. All other cars are parked.\n\nSOUND\nRunning steps and laughter without words very near, tires on wet asphalt, the engine getting less, birds. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 7,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@LOC-040/V02",
+    "@VEH-001/V01"
+  ],
+  "sentRefs": [
+    "@LOC-040/V02",
+    "@VEH-001/V01"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-06T17:02:57.285Z",
+  "createdAt": "2026-12-30T17:03:07.777Z",
+  "costCredits": null,
+  "costUsd": 0.8239,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c7e6-1cc7-79cb-a12a-b9022c91843d/90910162-8fe8-4362-9580-014eb726b5f2.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c7e6-1cc7-79cb-a12a-b9022c91843d",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c7e6-1cc7-79cb-a12a-b9022c91843d/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c7e6-1cc7-79cb-a12a-b9022c91843d/cancel",
+    "expires_at": "2027-01-06T17:02:57.285281+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c7e6-1cc7-79cb-a12a-b9022c91843d/90910162-8fe8-4362-9580-014eb726b5f2.mp4"
+    }
+  }
+}

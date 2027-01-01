@@ -1,0 +1,94 @@
+{
+  "jobId": "J-20261228-SWC",
+  "parentJobId": null,
+  "hfJobId": "a2522b5b-1ed7-4706-84af-28599d70b2b3",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Revision Plates",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my7d3mcs9a894",
+    "genId": "gmy7e3z2w4le",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Revision Plates"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Edit the first picture. Keep the room, the desk under the window, the morning light and the camera. The eight-year-old girl of the character sheet, same face, cream floral pajamas, sits at the desk with the morning sun on her face. The drawing in front of her is finished: a big round yellow sun with a full circle of rays and no gap, exactly the third picture. She has just lifted the yellow pencil and looks down at her sun with a wide, proud, real child's smile. She does not look at the camera. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+  "basePrompt": "Edit the first picture. Keep the room, the desk under the window, the morning light and the camera. The eight-year-old girl of the character sheet, same face, cream floral pajamas, sits at the desk with the morning sun on her face. The drawing in front of her is finished: a big round yellow sun with a full circle of rays and no gap, exactly the third picture. She has just lifted the yellow pencil and looks down at her sun with a wide, proud, real child's smile. She does not look at the camera. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_my7d3mcs9a894/u111",
+    "studio:ss_my7d3mcs9a894/u112",
+    "studio:ss_my7d3mcs9a894/u113"
+  ],
+  "sentRefs": [
+    "studio:ss_my7d3mcs9a894/u111",
+    "studio:ss_my7d3mcs9a894/u112",
+    "studio:ss_my7d3mcs9a894/u113"
+  ],
+  "createdAt": "2026-12-28T14:48:49.171Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261228_144818_a2522b5b-1ed7-4706-84af-28599d70b2b3.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-28T14:48:18.927469Z",
+      "display_name": "Seedream 5.5",
+      "id": "a2522b5b-1ed7-4706-84af-28599d70b2b3",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/8177118d-80ac-4661-a147-65b5cf282217.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "5aa4a127-15b9-4038-89bc-894ffd13ad9d",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/5aa4a127-15b9-4038-89bc-894ffd13ad9d.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "b3ba564c-b50b-4be7-9073-bf5fb5f2a8ba",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/b3ba564c-b50b-4be7-9073-bf5fb5f2a8ba.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "1f36b6f8-a624-4541-aa10-ab5bf2755ab9",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/1f36b6f8-a624-4541-aa10-ab5bf2755ab9.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Edit the first picture. Keep the room, the desk under the window, the morning light and the camera. The eight-year-old girl of the character sheet, same face, cream floral pajamas, sits at the desk with the morning sun on her face. The drawing in front of her is finished: a big round yellow sun with a full circle of rays and no gap, exactly the third picture. She has just lifted the yellow pencil and looks down at her sun with a wide, proud, real child's smile. She does not look at the camera. It is a real photographed frame from a live-action feature film: natural skin with pores, real cloth, true contact with the ground, one consistent light, no CGI look, no glow, fine film grain, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261228_144818_a2522b5b-1ed7-4706-84af-28599d70b2b3.png",
+      "status": "completed"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "jobId": "J-20261230-NRO",
+  "parentJobId": null,
+  "hfJobId": "01a2c7aa-f7db-7931-ad3d-7ae9072f6b2f",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 08C_v1",
+  "target": "PP-EP002-SC023-SH0020",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 08C_v1 | THE GUARD AT THE DOOR\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe guard of the criminals: stocky man, short dark hair, stubble, black leather jacket — <<<image_1>>>\n\nPLACES AND FRAMES\nFirst frame: exactly this long corridor, the shoes at the left, the guard far away at the door — <<<image_2>>>\n\nSTART BLOCK\n\nSITUATION\nNight. Behind the red-brown door at the end of the corridor the criminals make their exchange. One of them stands outside in front of the door and takes care that nobody comes. He has done this a hundred times. He is relaxed.\n\nCAMERA\nOne slow, steady push in along the whole corridor, on the shoulder of an operator who walks very quietly: the camera breathes, the walls slide past, the lamps pass above. No cut, no zoom, no slow motion.\n\nLOOK\nReal 35mm film footage, night: true blacks, underexposed, natural restrained color, visible grain, real skin with pores and sweat, creased worn cloth, uneven real light. No clean digital picture, no beauty light, no glow, no blue wash, no lens flare, no text, no captions.\n\nSHOTS\nOne unbroken shot.\n00–03s: the first frame. The long empty corridor, far away the guard, his back leaned against the door frame, his face and front towards us and the corridor. He opens and closes the lid of his lighter.\n03–07s: the camera comes nearer. He looks lazily to the left, to the right, at the stairs, rolls his neck, scratches his beard, yawns a little.\n07–10s: he is now seen from the knees up. He hears something small, stops playing with the lighter, looks along the corridor for a second; nothing. He relaxes again, leans his head back at the door frame.\nHe never turns his face to the door, he never leaves his place. Nobody else in the corridor.\n\nSOUND\nThe click of the lighter lid, again and again, the hum of the lamp, very low voices behind the door without words. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "basePrompt": "PLAN 08C_v1 | THE GUARD AT THE DOOR\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe guard of the criminals: stocky man, short dark hair, stubble, black leather jacket — @CHR-014/V01\n\nPLACES AND FRAMES\nFirst frame: exactly this long corridor, the shoes at the left, the guard far away at the door — @LOC-037/V04\n\nSTART BLOCK\n\nSITUATION\nNight. Behind the red-brown door at the end of the corridor the criminals make their exchange. One of them stands outside in front of the door and takes care that nobody comes. He has done this a hundred times. He is relaxed.\n\nCAMERA\nOne slow, steady push in along the whole corridor, on the shoulder of an operator who walks very quietly: the camera breathes, the walls slide past, the lamps pass above. No cut, no zoom, no slow motion.\n\nLOOK\nReal 35mm film footage, night: true blacks, underexposed, natural restrained color, visible grain, real skin with pores and sweat, creased worn cloth, uneven real light. No clean digital picture, no beauty light, no glow, no blue wash, no lens flare, no text, no captions.\n\nSHOTS\nOne unbroken shot.\n00–03s: the first frame. The long empty corridor, far away the guard, his back leaned against the door frame, his face and front towards us and the corridor. He opens and closes the lid of his lighter.\n03–07s: the camera comes nearer. He looks lazily to the left, to the right, at the stairs, rolls his neck, scratches his beard, yawns a little.\n07–10s: he is now seen from the knees up. He hears something small, stops playing with the lighter, looks along the corridor for a second; nothing. He relaxes again, leans his head back at the door frame.\nHe never turns his face to the door, he never leaves his place. Nobody else in the corridor.\n\nSOUND\nThe click of the lighter lid, again and again, the hum of the lamp, very low voices behind the door without words. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 10,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-014/V01",
+    "@LOC-037/V04"
+  ],
+  "sentRefs": [
+    "@CHR-014/V01",
+    "@LOC-037/V04"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-06T15:57:59.914Z",
+  "createdAt": "2026-12-30T15:58:03.150Z",
+  "costCredits": null,
+  "costUsd": 1.177,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c7aa-f7db-7931-ad3d-7ae9072f6b2f/9b71998b-d88f-4a00-a361-2eb12904599c.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c7aa-f7db-7931-ad3d-7ae9072f6b2f",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c7aa-f7db-7931-ad3d-7ae9072f6b2f/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c7aa-f7db-7931-ad3d-7ae9072f6b2f/cancel",
+    "expires_at": "2027-01-06T15:57:59.914181+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c7aa-f7db-7931-ad3d-7ae9072f6b2f/9b71998b-d88f-4a00-a361-2eb12904599c.mp4"
+    }
+  }
+}

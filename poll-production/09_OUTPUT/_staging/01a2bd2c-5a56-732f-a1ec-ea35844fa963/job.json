@@ -1,0 +1,65 @@
+{
+  "jobId": "J-20261228-1IF",
+  "parentJobId": null,
+  "hfJobId": "01a2bd2c-5a56-732f-a1ec-ea35844fa963",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 07A_v2",
+  "target": "PP-EP002-SC019-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 07A_v2 | COME WITH ME\nDURATION 11 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture shows how that shot looks. Film it as living, moving film: the same camera position, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 07A-01 — <<<image_6>>>\nSHOT 07A-02 — <<<image_7>>>\nSHOT 07A-03 — <<<image_8>>>\n\nCHARACTER REFERENCES\nThe agent — <<<image_1>>>\nThe husband upstairs — <<<image_2>>>\nThe wife upstairs — <<<image_3>>>\n\nLOCATION REFERENCES\nThe upper landing — <<<image_4>>>\nThe stairs — <<<image_5>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nA policewoman brings a family to safety. We always recognize her: the same woman who was the pizza courier, dark hair tied back, graphite sweater, earpiece, her face visible in every shot. She is calm and warm, she protects these people, her hands are open and gentle. Exactly two residents, husband and wife, in house clothes. First they are startled, then they understand and trust her. Real small reactions: a caught breath, a look back into the flat, a hand looking for a hand. Nobody is dragged. No weapon.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nNight. Weak ceiling lamps, tired yellowish walls, marble. Neutral dark grade, deep translucent blacks, restrained color, fine-to-medium grain, no lens flare, no glow. Normal 40mm-equivalent lens, faces always readable.\nExposure stays fixed inside each shot.\n\nCAMERA RHYTHM\n3 shots, 2 hard cuts, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 07A-01 | 00–05s | SHE SHOWS WHO SHE IS\nREFS: <<<image_6>>>, <<<image_1>>>, <<<image_2>>>, <<<image_3>>>, <<<image_4>>>\nMedium shot, all three faces readable. The door has opened. The husband looks at her confused and wants to ask. She lifts a small dark leather wallet with a metal police badge for one second, lays a finger on her lips and whispers her line, looking them in the eyes. The wife's fear turns into understanding. She takes her husband's sleeve.\n\nSHOT 07A-02 | 05–08s | OUT OF THE FLAT\nREFS: <<<image_7>>>, <<<image_1>>>, <<<image_2>>>, <<<image_3>>>, <<<image_4>>>\nClose in the doorway. The wife comes out first and pulls her husband along. The agent's face is toward us: she holds the door, lays one hand lightly on the wife's back and nods to her: it will be all right.\n\nSHOT 07A-03 | 08–11s | DOWN\nREFS: <<<image_8>>>, <<<image_1>>>, <<<image_2>>>, <<<image_3>>>, <<<image_5>>>\nOn the stairs, camera below them at the height of the rail. The agent goes ahead, half turned back to them, her face visible, one hand held out to the wife. The two follow quickly in slippers, his hand on the rail. He slips a little, the agent catches his arm and steadies him.\n\nSOUND\nA door, a caught breath, slippers on marble, a hand on the rail. NO MUSIC. NO DIALOGUE EXCEPT ONE LINE, in SHOT 07A-01: the agent whispers calmly in Turkish: {Polis. Sessizce benimle gelin.}\n\nEND BLOCK",
+  "basePrompt": "PLAN 07A_v2 | COME WITH ME\nDURATION 11 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture shows how that shot looks. Film it as living, moving film: the same camera position, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 07A-01 — @REF-004/V24\nSHOT 07A-02 — @REF-002/V07\nSHOT 07A-03 — @REF-002/V08\n\nCHARACTER REFERENCES\nThe agent — @CHR-002/V02\nThe husband upstairs — @CHR-015/V01\nThe wife upstairs — @CHR-016/V01\n\nLOCATION REFERENCES\nThe upper landing — @LOC-006/V01\nThe stairs — @LOC-004/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nA policewoman brings a family to safety. We always recognize her: the same woman who was the pizza courier, dark hair tied back, graphite sweater, earpiece, her face visible in every shot. She is calm and warm, she protects these people, her hands are open and gentle. Exactly two residents, husband and wife, in house clothes. First they are startled, then they understand and trust her. Real small reactions: a caught breath, a look back into the flat, a hand looking for a hand. Nobody is dragged. No weapon.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nNight. Weak ceiling lamps, tired yellowish walls, marble. Neutral dark grade, deep translucent blacks, restrained color, fine-to-medium grain, no lens flare, no glow. Normal 40mm-equivalent lens, faces always readable.\nExposure stays fixed inside each shot.\n\nCAMERA RHYTHM\n3 shots, 2 hard cuts, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 07A-01 | 00–05s | SHE SHOWS WHO SHE IS\nREFS: @REF-004/V24, @CHR-002/V02, @CHR-015/V01, @CHR-016/V01, @LOC-006/V01\nMedium shot, all three faces readable. The door has opened. The husband looks at her confused and wants to ask. She lifts a small dark leather wallet with a metal police badge for one second, lays a finger on her lips and whispers her line, looking them in the eyes. The wife's fear turns into understanding. She takes her husband's sleeve.\n\nSHOT 07A-02 | 05–08s | OUT OF THE FLAT\nREFS: @REF-002/V07, @CHR-002/V02, @CHR-015/V01, @CHR-016/V01, @LOC-006/V01\nClose in the doorway. The wife comes out first and pulls her husband along. The agent's face is toward us: she holds the door, lays one hand lightly on the wife's back and nods to her: it will be all right.\n\nSHOT 07A-03 | 08–11s | DOWN\nREFS: @REF-002/V08, @CHR-002/V02, @CHR-015/V01, @CHR-016/V01, @LOC-004/V01\nOn the stairs, camera below them at the height of the rail. The agent goes ahead, half turned back to them, her face visible, one hand held out to the wife. The two follow quickly in slippers, his hand on the rail. He slips a little, the agent catches his arm and steadies him.\n\nSOUND\nA door, a caught breath, slippers on marble, a hand on the rail. NO MUSIC. NO DIALOGUE EXCEPT ONE LINE, in SHOT 07A-01: the agent whispers calmly in Turkish: {Polis. Sessizce benimle gelin.}\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 11,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-002/V02",
+    "@CHR-015/V01",
+    "@CHR-016/V01",
+    "@LOC-006/V01",
+    "@LOC-004/V01",
+    "@REF-004/V24",
+    "@REF-002/V07",
+    "@REF-002/V08"
+  ],
+  "sentRefs": [
+    "@CHR-002/V02",
+    "@CHR-015/V01",
+    "@CHR-016/V01",
+    "@LOC-006/V01",
+    "@LOC-004/V01",
+    "@REF-004/V24",
+    "@REF-002/V07",
+    "@REF-002/V08"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-04T15:03:22.716Z",
+  "createdAt": "2026-12-28T15:03:25.917Z",
+  "costCredits": null,
+  "costUsd": 1.2947,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd2c-5a56-732f-a1ec-ea35844fa963/92ace58c-99e2-4950-b168-62b3150dce75.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bd2c-5a56-732f-a1ec-ea35844fa963",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bd2c-5a56-732f-a1ec-ea35844fa963/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bd2c-5a56-732f-a1ec-ea35844fa963/cancel",
+    "expires_at": "2027-01-04T15:03:22.716876+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd2c-5a56-732f-a1ec-ea35844fa963/92ace58c-99e2-4950-b168-62b3150dce75.mp4"
+    }
+  }
+}

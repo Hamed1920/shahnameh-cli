@@ -1,0 +1,63 @@
+{
+  "jobId": "J-20261228-PVU",
+  "parentJobId": null,
+  "hfJobId": "01a2bdb4-ee8b-79a0-bc12-89e86d1f9e56",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 09A_v3",
+  "target": "PP-EP002-SC023-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 09A_v3 | THE HAND\nDURATION 9 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe door guard, leather jacket — <<<image_1>>>\nThe girl's mother, burgundy cable-knit sweater, dark curly hair pinned up — <<<image_2>>>\nThe eight-year-old girl, cream pajamas — <<<image_3>>>\nField officer A, navy jacket — <<<image_4>>>\nField officer B, charcoal jacket — <<<image_5>>>\n\nPLACES\nThe corridor — <<<image_6>>>\nThe hallway of the family — <<<image_7>>>\n\nSTART BLOCK\n\nSITUATION\nThe guard stands in front of the right door and feels that something is wrong. The electricity still works.\n\nCAMERA\nHandheld for the whole block, by an operator who is physically inside the scene and under the same stress as the people. The camera is on his shoulder, it breathes, walks, runs, bumps, arrives a moment late, loses a face and finds it again, reframes and refocuses by itself, pans quickly from one person to the other when something happens. It is always close, in the middle of the people, never watching from outside. No tripod, no locked frame, no gimbal float, no slow motion. Different lenses from shot to shot as written.\n\nACTING\nThis is a real secret police operation and everybody knows that people can die in the next minutes. Fast shallow breath, sweat, eyes that check doors and stairs, quick unfinished gestures, whispered or swallowed words, hands that are not quite steady. Everybody does something in every second. Nobody strolls, nobody poses, nobody stands and waits, nobody looks into the lens.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nSHOTS\n3 shots, 2 hard cuts, in exactly this order and at these times.\n\nSHOT 09A-03 | 00–03s | HE LISTENS\n65mm, handheld, the camera circles slowly around his face from behind his ear to the front. The lighter in his hand stops clicking. He holds his breath, his eyes move to the dark stairs behind him, he begins to turn.\n\nSHOT 09A-04 | 03–05s | THE HAND\nA black glove shoots over his mouth, a second one tears at his collar. The camera is hit and thrown aside; blurred: navy sleeve, charcoal sleeve, his eye, his shoes dragged over the marble into the dark.\n\nSHOT 09A-06 | 05–09s | THE SMOKE COMES IN\n28mm, inside the hallway of the family, handheld behind the shoulder of the mother. She opens the door inward, white smoke pours over the threshold, the girl clings to her sweater, the mother pushes the girl behind her with one arm. The camera steps back with them.\n\nSOUND\nA lamp humming, a lighter, silence, a breath cut off, cloth, shoes scraping, the lighter falling on stone; a door handle, hiss of smoke, a frightened gasp. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 09A_v3 | THE HAND\nDURATION 9 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe door guard, leather jacket — @CHR-014/V01\nThe girl's mother, burgundy cable-knit sweater, dark curly hair pinned up — @CHR-004/V01\nThe eight-year-old girl, cream pajamas — @CHR-003/V01\nField officer A, navy jacket — @CHR-009/V02\nField officer B, charcoal jacket — @CHR-010/V02\n\nPLACES\nThe corridor — @LOC-005/V01\nThe hallway of the family — @LOC-011/V01\n\nSTART BLOCK\n\nSITUATION\nThe guard stands in front of the right door and feels that something is wrong. The electricity still works.\n\nCAMERA\nHandheld for the whole block, by an operator who is physically inside the scene and under the same stress as the people. The camera is on his shoulder, it breathes, walks, runs, bumps, arrives a moment late, loses a face and finds it again, reframes and refocuses by itself, pans quickly from one person to the other when something happens. It is always close, in the middle of the people, never watching from outside. No tripod, no locked frame, no gimbal float, no slow motion. Different lenses from shot to shot as written.\n\nACTING\nThis is a real secret police operation and everybody knows that people can die in the next minutes. Fast shallow breath, sweat, eyes that check doors and stairs, quick unfinished gestures, whispered or swallowed words, hands that are not quite steady. Everybody does something in every second. Nobody strolls, nobody poses, nobody stands and waits, nobody looks into the lens.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nSHOTS\n3 shots, 2 hard cuts, in exactly this order and at these times.\n\nSHOT 09A-03 | 00–03s | HE LISTENS\n65mm, handheld, the camera circles slowly around his face from behind his ear to the front. The lighter in his hand stops clicking. He holds his breath, his eyes move to the dark stairs behind him, he begins to turn.\n\nSHOT 09A-04 | 03–05s | THE HAND\nA black glove shoots over his mouth, a second one tears at his collar. The camera is hit and thrown aside; blurred: navy sleeve, charcoal sleeve, his eye, his shoes dragged over the marble into the dark.\n\nSHOT 09A-06 | 05–09s | THE SMOKE COMES IN\n28mm, inside the hallway of the family, handheld behind the shoulder of the mother. She opens the door inward, white smoke pours over the threshold, the girl clings to her sweater, the mother pushes the girl behind her with one arm. The camera steps back with them.\n\nSOUND\nA lamp humming, a lighter, silence, a breath cut off, cloth, shoes scraping, the lighter falling on stone; a door handle, hiss of smoke, a frightened gasp. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 9,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-014/V01",
+    "@CHR-004/V01",
+    "@CHR-003/V01",
+    "@CHR-009/V02",
+    "@CHR-010/V02",
+    "@LOC-005/V01",
+    "@LOC-011/V01"
+  ],
+  "sentRefs": [
+    "@CHR-014/V01",
+    "@CHR-004/V01",
+    "@CHR-003/V01",
+    "@CHR-009/V02",
+    "@CHR-010/V02",
+    "@LOC-005/V01",
+    "@LOC-011/V01"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-04T17:32:54.281Z",
+  "createdAt": "2026-12-28T17:33:01.578Z",
+  "costCredits": null,
+  "costUsd": 1.0593,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bdb4-ee8b-79a0-bc12-89e86d1f9e56/7b23d5a2-85e0-4ccc-ac3d-1fd87bd650d3.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bdb4-ee8b-79a0-bc12-89e86d1f9e56",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bdb4-ee8b-79a0-bc12-89e86d1f9e56/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bdb4-ee8b-79a0-bc12-89e86d1f9e56/cancel",
+    "expires_at": "2027-01-04T17:32:54.281096+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bdb4-ee8b-79a0-bc12-89e86d1f9e56/7b23d5a2-85e0-4ccc-ac3d-1fd87bd650d3.mp4"
+    }
+  }
+}

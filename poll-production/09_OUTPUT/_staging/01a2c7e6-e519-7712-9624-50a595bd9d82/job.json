@@ -1,0 +1,53 @@
+{
+  "jobId": "J-20261230-NE9",
+  "parentJobId": null,
+  "hfJobId": "01a2c7e6-e519-7712-9624-50a595bd9d82",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 08C_v3",
+  "target": "PP-EP002-SC023-SH0020",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 08C_v3 | THE GUARD AT THE DOOR\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe guard of the criminals: stocky man, short dark hair, stubble, black leather jacket — <<<image_1>>>\n\nPLACES AND FRAMES\nFirst frame: exactly this long corridor, the CLOSED door at the left with the child shoes in front of it, toes to the door, the guard far away — <<<image_2>>>\n\nSTART BLOCK\n\nSITUATION\nNight. Behind the red-brown door at the end of the corridor the criminals make their exchange. One of them stands outside in front of the door and takes care that nobody comes. He has done this a hundred times. He is relaxed.\n\nCAMERA\nOne slow, steady push in along the whole corridor, on the shoulder of an operator who walks very quietly: the camera breathes, the walls slide past, the lamps pass above. No cut, no zoom, no slow motion.\n\nLOOK\nReal 35mm film footage, night: true blacks, underexposed, natural restrained color, visible grain, real skin with pores and sweat, creased worn cloth, uneven real light. No clean digital picture, no glow, no blue wash, no lens flare, no text, no captions.\n\nSHOTS\nOne unbroken shot. EVERY door of this corridor is a flat, solid red-brown wooden door, completely SHUT in its frame from the first to the last frame: the near door at the left, the doors along both walls, also the last door at the left beside the guard, and the door at the end. No gap, no room behind, no light from any flat. Doors do not move.\n00–03s: the first frame. The closed door and the small pink shoes in front of it at the left, far away the guard, his back leaned against the door frame, his face and front towards us and the corridor. He opens and closes the lid of his lighter.\n03–07s: the camera passes the closed door and comes nearer to him. He looks lazily to the left, to the right, at the stairs, rolls his neck, scratches his beard, yawns a little.\n07–10s: he is now seen from the knees up. He hears something small, stops playing with the lighter, looks along the corridor for a second; nothing. He relaxes again, leans his head back at the door frame.\nHe never turns his face to the door, he never leaves his place. Nobody else in the corridor.\n\nSOUND\nThe click of the lighter lid, again and again, the hum of the lamp, very low voices behind the door without words. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "basePrompt": "PLAN 08C_v3 | THE GUARD AT THE DOOR\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe guard of the criminals: stocky man, short dark hair, stubble, black leather jacket — @CHR-014/V01\n\nPLACES AND FRAMES\nFirst frame: exactly this long corridor, the CLOSED door at the left with the child shoes in front of it, toes to the door, the guard far away — @LOC-040/V06\n\nSTART BLOCK\n\nSITUATION\nNight. Behind the red-brown door at the end of the corridor the criminals make their exchange. One of them stands outside in front of the door and takes care that nobody comes. He has done this a hundred times. He is relaxed.\n\nCAMERA\nOne slow, steady push in along the whole corridor, on the shoulder of an operator who walks very quietly: the camera breathes, the walls slide past, the lamps pass above. No cut, no zoom, no slow motion.\n\nLOOK\nReal 35mm film footage, night: true blacks, underexposed, natural restrained color, visible grain, real skin with pores and sweat, creased worn cloth, uneven real light. No clean digital picture, no glow, no blue wash, no lens flare, no text, no captions.\n\nSHOTS\nOne unbroken shot. EVERY door of this corridor is a flat, solid red-brown wooden door, completely SHUT in its frame from the first to the last frame: the near door at the left, the doors along both walls, also the last door at the left beside the guard, and the door at the end. No gap, no room behind, no light from any flat. Doors do not move.\n00–03s: the first frame. The closed door and the small pink shoes in front of it at the left, far away the guard, his back leaned against the door frame, his face and front towards us and the corridor. He opens and closes the lid of his lighter.\n03–07s: the camera passes the closed door and comes nearer to him. He looks lazily to the left, to the right, at the stairs, rolls his neck, scratches his beard, yawns a little.\n07–10s: he is now seen from the knees up. He hears something small, stops playing with the lighter, looks along the corridor for a second; nothing. He relaxes again, leans his head back at the door frame.\nHe never turns his face to the door, he never leaves his place. Nobody else in the corridor.\n\nSOUND\nThe click of the lighter lid, again and again, the hum of the lamp, very low voices behind the door without words. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 10,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-014/V01",
+    "@LOC-040/V06"
+  ],
+  "sentRefs": [
+    "@CHR-014/V01",
+    "@LOC-040/V06"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-06T17:03:27.092Z",
+  "createdAt": "2026-12-30T17:03:32.337Z",
+  "costCredits": null,
+  "costUsd": 1.177,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c7e6-e519-7712-9624-50a595bd9d82/266cafe3-02f6-4b6c-b57e-e80c3b8a826e.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c7e6-e519-7712-9624-50a595bd9d82",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c7e6-e519-7712-9624-50a595bd9d82/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c7e6-e519-7712-9624-50a595bd9d82/cancel",
+    "expires_at": "2027-01-06T17:03:27.092630+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c7e6-e519-7712-9624-50a595bd9d82/266cafe3-02f6-4b6c-b57e-e80c3b8a826e.mp4"
+    }
+  }
+}

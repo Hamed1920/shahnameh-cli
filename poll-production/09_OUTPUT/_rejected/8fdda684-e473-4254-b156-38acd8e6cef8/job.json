@@ -1,0 +1,95 @@
+{
+  "jobId": "J-20261230-AQ8",
+  "parentJobId": null,
+  "hfJobId": "8fdda684-e473-4254-b156-38acd8e6cef8",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · First Alley With Scooter",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_my9wdnfku6fm0",
+    "genId": "gmy9wdunqxjs",
+    "proposal": {
+      "kind": "LOC",
+      "name": "First Alley With Scooter",
+      "description": "Same alley after the courier has stopped at the house door"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Edit picture 1. It is the real location of our film. Keep EVERYTHING exactly: camera, houses, side street, red awning, lamp-lit iron door, parked cars, garden wall, black sedan with the man in it, silver car, grey-blue garbage truck far down, lamps, wet asphalt, night light, grain.\r\nAdd only this: the delivery scooter of picture 2 with its orange box stands at the LEFT curb directly in front of the lamp-lit iron door, parallel to the pavement, seen from behind, lights off. The courier of picture 3, black jacket, black trousers, black helmet, sits on it with one foot on the ground and looks at the door. Scooter and courier have the right SMALL size for this distance: the helmet is lower than the lamp over the door. No van. No other people. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+  "basePrompt": "Edit picture 1. It is the real location of our film. Keep EVERYTHING exactly: camera, houses, side street, red awning, lamp-lit iron door, parked cars, garden wall, black sedan with the man in it, silver car, grey-blue garbage truck far down, lamps, wet asphalt, night light, grain.\r\nAdd only this: the delivery scooter of picture 2 with its orange box stands at the LEFT curb directly in front of the lamp-lit iron door, parallel to the pavement, seen from behind, lights off. The courier of picture 3, black jacket, black trousers, black helmet, sits on it with one foot on the ground and looks at the door. Scooter and courier have the right SMALL size for this distance: the helmet is lower than the lamp over the door. No van. No other people. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_my9wdnfku6fm0/u1",
+    "studio:ss_my9wdnfku6fm0/u2",
+    "studio:ss_my9wdnfku6fm0/u3"
+  ],
+  "sentRefs": [
+    "studio:ss_my9wdnfku6fm0/u1",
+    "studio:ss_my9wdnfku6fm0/u2",
+    "studio:ss_my9wdnfku6fm0/u3"
+  ],
+  "createdAt": "2026-12-30T08:54:22.164Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_085351_8fdda684-e473-4254-b156-38acd8e6cef8.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T08:53:51.313982Z",
+      "display_name": "Seedream 5.5",
+      "id": "8fdda684-e473-4254-b156-38acd8e6cef8",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/8093f73a-c1d0-4518-99d0-9936ed7dd77c.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "0c150be9-2c83-4529-a75c-6e6811ecd343",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/0c150be9-2c83-4529-a75c-6e6811ecd343.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "1b2616a5-4486-4999-bd89-4e8be8395dbf",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/1b2616a5-4486-4999-bd89-4e8be8395dbf.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "8baafc76-7883-48ca-a38b-7ca12fd965c9",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/8baafc76-7883-48ca-a38b-7ca12fd965c9.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Edit picture 1. It is the real location of our film. Keep EVERYTHING exactly: camera, houses, side street, red awning, lamp-lit iron door, parked cars, garden wall, black sedan with the man in it, silver car, grey-blue garbage truck far down, lamps, wet asphalt, night light, grain.\r\nAdd only this: the delivery scooter of picture 2 with its orange box stands at the LEFT curb directly in front of the lamp-lit iron door, parallel to the pavement, seen from behind, lights off. The courier of picture 3, black jacket, black trousers, black helmet, sits on it with one foot on the ground and looks at the door. Scooter and courier have the right SMALL size for this distance: the helmet is lower than the lamp over the door. No van. No other people. It must look like a frame of the same real film as picture 1: real photographed light, uneven and dirty surfaces, soft lens, natural grain, no clean digital look, no extra sharpness, no glow, no letters, no signs, no number plates.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_085351_8fdda684-e473-4254-b156-38acd8e6cef8.png",
+      "status": "completed"
+    }
+  ]
+}

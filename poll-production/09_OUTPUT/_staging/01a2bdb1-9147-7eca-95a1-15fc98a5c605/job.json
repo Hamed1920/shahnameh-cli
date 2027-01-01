@@ -1,0 +1,53 @@
+{
+  "jobId": "J-20261228-MLS",
+  "parentJobId": null,
+  "hfJobId": "01a2bdb1-9147-7eca-95a1-15fc98a5c605",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 06B_v1",
+  "target": "PP-EP002-SC017-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 06B_v1 | HALF A SMILE\nDURATION 6 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe policewoman, still disguised as a courier — <<<image_1>>>\n\nPLACES\nThe upper landing — <<<image_2>>>\n\nSTART BLOCK\n\nSITUATION\nShe has slipped into the house as a pizza courier and hides on the landing. Below her are armed men. Her phone vibrates: a message from her daughter.\n\nCAMERA\nHandheld for the whole block, by an operator who is physically inside the scene and under the same stress as the people. The camera is on his shoulder, it breathes, walks, runs, bumps, arrives a moment late, loses a face and finds it again, reframes and refocuses by itself, pans quickly from one person to the other when something happens. It is always close, in the middle of the people, never watching from outside. No tripod, no locked frame, no gimbal float, no slow motion. Different lenses from shot to shot as written.\n\nACTING\nThis is a real secret police operation and everybody knows that people can die in the next minutes. Fast shallow breath, sweat, eyes that check doors and stairs, quick unfinished gestures, whispered or swallowed words, hands that are not quite steady. Everybody does something in every second. Nobody strolls, nobody poses, nobody stands and waits, nobody looks into the lens.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nSHOTS\nOne unbroken shot.\n\nSHOT 06-02 | 00–06s | A MESSAGE\n50mm, handheld, very close, one unbroken shot. She presses her back to the wall, breathing too fast, listening down the stairs. A vibration makes her start; she tears the phone out, hides its light with her hand. Her face softens for one breath, half a smile, her thumb wants to answer. A door bangs below. The smile dies, she kills the light of the phone, her face falls into the dark and the camera whips with her look down the stairs.\n\nSOUND\nHer breath, one vibration, cloth, a door far below. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 06B_v1 | HALF A SMILE\nDURATION 6 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe policewoman, still disguised as a courier — @CHR-002/V01\n\nPLACES\nThe upper landing — @LOC-006/V01\n\nSTART BLOCK\n\nSITUATION\nShe has slipped into the house as a pizza courier and hides on the landing. Below her are armed men. Her phone vibrates: a message from her daughter.\n\nCAMERA\nHandheld for the whole block, by an operator who is physically inside the scene and under the same stress as the people. The camera is on his shoulder, it breathes, walks, runs, bumps, arrives a moment late, loses a face and finds it again, reframes and refocuses by itself, pans quickly from one person to the other when something happens. It is always close, in the middle of the people, never watching from outside. No tripod, no locked frame, no gimbal float, no slow motion. Different lenses from shot to shot as written.\n\nACTING\nThis is a real secret police operation and everybody knows that people can die in the next minutes. Fast shallow breath, sweat, eyes that check doors and stairs, quick unfinished gestures, whispered or swallowed words, hands that are not quite steady. Everybody does something in every second. Nobody strolls, nobody poses, nobody stands and waits, nobody looks into the lens.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nSHOTS\nOne unbroken shot.\n\nSHOT 06-02 | 00–06s | A MESSAGE\n50mm, handheld, very close, one unbroken shot. She presses her back to the wall, breathing too fast, listening down the stairs. A vibration makes her start; she tears the phone out, hides its light with her hand. Her face softens for one breath, half a smile, her thumb wants to answer. A door bangs below. The smile dies, she kills the light of the phone, her face falls into the dark and the camera whips with her look down the stairs.\n\nSOUND\nHer breath, one vibration, cloth, a door far below. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 6,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-002/V01",
+    "@LOC-006/V01"
+  ],
+  "sentRefs": [
+    "@CHR-002/V01",
+    "@LOC-006/V01"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-04T17:29:09.574Z",
+  "createdAt": "2026-12-28T17:29:15.434Z",
+  "costCredits": null,
+  "costUsd": 0.7062,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bdb1-9147-7eca-95a1-15fc98a5c605/4cfa574a-3969-4e3a-aba2-6ba4cb1901b0.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bdb1-9147-7eca-95a1-15fc98a5c605",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bdb1-9147-7eca-95a1-15fc98a5c605/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bdb1-9147-7eca-95a1-15fc98a5c605/cancel",
+    "expires_at": "2027-01-04T17:29:09.574759+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bdb1-9147-7eca-95a1-15fc98a5c605/4cfa574a-3969-4e3a-aba2-6ba4cb1901b0.mp4"
+    }
+  }
+}

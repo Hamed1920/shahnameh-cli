@@ -1,0 +1,105 @@
+{
+  "jobId": "J-20261230-W99",
+  "parentJobId": null,
+  "hfJobId": "6dd86613-01fc-472a-99d9-2231413092b2",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Drone Zoom On Suspect",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_mya3dm6629gc5",
+    "genId": "gmya3qkn398g",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Drone Zoom On Suspect",
+      "description": "Police drone picture of the suspect in the alley, his face, and the face on the control room monitor"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Real 35mm film still, night, live picture of a police drone. The same street, the same corner house and the same positions as in picture 1 (seen from the drone) and picture 2 (seen from the street), but the drone is now nearer: a long telephoto lens, steep high angle, looking down the street in the SAME direction as picture 1.\r\n\r\nThe place, exactly like picture 1 and 2: LEFT the grey plaster corner house with the dark red awning over the closed roller shutter, then the iron-grille house door with the small warm lamp above it, then the barred ground-floor windows; red-brown pavement with a kerb along the house. The street is WIDE, wet asphalt.\r\n\r\nAt the LEFT kerb, in this order away from us: the house door; five metres beyond the door the parked delivery scooter with its orange box, empty, nobody on it; directly beyond the scooter the parked dark minivan of picture 2, its rear towards us, lights off; beyond it the silver and white parked cars. At the RIGHT edge of the picture a part of the parked black sedan at the right kerb. No garbage truck in this picture.\r\n\r\nIn the middle of the picture, sharp, on the wet asphalt beside the scooter, a man has just left the van and walks TOWARDS us to the house door: exactly the man of picture 3, grey hair, tan-brown tweed jacket, olive shirt, dark brown trousers, heavy black bag in his right hand. His front and his face are turned to the camera. He is about one quarter of the picture high. Long shadow on the wet ground. He is the only person.\r\n\r\nWarm door lamp from the left, weak white street lamps, reflections on wet asphalt, true blacks, underexposed, natural restrained color, visible film grain, real dirt. No graphics, no frame marks, no text, no glow, no blue wash, no clean digital look, no fisheye.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.\n<<<image_4>>> is an attached reference picture; follow it.",
+  "basePrompt": "Real 35mm film still, night, live picture of a police drone. The same street, the same corner house and the same positions as in picture 1 (seen from the drone) and picture 2 (seen from the street), but the drone is now nearer: a long telephoto lens, steep high angle, looking down the street in the SAME direction as picture 1.\r\n\r\nThe place, exactly like picture 1 and 2: LEFT the grey plaster corner house with the dark red awning over the closed roller shutter, then the iron-grille house door with the small warm lamp above it, then the barred ground-floor windows; red-brown pavement with a kerb along the house. The street is WIDE, wet asphalt.\r\n\r\nAt the LEFT kerb, in this order away from us: the house door; five metres beyond the door the parked delivery scooter with its orange box, empty, nobody on it; directly beyond the scooter the parked dark minivan of picture 2, its rear towards us, lights off; beyond it the silver and white parked cars. At the RIGHT edge of the picture a part of the parked black sedan at the right kerb. No garbage truck in this picture.\r\n\r\nIn the middle of the picture, sharp, on the wet asphalt beside the scooter, a man has just left the van and walks TOWARDS us to the house door: exactly the man of picture 3, grey hair, tan-brown tweed jacket, olive shirt, dark brown trousers, heavy black bag in his right hand. His front and his face are turned to the camera. He is about one quarter of the picture high. Long shadow on the wet ground. He is the only person.\r\n\r\nWarm door lamp from the left, weak white street lamps, reflections on wet asphalt, true blacks, underexposed, natural restrained color, visible film grain, real dirt. No graphics, no frame marks, no text, no glow, no blue wash, no clean digital look, no fisheye.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_mya3dm6629gc5/u15",
+    "studio:ss_mya3dm6629gc5/u16",
+    "studio:ss_mya3dm6629gc5/u17",
+    "studio:ss_mya3dm6629gc5/u18"
+  ],
+  "sentRefs": [
+    "studio:ss_mya3dm6629gc5/u15",
+    "studio:ss_mya3dm6629gc5/u16",
+    "studio:ss_mya3dm6629gc5/u17",
+    "studio:ss_mya3dm6629gc5/u18"
+  ],
+  "createdAt": "2026-12-30T12:20:36.425Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_121946_6dd86613-01fc-472a-99d9-2231413092b2.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T12:19:46.152497Z",
+      "display_name": "Seedream 5.5",
+      "id": "6dd86613-01fc-472a-99d9-2231413092b2",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/4e7f4f44-0457-4c3b-8b95-8b5729be906f.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "12cc0518-bc60-4d54-a4fd-347efe71ebe6",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/12cc0518-bc60-4d54-a4fd-347efe71ebe6.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "d316ab9a-2df6-4eaa-bf69-7fb6d2a482f8",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/d316ab9a-2df6-4eaa-bf69-7fb6d2a482f8.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "2b46f4d9-5d92-416c-ab44-ba346bdae485",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/2b46f4d9-5d92-416c-ab44-ba346bdae485.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "5b66b258-9e7d-43b7-86c9-e3092fc3be06",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/5b66b258-9e7d-43b7-86c9-e3092fc3be06.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Real 35mm film still, night, live picture of a police drone. The same street, the same corner house and the same positions as in picture 1 (seen from the drone) and picture 2 (seen from the street), but the drone is now nearer: a long telephoto lens, steep high angle, looking down the street in the SAME direction as picture 1.\r\n\r\nThe place, exactly like picture 1 and 2: LEFT the grey plaster corner house with the dark red awning over the closed roller shutter, then the iron-grille house door with the small warm lamp above it, then the barred ground-floor windows; red-brown pavement with a kerb along the house. The street is WIDE, wet asphalt.\r\n\r\nAt the LEFT kerb, in this order away from us: the house door; five metres beyond the door the parked delivery scooter with its orange box, empty, nobody on it; directly beyond the scooter the parked dark minivan of picture 2, its rear towards us, lights off; beyond it the silver and white parked cars. At the RIGHT edge of the picture a part of the parked black sedan at the right kerb. No garbage truck in this picture.\r\n\r\nIn the middle of the picture, sharp, on the wet asphalt beside the scooter, a man has just left the van and walks TOWARDS us to the house door: exactly the man of picture 3, grey hair, tan-brown tweed jacket, olive shirt, dark brown trousers, heavy black bag in his right hand. His front and his face are turned to the camera. He is about one quarter of the picture high. Long shadow on the wet ground. He is the only person.\r\n\r\nWarm door lamp from the left, weak white street lamps, reflections on wet asphalt, true blacks, underexposed, natural restrained color, visible film grain, real dirt. No graphics, no frame marks, no text, no glow, no blue wash, no clean digital look, no fisheye.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.\n<<<image_4>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_121946_6dd86613-01fc-472a-99d9-2231413092b2.png",
+      "status": "completed"
+    }
+  ]
+}

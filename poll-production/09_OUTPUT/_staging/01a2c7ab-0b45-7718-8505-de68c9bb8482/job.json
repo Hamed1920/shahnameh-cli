@@ -1,0 +1,51 @@
+{
+  "jobId": "J-20261230-YPQ",
+  "parentJobId": null,
+  "hfJobId": "01a2c7ab-0b45-7718-8505-de68c9bb8482",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 05H_v1",
+  "target": "PP-EP002-SC014-SH0050",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 05H_v1 | THE EXCHANGE IN HEAT\nDURATION 8 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nPLACES AND FRAMES\nFirst frame: exactly this thermal picture, this window, these three men, these two bags — <<<image_1>>>\n\nSTART BLOCK\n\nSITUATION\nNight. The thermal camera of the police drone looks through the window of the suspects. An exchange happens: one bag is given, another bag is taken.\n\nCAMERA\nThermal camera with a very long lens on a hovering drone: tiny drifting corrections, a slight search, a very slow zoom nearer to the window. One take, no cut.\n\nLOOK\nExactly the thermal picture of the reference: black, violet, purple, orange, yellow-white; soft heat blur, noise, fine scan lines. No faces, no real colors. No text, no numbers, no frame marks.\n\nSHOTS\nOne unbroken shot.\n00–03s: the man at the left lifts the big dark cold duffel bag with both arms and puts it on the table towards the other side. Where his hands were, orange prints stay on the cold cloth and fade slowly.\n03–05.5s: the man at the right pulls the duffel bag to himself and in the same moment holds out the smaller flat dark briefcase with a stretched arm.\n05.5–08s: the man at the left takes the briefcase with both hands and presses it to his body. The third man nods. They step apart. Both bags stay clearly readable as dark cold shapes against the bright bodies the whole time.\n\nSOUND\nA low electronic hum, soft static, far wind. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "basePrompt": "PLAN 05H_v1 | THE EXCHANGE IN HEAT\nDURATION 8 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nPLACES AND FRAMES\nFirst frame: exactly this thermal picture, this window, these three men, these two bags — @LOC-037/V06\n\nSTART BLOCK\n\nSITUATION\nNight. The thermal camera of the police drone looks through the window of the suspects. An exchange happens: one bag is given, another bag is taken.\n\nCAMERA\nThermal camera with a very long lens on a hovering drone: tiny drifting corrections, a slight search, a very slow zoom nearer to the window. One take, no cut.\n\nLOOK\nExactly the thermal picture of the reference: black, violet, purple, orange, yellow-white; soft heat blur, noise, fine scan lines. No faces, no real colors. No text, no numbers, no frame marks.\n\nSHOTS\nOne unbroken shot.\n00–03s: the man at the left lifts the big dark cold duffel bag with both arms and puts it on the table towards the other side. Where his hands were, orange prints stay on the cold cloth and fade slowly.\n03–05.5s: the man at the right pulls the duffel bag to himself and in the same moment holds out the smaller flat dark briefcase with a stretched arm.\n05.5–08s: the man at the left takes the briefcase with both hands and presses it to his body. The third man nods. They step apart. Both bags stay clearly readable as dark cold shapes against the bright bodies the whole time.\n\nSOUND\nA low electronic hum, soft static, far wind. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 8,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@LOC-037/V06"
+  ],
+  "sentRefs": [
+    "@LOC-037/V06"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-06T15:57:44.280Z",
+  "createdAt": "2026-12-30T15:57:48.675Z",
+  "costCredits": null,
+  "costUsd": 0.9416,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c7ab-0b45-7718-8505-de68c9bb8482/33c671ef-1282-48d2-b579-cb7ddfe3f5de.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c7ab-0b45-7718-8505-de68c9bb8482",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c7ab-0b45-7718-8505-de68c9bb8482/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c7ab-0b45-7718-8505-de68c9bb8482/cancel",
+    "expires_at": "2027-01-06T15:57:44.280898+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c7ab-0b45-7718-8505-de68c9bb8482/33c671ef-1282-48d2-b579-cb7ddfe3f5de.mp4"
+    }
+  }
+}

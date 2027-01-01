@@ -1,0 +1,85 @@
+{
+  "jobId": "J-20261230-VMD",
+  "parentJobId": null,
+  "hfJobId": "4016a238-a706-42ad-8748-f4e473ef7eb4",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Zoom And Photo Match",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_mya47rb6ysqrk",
+    "genId": "gmya47zuiyvr",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Zoom And Photo Match",
+      "description": "Last zoom frame, the same frame as black and white photo, and the photo on the control room monitor"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Edit picture 1. Keep picture 1 EXACTLY as it is: same framing, same camera, same room, same desk, same single black monitor on the desk at the same place and size, same keyboard, same open folder, same woman with the dark bun and olive shirt at the left, same man with curly dark hair and navy sweater leaning on the desk at the right, same video wall and same warm small lamps behind them, same light, same grain.\r\n\r\nChange only what the screens show:\r\n1. The monitor on the desk now shows, full screen, the black-and-white surveillance PHOTO of picture 2: the close-up of the grey-haired man, same face, same crop. Black and white.\r\n2. On the video wall in the background two of the big screens between the two heads now show the same black-and-white photo of the same man, out of focus like the rest of the wall. The other screens of the wall stay as they are.\r\n\r\nThere is only ONE monitor on the desk. The photos are really shown BY the screens: correct perspective, slightly lifted blacks, a weak reflection of the room. No text, no numbers, no graphics, no frame marks on the photos. The room itself stays in color. A little sharper and cleaner than picture 1, but real 35mm film, dark, underexposed, true blacks, visible grain, real skin and cloth. No glow, no clean digital look.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.",
+  "basePrompt": "Edit picture 1. Keep picture 1 EXACTLY as it is: same framing, same camera, same room, same desk, same single black monitor on the desk at the same place and size, same keyboard, same open folder, same woman with the dark bun and olive shirt at the left, same man with curly dark hair and navy sweater leaning on the desk at the right, same video wall and same warm small lamps behind them, same light, same grain.\r\n\r\nChange only what the screens show:\r\n1. The monitor on the desk now shows, full screen, the black-and-white surveillance PHOTO of picture 2: the close-up of the grey-haired man, same face, same crop. Black and white.\r\n2. On the video wall in the background two of the big screens between the two heads now show the same black-and-white photo of the same man, out of focus like the rest of the wall. The other screens of the wall stay as they are.\r\n\r\nThere is only ONE monitor on the desk. The photos are really shown BY the screens: correct perspective, slightly lifted blacks, a weak reflection of the room. No text, no numbers, no graphics, no frame marks on the photos. The room itself stays in color. A little sharper and cleaner than picture 1, but real 35mm film, dark, underexposed, true blacks, visible grain, real skin and cloth. No glow, no clean digital look.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_mya47rb6ysqrk/u1",
+    "studio:ss_mya47rb6ysqrk/u2"
+  ],
+  "sentRefs": [
+    "studio:ss_mya47rb6ysqrk/u1",
+    "studio:ss_mya47rb6ysqrk/u2"
+  ],
+  "createdAt": "2026-12-30T12:33:50.929Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_123325_4016a238-a706-42ad-8748-f4e473ef7eb4.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T12:33:25.69295Z",
+      "display_name": "Seedream 5.5",
+      "id": "4016a238-a706-42ad-8748-f4e473ef7eb4",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/80ac40ba-f4fe-4be9-a4ac-f053659c8144.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "b5bf3823-954b-4bb2-9dee-e1f1f5aba489",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/b5bf3823-954b-4bb2-9dee-e1f1f5aba489.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "d8061091-d81b-426b-b3f0-d590d179519c",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/d8061091-d81b-426b-b3f0-d590d179519c.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Edit picture 1. Keep picture 1 EXACTLY as it is: same framing, same camera, same room, same desk, same single black monitor on the desk at the same place and size, same keyboard, same open folder, same woman with the dark bun and olive shirt at the left, same man with curly dark hair and navy sweater leaning on the desk at the right, same video wall and same warm small lamps behind them, same light, same grain.\r\n\r\nChange only what the screens show:\r\n1. The monitor on the desk now shows, full screen, the black-and-white surveillance PHOTO of picture 2: the close-up of the grey-haired man, same face, same crop. Black and white.\r\n2. On the video wall in the background two of the big screens between the two heads now show the same black-and-white photo of the same man, out of focus like the rest of the wall. The other screens of the wall stay as they are.\r\n\r\nThere is only ONE monitor on the desk. The photos are really shown BY the screens: correct perspective, slightly lifted blacks, a weak reflection of the room. No text, no numbers, no graphics, no frame marks on the photos. The room itself stays in color. A little sharper and cleaner than picture 1, but real 35mm film, dark, underexposed, true blacks, visible grain, real skin and cloth. No glow, no clean digital look.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_123325_4016a238-a706-42ad-8748-f4e473ef7eb4.png",
+      "status": "completed"
+    }
+  ]
+}

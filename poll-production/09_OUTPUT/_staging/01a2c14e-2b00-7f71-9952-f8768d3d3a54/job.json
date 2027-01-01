@@ -1,0 +1,64 @@
+{
+  "jobId": "J-20261229-9AJ",
+  "parentJobId": "J-20261228-J77",
+  "hfJobId": "01a2c14e-2b00-7f71-9952-f8768d3d3a54",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 00B_v1",
+  "target": "PP-EP002-SC004-SH0001",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 00B_v1 | THE VAN\nDURATION 7 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture shows how that shot looks. Film it as living, moving film: the same camera position, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 00B-01 — <<<image_7>>>\n\nLOCATION REFERENCES\nThe alley of the film, wide — <<<image_1>>>\nThe house with the iron door — <<<image_2>>>\n\nVEHICLE REFERENCES\nThe dark van — <<<image_3>>>\nThe scooter — <<<image_4>>>\nThe garbage truck — <<<image_5>>>\nThe black sedan — <<<image_6>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nOne narrow old residential alley, always the same. Left side: the grey plaster apartment house with the dark red awning over a closed shutter and, beside it, the iron-grille street door with one warm lamp. Right side in front: the orange garbage truck. Right side farther down, under the street lamp: the long black sedan, parked parallel to the curb, lights off. The sedan never moves. The buildings stand on the same ground as the cars, real depth, never a flat backdrop. The scooter with the orange box stands at the left curb in front of the iron door. Its rider has already gone into the house: nobody sits on the scooter, although the picture still shows her. The picture shows the END of the shot; at the start the curb behind the scooter is empty.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nNight after rain. Street lamps, a few warm windows and the small lamp above the iron door are the only light. Neutral dark grade without blue wash, deep true blacks, restrained color, fine-to-medium film grain, no lens flare, no glow. The headlights of the van are the only moving light. Normal 35mm-equivalent lens from second-floor height, deep focus.\nExposure stays fixed inside each shot.\n\nCAMERA RHYTHM\nOne shot, no cuts.\n\nSHOT 00B-01 | 00–07s | IT STOPS\nREFS: <<<image_7>>>, <<<image_1>>>, <<<image_3>>>, <<<image_4>>>, <<<image_5>>>, <<<image_6>>>\nCamera locked at the same high place.\n00–04s: Two headlights come from the far end of the alley. The dark van drives toward us, slowly, passes the black sedan, the garbage truck and the empty scooter.\n04–07s: It pulls to the left curb in front of the house and stops, parallel to the pavement, its sliding door toward the iron door. The headlights go out. For a moment nobody gets out. At the truck one of the two collectors turns his head half a second toward the van and works on.\n\nSOUND\nA heavier engine coming closer, tires on wet asphalt, brakes, the engine stops. Silence. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 00B_v1 | THE VAN\nDURATION 7 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture shows how that shot looks. Film it as living, moving film: the same camera position, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 00B-01 — @REF-004/V02\n\nLOCATION REFERENCES\nThe alley of the film, wide — @LOC-018/V02\nThe house with the iron door — @LOC-002/V01\n\nVEHICLE REFERENCES\nThe dark van — @VEH-002/V01\nThe scooter — @VEH-006/V01\nThe garbage truck — @VEH-003/V01\nThe black sedan — @VEH-001/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nOne narrow old residential alley, always the same. Left side: the grey plaster apartment house with the dark red awning over a closed shutter and, beside it, the iron-grille street door with one warm lamp. Right side in front: the orange garbage truck. Right side farther down, under the street lamp: the long black sedan, parked parallel to the curb, lights off. The sedan never moves. The buildings stand on the same ground as the cars, real depth, never a flat backdrop. The scooter with the orange box stands at the left curb in front of the iron door. Its rider has already gone into the house: nobody sits on the scooter, although the picture still shows her. The picture shows the END of the shot; at the start the curb behind the scooter is empty.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nNight after rain. Street lamps, a few warm windows and the small lamp above the iron door are the only light. Neutral dark grade without blue wash, deep true blacks, restrained color, fine-to-medium film grain, no lens flare, no glow. The headlights of the van are the only moving light. Normal 35mm-equivalent lens from second-floor height, deep focus.\nExposure stays fixed inside each shot.\n\nCAMERA RHYTHM\nOne shot, no cuts.\n\nSHOT 00B-01 | 00–07s | IT STOPS\nREFS: @REF-004/V02, @LOC-018/V02, @VEH-002/V01, @VEH-006/V01, @VEH-003/V01, @VEH-001/V01\nCamera locked at the same high place.\n00–04s: Two headlights come from the far end of the alley. The dark van drives toward us, slowly, passes the black sedan, the garbage truck and the empty scooter.\n04–07s: It pulls to the left curb in front of the house and stops, parallel to the pavement, its sliding door toward the iron door. The headlights go out. For a moment nobody gets out. At the truck one of the two collectors turns his head half a second toward the van and works on.\n\nSOUND\nA heavier engine coming closer, tires on wet asphalt, brakes, the engine stops. Silence. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 7,
+    "generate_audio": true,
+    "resolution": "1080p"
+  },
+  "refs": [
+    "@LOC-018/V02",
+    "@LOC-002/V01",
+    "@VEH-002/V01",
+    "@VEH-006/V01",
+    "@VEH-003/V01",
+    "@VEH-001/V01",
+    "@REF-004/V02"
+  ],
+  "sentRefs": [
+    "@LOC-018/V02",
+    "@LOC-002/V01",
+    "@VEH-002/V01",
+    "@VEH-006/V01",
+    "@VEH-003/V01",
+    "@VEH-001/V01",
+    "@REF-004/V02"
+  ],
+  "convertedFrom": "01a2bd27-021b-7fee-9a97-2445d3d5c74d",
+  "finalVersion": 1,
+  "fromAttempt": 1,
+  "createdAt": "2026-12-29T10:18:50.841Z",
+  "costCredits": null,
+  "costUsd": 3.194,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c14e-2b00-7f71-9952-f8768d3d3a54/67e6d1dd-9914-4269-a382-09d2575afcf5.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c14e-2b00-7f71-9952-f8768d3d3a54",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c14e-2b00-7f71-9952-f8768d3d3a54/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c14e-2b00-7f71-9952-f8768d3d3a54/cancel",
+    "expires_at": "2027-01-05T10:18:49.814834+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c14e-2b00-7f71-9952-f8768d3d3a54/67e6d1dd-9914-4269-a382-09d2575afcf5.mp4"
+    }
+  }
+}

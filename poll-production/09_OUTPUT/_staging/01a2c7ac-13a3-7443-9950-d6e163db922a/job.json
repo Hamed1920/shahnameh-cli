@@ -1,0 +1,61 @@
+{
+  "jobId": "J-20261230-YAB",
+  "parentJobId": null,
+  "hfJobId": "01a2c7ac-13a3-7443-9950-d6e163db922a",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 07D_v3",
+  "target": "PP-EP002-SC018-SH0030",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 07D_v3 | NOT GARBAGE MEN\nDURATION 11 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nFirst man, weathered, short grey-brown hair, stubble, at the beginning in the orange garbage work clothes — <<<image_1>>>\nThe same man under it: navy field jacket — <<<image_2>>>\nSecond man, young, short black hair, at the beginning in the garbage work clothes — <<<image_3>>>\nThe same man under it: charcoal jacket — <<<image_4>>>\n\nPLACES AND FRAMES\nFirst frame: exactly this street, the house door left, the scooter, the van, the truck right, the two men — <<<image_5>>>\nThe dull dark blue garbage truck — <<<image_6>>>\n\nSTART BLOCK\n\nSITUATION\nNight after rain. The order has come. In a few seconds the two garbage men become policemen: they tear off the work clothes, throw them on the ground and run to the house door.\n\nCAMERA\nHandheld on the shoulder of an operator who is really there: the camera breathes, walks, reframes and refocuses by itself, always moving. No locked frame, no gimbal float, no slow motion, no extra cuts. WIDE the whole time, 28mm: we always see the street, the vehicles and the house together with the men. The camera runs along with them.\n\nLOOK\nReal 35mm film footage, night: true blacks, underexposed, natural restrained color, visible grain, real skin with pores and sweat, creased worn cloth, uneven real light. No clean digital picture, no beauty light, no glow, no blue wash, no lens flare, no text, no captions.\n\nSHOTS\nOne unbroken shot, wide.\n00–03.5s: the first frame. Behind the truck the two men tear off the high-visibility jackets and trousers, hop on one leg, throw everything on the wet ground. Under it the navy and the charcoal field jacket. The truck, the van, the scooter and all parked cars stand completely still.\n03.5–08s: they run. They come diagonally across the wide wet street towards us and to the LEFT, past the parked van and the empty scooter, to the lamp-lit iron door. The camera runs backward and then beside them, turns with them to the left and keeps both men from head to shoes and the house in the picture.\n08–11s: they press themselves left and right of the iron door against the wall, breathless, look at each other. The first one lays his hand on the door. Far behind them the thrown clothes lie beside the truck.\n\nSOUND\nZippers, wet cloth on asphalt, running steps in puddles, fast breath, the idle hum of the truck. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "basePrompt": "PLAN 07D_v3 | NOT GARBAGE MEN\nDURATION 11 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nFirst man, weathered, short grey-brown hair, stubble, at the beginning in the orange garbage work clothes — @CHR-009/V01\nThe same man under it: navy field jacket — @CHR-009/V02\nSecond man, young, short black hair, at the beginning in the garbage work clothes — @CHR-010/V01\nThe same man under it: charcoal jacket — @CHR-010/V02\n\nPLACES AND FRAMES\nFirst frame: exactly this street, the house door left, the scooter, the van, the truck right, the two men — @LOC-037/V07\nThe dull dark blue garbage truck — @VEH-003/V02\n\nSTART BLOCK\n\nSITUATION\nNight after rain. The order has come. In a few seconds the two garbage men become policemen: they tear off the work clothes, throw them on the ground and run to the house door.\n\nCAMERA\nHandheld on the shoulder of an operator who is really there: the camera breathes, walks, reframes and refocuses by itself, always moving. No locked frame, no gimbal float, no slow motion, no extra cuts. WIDE the whole time, 28mm: we always see the street, the vehicles and the house together with the men. The camera runs along with them.\n\nLOOK\nReal 35mm film footage, night: true blacks, underexposed, natural restrained color, visible grain, real skin with pores and sweat, creased worn cloth, uneven real light. No clean digital picture, no beauty light, no glow, no blue wash, no lens flare, no text, no captions.\n\nSHOTS\nOne unbroken shot, wide.\n00–03.5s: the first frame. Behind the truck the two men tear off the high-visibility jackets and trousers, hop on one leg, throw everything on the wet ground. Under it the navy and the charcoal field jacket. The truck, the van, the scooter and all parked cars stand completely still.\n03.5–08s: they run. They come diagonally across the wide wet street towards us and to the LEFT, past the parked van and the empty scooter, to the lamp-lit iron door. The camera runs backward and then beside them, turns with them to the left and keeps both men from head to shoes and the house in the picture.\n08–11s: they press themselves left and right of the iron door against the wall, breathless, look at each other. The first one lays his hand on the door. Far behind them the thrown clothes lie beside the truck.\n\nSOUND\nZippers, wet cloth on asphalt, running steps in puddles, fast breath, the idle hum of the truck. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 11,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-009/V01",
+    "@CHR-009/V02",
+    "@CHR-010/V01",
+    "@CHR-010/V02",
+    "@LOC-037/V07",
+    "@VEH-003/V02"
+  ],
+  "sentRefs": [
+    "@CHR-009/V01",
+    "@CHR-009/V02",
+    "@CHR-010/V01",
+    "@CHR-010/V02",
+    "@LOC-037/V07",
+    "@VEH-003/V02"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-06T15:59:27.374Z",
+  "createdAt": "2026-12-30T15:59:28.255Z",
+  "costCredits": null,
+  "costUsd": 1.2947,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c7ac-13a3-7443-9950-d6e163db922a/d3116bdb-471b-48be-b016-0554d3366b85.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c7ac-13a3-7443-9950-d6e163db922a",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c7ac-13a3-7443-9950-d6e163db922a/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c7ac-13a3-7443-9950-d6e163db922a/cancel",
+    "expires_at": "2027-01-06T15:59:27.374412+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c7ac-13a3-7443-9950-d6e163db922a/d3116bdb-471b-48be-b016-0554d3366b85.mp4"
+    }
+  }
+}

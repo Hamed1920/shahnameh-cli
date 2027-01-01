@@ -1,0 +1,61 @@
+{
+  "jobId": "J-20261228-PBT",
+  "parentJobId": null,
+  "hfJobId": "01a2bd2f-8164-7b43-be9e-64dc6f1110d2",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 07A_v2",
+  "target": "PP-EP002-SC019-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 07A_v2 | COME WITH ME\nDURATION 11 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture shows how that shot looks. Film it as living, moving film: the same camera position, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 07A-01 — <<<image_6>>>\n\nCHARACTER REFERENCES\nThe agent — <<<image_1>>>\nThe husband upstairs — <<<image_2>>>\nThe wife upstairs — <<<image_3>>>\n\nLOCATION REFERENCES\nThe upper landing — <<<image_4>>>\nThe stairs — <<<image_5>>>\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nA policewoman brings a family to safety. We always recognize her: the same woman who was the pizza courier, dark hair tied back, graphite sweater, earpiece, her face visible in every shot. She is calm and warm, she protects these people, her hands are open and gentle. Exactly two residents, husband and wife, in house clothes. First they are startled, then they understand and trust her. Real small reactions: a caught breath, a look back into the flat, a hand looking for a hand. Nobody is dragged. Nobody ever looks into the camera. No weapon.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nNight. Weak ceiling lamps, tired yellowish walls, marble. Neutral dark grade, deep translucent blacks, restrained color, fine-to-medium grain, no lens flare, no glow. Normal 40mm-equivalent lens, faces always readable.\nExposure stays fixed inside each shot.\n\nCAMERA RHYTHM\n3 shots, 2 hard cuts, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 07A-01 | 00–05s | SHE SHOWS WHO SHE IS\nREFS: <<<image_6>>>, <<<image_1>>>, <<<image_2>>>, <<<image_3>>>, <<<image_4>>>\nMedium shot, all three faces readable. The door has opened. The husband looks at her confused and wants to ask. She lifts a small dark leather wallet with a metal police badge for one second, lays a finger on her lips and whispers her line, looking them in the eyes. The wife's fear turns into understanding. She takes her husband's sleeve.\n\nSHOT 07A-02 | 05–08s | OUT OF THE FLAT\nREFS: <<<image_1>>>, <<<image_2>>>, <<<image_3>>>, <<<image_4>>>\nMedium close on the landing in front of the open flat, camera beside the stairs, all three faces turned toward us in three-quarter view. The wife comes out first, holding her husband's hand. The agent walks beside her, one arm lightly around her shoulders, bends her head to her and looks at her, never at the camera, with a small reassuring smile and a nod: it will be all right. The wife nods back.\n\nSHOT 07A-03 | 08–11s | DOWN\nREFS: <<<image_1>>>, <<<image_2>>>, <<<image_3>>>, <<<image_5>>>\nOn the stairs, camera on the landing below, looking up at them, medium shot, faces visible. The agent goes ahead backward, one step at a time, both hands held out to the wife and her eyes on her. The two follow in slippers, hand in hand. The husband misses a step, the agent quickly steadies him by the arm and nods to him. They go on.\n\nSOUND\nA door, a caught breath, slippers on marble, a hand on the rail. NO MUSIC. NO DIALOGUE EXCEPT ONE LINE, in SHOT 07A-01: the agent whispers calmly in Turkish: {Polis. Sessizce benimle gelin.}\n\nEND BLOCK",
+  "basePrompt": "PLAN 07A_v2 | COME WITH ME\nDURATION 11 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture shows how that shot looks. Film it as living, moving film: the same camera position, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 07A-01 — @REF-004/V24\n\nCHARACTER REFERENCES\nThe agent — @CHR-002/V02\nThe husband upstairs — @CHR-015/V01\nThe wife upstairs — @CHR-016/V01\n\nLOCATION REFERENCES\nThe upper landing — @LOC-006/V01\nThe stairs — @LOC-004/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nA policewoman brings a family to safety. We always recognize her: the same woman who was the pizza courier, dark hair tied back, graphite sweater, earpiece, her face visible in every shot. She is calm and warm, she protects these people, her hands are open and gentle. Exactly two residents, husband and wife, in house clothes. First they are startled, then they understand and trust her. Real small reactions: a caught breath, a look back into the flat, a hand looking for a hand. Nobody is dragged. Nobody ever looks into the camera. No weapon.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nNight. Weak ceiling lamps, tired yellowish walls, marble. Neutral dark grade, deep translucent blacks, restrained color, fine-to-medium grain, no lens flare, no glow. Normal 40mm-equivalent lens, faces always readable.\nExposure stays fixed inside each shot.\n\nCAMERA RHYTHM\n3 shots, 2 hard cuts, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 07A-01 | 00–05s | SHE SHOWS WHO SHE IS\nREFS: @REF-004/V24, @CHR-002/V02, @CHR-015/V01, @CHR-016/V01, @LOC-006/V01\nMedium shot, all three faces readable. The door has opened. The husband looks at her confused and wants to ask. She lifts a small dark leather wallet with a metal police badge for one second, lays a finger on her lips and whispers her line, looking them in the eyes. The wife's fear turns into understanding. She takes her husband's sleeve.\n\nSHOT 07A-02 | 05–08s | OUT OF THE FLAT\nREFS: @CHR-002/V02, @CHR-015/V01, @CHR-016/V01, @LOC-006/V01\nMedium close on the landing in front of the open flat, camera beside the stairs, all three faces turned toward us in three-quarter view. The wife comes out first, holding her husband's hand. The agent walks beside her, one arm lightly around her shoulders, bends her head to her and looks at her, never at the camera, with a small reassuring smile and a nod: it will be all right. The wife nods back.\n\nSHOT 07A-03 | 08–11s | DOWN\nREFS: @CHR-002/V02, @CHR-015/V01, @CHR-016/V01, @LOC-004/V01\nOn the stairs, camera on the landing below, looking up at them, medium shot, faces visible. The agent goes ahead backward, one step at a time, both hands held out to the wife and her eyes on her. The two follow in slippers, hand in hand. The husband misses a step, the agent quickly steadies him by the arm and nods to him. They go on.\n\nSOUND\nA door, a caught breath, slippers on marble, a hand on the rail. NO MUSIC. NO DIALOGUE EXCEPT ONE LINE, in SHOT 07A-01: the agent whispers calmly in Turkish: {Polis. Sessizce benimle gelin.}\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 11,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-002/V02",
+    "@CHR-015/V01",
+    "@CHR-016/V01",
+    "@LOC-006/V01",
+    "@LOC-004/V01",
+    "@REF-004/V24"
+  ],
+  "sentRefs": [
+    "@CHR-002/V02",
+    "@CHR-015/V01",
+    "@CHR-016/V01",
+    "@LOC-006/V01",
+    "@LOC-004/V01",
+    "@REF-004/V24"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-04T15:06:48.186Z",
+  "createdAt": "2026-12-28T15:06:51.686Z",
+  "costCredits": null,
+  "costUsd": 1.2947,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd2f-8164-7b43-be9e-64dc6f1110d2/a9590fcc-0139-42f4-8299-8ec6c47e5ea6.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2bd2f-8164-7b43-be9e-64dc6f1110d2",
+    "status_url": "https://api.higgsfield.ai/requests/01a2bd2f-8164-7b43-be9e-64dc6f1110d2/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2bd2f-8164-7b43-be9e-64dc6f1110d2/cancel",
+    "expires_at": "2027-01-04T15:06:48.186670+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2bd2f-8164-7b43-be9e-64dc6f1110d2/a9590fcc-0139-42f4-8299-8ec6c47e5ea6.mp4"
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "jobId": "J-20261230-LWE",
+  "parentJobId": null,
+  "hfJobId": "b15dc06f-7e19-4427-a4eb-d1e0b3a62f7c",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Chief From The Seat",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_myakhhi4gxjdj",
+    "genId": "gmyakjzxg6zt",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Chief From The Seat",
+      "description": "Low angle from the right rear seat to the left window"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Edit picture 1. Keep EXACTLY the same camera, the same low angle, the same old man, the same woman, the same seats, ceiling and light.\r\n\r\nChange only the car door: in picture 1 the rear door stands open. Now the rear door is completely CLOSED: its window frame sits flush in the opening of the car body, there is only ONE window frame, one single big side window beside the old man, with a black seal around it, like in every closed car. The glass of this window is lowered completely into the door, the window is open. Through this one window we see the woman outside, close to the car, bending down and looking in at him, and behind her the soft grey apartment house and the pale morning sky. His face is a little brighter, soft daylight, both eyes clearly visible.\r\n\r\nReal 35mm film still, natural light, visible grain, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.",
+  "basePrompt": "Edit picture 1. Keep EXACTLY the same camera, the same low angle, the same old man, the same woman, the same seats, ceiling and light.\r\n\r\nChange only the car door: in picture 1 the rear door stands open. Now the rear door is completely CLOSED: its window frame sits flush in the opening of the car body, there is only ONE window frame, one single big side window beside the old man, with a black seal around it, like in every closed car. The glass of this window is lowered completely into the door, the window is open. Through this one window we see the woman outside, close to the car, bending down and looking in at him, and behind her the soft grey apartment house and the pale morning sky. His face is a little brighter, soft daylight, both eyes clearly visible.\r\n\r\nReal 35mm film still, natural light, visible grain, no text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_myakhhi4gxjdj/u4"
+  ],
+  "sentRefs": [
+    "studio:ss_myakhhi4gxjdj/u4"
+  ],
+  "createdAt": "2026-12-30T20:10:50.238Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_201015_b15dc06f-7e19-4427-a4eb-d1e0b3a62f7c.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T20:10:15.131945Z",
+      "display_name": "Seedream 5.5",
+      "id": "b15dc06f-7e19-4427-a4eb-d1e0b3a62f7c",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/115bd109-a5d8-41f1-9648-ecc5c9ea33e9.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "67513c0a-dda3-4b08-92f4-e423a8026687",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/67513c0a-dda3-4b08-92f4-e423a8026687.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Edit picture 1. Keep EXACTLY the same camera, the same low angle, the same old man, the same woman, the same seats, ceiling and light.\r\n\r\nChange only the car door: in picture 1 the rear door stands open. Now the rear door is completely CLOSED: its window frame sits flush in the opening of the car body, there is only ONE window frame, one single big side window beside the old man, with a black seal around it, like in every closed car. The glass of this window is lowered completely into the door, the window is open. Through this one window we see the woman outside, close to the car, bending down and looking in at him, and behind her the soft grey apartment house and the pale morning sky. His face is a little brighter, soft daylight, both eyes clearly visible.\r\n\r\nReal 35mm film still, natural light, visible grain, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_201015_b15dc06f-7e19-4427-a4eb-d1e0b3a62f7c.png",
+      "status": "completed"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "jobId": "J-20261230-186",
+  "parentJobId": null,
+  "hfJobId": "f1c91006-a6f3-44a1-8c46-a7371ec7c25a",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Officers And Car Leaving",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_myacroyevnhn3",
+    "genId": "gmyad7eskfco",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Officers And Car Leaving",
+      "description": "Two officers take off the garbage clothes each in his own way, and the chief car leaving behind the running children"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "Edit picture 1. Keep EXACTLY the same framing, the same straight camera, the same car, window frame, pillar, paint, drops and the same early morning light. Changed is only: the tinted glass of the big main rear side window (left of the pillar) is completely LOWERED into the door, the window is an open hole; the reflection of the woman, the house and the sky in this window is gone with the glass. The small fixed quarter pane at the right of the pillar stays closed and tinted with its reflection.\r\n\r\nVERY IMPORTANT, the direction of the car: the FRONT of the car, steering wheel and windscreen are to the LEFT. The trunk is to the RIGHT. Through the open window we see the back seat bench: at the LEFT the dark BACK of the front seat with its headrest, seen from behind; at the RIGHT, near the pillar, the backrest and headrest of the rear bench.\r\n\r\nOn the rear bench sits the chief of picture 2: old man, thick silver-white hair, dark wool coat, dark scarf. He sits like every passenger, looking in the driving direction: his BACK leans against the rear backrest at the RIGHT, his chest and his knees point to the LEFT, towards the front seat. We see him in profile from his left side, the head in the right half of the open window; he only turns his head a little to us, towards the window, so that his face is seen in three-quarter view with the nose pointing to the left and to us. The hard shadow of the car roof covers hair, forehead and eyes nearly black; only the tip of the nose, the mouth, the grey stubble and the chin catch the pale morning light. His mouth is just opening for a quiet question. Interior like picture 3, dark.\r\n\r\nReal 35mm film still, natural light only, true blacks, natural restrained color, visible grain, real old skin, real cloth. No glow, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+  "basePrompt": "Edit picture 1. Keep EXACTLY the same framing, the same straight camera, the same car, window frame, pillar, paint, drops and the same early morning light. Changed is only: the tinted glass of the big main rear side window (left of the pillar) is completely LOWERED into the door, the window is an open hole; the reflection of the woman, the house and the sky in this window is gone with the glass. The small fixed quarter pane at the right of the pillar stays closed and tinted with its reflection.\r\n\r\nVERY IMPORTANT, the direction of the car: the FRONT of the car, steering wheel and windscreen are to the LEFT. The trunk is to the RIGHT. Through the open window we see the back seat bench: at the LEFT the dark BACK of the front seat with its headrest, seen from behind; at the RIGHT, near the pillar, the backrest and headrest of the rear bench.\r\n\r\nOn the rear bench sits the chief of picture 2: old man, thick silver-white hair, dark wool coat, dark scarf. He sits like every passenger, looking in the driving direction: his BACK leans against the rear backrest at the RIGHT, his chest and his knees point to the LEFT, towards the front seat. We see him in profile from his left side, the head in the right half of the open window; he only turns his head a little to us, towards the window, so that his face is seen in three-quarter view with the nose pointing to the left and to us. The hard shadow of the car roof covers hair, forehead and eyes nearly black; only the tip of the nose, the mouth, the grey stubble and the chin catch the pale morning light. His mouth is just opening for a quiet question. Interior like picture 3, dark.\r\n\r\nReal 35mm film still, natural light only, true blacks, natural restrained color, visible grain, real old skin, real cloth. No glow, no text.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_myacroyevnhn3/u24",
+    "studio:ss_myacroyevnhn3/u25",
+    "studio:ss_myacroyevnhn3/u26"
+  ],
+  "sentRefs": [
+    "studio:ss_myacroyevnhn3/u24",
+    "studio:ss_myacroyevnhn3/u25",
+    "studio:ss_myacroyevnhn3/u26"
+  ],
+  "createdAt": "2026-12-30T16:45:15.798Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_164445_f1c91006-a6f3-44a1-8c46-a7371ec7c25a.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T16:44:45.492484Z",
+      "display_name": "Seedream 5.5",
+      "id": "f1c91006-a6f3-44a1-8c46-a7371ec7c25a",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/ba82b861-93ad-406d-b276-a14b105c45b7.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "766f852f-8903-4b63-9543-fa773633772b",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/766f852f-8903-4b63-9543-fa773633772b.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "903ec791-4c3c-45b8-82d8-aa450ab928ea",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/903ec791-4c3c-45b8-82d8-aa450ab928ea.jpg"
+            },
+            "role": "image"
+          },
+          {
+            "data": {
+              "id": "92c2890d-b89c-4271-a2a4-c9daa54fa2b2",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/92c2890d-b89c-4271-a2a4-c9daa54fa2b2.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "Edit picture 1. Keep EXACTLY the same framing, the same straight camera, the same car, window frame, pillar, paint, drops and the same early morning light. Changed is only: the tinted glass of the big main rear side window (left of the pillar) is completely LOWERED into the door, the window is an open hole; the reflection of the woman, the house and the sky in this window is gone with the glass. The small fixed quarter pane at the right of the pillar stays closed and tinted with its reflection.\r\n\r\nVERY IMPORTANT, the direction of the car: the FRONT of the car, steering wheel and windscreen are to the LEFT. The trunk is to the RIGHT. Through the open window we see the back seat bench: at the LEFT the dark BACK of the front seat with its headrest, seen from behind; at the RIGHT, near the pillar, the backrest and headrest of the rear bench.\r\n\r\nOn the rear bench sits the chief of picture 2: old man, thick silver-white hair, dark wool coat, dark scarf. He sits like every passenger, looking in the driving direction: his BACK leans against the rear backrest at the RIGHT, his chest and his knees point to the LEFT, towards the front seat. We see him in profile from his left side, the head in the right half of the open window; he only turns his head a little to us, towards the window, so that his face is seen in three-quarter view with the nose pointing to the left and to us. The hard shadow of the car roof covers hair, forehead and eyes nearly black; only the tip of the nose, the mouth, the grey stubble and the chin catch the pale morning light. His mouth is just opening for a quiet question. Interior like picture 3, dark.\r\n\r\nReal 35mm film still, natural light only, true blacks, natural restrained color, visible grain, real old skin, real cloth. No glow, no text.\n\n<<<image_1>>> is an attached reference picture; follow it.\n<<<image_2>>> is an attached reference picture; follow it.\n<<<image_3>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_164445_f1c91006-a6f3-44a1-8c46-a7371ec7c25a.png",
+      "status": "completed"
+    }
+  ]
+}

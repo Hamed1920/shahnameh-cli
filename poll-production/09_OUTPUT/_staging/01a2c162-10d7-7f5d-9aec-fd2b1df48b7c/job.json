@@ -1,0 +1,60 @@
+{
+  "jobId": "J-20261229-HF6",
+  "parentJobId": "J-20261228-AUA",
+  "hfJobId": "01a2c162-10d7-7f5d-9aec-fd2b1df48b7c",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 10D_v2",
+  "target": "PP-EP002-SC027-SH0020",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 10D_v2 | THE FIGHT IN THE DARK\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe main suspect, tan jacket — <<<image_1>>>\nThe second suspect — <<<image_2>>>\nThe door guard, leather jacket — <<<image_3>>>\n\nPLACES\nThe suspects' flat, only for its shape: dining table, chairs, curtained window, dark sofa — <<<image_4>>>\n\nPROPS\nThe black bag — <<<image_5>>>\n\nSTART BLOCK\n\nSITUATION\nThe police storm the hiding place in total darkness. Nobody surrenders: the men fight, kick, tear themselves loose, run for the window, are thrown against the wall and dragged down. The policemen are only black shapes behind their own beams, a glove, a boot, a shoulder: we never see a face or a uniform of a policeman. White beams cut through thick smoke, dust and flying paper, silhouettes stand in the light for a tenth of a second. We hardly understand what happens, we feel it. No shooting, no firearms, no blood.\n\nCAMERA\nThe operator is caught in the middle of the fight. The camera is pushed, falls to its knees, is dragged up, crashes against a wall, whips after a sound, too close, too late. The focus breathes the whole time: a hand sharp, then only a blur of light, then an eye sharp, then lost again. Shutter fast and hard in the flashes, heavy smears in between. Every shot has another lens, from 18mm in the middle of the bodies to 85mm on an eye. Extremely fast editing.\n\nDARKNESS\nIt is deep night, also outside. The electricity of the whole house has been cut. Not one lamp works: every ceiling lamp and wall lamp is dead glass, no window glows, no light under a door. The pictures of the place only tell where walls, stairs and doors are; the film is far darker than any of them. The ONLY light is the hand torches of the people, white, narrow and restless, with thin smoke in the beams. Everything outside the beam is really black. Faces appear and disappear as the beams move.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nSHOTS\n11 shots, 10 hard cuts, in exactly this order and at these times.\n\nSHOT 10D-01 | 00–01s | LIGHT\nA beam explodes into the lens through the smoke, a silhouette jumps through it.\n\nSHOT 10D-02 | 01–02s | TABLE\nThe table is kicked over toward us, glasses, papers, the black bag slide past the lens.\n\nSHOT 10D-03 | 02–03.5s | HE RESISTS\nThe main suspect, teeth bared, wrestles with a black shape, tears his sleeve loose, his elbow hits the camera.\n\nSHOT 10D-04 | 03.5–04.5s | WALL\nThe second suspect is thrown against the wall, plaster dust rains through the beam, his breath is knocked out.\n\nSHOT 10D-05 | 04.5–06s | HE RUNS\nThe guard breaks loose and runs through crossing beams, jumps over a chair, the camera runs after him.\n\nSHOT 10D-06 | 06–07s | CURTAIN\nHe reaches the window, tears at the curtain, the rail comes down, grey night light flashes in, two gloves catch him by the collar from behind.\n\nSHOT 10D-07 | 07–08s | FLOOR\nBodies crash onto the boards directly in front of the lens, a torch rolls away, light spins over the ceiling.\n\nSHOT 10D-08 | 08–09.5s | EYE\n85mm: the eye of the main suspect in a stripe of light, out of focus, sharp, hate and fear, a glove presses his head to the floor.\n\nSHOT 10D-09 | 09.5–11s | HE GETS UP AGAIN\nHe throws the shape off, comes to his knees, crawls through the smoke toward the door, a boot, a hand on his ankle, he is pulled back out of the light, fingernails over wood.\n\nSHOT 10D-10 | 11–12.5s | SHADOWS\nOnly the wall: giant shadows fight, one goes down.\n\nSHOT 10D-11 | 12.5–15s | OVER\nThe torch on the floor stops turning. In its low beam, in sinking smoke, three heaving backs pressed to the boards, a knee, handcuffs snap shut. The camera lies on the floor too and breathes.\n\nSOUND\nA burst of noise: wood, glass, chairs, bodies against a wall, a curtain rail, grunts, shouts without words, cloth tearing, panting, a torch rolling. Then a sudden hole of silence, panting, the click of handcuffs. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 10D_v2 | THE FIGHT IN THE DARK\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe main suspect, tan jacket — @CHR-012/V05\nThe second suspect — @CHR-013/V01\nThe door guard, leather jacket — @CHR-014/V01\n\nPLACES\nThe suspects' flat, only for its shape: dining table, chairs, curtained window, dark sofa — @LOC-014/V01\n\nPROPS\nThe black bag — @PRP-007/V01\n\nSTART BLOCK\n\nSITUATION\nThe police storm the hiding place in total darkness. Nobody surrenders: the men fight, kick, tear themselves loose, run for the window, are thrown against the wall and dragged down. The policemen are only black shapes behind their own beams, a glove, a boot, a shoulder: we never see a face or a uniform of a policeman. White beams cut through thick smoke, dust and flying paper, silhouettes stand in the light for a tenth of a second. We hardly understand what happens, we feel it. No shooting, no firearms, no blood.\n\nCAMERA\nThe operator is caught in the middle of the fight. The camera is pushed, falls to its knees, is dragged up, crashes against a wall, whips after a sound, too close, too late. The focus breathes the whole time: a hand sharp, then only a blur of light, then an eye sharp, then lost again. Shutter fast and hard in the flashes, heavy smears in between. Every shot has another lens, from 18mm in the middle of the bodies to 85mm on an eye. Extremely fast editing.\n\nDARKNESS\nIt is deep night, also outside. The electricity of the whole house has been cut. Not one lamp works: every ceiling lamp and wall lamp is dead glass, no window glows, no light under a door. The pictures of the place only tell where walls, stairs and doors are; the film is far darker than any of them. The ONLY light is the hand torches of the people, white, narrow and restless, with thin smoke in the beams. Everything outside the beam is really black. Faces appear and disappear as the beams move.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nSHOTS\n11 shots, 10 hard cuts, in exactly this order and at these times.\n\nSHOT 10D-01 | 00–01s | LIGHT\nA beam explodes into the lens through the smoke, a silhouette jumps through it.\n\nSHOT 10D-02 | 01–02s | TABLE\nThe table is kicked over toward us, glasses, papers, the black bag slide past the lens.\n\nSHOT 10D-03 | 02–03.5s | HE RESISTS\nThe main suspect, teeth bared, wrestles with a black shape, tears his sleeve loose, his elbow hits the camera.\n\nSHOT 10D-04 | 03.5–04.5s | WALL\nThe second suspect is thrown against the wall, plaster dust rains through the beam, his breath is knocked out.\n\nSHOT 10D-05 | 04.5–06s | HE RUNS\nThe guard breaks loose and runs through crossing beams, jumps over a chair, the camera runs after him.\n\nSHOT 10D-06 | 06–07s | CURTAIN\nHe reaches the window, tears at the curtain, the rail comes down, grey night light flashes in, two gloves catch him by the collar from behind.\n\nSHOT 10D-07 | 07–08s | FLOOR\nBodies crash onto the boards directly in front of the lens, a torch rolls away, light spins over the ceiling.\n\nSHOT 10D-08 | 08–09.5s | EYE\n85mm: the eye of the main suspect in a stripe of light, out of focus, sharp, hate and fear, a glove presses his head to the floor.\n\nSHOT 10D-09 | 09.5–11s | HE GETS UP AGAIN\nHe throws the shape off, comes to his knees, crawls through the smoke toward the door, a boot, a hand on his ankle, he is pulled back out of the light, fingernails over wood.\n\nSHOT 10D-10 | 11–12.5s | SHADOWS\nOnly the wall: giant shadows fight, one goes down.\n\nSHOT 10D-11 | 12.5–15s | OVER\nThe torch on the floor stops turning. In its low beam, in sinking smoke, three heaving backs pressed to the boards, a knee, handcuffs snap shut. The camera lies on the floor too and breathes.\n\nSOUND\nA burst of noise: wood, glass, chairs, bodies against a wall, a curtain rail, grunts, shouts without words, cloth tearing, panting, a torch rolling. Then a sudden hole of silence, panting, the click of handcuffs. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 15,
+    "generate_audio": true,
+    "resolution": "1080p"
+  },
+  "refs": [
+    "@CHR-012/V05",
+    "@CHR-013/V01",
+    "@CHR-014/V01",
+    "@LOC-014/V01",
+    "@PRP-007/V01"
+  ],
+  "sentRefs": [
+    "@CHR-012/V05",
+    "@CHR-013/V01",
+    "@CHR-014/V01",
+    "@LOC-014/V01",
+    "@PRP-007/V01"
+  ],
+  "convertedFrom": "01a2bdb6-7f69-70ba-81c2-2a979c9d18e8",
+  "finalVersion": 1,
+  "fromAttempt": 2,
+  "createdAt": "2026-12-29T10:41:42.674Z",
+  "costCredits": null,
+  "costUsd": 6.844,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c162-10d7-7f5d-9aec-fd2b1df48b7c/6ab257c0-d820-4edc-90e6-7c70a89c22f4.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2c162-10d7-7f5d-9aec-fd2b1df48b7c",
+    "status_url": "https://api.higgsfield.ai/requests/01a2c162-10d7-7f5d-9aec-fd2b1df48b7c/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2c162-10d7-7f5d-9aec-fd2b1df48b7c/cancel",
+    "expires_at": "2027-01-05T10:41:36.270335+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2c162-10d7-7f5d-9aec-fd2b1df48b7c/6ab257c0-d820-4edc-90e6-7c70a89c22f4.mp4"
+    }
+  }
+}

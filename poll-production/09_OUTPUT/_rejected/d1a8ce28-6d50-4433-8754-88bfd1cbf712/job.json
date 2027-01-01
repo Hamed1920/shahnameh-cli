@@ -1,0 +1,75 @@
+{
+  "jobId": "J-20261230-K4W",
+  "parentJobId": null,
+  "hfJobId": "d1a8ce28-6d50-4433-8754-88bfd1cbf712",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": null,
+  "label": "Studio · Client Edits",
+  "target": "studio:LOC",
+  "isShot": false,
+  "outputFolder": null,
+  "variant": "V01",
+  "studio": {
+    "sessionId": "ss_myaa9jwx4i3wb",
+    "genId": "gmyaai89euwo",
+    "proposal": {
+      "kind": "LOC",
+      "name": "Client Edits",
+      "description": "First frames for the shots the client asked for: stairs, landing, shoes, guard, exchange, street, morning"
+    }
+  },
+  "model": "seedream_5_5",
+  "prompt": "A real film still.  Thermal surveillance picture. Exactly picture 1: the same thermal colors (black, violet, purple, orange, yellow-white), the same house wall, the same window with its frame and curtains, the same long lens, the same framing and the same three glowing men inside behind the window. Changed is only what they do: it is an exchange. In the middle between them stands a table. The man at the LEFT holds a big soft duffel bag by its handles and puts it on the table towards the right; the bag is COLD, so it is a clear dark violet-black shape against the bright bodies, with small orange traces where his hands have touched it. The man at the RIGHT holds out a second, smaller, flat rectangular briefcase to him with a stretched arm, also COLD and dark, with a warm hand print at the handle. The third man stands behind the table and watches. Both dark bags are clearly readable in the middle of the window. Real thermal camera: soft edges, heat blur, a little noise and fine scan lines, no faces, no details. No text, no numbers, no frame marks.\n\n<<<image_1>>> is an attached reference picture; follow it.",
+  "basePrompt": "A real film still.  Thermal surveillance picture. Exactly picture 1: the same thermal colors (black, violet, purple, orange, yellow-white), the same house wall, the same window with its frame and curtains, the same long lens, the same framing and the same three glowing men inside behind the window. Changed is only what they do: it is an exchange. In the middle between them stands a table. The man at the LEFT holds a big soft duffel bag by its handles and puts it on the table towards the right; the bag is COLD, so it is a clear dark violet-black shape against the bright bodies, with small orange traces where his hands have touched it. The man at the RIGHT holds out a second, smaller, flat rectangular briefcase to him with a stretched arm, also COLD and dark, with a warm hand print at the handle. The third man stands behind the table and watches. Both dark bags are clearly readable in the middle of the window. Real thermal camera: soft edges, heat blur, a little noise and fine scan lines, no faces, no details. No text, no numbers, no frame marks.",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9"
+  },
+  "refs": [
+    "studio:ss_myaa9jwx4i3wb/u18"
+  ],
+  "sentRefs": [
+    "studio:ss_myaa9jwx4i3wb/u18"
+  ],
+  "createdAt": "2026-12-30T15:29:25.307Z",
+  "costCredits": 1.5,
+  "candidates": [
+    {
+      "file": "T01.png",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_152854_d1a8ce28-6d50-4433-8754-88bfd1cbf712.png"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2026-12-30T15:28:54.724344Z",
+      "display_name": "Seedream 5.5",
+      "id": "d1a8ce28-6d50-4433-8754-88bfd1cbf712",
+      "job_type": "seedream_5_5",
+      "min_result_url": "https://cdn.higgsfield.ai/4c7e1531-e541-49fe-8cb9-67d3fe3aa9de.webp",
+      "params": {
+        "aspect_ratio": "16:9",
+        "background": "auto",
+        "batch_size": 1,
+        "folder_id": null,
+        "height": 1536,
+        "medias": [
+          {
+            "data": {
+              "id": "dfa92d5e-c6c5-4dea-83ea-4628bdaff90e",
+              "type": "media_input",
+              "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/dfa92d5e-c6c5-4dea-83ea-4628bdaff90e.jpg"
+            },
+            "role": "image"
+          }
+        ],
+        "prompt": "A real film still.  Thermal surveillance picture. Exactly picture 1: the same thermal colors (black, violet, purple, orange, yellow-white), the same house wall, the same window with its frame and curtains, the same long lens, the same framing and the same three glowing men inside behind the window. Changed is only what they do: it is an exchange. In the middle between them stands a table. The man at the LEFT holds a big soft duffel bag by its handles and puts it on the table towards the right; the bag is COLD, so it is a clear dark violet-black shape against the bright bodies, with small orange traces where his hands have touched it. The man at the RIGHT holds out a second, smaller, flat rectangular briefcase to him with a stretched arm, also COLD and dark, with a warm hand print at the handle. The third man stands behind the table and watches. Both dark bags are clearly readable in the middle of the window. Real thermal camera: soft edges, heat blur, a little noise and fine scan lines, no faces, no details. No text, no numbers, no frame marks.\n\n<<<image_1>>> is an attached reference picture; follow it.",
+        "resolution": "2k",
+        "width": 2720
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JM7wWhpynmYF5sCDGtn6Qx3M4C/hf_20261230_152854_d1a8ce28-6d50-4433-8754-88bfd1cbf712.png",
+      "status": "completed"
+    }
+  ]
+}
