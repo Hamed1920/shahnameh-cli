@@ -2,9 +2,10 @@ import { getDecidedEntries } from '@/lib/decided'
 import { compareReviewOrder } from '@/lib/play-through'
 import { requireProject } from '@/lib/projects'
 import { providerConfig } from '@/lib/finalize'
-import { getCatalog, getEpisodes, getPending, getPriceTable, getReferenceFor, getReviewContexts, getWorkerConfig, panelProvider, referenceResolver } from '@/lib/store'
+import { getCatalog, getEpisodes, getPending, getPriceTable, getReferenceFor, getReviewContexts, getUpscales, getWorkerConfig, panelProvider, referenceResolver } from '@/lib/store'
 import type { RegenerateConfig } from '@/components/regenerate-button'
 import type { ReviewItem } from '@/lib/types'
+import { upscaleKey } from '@/lib/upscale'
 import { ReviewWorkspace } from './review-workspace'
 
 export const dynamic = 'force-dynamic'
@@ -32,6 +33,7 @@ export default async function ReviewPage({ params }: PageProps<'/[project]/revie
     videoFinalResolution: String(workerCfg.videoFinalResolution ?? '1080p'),
   }
 
+  const upscales = await getUpscales(pr)
   const items: ReviewItem[] = await Promise.all(
     pending.map(async (candidate) => {
       const tokens = candidate.sidecar.refs ?? []
@@ -44,7 +46,7 @@ export default async function ReviewPage({ params }: PageProps<'/[project]/revie
         canonical && !editable.some((r) => r.path === canonical)
           ? { token: [candidate.sidecar.target, candidate.sidecar.variant].filter(Boolean).join(' '), path: canonical }
           : null
-      return { candidate, editable, plate, context: contexts.get(candidate.path)! }
+      return { candidate, editable, plate, context: contexts.get(candidate.path)!, upscale: upscales.get(upscaleKey(candidate.hfJobId, candidate.take)) ?? null }
     }),
   )
 

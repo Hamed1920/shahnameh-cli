@@ -1,0 +1,122 @@
+import { test, before, after } from 'node:test'
+import assert from 'node:assert/strict'
+import fs from 'node:fs'
+import os from 'node:os'
+import path from 'node:path'
+import { fileURLToPath } from 'node:url'
+
+/** The Upscale button's worker side, on a throwaway project with a fake CLI. Nothing is generated. */
+
+const HERE = path.dirname(fileURLToPath(import.meta.url))
+const TMP = fs.mkdtempSync(path.join(os.tmpdir(), 'fmfd-upscale-'))
+const ROOT = path.join(TMP, 'tst')
+const CLI = path.join(TMP, 'fake-cli.cjs')
+const CALLS = path.join(TMP, 'calls.jsonl')
+const cfg = { videoFinalResolution: '1080p', videoDraftResolution: '480p', upscale: { model: 'bytedance_video_upscale', resolution: '4k', model_version: 'standard', preset: 'aigc' } }
+const state = { processedRequests: [], processedJobs: [] }
+let lib = {}
+let n = 0
+
+const box = (name, ...parts) => {
+  const body = Buffer.concat(parts)
+  const head = Buffer.alloc(8)
+  head.writeUInt32BE(body.length + 8, 0)
+  head.write(name, 4, 'latin1')
+  return Buffer.concat([head, body])
+}
+const u32 = (...v) => { const b = Buffer.alloc(v.length * 4); v.forEach((x, i) => b.writeUInt32BE(x, i * 4)); return b }
+/** The smallest .mp4 that says what the worker reads: size, frame rate, sound. */
+function video(w, h, fps, sound) {
+  const hdlr = (kind) => box('hdlr', u32(0, 0), Buffer.from(kind))
+  const mdhd = box('mdhd', u32(0, 0, 0, 24000, 24000 * 5, 0))
+  const stts = box('stts', u32(0, 1, fps * 5, 24000 / fps))
+  const picture = box('trak', box('tkhd', Buffer.alloc(76), u32(w * 65536, h * 65536)), box('mdia', mdhd, hdlr('vide'), box('minf', box('stbl', stts))))
+  return Buffer.concat([box('ftyp', Buffer.from('isom')), box('mdat', Buffer.alloc(40)), box('moov', picture, ...(sound ? [box('trak', box('mdia', hdlr('soun')))] : []))])
+}
+
+before(async () => {
+  for (const d of ['00_PROJECT/queue', '00_PROJECT/review', '00_PROJECT/registry', '00_PROJECT/sync', '09_OUTPUT/_staging']) fs.mkdirSync(path.join(ROOT, d), { recursive: true })
+  fs.writeFileSync(path.join(ROOT, 'project.json'), JSON.stringify({ schema: 1, name: 'Test', slug: 'tst', code: 'TST', description: '', created: '2026-09-26' }))
+  fs.writeFileSync(path.join(ROOT, '00_PROJECT/registry/ENTITIES.csv'), 'id,short_id,kind,number,slug,name,family,status,canonical_variant,variant_count,folder,related,flags,description\n')
+  fs.writeFileSync(path.join(ROOT, '00_PROJECT/registry/ASSET_MANIFEST.csv'), 'filename,entity_id,variant,take,role,status,folder,source,original_name,added,notes\n')
+  fs.copyFileSync(path.join(HERE, 'MODEL_CATALOG.json'), path.join(TMP, '.model-catalog.json'))
+  fs.writeFileSync(CLI, [
+    "const fs = require('fs')", 'const a = process.argv.slice(2)',
+    `fs.appendFileSync(${JSON.stringify(CALLS)}, JSON.stringify(a) + '\\n')`,
+    "if (a[0] === 'generate' && a[1] === 'cost') process.stdout.write(JSON.stringify({ credits: 12.08 }))",
+    "else if (a[0] === 'generate') process.exit(1)", "else process.stdout.write('ok')",
+  ].join('\n'))
+  Object.assign(process.env, { SHM_ROOT: ROOT, SHM_PROJECTS: TMP, SHM_HIGGSFIELD_JS: CLI, SHM_MACHINE: 'test-a', SHM_GIT_GUARD: 'off' })
+  lib = { project: await import('./lib/project.mjs'), requests: await import('./lib/job-requests.mjs'), plan: await import('./lib/plan.mjs'), mp4: await import('./lib/mp4.mjs') }
+  lib.requests.configure(cfg)
+})
+after(() => fs.rmSync(TMP, { recursive: true, force: true }))
+
+const lines = (f) => (fs.existsSync(f) ? fs.readFileSync(f, 'utf8').trim().split('\n').filter(Boolean).map((l) => JSON.parse(l)) : [])
+const of = (req, event) => lines(lib.project.P.jobRequestResults).find((e) => e.reqId === req.id && e.event === event)
+const queue = () => lines(lib.project.P.queue)
+async function send(req) {
+  const full = { id: `jr_${String(++n).padStart(4, '0')}`, reviewer: 'hamed', machine: 'test-a', provider: 'cli', ...req }
+  await lib.project.appendJsonl(lib.project.P.jobRequests, full)
+  await lib.requests.runJobRequests(state)
+  return full
+}
+function take(hf, bytes, extra = {}, name = 'T01.mp4') {
+  const dir = path.join(ROOT, '09_OUTPUT/_staging', hf)
+  fs.mkdirSync(dir, { recursive: true })
+  fs.writeFileSync(path.join(dir, name), bytes)
+  fs.writeFileSync(path.join(dir, 'job.json'), JSON.stringify({ jobId: `J-${hf}`, hfJobId: hf, target: 'TST-EP001-SC001-SH0010', variant: 'V01', stage: 'final', model: 'seedance_2_5', prompt: 'a hall', params: { resolution: '1080p', duration: 5 }, refs: ['@PRP-001'], ...extra }))
+}
+const ask = (hfJobId, extra = {}) => send({ type: 'upscale.price', hfJobId, take: 'T01', ...extra })
+
+test('size, frame rate and sound are read from the file; anything else is not known', async () => {
+  const f = path.join(TMP, 'a.mp4')
+  fs.writeFileSync(f, video(1920, 1080, 30, true))
+  assert.deepEqual(await lib.mp4.mp4Info(f), { width: 1920, height: 1080, fps: 30, hasAudio: true })
+  fs.writeFileSync(f, 'not a video at all')
+  assert.equal(await lib.mp4.mp4Info(f), null)
+})
+
+test('an upscale is priced, then queued as the video itself, with no prompt and no references', async () => {
+  take('hf-one', video(1920, 1080, 30, true))
+  const priced = await ask('hf-one')
+  await lib.requests.priceUpscaleAsks(state)
+  assert.equal(of(priced, 'upscale.priced').credits, 12.08)
+  assert.equal(queue().length, 0)
+
+  const wrong = await send({ type: 'upscale.approve', priceId: priced.id, expectedTotal: 5 })
+  assert.match(of(wrong, 'rejected').reason, /price is 12.08 credits, not 5/)
+  const yes = await send({ type: 'upscale.approve', priceId: priced.id, expectedTotal: 12.08 })
+  const job = queue().at(-1)
+  assert.equal(job.parentJobId, 'J-hf-one')
+  assert.equal(job.stage, 'final')
+  const again = await send({ type: 'upscale.approve', priceId: priced.id, expectedTotal: 12.08 })
+  assert.match(of(again, 'rejected').reason, /already queued/)
+  assert.equal(queue().length, 1)
+
+  // The take can be decided, and so moved, while the upscale waits.
+  fs.rmSync(path.join(ROOT, '09_OUTPUT/_staging/hf-one'), { recursive: true })
+  const plan = await lib.plan.planJob(job, [], [], { cfg })
+  assert.deepEqual(plan.params, { resolution: '4k', model_version: 'standard', preset: 'aigc', fps: 30, video_references: [path.join(ROOT, '09_OUTPUT/_uploads', yes.id, 'source.mp4')] })
+  assert.equal(plan.model, 'bytedance_video_upscale')
+})
+
+test('an upscale is not a final of its draft, and is never regenerated', async () => {
+  const q = [{ jobId: 'J-U', parentJobId: 'J-D', stage: 'final', upscale: {} }, { jobId: 'J-F', parentJobId: 'J-D', stage: 'final' }]
+  assert.equal((await lib.requests.finalsOf(q, 'J-D', async () => true)).made, 1)
+  const job = queue()[0]
+  state.processedJobs.push(job.jobId)
+  const r = await send({ type: 'regenerate', jobId: job.jobId, decisionId: '' })
+  assert.match(of(r, 'rejected').reason, /upscaled copy of J-hf-one/)
+})
+
+test('what cannot be upscaled is refused with the reason', async () => {
+  take('hf-big', video(3840, 2160, 24, false))
+  assert.match(of(await ask('hf-big'), 'rejected').reason, /already 4k/)
+  take('hf-pic', 'x', {}, 'T01.png')
+  assert.match(of(await ask('hf-pic'), 'rejected').reason, /only a video/)
+  assert.match(of(await ask('hf-gone'), 'rejected').reason, /no longer waiting/)
+  take('hf-api', video(1280, 720, 24, false))
+  assert.match(of(await ask('hf-api', { provider: 'api' }), 'rejected').reason, /API has no upscaler/)
+  assert.equal(queue().length, 1)
+})

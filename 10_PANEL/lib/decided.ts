@@ -240,7 +240,7 @@ export async function getDecidedEntries(pr: Project): Promise<DecidedEntry[]> {
         .filter((q) => q.parentJobId === d.jobId)
         .sort((a, b) => String(a.enqueuedAt ?? '').localeCompare(String(b.enqueuedAt ?? '')))
         .at(-1)
-      const finalsMade = (queue as (QueueItem & { stage?: FollowUp['stage'] })[]).filter((q) => q.parentJobId === d.jobId && q.stage === 'final').length
+      const finalsMade = (queue as (QueueItem & { stage?: FollowUp['stage'] })[]).filter((q) => q.parentJobId === d.jobId && q.stage === 'final' && !q.upscale).length
       let followUp: FollowUp | null = null
       if (child) {
         const cs = sidecarByJob.get(child.jobId)
@@ -279,7 +279,7 @@ export async function getDecidedEntries(pr: Project): Promise<DecidedEntry[]> {
             return token ? [token] : []
           })
         : (s?.refs ?? q?.refs ?? [])
-      const source: RegenerateSource | null = q
+      const source: RegenerateSource | null = q && !q.upscale
         ? {
             prompt: q.basePrompt ?? q.prompt,
             refs: await Promise.all([...new Set(startRefs)].map(resolve)),
@@ -321,7 +321,7 @@ export async function getDecidedEntries(pr: Project): Promise<DecidedEntry[]> {
         }) === null,
         finalsMade,
         draftInfo: draftInfo(s),
-        finalOrigin: q && q.stage === 'final' ? { resolution: q.params?.resolution ?? null, version: q.finalVersion ?? null, fromAttempt: q.fromAttempt ?? null, draftJobId: q.parentJobId ?? null } : null,
+        finalOrigin: q && q.stage === 'final' && !q.upscale ? { resolution: q.params?.resolution ?? null, version: q.finalVersion ?? null, fromAttempt: q.fromAttempt ?? null, draftJobId: q.parentJobId ?? null } : null,
         finalizeCost: q ? prices.get(priceKey(q.model, { ...q.params, resolution: finalResolution })) ?? null : null,
         source,
       }

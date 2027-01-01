@@ -143,6 +143,12 @@ What the catalogue showed on 2026-09-24 (68 image/video models, 47 usable from a
   Gemini Omni Flash 1.1 requires `text-to-video` / `reference-to-video`. The worker sets these.
 - **Tools** (upscalers, background removers, relight, outpaint, video edit) are in the list but
   take no prompt or need a video; the catalogue marks them unusable and the pickers hide them.
+- **The one tool the worker does use is the upscaler**, for the Upscale button on Review
+  (`worker/lib/upscale.mjs`, settings in `worker/config.json` `upscale`): `bytedance_video_upscale`
+  with `video_references` (the file), `resolution` 4k, `model_version` standard | pro, `preset`
+  (`aigc` is the one for AI video) and `fps`, sent as the video's own because the default is 24.
+  Not yet run on the real CLI; whether the sound comes back is checked on every result.
+  `topaz_video` and the undocumented `video_upscale` are listed too and not used.
 - Only models with a `resolution` enum get a draft/final pair; Kling 3.0 and Veo render once.
 
 ### `seedance_2_5` (captured with `model get seedance_2_5 --json`, 2026-09-15)

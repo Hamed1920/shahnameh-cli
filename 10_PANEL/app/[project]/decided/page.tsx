@@ -325,7 +325,7 @@ export default async function DecidedPage({ params, searchParams }: PageProps<'/
                   {e.canFinalize && (
                     <FinalizeButton jobId={e.decision.jobId} decisionId={e.decision.id} choices={finalChoices(e)} draft={e.provider} info={e.draftInfo} made={e.finalsMade} />
                   )}
-                  {e.status === 'applied' && (
+                  {e.status === 'applied' && e.source && (
                     <RegenerateButton
                       jobId={e.decision.jobId}
                       decisionId={e.decision.id}

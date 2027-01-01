@@ -121,7 +121,7 @@ export async function decide(
   const verdict = String(formData.get('verdict') ?? '') as Verdict
   const notes = String(formData.get('notes') ?? '').trim()
   const tags = splitTags(String(formData.get('tags') ?? ''))
-  const requeue = formData.get('requeue') === 'on'
+  let requeue = formData.get('requeue') === 'on'
 
   if (!candidatePath) return { ok: false, error: 'Missing candidate.' }
   if (verdict !== 'accepted' && verdict !== 'denied' && verdict !== 'discarded') {
@@ -146,6 +146,8 @@ export async function decide(
   const candidate = candidates.find((c) => c.path === candidatePath)
   if (!candidate) return { ok: false, error: `Unknown candidate: ${candidatePath}` }
   if (candidate.decided) return { ok: true } // idempotent: already reviewed
+  // An upscaled copy has no prompt of its own to run again: a denial only puts it away.
+  if (candidate.sidecar.upscale) requeue = false
 
   const id = newId('rev')
   const regenerates = discarding ? false : verdict === 'denied' ? requeue : candidate.sidecar.stage === 'draft'

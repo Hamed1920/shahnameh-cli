@@ -2,6 +2,7 @@ import type { Actor } from '@/lib/actor-core'
 import { doApproveBatch, type ApproveBatchPayload } from '@/lib/exec/batch'
 import { doRequestFinalize } from '@/lib/exec/finalize'
 import { doRequestRegenerate } from '@/lib/exec/regen'
+import { doApproveUpscale } from '@/lib/exec/upscale'
 import { doStudioApprove, doStudioPick, type StudioApprovePayload } from '@/lib/exec/studio'
 import { proposalMoved } from '@/lib/job-requests'
 import { fieldsToForm, type FormFields } from '@/lib/form-payload'
@@ -26,10 +27,11 @@ const EXECUTORS: Record<string, Executor> = {
     return Promise.resolve({ ok: false, error: 'Unknown studio request.' })
   },
   'regen.spend': (project, p, actor) => {
-    const f = p as { op?: string; jobId?: string; decisionId?: string; attemptNumber?: number; again?: boolean; resolution?: string; provider?: string } | null
+    const f = p as { op?: string; jobId?: string; decisionId?: string; attemptNumber?: number; again?: boolean; resolution?: string; provider?: string; priceId?: string; expectedTotal?: number } | null
     const moved = proposalMoved(f?.provider)
     if (moved) return Promise.resolve({ ok: false, error: moved })
     if (f?.op === 'finalize') return doRequestFinalize(project, String(f.jobId ?? ''), String(f.decisionId ?? ''), actor, { attemptNumber: f.attemptNumber, again: f.again, resolution: f.resolution })
+    if (f?.op === 'upscale') return doApproveUpscale(project, { priceId: String(f.priceId ?? ''), expectedTotal: Number(f.expectedTotal) }, actor)
     const fields = (p as { fields?: FormFields } | null)?.fields
     if (!fields) return Promise.resolve({ ok: false, error: 'The request has no form.' })
     return doRequestRegenerate(project, fieldsToForm(fields), actor)

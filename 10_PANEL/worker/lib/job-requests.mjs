@@ -8,6 +8,7 @@ import { parseCsv } from './csv.mjs'
 import { checkBatch, hasDraftStage, isVideoModel, makeJob, newJobId, stageResolution } from './batch.mjs'
 import { refreshCatalog } from './models.mjs'
 import { priceStudio, sameProblem, studioHandlers } from './studio.mjs'
+import { dropUpscaleSource, priceUpscales, upscaleHandlers } from './upscale.mjs'
 import { FilingError, checkUploads, fileUpload, reserveEntity } from './promote.mjs'
 import { NEXT_SCENE_RX, assignScenes } from './scenes.mjs'
 import { stripCode } from './ids.mjs'
@@ -402,6 +403,9 @@ const HANDLERS = {
   // The reference studio (worker/lib/studio.mjs).
   ...studioHandlers({ fail, emit: (e) => emit(e), getCfg: () => cfg }),
 
+  // The Upscale button on Review (worker/lib/upscale.mjs).
+  ...upscaleHandlers({ fail, emit: (e) => emit(e), getCfg: () => cfg }),
+
   /** Fetch the Higgsfield model list again (Prompts page, "Refresh models"). */
   async 'models.refresh'(req, { dry }) {
     if (dry) { await log('DRY-RUN would refresh the model list'); return }
@@ -431,6 +435,7 @@ const HANDLERS = {
     const queue = await readJsonl(P.queue)
     const src = queue.find((q) => q.jobId === req.jobId)
     if (!src) fail(`job ${req.jobId} is not in the queue file`)
+    if (src.upscale) fail(`${req.jobId} is an upscaled copy of ${src.parentJobId}; regenerate that one instead`)
     if (!(await generatedAnywhere(req.jobId, state))) fail(`job ${req.jobId} has not generated yet`)
 
     const provider = providerFor(req)
@@ -719,6 +724,7 @@ const HANDLERS = {
    * a handler so it is settled, not retried as an unknown type.
    */
   async 'job.dismiss'(req) {
+    await dropUpscaleSource((await readJsonl(P.queue)).find((q) => q.jobId === req.jobId))
     await log(`REMOVED failed job ${req.jobId} from the Queue page`)
   },
 
@@ -788,7 +794,7 @@ export function finalizeProblem({ src, sidecar }) {
  */
 export async function finalsOf(queue, jobId, isDone) {
   const finals = queue
-    .filter((q) => q.parentJobId === jobId && q.stage === 'final')
+    .filter((q) => q.parentJobId === jobId && q.stage === 'final' && !q.upscale)
     .sort((a, b) => String(a.enqueuedAt ?? '').localeCompare(String(b.enqueuedAt ?? '')))
   let pending = false
   for (const f of finals) if (!(await isDone(f.jobId))) pending = true
@@ -831,7 +837,7 @@ export async function runJobRequests(state, { dry = false } = {}) {
       await handler(req, { state, dry })
       // In dry mode an approve or regenerate is only described; leave it for a real run.
       // A dry run only describes what spends or files; leave those for a real run.
-      const spendsOrFiles = ['batch.approve', 'regenerate', 'finalize', 'job.retry', 'job.adopt', 'job.import', 'studio.approve', 'studio.pick', 'studio.close'].includes(req.type)
+      const spendsOrFiles = ['batch.approve', 'regenerate', 'finalize', 'job.retry', 'job.adopt', 'job.import', 'studio.approve', 'studio.pick', 'studio.close', 'upscale.approve'].includes(req.type)
       if (dry && spendsOrFiles) continue
       state.processedRequests.push(req.id)
       retrying.delete(req.id)
@@ -866,6 +872,11 @@ export async function runJobRequests(state, { dry = false } = {}) {
 /** Price reference-studio tries (worker/lib/studio.mjs), with this module's result log. */
 export function priceStudioTries(state, { exclusive } = {}) {
   return priceStudio(state, { emit, cfg, exclusive })
+}
+
+/** Price the upscales asked for on Review. */
+export function priceUpscaleAsks(state) {
+  return priceUpscales(state, { emit, cfg })
 }
 
 // Batches being priced right now, so a pass and the watcher never price one twice.

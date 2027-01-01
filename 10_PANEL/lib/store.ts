@@ -8,6 +8,7 @@ import { lockIsStale, readLock } from '../worker/lib/locks.mjs'
 import { STATE_FILE_RX, mergeStates } from './worker-state'
 import { listProjects, type Project } from './projects'
 import { draftInfo, foldPrices, recordProvider } from './finalize'
+import { foldUpscales, type UpscaleView } from './upscale'
 import { amountOf, type Amount, type Provider } from './money'
 import { parseLedger } from '../worker/lib/spend.mjs'
 import { panelProvider } from './job-requests'
@@ -388,6 +389,7 @@ interface QueueJob {
   enqueuedAt?: string
   variant?: string
   revisionNotes?: string[]
+  upscale?: QueueItem['upscale']
 }
 
 async function exists(pr: Project, rel: string): Promise<boolean> {
@@ -502,7 +504,7 @@ export async function getReviewContexts(
   const jobs = new Map(queue.map((j) => [j.jobId, j]))
   const finalsOf = (jobId: string): FinalOf[] => {
     const made = (queue as (QueueJob & { stage?: string; enqueuedAt?: string })[])
-      .filter((q) => q.parentJobId === jobId && q.stage === 'final')
+      .filter((q) => q.parentJobId === jobId && q.stage === 'final' && !q.upscale)
       .sort((a, b) => String(a.enqueuedAt ?? '').localeCompare(String(b.enqueuedAt ?? '')))
       .map((f, i): FinalOf => ({
         jobId: f.jobId, version: i + 1,
@@ -530,7 +532,7 @@ export async function getReviewContexts(
       const job = jobs.get(u.jobId)
       const d = decisionById.get(u.decisionId)
       const effectivePrompt = job ? withRevisionNotes(job.basePrompt ?? job.prompt ?? '', job.revisionNotes) : ''
-      const source: RegenerateSource | null = job && resolve
+      const source: RegenerateSource | null = job && resolve && !job.upscale
         ? {
             // The prompt with its notes written in, so what the panel starts from is what the attempt was told.
             // The notes are not listed again: they are in the text, and a changed prompt drops them (job-requests.mjs).
@@ -636,6 +638,19 @@ export async function getReviewContexts(
   return out
 }
 
+
+/** Where every upscale asked for on Review stands, by take (lib/upscale.ts). */
+export async function getUpscales(pr: Project): Promise<Map<string, UpscaleView>> {
+  const [requests, results, queue, state] = await Promise.all([
+    getJobRequests(pr), readJsonl<JobRequestEvent>(pr.P.jobRequestResults), getQueue(pr), getWorkerState(pr),
+  ])
+  const processed = new Set((state?.processedJobs ?? []) as string[])
+  return foldUpscales({
+    requests, results, queue, processed, generating: await getGeneratingJobIds(pr, processed),
+    failed: (state?.failedJobs ?? {}) as Record<string, { reason?: string }>,
+    held: (state?.held ?? {}) as Record<string, { reason?: string }>,
+  })
+}
 
 // ---------------------------------------------------------------- prompts page
 
@@ -958,7 +973,7 @@ export async function getPromptLibrary(pr: Project): Promise<PromptLibraryItem[]
   const chains = new Map<string, Row[]>()
   for (const q of queue) {
     // Reference-studio tries live in their studio session, not in the prompt library.
-    if (!q?.jobId || (q as { studio?: unknown }).studio) continue
+    if (!q?.jobId || (q as { studio?: unknown }).studio || q.upscale) continue
     const root = rootOf(q)
     chains.set(root, [...(chains.get(root) ?? []), q])
   }

@@ -6,6 +6,7 @@ import { hasHiggsfieldDrafts, mapParams, maxRefs, modelEntry, modelProblem } fro
 import { MENTION_RX, buildPrompt } from './prompt.mjs'
 import { NEXT_SCENE_RX } from './scenes.mjs'
 import { isAudioFile } from './ids.mjs'
+import { planUpscale } from './upscale.mjs'
 
 /**
  * What a queued job needs before it can be priced or generated: its target,
@@ -51,6 +52,12 @@ export async function planJob(job, entities, assets, { cfg, dry = false, priceOn
   const entity = shot || isNew || unfiled ? null : findEntity(entities, job.target)
   if (!shot && !isNew && !unfiled && !entity) return { skip: `unknown target ${job.target}` }
   const targetId = shot ?? entity?.id ?? job.target ?? `studio:${studio?.proposal?.kind ?? ''}`
+
+  // An upscale is sent its video alone: no prompt, no references, no approved rules.
+  if (job.upscale) {
+    const up = await planUpscale(job, cfg)
+    return up.skip ? up : { shot, entity, targetId, refPaths: [], audioPaths: [], prompt: job.prompt, ...up, sentRefs: [], hfDraft: false, provider }
+  }
 
   // Resolve reference tokens to real paths before spending anything.
   const refPaths = []

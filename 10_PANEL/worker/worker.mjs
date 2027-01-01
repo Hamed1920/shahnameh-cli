@@ -34,6 +34,7 @@ import { getProvider } from './lib/providers/index.mjs'
 import { loadConfig } from './lib/config.mjs'
 import { acquireFileLock, holdsLock, lockIsStale, readLock, releaseFileLock } from './lib/locks.mjs'
 import { MACHINE, OLD_PANEL, ownerOf } from './lib/machine.mjs'
+import { dropUpscaleSource, lostSound } from './lib/upscale.mjs'
 import { FilingError, checkUploads, discard, fileUpload, promote, reject, reopen } from './lib/promote.mjs'
 import { runIndexOps } from './lib/index-ops.mjs'
 import { planJob } from './lib/plan.mjs'
@@ -42,7 +43,7 @@ import { hasDraftStage, isVideoModel, newJobId, stageResolution } from './lib/ba
 import { modelEntry, modelProblem, soundOf } from './lib/model-schema.mjs'
 import { buildFinalJob, shouldQueueFinal } from './lib/final-job.mjs'
 import { ensureFreshCatalog, loadCatalog } from './lib/models.mjs'
-import { configure as configureRequests, configureRunning, priceBatches, priceStudioTries, runJobRequests } from './lib/job-requests.mjs'
+import { configure as configureRequests, configureRunning, priceBatches, priceStudioTries, priceUpscaleAsks, runJobRequests } from './lib/job-requests.mjs'
 
 const argv = process.argv.slice(2)
 const ONCE = argv.includes('--once')
@@ -556,6 +557,7 @@ async function drainQueue(state) {
         continue
       }
       await log(`SKIP ${job.jobId}: ${plan.skip}`)
+      if (job.upscale && !DRY) recordFailure(state, job.jobId, plan.skip)
       state.processedJobs.push(job.jobId)
       continue
     }
@@ -773,12 +775,15 @@ async function runGeneration(state, job, plan, { provider, amount, sound, adopti
   if (res.outcome === 'failed' || res.outcome === 'timed_out') {
     await log(api ? `FAIL ${job.jobId}: ${res.reason}` : `FAIL ${job.jobId}: exit ${res.exitCode} ${res.stderr.trim().slice(0, 400)}`)
     // May have been charged: booked in a state the spend ceiling counts.
+    // Nothing says whether Higgsfield made it: an upscale is not looked up afterwards (below).
+    if (job.upscale && !res.id) res.reason = `${res.reason}. Look on Higgsfield before trying again, in case it was made and charged`
     await writeLedger(res.outcome === 'timed_out' || res.keepRecord ? 'TIMED_OUT' : 'FAILED', res.id)
     recordFailure(state, job.jobId, res.reason)
     await done()
     // Did it land anyway? Then it is adopted as the next job instead of being lost
     // (and Retry is refused for it: retryOf). Never for an adoption that failed.
-    if (!adopting && !res.id) {
+    // An upscale has no prompt to know it by in Higgsfield's list, so it is never guessed at.
+    if (!adopting && !res.id && !job.upscale) {
       try {
         const landed = await lookLanded(provider, { model, prompt, since: startedAt })
         if (landed) await adoptLanded(job, landed)
@@ -878,6 +883,8 @@ async function runGeneration(state, job, plan, { provider, amount, sound, adopti
     // Which 1080p of its draft this is, and (sent from Review) which attempt of the plan it came from.
     ...(job.finalVersion && { finalVersion: job.finalVersion }),
     ...(job.fromAttempt && { fromAttempt: job.fromAttempt }),
+    // The same video made larger, not a new one: what it was made from, and whether its sound came back with it.
+    ...(job.upscale && { upscale: { from: job.upscale.from, hfJobId: job.upscale.hfJobId, take: job.upscale.take, ...(candidates[0] && await lostSound(job, path.join(dir, candidates[0].file)) && { soundLost: true }) } }),
     createdAt: new Date().toISOString(),
     costCredits: api ? null : amount?.value ?? null,
     ...(api && { costUsd: amount?.value ?? null }),
@@ -892,6 +899,7 @@ async function runGeneration(state, job, plan, { provider, amount, sound, adopti
   // Persist after EVERY job. A kill between jobs would otherwise lose the
   // record of work already paid for, and the next run would buy it again.
   await done()
+  if (candidates.length) await dropUpscaleSource(job)
 }
 
 // ---------------------------------------------------------------- verdicts
@@ -1014,6 +1022,7 @@ async function runDecisions(state) {
             ? `unknown provider '${d.provider}'`
             : providerOf(d) === 'api' ? modelProblem(loadCatalog('api'), sidecar.model) : null
           if (problem) throw new FilingError(problem)
+          if (sidecar.upscale) throw new FilingError('an upscaled video is not generated from its prompt, so it cannot be regenerated; deny it without regenerating, and regenerate the take it was made from')
         }
         const tokens = await fileDecisionUploads(d, uploads)
         uploadTokens = tokens
@@ -1152,7 +1161,7 @@ async function enqueueFinal(decision, sidecar, refs) {
   // accepting is a remark kept in the review log: it neither blocks the finish nor reaches the final.
   const entry = modelEntry(loadCatalog(provider), sidecar.model)
   // Accepting a draft that already has a 1080p (sent from Review) makes another one: a new generation, version n+1.
-  const made = (await readJsonl(P.queue)).filter((q) => q.parentJobId === sidecar.jobId && q.stage === 'final').length
+  const made = (await readJsonl(P.queue)).filter((q) => q.parentJobId === sidecar.jobId && q.stage === 'final' && !q.upscale).length
   const { record, convert, reuse } = buildFinalJob({
     jobId, decision, sidecar, refs, entry, cfg, params, finalRes,
     target: await currentShotId(sidecar.target), enqueuedBy: 'worker:final',
@@ -1265,6 +1274,7 @@ async function applyJobRequests() {
   if (n) await writeState(state)
   await priceBatches(state, { dry: DRY, exclusive })
   await priceStudioTries(state, { exclusive })
+  await priceUpscaleAsks(state)
   return n
 }
 

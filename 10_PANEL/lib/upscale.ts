@@ -1,0 +1,70 @@
+/**
+ * The Upscale button on Review, as the page shows it: rebuilt from what the panel asked
+ * (JOB_REQUESTS.jsonl), what the worker answered (JOB_REQUEST_RESULTS.jsonl) and the queue.
+ * Pure; getUpscales in lib/store.ts reads the files. The worker's side is worker/lib/upscale.mjs.
+ */
+
+export interface UpscaleView {
+  /** The price request this stands on. */
+  priceId: string
+  state: 'pricing' | 'priced' | 'refused' | 'sending' | 'queued' | 'generating' | 'done' | 'failed'
+  credits: number | null
+  /** Why it was refused, failed, or is waiting. */
+  reason: string | null
+}
+
+export const upscaleKey = (hfJobId: string, take: string) => `${hfJobId}/${take}`
+
+interface Ask { id: string; type: string; hfJobId?: string; take?: string; priceId?: string }
+interface Answer { reqId?: string; event: string; credits?: number | null; reason?: string | null }
+interface Job { jobId: string; upscale?: { priceId: string } }
+
+export function foldUpscales(p: {
+  requests: Ask[]
+  results: Answer[]
+  queue: Job[]
+  processed: Set<string>
+  generating: Set<string>
+  failed: Record<string, { reason?: string }>
+  held: Record<string, { reason?: string }>
+}): Map<string, UpscaleView> {
+  const out = new Map<string, UpscaleView>()
+  const answers = new Map<string, Answer[]>()
+  for (const e of p.results) if (e.reqId) answers.set(e.reqId, [...(answers.get(e.reqId) ?? []), e])
+  for (const ask of p.requests) {
+    if (ask.type !== 'upscale.price' || !ask.hfJobId || !ask.take) continue
+    const key = upscaleKey(ask.hfJobId, ask.take)
+    const before = out.get(key)
+    // One under way or finished stands; only a price, a refusal or a failure is replaced by asking again.
+    if (before && ['sending', 'queued', 'generating', 'done'].includes(before.state)) continue
+    const view = (state: UpscaleView['state'], credits: number | null, reason: string | null = null) => out.set(key, { priceId: ask.id, state, credits, reason })
+    const own = answers.get(ask.id) ?? []
+    const priced = own.find((e) => e.event === 'upscale.priced')
+    const credits = priced?.credits ?? null
+    // The newest job of it: a Retry from the Queue page is the same upscale again.
+    const job = p.queue.filter((q) => q.upscale?.priceId === ask.id).at(-1)
+    if (job) {
+      const { jobId } = job
+      if (p.generating.has(jobId)) view('generating', credits)
+      else if (!p.processed.has(jobId)) view('queued', credits, p.held[jobId]?.reason ?? null)
+      else if (p.failed[jobId]) view('failed', credits, p.failed[jobId].reason ?? null)
+      else view('done', credits)
+      continue
+    }
+    const approve = p.requests.filter((r) => r.type === 'upscale.approve' && r.priceId === ask.id).at(-1)
+    const refusal = own.find((e) => e.event === 'rejected' || e.event === 'upscale.error')
+      ?? (approve && answers.get(approve.id)?.find((e) => e.event === 'rejected'))
+    if (refusal) view('refused', null, refusal.reason ?? null)
+    else if (approve) view('sending', credits)
+    else if (priced) view('priced', credits)
+    else view('pricing', null, own.filter((e) => e.event === 'error').at(-1)?.reason ?? null)
+  }
+  return out
+}
+
+/** Why there is no upscale of this take, or null when there can be one. The worker checks the file itself again. */
+export function upscaleProblem(p: { resolution?: string | null; provider: 'cli' | 'api' }): string | null {
+  if (/^(4k|2160p)$/i.test(p.resolution ?? '')) return 'This video is already 4K.'
+  if (p.provider === 'api') return 'Higgsfield upscales through the CLI only. Switch to CLI in the sidebar to use it.'
+  return null
+}

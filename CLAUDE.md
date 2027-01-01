@@ -128,6 +128,10 @@ Run `/project-log` at the start of a session, or read directly:
   appends one `add` op to the *target's* `INDEX_OPS.jsonl`; the target's worker numbers it with its
   own code and files it. The source is only read. An entity whose name the target already has is
   left out, never doubled.
+- **Upscale never generates.** The Upscale button on Review sends the take's own video to
+  Higgsfield's upscaler (CLI only; `worker/lib/upscale.mjs`): `upscale.price`, then
+  `upscale.approve` at the price shown. The result is a job with `upscale` on it and its own take on
+  Review. It is not a final of its draft, and it is never regenerated: regenerate the take it came from.
 - **Nothing is deleted from the index.** Retiring keeps an entity's number and files. Archiving a
   look moves it to `09_OUTPUT/_archive/` with its registry row saved, so it can be restored.
   Renaming changes the ID wording and the files, never the number.
