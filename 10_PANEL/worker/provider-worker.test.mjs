@@ -520,3 +520,33 @@ test('an API draft is a real draft, and accepting it renders that same draft at 
     assert.equal(s.sidecar(row.hf_job_id).convertedFrom, hf)
   } finally { await s.close() }
 })
+
+test('accepting an API draft at 4k finishes that same draft in 4k', async () => {
+  const s = await sandbox([job('J-DR4', 'api', { model: 'seedance_2_5', stage: 'draft', params: { duration: 5, resolution: '480p' } })])
+  try {
+    await s.run()
+    const [draft] = s.posts()
+    assert.equal(draft.body.draft, true)
+    assert.equal(draft.body.resolution, '480p')
+    const hf = s.ledger()[0].hf_job_id
+    const side = s.sidecar(hf)
+    assert.equal(side.hfDraft, true)
+    const days = (Date.parse(side.draftExpiresAt) - Date.now()) / 86400e3
+    assert.ok(days > 6.9 && days <= 7, String(days))
+
+    fs.appendFileSync(path.join(s.root, '00_PROJECT/review/REVIEW_LOG.jsonl'), JSON.stringify({
+      id: 'rev_1', ts: new Date().toISOString(), reviewer: 't', machine: 'test-a', provider: 'api', verdict: 'accepted', finalResolution: '4k', notes: '', tags: [],
+      candidate: `09_OUTPUT/_staging/${hf}/${side.candidates[0].file}`, jobId: 'J-DR4', hfJobId: hf, target: side.target, variant: 'V01', take: 'T01', model: 'seedance_2_5',
+    }) + '\n')
+    await s.run()
+    await s.run()
+    const final = s.posts().at(-1)
+    assert.equal(s.posts().length, 2, 'one draft, one finish')
+    assert.match(final.path, /finalize-draft$/)
+    assert.deepEqual(final.body, { draft_id: hf, resolution: '4k' })
+    const row = s.ledger().at(-1)
+    assert.equal(row.state, 'GENERATED')
+    assert.equal(Number(row.cost_usd), 3.5, 'priced as 4k: 5 s at the stand-in rate')
+    assert.equal(s.sidecar(row.hf_job_id).convertedFrom, hf)
+  } finally { await s.close() }
+})

@@ -494,7 +494,7 @@ export async function getReviewContexts(
   const processedJobs = new Set((state?.processedJobs ?? []) as string[])
   const processedRequests = new Set((state?.processedRequests ?? []) as string[])
   const generatingJobs = await getGeneratingJobIds(pr, processedJobs)
-  const finalizeRequests = (await readJsonl<{ id: string; type?: string; jobId?: string }>(pr.P.jobRequests)).filter((r) => r?.type === 'finalize')
+  const finalizeRequests = (await readJsonl<{ id: string; type?: string; jobId?: string; resolution?: string }>(pr.P.jobRequests)).filter((r) => r?.type === 'finalize')
   // Jobs that ended without a take (every machine's state, merged), and why.
   const failedJobs = Object.fromEntries(
     Object.entries((state?.failedJobs ?? {}) as Record<string, { reason?: string }>).map(([id, f]) => [id, f?.reason ?? '']),
@@ -506,10 +506,11 @@ export async function getReviewContexts(
       .sort((a, b) => String(a.enqueuedAt ?? '').localeCompare(String(b.enqueuedAt ?? '')))
       .map((f, i): FinalOf => ({
         jobId: f.jobId, version: i + 1,
+        ...(typeof f.params?.resolution === 'string' && { resolution: f.params.resolution }),
         state: generatingJobs.has(f.jobId) ? 'generating' : !processedJobs.has(f.jobId) ? 'queued' : failedJobs[f.jobId] !== undefined ? 'failed' : 'done',
       }))
     const asked = finalizeRequests.filter((r) => r.jobId === jobId && !processedRequests.has(r.id))
-    return [...made, ...asked.map((_, i): FinalOf => ({ jobId: null, version: made.length + i + 1, state: 'requested' }))]
+    return [...made, ...asked.map((r, i): FinalOf => ({ jobId: null, version: made.length + i + 1, state: 'requested', ...(r.resolution && { resolution: r.resolution }) }))]
   }
   /** An attempt's staging record: a waiting take's is in hand, a decided one's job.json never left _staging. */
   const sidecarOf = async (jobId: string, hfJobId?: string | null): Promise<StagingSidecar | null> => {

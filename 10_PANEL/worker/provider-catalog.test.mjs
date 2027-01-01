@@ -44,7 +44,7 @@ test('the API catalogue holds the four models with the limits of their published
     assert.equal(m.api.fields.image_references, 'image_urls')
   }
   assert.deepEqual(Object.values(api.models).map((m) => m.refs.max), [10, 10, 9, 30])
-  assert.deepEqual(e('seedance_2_5').stages, { draft: '480p', final: '1080p', options: ['480p', '720p', '1080p'] })
+  assert.deepEqual(e('seedance_2_5').stages, { draft: '480p', final: '4k', options: ['480p', '720p', '1080p', '4k'] })
   const dur = (m) => e(m).params.find((p) => p.name === 'duration')
   assert.deepEqual([dur('seedance_2_5').min, dur('seedance_2_5').max, dur('seedance_2_0').max], [4, 30, 15])
 })
@@ -66,8 +66,17 @@ test('text only, with sound off', () => {
   assert.deepEqual([...off.warnings, ...off.errors], [])
 })
 
-test('4k on Seedance 2.5 is warned and gets the highest the API has, not its default', () => {
-  const out = mapParams(e('seedance_2_5'), { params: { ...job, resolution: '4k' }, cfg })
+test('Seedance 2.5 takes 4k when asked for it, and its usual final stays 1080p', () => {
+  const asked = mapParams(e('seedance_2_5'), { params: { ...job, resolution: '4k' }, stage: 'final', cfg })
+  assert.equal(asked.params.resolution, '4k')
+  assert.deepEqual([...asked.warnings, ...asked.errors], [])
+  assert.equal(mapParams(e('seedance_2_5'), { params: job, stage: 'final', cfg }).params.resolution, '1080p')
+})
+
+test('a resolution above what the API has is warned and gets the highest it has, not its default', () => {
+  const entry = structuredClone(e('seedance_2_5'))
+  entry.params.find((p) => p.name === 'resolution').enum = ['480p', '720p', '1080p']
+  const out = mapParams(entry, { params: { ...job, resolution: '4k' }, cfg })
   assert.equal(out.params.resolution, '1080p')
   assert.match(out.warnings.join('\n'), /takes resolution 480p \/ 720p \/ 1080p, not 4k; using 1080p/)
   assert.deepEqual(out.errors, [])

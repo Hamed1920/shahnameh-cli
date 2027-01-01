@@ -46,10 +46,11 @@ export async function requestFinalize(formData: FormData): Promise<{ ok: boolean
   const decisionId = String(formData.get('decisionId') ?? '').trim()
   const attemptNumber = Number(formData.get('attemptNumber')) || undefined
   const again = formData.get('again') === '1'
+  const resolution = String(formData.get('resolution') ?? '') || undefined
   const g = await gateMode(project, 'regen.spend')
   if (!g.ok) return { ok: false, error: g.error }
   const moved = providerMismatch(formData.get('shownProvider'))
   if (moved) return { ok: false, error: moved }
-  if (g.mode === 'propose') return proposeApproval(project, 'regen.spend', finalizeSummary({ jobId, provider: panelProvider() }), { op: 'finalize', provider: panelProvider(), jobId, decisionId, attemptNumber, again }, g.actor)
-  return doRequestFinalize(project, jobId, decisionId, g.actor, { attemptNumber, again })
+  if (g.mode === 'propose') return proposeApproval(project, 'regen.spend', finalizeSummary({ jobId, resolution, provider: panelProvider() }), { op: 'finalize', provider: panelProvider(), jobId, decisionId, attemptNumber, again, resolution }, g.actor)
+  return doRequestFinalize(project, jobId, decisionId, g.actor, { attemptNumber, again, resolution })
 }

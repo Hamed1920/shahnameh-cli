@@ -23,6 +23,8 @@ import type { Filing, QueueItem, RegenerateSource, RegenerationView, ReviewDecis
 
 export interface FollowUp {
   jobId: string
+  /** What it renders at, when its record says. */
+  resolution: string | null
   attempt: number
   stage: 'draft' | 'final' | null
   state: 'queued' | 'generating' | 'not-generated' | 'to-review' | 'accepted' | 'denied' | 'discarded'
@@ -74,7 +76,7 @@ export interface DecidedEntry {
   /** Whether its 1080p can be this very draft (lib/finalize.ts newGenerationNote). */
   draftInfo: DraftInfo
   /** When this take IS a 1080p: which version, and from which attempt of the plan (when it was sent from Review). */
-  finalOrigin: { version: number | null; fromAttempt: number | null; draftJobId: string | null } | null
+  finalOrigin: { resolution: string | null; version: number | null; fromAttempt: number | null; draftJobId: string | null } | null
   /** The accepted job as queued, for the Regenerate dialog. Null when the queue record is gone. */
   source: RegenerateSource | null
 }
@@ -247,6 +249,7 @@ export async function getDecidedEntries(pr: Project): Promise<DecidedEntry[]> {
           jobId: child.jobId,
           attempt: child.attempt ?? cs?.attempt ?? 1,
           stage: child.stage ?? null,
+          resolution: child.params?.resolution ?? null,
           state: !processedJobs.has(child.jobId)
             ? generating.has(child.jobId) ? 'generating' : 'queued'
             : !cs ? 'not-generated'
@@ -318,7 +321,7 @@ export async function getDecidedEntries(pr: Project): Promise<DecidedEntry[]> {
         }) === null,
         finalsMade,
         draftInfo: draftInfo(s),
-        finalOrigin: q && q.stage === 'final' ? { version: q.finalVersion ?? null, fromAttempt: q.fromAttempt ?? null, draftJobId: q.parentJobId ?? null } : null,
+        finalOrigin: q && q.stage === 'final' ? { resolution: q.params?.resolution ?? null, version: q.finalVersion ?? null, fromAttempt: q.fromAttempt ?? null, draftJobId: q.parentJobId ?? null } : null,
         finalizeCost: q ? prices.get(priceKey(q.model, { ...q.params, resolution: finalResolution })) ?? null : null,
         source,
       }

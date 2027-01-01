@@ -1,6 +1,6 @@
 import { Invalid } from './uploads'
 import {
-  aspectRatiosFor, durationOptions, extraParams, hasDraft, hasSound, isVideoModel, modelInfo, modelProblemOf, refLimit,
+  aspectRatiosFor, durationOptions, extraParams, finalResolutionsFor, hasDraft, hasSound, isVideoModel, modelInfo, modelProblemOf, refLimit,
 } from './models'
 
 /**
@@ -39,6 +39,12 @@ export function readGenerationForm(formData: FormData, cfg: Record<string, unkno
     if (hasDraft(model)) {
       const s = String(formData.get('stage') ?? '')
       stage = s === 'final' ? 'final' : s === 'draft' ? 'draft' : null
+      const resolution = String(formData.get('final_resolution') ?? '')
+      if (stage === 'final' && resolution) {
+        const offered = finalResolutionsFor(model, { videoDraftResolution: String(cfg.videoDraftResolution ?? '480p'), videoFinalResolution: String(cfg.videoFinalResolution ?? '1080p') })
+        if (!offered.includes(resolution)) throw new Invalid(`${model} finals render at ${offered.join(' or ')}, not ${resolution}.`)
+        params.resolution = resolution
+      }
     }
     const durations = durationOptions(model, (cfg.videoDurations as number[] | undefined) ?? [])
     const duration = Number(formData.get('duration') ?? '')

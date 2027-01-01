@@ -553,11 +553,13 @@ const HANDLERS = {
     // generating must have been confirmed as "another" (`again`), never come from a double click.
     const have = await finalsOf(queue, req.jobId, (id) => generatedAnywhere(id, state))
     if (have.pending && req.again !== true) fail(`${req.attemptNumber ? `attempt ${req.attemptNumber}` : 'this attempt'} already has a 1080p waiting or generating (${have.made} made); confirm "another 1080p" to make one more`)
-    if (dry) { await log(`DRY-RUN would send draft ${req.jobId} to 1080p`); return }
+    const entry = modelEntry(loadCatalog(provider), sidecar.model)
+    const finalRes = stageResolution(sidecar.model, 'final', cfg, provider, req.resolution)
+    // Never a cheaper or dearer final than the one confirmed.
+    if (req.resolution && finalRes !== req.resolution) fail(`${sidecar.model} has no ${req.resolution} here; it takes ${entry?.stages?.options.join(', ') ?? 'one resolution'}`)
+    if (dry) { await log(`DRY-RUN would send draft ${req.jobId} to ${finalRes ?? 'its own resolution'}`); return }
 
     const jobId = newJobId()
-    const finalRes = stageResolution(sidecar.model, 'final', cfg, provider)
-    const entry = modelEntry(loadCatalog(provider), sidecar.model)
     const { record, convert, reuse } = buildFinalJob({
       jobId, decision: {}, sidecar, refs: sidecar.refs ?? [], entry, cfg, params: { ...(sidecar.params ?? {}) }, finalRes,
       target: await currentShotId(sidecar.target), enqueuedBy: 'panel:finalize',
@@ -567,7 +569,7 @@ const HANDLERS = {
     })
     await appendJsonl(P.queue, { ...record, provider })
     await emit({ batchId: null, reqId: req.id, event: 'queued', jobIds: { [req.jobId]: jobId }, assigned: [], total: null })
-    await log(`FINALIZE ${req.jobId} -> ${jobId} (1080p v${have.made + 1}${req.attemptNumber ? `, from attempt ${req.attemptNumber}` : ''}) at ${finalRes ?? 'its own resolution'}${convert ? ' by finishing the draft itself (no new generation)' : reuse ? " as a new generation with the draft's exact prompt" : ''}`)
+    await log(`FINALIZE ${req.jobId} -> ${jobId} (final v${have.made + 1}${req.attemptNumber ? `, from attempt ${req.attemptNumber}` : ''}) at ${finalRes ?? 'its own resolution'}${convert ? ' by finishing the draft itself (no new generation)' : reuse ? " as a new generation with the draft's exact prompt" : ''}`)
   },
 
   /**

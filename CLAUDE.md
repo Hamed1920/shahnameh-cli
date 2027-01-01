@@ -221,8 +221,8 @@ unverified: `docs/reference/HIGGSFIELD-API.md`. The hard rules above apply to bo
   be cancelled.
 - **The API has its own catalogue**, the committed `worker/API_CATALOG.json`, built by
   `10_PANEL/scripts/build-api-catalog.mjs`. A model it lacks is refused ("switch to CLI"), never
-  swapped. Seedance 2.5 there stops at
-  1080p (2.0 reaches 4k). Its 480p drafts are real Higgsfield drafts (`draft: true`), finished as
+  swapped. Seedance 2.5 reaches 4k
+  on both. A final is 1080p (`videoFinalResolution`) unless 4k is chosen for it. Its 480p drafts are real Higgsfield drafts (`draft: true`), finished as
   themselves within seven days; API takes from before 2026-12-28 were ordinary 480p and are not.
 - **Never call the real API to test.** Use `scripts/stub-api.mjs` through
   `SHM_HIGGSFIELD_API_BASE` (loopback only); a sandbox (`SHM_HIGGSFIELD_JS` set) without it is

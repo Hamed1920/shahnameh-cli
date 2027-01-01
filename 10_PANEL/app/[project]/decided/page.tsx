@@ -19,6 +19,8 @@ import { sequencePage } from '../sequences/guard'
 import { cn } from '@/lib/cn'
 import { episodeLabel, episodesIn, shortEpisode, NO_EPISODE_LABEL, type EpisodeOption } from '@/lib/episodes'
 import { providerConfig } from '@/lib/finalize'
+import { finalResolutionsFor } from '@/lib/models'
+import { priceKey } from '@/lib/batch-rules'
 import { getCatalog, getEpisodes, getPriceTable, getShotMoveRequests, getWorkerConfig, panelProvider } from '@/lib/store'
 import type { RegenerateConfig } from '@/components/regenerate-button'
 
@@ -79,7 +81,7 @@ function FollowUpLine({ entry }: { entry: DecidedEntry }) {
   const o = entry.finalOrigin
   const origin = o ? (
     <p className="text-xs text-muted">
-      <Badge tone="good">1080p{o.version ? ` v${o.version}` : ''}</Badge>{' '}
+      <Badge tone="good">{o.resolution ?? '1080p'}{o.version ? ` v${o.version}` : ''}</Badge>{' '}
       {o.fromAttempt ? `from attempt ${o.fromAttempt}` : `of draft ${o.draftJobId ?? '?'}`}
     </p>
   ) : null
@@ -93,7 +95,7 @@ function FollowUpLine({ entry }: { entry: DecidedEntry }) {
           ? 'Regenerates once the worker applies this.'
           : 'No regeneration was queued (perhaps the attempt limit); the worker’s log on the Queue page says why.'
     } else if (entry.stage === 'draft' && entry.status === 'waiting') {
-      text = 'The 1080p final is queued once the worker applies this.'
+      text = `The ${d.finalResolution ?? '1080p'} final is queued once the worker applies this.`
     }
     return text ? <>{origin}<p className="text-xs text-muted">{text}</p></> : origin
   }
@@ -103,7 +105,7 @@ function FollowUpLine({ entry }: { entry: DecidedEntry }) {
     <>
       {origin}
       <p className="flex flex-wrap items-center gap-2 text-xs text-muted">
-        <span>{f.stage === 'final' && entry.stage === 'draft' ? (entry.finalsMade > 1 ? `1080p v${entry.finalsMade} (latest of ${entry.finalsMade})` : '1080p final') : `Attempt ${f.attempt}`}</span>
+        <span>{f.stage === 'final' && entry.stage === 'draft' ? (entry.finalsMade > 1 ? `${f.resolution ?? '1080p'} v${entry.finalsMade} (latest of ${entry.finalsMade})` : `${f.resolution ?? '1080p'} final`) : `Attempt ${f.attempt}`}</span>
         <Badge tone={s.tone}>{s.text}</Badge>
         <span className="font-mono text-[11px] text-faint">{f.jobId}</span>
       </p>
@@ -236,6 +238,15 @@ export default async function DecidedPage({ params, searchParams }: PageProps<'/
   }
   // Plain object: a Map does not survive the server -> client boundary.
   const prices = Object.fromEntries(priceTable)
+  // What Send offers a draft: the usual final, and 4k where the model has it, each at its last real price.
+  const finalChoices = (e: DecidedEntry) => {
+    const list = finalResolutionsFor(e.source?.model ?? e.decision.model, regenCfg)
+    return (list.length ? list : [regenCfg.videoFinalResolution]).map((resolution) => ({
+      resolution,
+      cost: resolution === regenCfg.videoFinalResolution ? e.finalizeCost
+        : e.source ? prices[priceKey(e.source.model, { ...e.source.params, resolution })] ?? null : null,
+    }))
+  }
   const accepted = entries.filter((e) => e.decision.verdict === 'accepted')
   const denied = entries.filter((e) => e.decision.verdict === 'denied')
   const discarded = entries.filter((e) => e.decision.verdict === 'discarded')
@@ -312,7 +323,7 @@ export default async function DecidedPage({ params, searchParams }: PageProps<'/
                   <DecisionDetails decision={e.decision} filings={e.filings} failed={e.failedReason ?? undefined} />
                   <Location entry={e} />
                   {e.canFinalize && (
-                    <FinalizeButton jobId={e.decision.jobId} decisionId={e.decision.id} cost={e.finalizeCost} draft={e.provider} info={e.draftInfo} made={e.finalsMade} resolution={regenCfg.videoFinalResolution} />
+                    <FinalizeButton jobId={e.decision.jobId} decisionId={e.decision.id} choices={finalChoices(e)} draft={e.provider} info={e.draftInfo} made={e.finalsMade} />
                   )}
                   {e.status === 'applied' && (
                     <RegenerateButton
@@ -356,7 +367,7 @@ export default async function DecidedPage({ params, searchParams }: PageProps<'/
                     <DecisionDetails decision={e.decision} filings={e.filings} failed={e.failedReason ?? undefined} />
                     <Location entry={e} />
                     {e.canFinalize && (
-                      <FinalizeButton jobId={e.decision.jobId} decisionId={e.decision.id} cost={e.finalizeCost} draft={e.provider} info={e.draftInfo} made={e.finalsMade} resolution={regenCfg.videoFinalResolution} />
+                      <FinalizeButton jobId={e.decision.jobId} decisionId={e.decision.id} choices={finalChoices(e)} draft={e.provider} info={e.draftInfo} made={e.finalsMade} />
                     )}
                   </div>
                 </Card>

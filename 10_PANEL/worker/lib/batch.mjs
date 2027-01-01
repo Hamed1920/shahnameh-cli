@@ -29,9 +29,11 @@ export const defaultImageModel = (cfg, provider = 'cli') => (provider === 'api' 
  * The resolution a video stage renders at for this model: the config's draft or
  * final resolution when the model offers it, else its lowest or highest. Null
  * for a model with no resolution steps (Kling 3.0, Veo), which has no draft stage.
+ * `asked` is a final resolution someone chose for this one job (4k, say); it stands when the model has it.
  */
-export function stageResolution(model, stage, cfg, provider = 'cli') {
+export function stageResolution(model, stage, cfg, provider = 'cli', asked = null) {
   const e = modelEntry(loadCatalog(provider), model)
+  if (stage === 'final' && asked && e?.stages?.options.includes(asked)) return asked
   if (!e) return stage === 'final' ? cfg.videoFinalResolution : cfg.videoDraftResolution
   if (!e.stages || !stage) return null
   const want = stage === 'final' ? cfg.videoFinalResolution : cfg.videoDraftResolution

@@ -34,7 +34,7 @@ if (cmd === 'model' && sub === 'get') {
 if (cmd === 'generate' && sub === 'cost') {
   const video = /^(seedance|kling|veo|wan|minimax|gemini_omni|grok_video)/.test(model)
   const res = args[args.indexOf('--resolution') + 1]
-  out({ credits: video ? (res === '1080p' ? 135 : 37.5) : 12 })
+  out({ credits: video ? (res === '4k' ? 270 : res === '1080p' ? 135 : 37.5) : 12 })
 }
 if (cmd === 'generate' && sub === 'create') {
   const video = /^(seedance|kling|veo|wan|minimax|gemini_omni|grok_video)/.test(model)

@@ -13,7 +13,7 @@
  *
  * PRICES ARE INVENTED. Only Muse's $0.01 per image is from the docs. They vary
  * with model, resolution and duration so that money code has something to add up:
- *   Seedance 2.5, per second: 480p 0.07, 720p 0.15, 1080p 0.34
+ *   Seedance 2.5, per second: 480p 0.07, 720p 0.15, 1080p 0.34, 4k 0.70
  *   Seedance 2.0, per second: 480p 0.06, 720p 0.12, 1080p 0.28, 4k 0.60
  *   Grok Image 2.0, per image: low 0.02, medium 0.05; 2k is twice that
  *   Muse Image 2.0, per image: 0.01
@@ -63,7 +63,7 @@ const VIDEO_ASPECTS = oneOf('16:9 4:3 1:1 3:4 9:16 21:9', '16:9')
 const BITRATE = oneOf('standard high', 'high')
 const MUSE_ASPECTS = oneOf('auto 1:1 16:9 9:16 4:3 3:4 3:2 2:3 4:5 5:4 21:9', '9:16')
 const RATES = {
-  'seedance-2.5': { '480p': 0.07, '720p': 0.15, '1080p': 0.34 },
+  'seedance-2.5': { '480p': 0.07, '720p': 0.15, '1080p': 0.34, '4k': 0.7 },
   'seedance-2.0': { '480p': 0.06, '720p': 0.12, '1080p': 0.28, '4k': 0.6 },
 }
 
@@ -98,7 +98,7 @@ const muse = (required, extra = {}) => ({
 })
 
 export const ENDPOINTS = {
-  ...seedance('2.5', { maxSeconds: 30, resolutions: '480p 720p 1080p', images: 30, clips: 10, audios: 10, total: 50, extra: { bitrate_mode: BITRATE, draft: bool } }),
+  ...seedance('2.5', { maxSeconds: 30, resolutions: '480p 720p 1080p 4k', images: 30, clips: 10, audios: 10, total: 50, extra: { bitrate_mode: BITRATE, draft: bool } }),
   '/bytedance/seedance-2.5/finalize-draft': {
     output: 'video', required: ['draft_id'], finishes: true, price: () => 0,
     fields: { draft_id: str({ min: 36, max: 36 }), resolution: oneOf('1080p 4k', '1080p'), bitrate_mode: BITRATE },
@@ -409,7 +409,7 @@ export async function startStubApi({
     // Only a draft made here with draft: true can be finished, as at Higgsfield.
     const draftOf = endpoint.finishes ? requests.get(body?.draft_id) : null
     if (endpoint.finishes && draftOf?.body?.draft !== true) return fail(400, 'Completed Seedance 2.5 draft not found')
-    if (isEstimate && endpoint.finishes) return send(200, { usd: ((draftOf.body.duration ?? 5) * RATES['seedance-2.5']['1080p']).toFixed(3) })
+    if (isEstimate && endpoint.finishes) return send(200, { usd: ((draftOf.body.duration ?? 5) * RATES['seedance-2.5'][body?.resolution ?? '1080p']).toFixed(3) })
 
     if (isEstimate) {
       const errors = needsJson() ?? validate(endpoint, body, ownUpload)

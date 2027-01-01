@@ -47,6 +47,6 @@ export function regenerateSummary(p: { jobId: string; decisionId?: string; provi
   return `Regenerate job ${p.jobId}${p.decisionId ? ` (decision ${p.decisionId})` : ''}${p.provider === 'api' ? ', through the Higgsfield API' : ''}`
 }
 
-export function finalizeSummary(p: { jobId: string; provider?: Provider }): string {
-  return `Send draft ${p.jobId} to 1080p${p.provider === 'api' ? ' through the Higgsfield API (a new generation, so it may differ from the draft)' : ''}`
+export function finalizeSummary(p: { jobId: string; resolution?: string; provider?: Provider }): string {
+  return `Send draft ${p.jobId} to ${p.resolution ?? '1080p'}${p.provider === 'api' ? ' through the Higgsfield API (a new generation, so it may differ from the draft)' : ''}`
 }

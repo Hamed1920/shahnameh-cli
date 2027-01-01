@@ -1140,7 +1140,7 @@ function draftExpiry(expiresAt) {
 async function enqueueFinal(decision, sidecar, refs) {
   const jobId = newJobId()
   const provider = providerOf(decision)
-  const finalRes = stageResolution(sidecar.model, 'final', cfg, provider)
+  const finalRes = stageResolution(sidecar.model, 'final', cfg, provider, decision.finalResolution)
   const params = paramsFor(decision, sidecar)
 
   // The approved draft is what was approved, so its final sends the very same text and images:
@@ -1199,7 +1199,8 @@ async function enqueueRevision(decision, sidecar, entities, refs, uploadTokens =
   const provider = providerOf(decision)
   if (sidecar.stage === 'final' && decision.regenStage === 'draft' && hasDraftStage(sidecar.model, provider)) stage = 'draft'
   const params = paramsFor(decision, sidecar)
-  const resolution = stage ? stageResolution(sidecar.model, stage, cfg, provider) : null
+  // Modify keeps the resolution the final had: a 4k sent back with changes is made again in 4k.
+  const resolution = stage ? stageResolution(sidecar.model, stage, cfg, provider, sidecar.stage === 'final' ? sidecar.params?.resolution : null) : null
   if (resolution) params.resolution = resolution
 
   await appendJsonl(P.queue, {

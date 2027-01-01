@@ -7,6 +7,7 @@ import { useShownProvider } from '@/components/catalog-sync'
 import { useProject } from '@/components/project-context'
 import { useToast } from '@/components/toast'
 import { Button } from '@/components/ui/button'
+import { Segmented } from '@/components/ui/segmented'
 import { Badge } from '@/components/ui/text'
 import { addAmounts, draftDeadline, estimateText, finalLabel, makeAnotherLabel, newGenerationNote, priceText, type DraftInfo } from '@/lib/finalize'
 import type { Amount, Provider } from '@/lib/money'
@@ -28,6 +29,7 @@ function useSendFinal(jobId: string, decisionId: string, resolution: string, mad
     fd.set('decisionId', decisionId)
     // Refused if the switch moved since this page showed its price (lib/job-requests.ts).
     fd.set('shownProvider', shown)
+    if (resolution) fd.set('resolution', resolution)
     if (attemptNumber) fd.set('attemptNumber', String(attemptNumber))
     // Pressing a button that says "another" is the confirmation the worker asks for when one is still on its way.
     if (made > 0) fd.set('again', '1')
@@ -35,7 +37,7 @@ function useSendFinal(jobId: string, decisionId: string, resolution: string, mad
     setBusy(false)
     if (!r.ok) { setError(r.error ?? 'Could not send that.'); return false }
     toaster.show({ tone: 'good', title: 'pending' in r && r.pending ? 'Sent to Hamed for approval' : `Sent to ${resolution}` })
-    onSent?.({ jobId: null, state: 'requested', version: made + 1 })
+    onSent?.({ jobId: null, state: 'requested', version: made + 1, resolution })
     return true
   }
   return { busy, error, send }
@@ -46,22 +48,25 @@ function useSendFinal(jobId: string, decisionId: string, resolution: string, mad
  * worker prices it and holds it under the spend ceiling. The draft is finished as itself where the model
  * allows, else generated again from its exact prompt and images, and says so (newGenerationNote).
  */
-export function FinalizeButton({ jobId, decisionId, cost, made = 0, resolution = '1080p', draft = 'cli', info = null }: {
+export function FinalizeButton({ jobId, decisionId, made = 0, choices, draft = 'cli', info = null }: {
   jobId: string
   decisionId: string
-  cost: Amount | null
+  /** What it can render at, the usual one first, each with its price. */
+  choices: { resolution: string; cost: Amount | null }[]
   /** What the draft was made with. */
   draft?: Provider
   info?: DraftInfo | null
   /** 1080p versions of this draft that exist already. */
   made?: number
-  resolution?: string
 }) {
+  const [chosen, setChosen] = useState(choices[0]?.resolution ?? '')
+  const { resolution, cost } = choices.find((c) => c.resolution === chosen) ?? choices[0] ?? { resolution: '1080p', cost: null }
   const [sent, setSent] = useState(false)
-  const note = newGenerationNote(useShownProvider(), draft, info, made)
+  const note = newGenerationNote(useShownProvider(), draft, info, made, undefined, resolution)
   const { busy, error, send } = useSendFinal(jobId, decisionId, resolution, made, null, () => setSent(true))
   return (
     <div className="flex flex-wrap items-center gap-2.5">
+      {!sent && <FinalResolutionChoice choices={choices.map((c) => c.resolution)} value={resolution} onChange={setChosen} />}
       <Button type="button" size="sm" tone="outline" pending={busy} pendingLabel="Sending" disabled={sent} onClick={send}>
         <Sparkles aria-hidden className="size-3.5" /> {sent ? `Sent to ${resolution}` : made > 0 ? `Make another ${resolution} (${made} already made)` : `Send to ${resolution}`}
       </Button>
@@ -78,6 +83,12 @@ export function FinalizeButton({ jobId, decisionId, cost, made = 0, resolution =
   )
 }
 
+/** 1080p or 4k, where the model has both. Nothing when there is no choice. */
+export function FinalResolutionChoice({ choices, value, onChange }: { choices: string[]; value: string; onChange: (resolution: string) => void }) {
+  if (choices.length < 2) return null
+  return <Segmented aria-label="Final resolution" value={value} onChange={onChange} options={choices.map((r) => [r, r] as const)} />
+}
+
 /** Until when an API draft's 1080p is this very video. Nothing for any other take. */
 export function DraftDeadline({ draft, info, made = 0, className }: { draft: Provider; info: DraftInfo | null; made?: number; className?: string }) {
   const d = draftDeadline(draft, info, made)
@@ -87,20 +98,23 @@ export function DraftDeadline({ draft, info, made = 0, className }: { draft: Pro
 }
 
 /** The attempt chosen for 1080p on Review, until it is confirmed or dropped. */
-export interface FinalPick { number: number; jobId: string; decisionId: string; cost: Amount | null; /** What the draft was made with. */ draft: Provider; info: DraftInfo; /** 1080p versions of this attempt that exist already. */ made: number }
+export interface FinalPick { number: number; jobId: string; decisionId: string; cost: Amount | null; /** What the draft was made with. */ draft: Provider; info: DraftInfo; /** 1080p versions of this attempt that exist already. */ made: number; /** What the attempt was made from, to price another resolution. */ model?: string; params?: Record<string, unknown> }
 
 /**
  * "Attempt 6 selected -> will be generated at 1080p": the unmistakable statement of what Confirm does,
  * on Review next to the video and again next to Accept.
  */
-export function FinalPickBanner({ pick, resolution = '1080p', onCancel, onSent, compact = false }: {
+export function FinalPickBanner({ pick, resolution = '1080p', choices = [], onResolution, onCancel, onSent, compact = false }: {
   pick: FinalPick
   resolution?: string
+  /** The resolutions the picked attempt can be sent to. */
+  choices?: string[]
+  onResolution: (resolution: string) => void
   onCancel: () => void
   onSent: (jobId: string, f: FinalOf) => void
   compact?: boolean
 }) {
-  const note = newGenerationNote(useShownProvider(), pick.draft, pick.info, pick.made)
+  const note = newGenerationNote(useShownProvider(), pick.draft, pick.info, pick.made, undefined, resolution)
   const { busy, error, send } = useSendFinal(pick.jobId, pick.decisionId, resolution, pick.made, pick.number, (f) => onSent(pick.jobId, f))
   return (
     <div className="space-y-2 rounded-lg border border-accent/50 bg-accent/[0.08] px-3.5 py-2.5 text-[13px]" role="status">
@@ -113,6 +127,7 @@ export function FinalPickBanner({ pick, resolution = '1080p', onCancel, onSent, 
       {note && <p className="text-xs leading-relaxed text-muted">{note}</p>}
       {!compact && (
         <div className="flex flex-wrap items-center gap-2">
+          <FinalResolutionChoice choices={choices} value={resolution} onChange={onResolution} />
           <Button type="button" size="sm" tone="accent" pending={busy} pendingLabel="Sending" onClick={send}>
             <Sparkles aria-hidden className="size-3.5" /> Confirm: {makeAnotherLabel(pick.number, pick.made, resolution)} {pick.cost ? `· ~${priceText(pick.cost)}` : ''}
           </Button>
@@ -155,13 +170,13 @@ export function FinalTarget({ thisNumber, thisCost, thisDraft = 'cli', thisInfo 
   /** Another attempt selected on this page and not sent yet. */
   pick: FinalPick | null
   /** Another attempt whose 1080p is sent (just now, or earlier). */
-  other: { number: number; jobId: string | null; state: FinalOf['state']; version: number } | null
+  other: { number: number; jobId: string | null; state: FinalOf['state']; version: number; resolution?: string } | null
   resolution?: string
   onCancel: () => void
   onSent: (jobId: string, f: FinalOf) => void
 }) {
   const next = useShownProvider()
-  const note = pick ? newGenerationNote(next, pick.draft, pick.info, pick.made) : newGenerationNote(next, thisDraft, thisInfo, thisMade)
+  const note = pick ? newGenerationNote(next, pick.draft, pick.info, pick.made, undefined, resolution) : newGenerationNote(next, thisDraft, thisInfo, thisMade, undefined, resolution)
   const { busy, error, send } = useSendFinal(pick?.jobId ?? '', pick?.decisionId ?? '', resolution, pick?.made ?? 0, pick?.number ?? null, (f) => pick && onSent(pick.jobId, f))
   const otherNumber = other?.number ?? pick?.number ?? null
   const total = addAmounts(pick?.cost ?? thisCost, thisCost)
@@ -181,7 +196,7 @@ export function FinalTarget({ thisNumber, thisCost, thisDraft = 'cli', thisInfo 
         </>
       ) : other ? (
         <p>
-          Attempt {other.number} → {resolution} v{other.version}: <strong>{other.state}</strong>{other.jobId ? ` (${other.jobId})` : ''}.{' '}
+          Attempt {other.number} → {other.resolution ?? resolution} v{other.version}: <strong>{other.state}</strong>{other.jobId ? ` (${other.jobId})` : ''}.{' '}
           {queuesThis ? '' : `Only this attempt is generated at ${resolution}.`}
         </p>
       ) : (

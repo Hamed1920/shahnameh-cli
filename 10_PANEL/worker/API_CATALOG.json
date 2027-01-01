@@ -1,7 +1,7 @@
 {
  "_comment": "Written by scripts/build-api-catalog.mjs from the public Higgsfield API docs. Do not edit by hand; run the script again. The worker never writes it.",
  "provider": "api",
- "fetchedAt": "2026-12-28T11:16:47.306Z",
+ "fetchedAt": "2027-01-01T11:46:55.606Z",
  "index": "https://docs.higgsfield.ai/docs/llms.txt",
  "models": {
   "grok_image_2_0": {
@@ -453,7 +453,8 @@
      "enum": [
       "480p",
       "720p",
-      "1080p"
+      "1080p",
+      "4k"
      ]
     },
     {
@@ -493,11 +494,12 @@
    },
    "stages": {
     "draft": "480p",
-    "final": "1080p",
+    "final": "4k",
     "options": [
      "480p",
      "720p",
-     "1080p"
+     "1080p",
+     "4k"
     ]
    },
    "api": {
@@ -549,6 +551,8 @@
     "sources": [
      "https://docs.higgsfield.ai/docs/models/seedance-2-5/text-to-video.md",
      "https://docs.higgsfield.ai/docs/models/seedance-2-5/reference-to-video.md",
+     "https://open.higgsfield.ai/models/bytedance/seedance-2.5/text-to-video/api-reference",
+     "https://open.higgsfield.ai/models/bytedance/seedance-2.5/reference-to-video/api-reference",
      "https://open.higgsfield.ai/models/bytedance/seedance-2.5/finalize-draft/api-reference"
     ]
    }

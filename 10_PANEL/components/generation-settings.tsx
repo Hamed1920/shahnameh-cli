@@ -12,7 +12,7 @@ import { priceKey } from '@/lib/batch-rules'
 import { cn } from '@/lib/cn'
 import { formatAmount, type Amount } from '@/lib/money'
 import {
-  aspectRatiosFor, clampDuration, durationOptions, extraParams, hasDraft, hasSound, isVideoModel, modelInfo, stageResolutionFor, type ModelParam,
+  aspectRatiosFor, clampDuration, durationOptions, extraParams, finalResolutionsFor, hasDraft, hasSound, isVideoModel, modelInfo, stageResolutionFor, type ModelParam,
 } from '@/lib/models'
 import type { CatalogEntity } from '@/lib/types'
 
@@ -33,6 +33,8 @@ export interface GenerationSettingsValue {
   variant: string
   aspect: string
   stage: 'draft' | 'final'
+  /** What a final renders at; '' is the usual resolution. Only a model with more than one offers the choice. */
+  finalResolution: string
   duration: string
   sound: boolean
   /** The model's own settings (Kling's mode, Nano Banana's resolution, ...), as strings. */
@@ -118,6 +120,14 @@ export function ModelParamFields({ model, value, onChange }: {
   )
 }
 
+/** Put the final's resolution on a form, always outright: a take that was 4k must not stay 4k when 1080p is chosen. */
+export function setFinalResolution(fd: FormData, v: GenerationSettingsValue, cfg: GenerationConfig) {
+  if (v.stage !== 'final') return
+  const offered = finalResolutionsFor(v.model, cfg)
+  const r = offered.includes(v.finalResolution) ? v.finalResolution : offered[0]
+  if (r) fd.set('final_resolution', r)
+}
+
 /** Settings as a queued job carries them, with the config's first choices where the job is silent. */
 export function settingsFrom(
   job: { refs?: string[]; model?: string; variant?: string; stage?: 'draft' | 'final' | null; params?: Record<string, unknown> } | null,
@@ -129,6 +139,7 @@ export function settingsFrom(
     variant: job?.variant ?? 'V01',
     aspect: String(job?.params?.aspect_ratio ?? cfg.aspectRatios[0] ?? '16:9'),
     stage: job?.stage ?? 'draft',
+    finalResolution: job?.stage === 'final' ? String(job.params?.resolution ?? '') : '',
     duration: String(job?.params?.duration ?? clampDuration(job?.model, 15, cfg.videoDurations) ?? 15),
     sound: job ? String(job.params?.generate_audio) !== 'false' : true,
     extra: extraFrom(job?.model ?? '', job?.params),
@@ -136,7 +147,8 @@ export function settingsFrom(
 }
 
 /**
- * The two qualities a video can render at, side by side and priced.
+ * The qualities a video can render at, side by side and priced: draft, final, and a final above the
+ * usual one (4k) where the model has it.
  *
  * `stage` is what the worker reads; it moves `params.resolution` with it
  * (worker/lib/job-requests.mjs), so this is the cost control rather than a
@@ -148,10 +160,11 @@ export function settingsFrom(
  * of guessing at it.
  */
 function QualityToggle({
-  value, onChange, cfg, model, duration, sound, prices,
+  value, finalResolution, onChange, cfg, model, duration, sound, prices,
 }: {
   value: 'draft' | 'final'
-  onChange: (stage: 'draft' | 'final') => void
+  finalResolution: string
+  onChange: (stage: 'draft' | 'final', finalResolution: string) => void
   cfg: GenerationConfig
   model: string
   duration: string
@@ -161,23 +174,26 @@ function QualityToggle({
   const shown = useShownProvider()
   // Higgsfield's own draft mode: the accepted draft itself becomes the final.
   const hasDrafts = Boolean(modelInfo(model)?.params.some((p) => p.name === 'draft_job_id'))
+  const offered = finalResolutionsFor(model, cfg)
+  const finals = offered.length ? offered : [cfg.videoFinalResolution]
   const options = [
     { stage: 'draft' as const, label: 'Draft', resolution: stageResolutionFor(model, 'draft', cfg) ?? cfg.videoDraftResolution },
-    { stage: 'final' as const, label: 'Final', resolution: stageResolutionFor(model, 'final', cfg) ?? cfg.videoFinalResolution },
+    ...finals.map((resolution) => ({ stage: 'final' as const, label: 'Final', resolution })),
   ]
+  const chosen = finals.includes(finalResolution) ? finalResolution : finals[0]
   return (
     <div className="space-y-1.5">
       <span className="block text-[12.5px] text-muted">Quality</span>
-      <div className="grid grid-cols-2 gap-2">
+      <div className={cn('grid gap-2', options.length > 2 ? 'grid-cols-3' : 'grid-cols-2')}>
         {options.map((o) => {
           const price = prices?.[priceKey(model, { resolution: o.resolution, duration, generate_audio: sound })]
-          const on = value === o.stage
+          const on = value === o.stage && (o.stage === 'draft' || o.resolution === chosen)
           return (
             <button
-              key={o.stage}
+              key={`${o.stage}-${o.resolution}`}
               type="button"
               aria-pressed={on}
-              onClick={() => onChange(o.stage)}
+              onClick={() => onChange(o.stage, o.stage === 'final' && o.resolution !== finals[0] ? o.resolution : '')}
               className={cn(
                 'focus-ring cursor-pointer rounded-lg border px-3 py-2.5 text-left transition',
                 on ? 'border-accent bg-accent/8' : 'border-edge hover:border-edge-strong',
@@ -195,7 +211,7 @@ function QualityToggle({
         })}
       </div>
       <p className="text-[11.5px] leading-relaxed text-faint">
-        A draft you accept is re-run at {options[1].resolution} on its own, so the final is only paid for once it is
+        A draft you accept is re-run at {finals[0]} on its own{finals.length > 1 && ` (or ${finals.slice(1).join(' or ')}, chosen on Review)`}, so the final is only paid for once it is
         worth having.{shown === 'api' && !hasDrafts && ' Through the API the final is a new generation and may differ from the draft.'}
         {shown === 'api' && hasDrafts && ' The final is this same draft at full quality if you send it within 7 days of making it. After 7 days, or for a second final of the same draft, it is made from scratch and may look different.'}
       </p>
@@ -223,7 +239,7 @@ export function GenerationSettings({
   /** False where the dialog shows references itself, as thumbnails (Regenerate). */
   showRefs?: boolean
 }) {
-  const { refs, model, variant, aspect, stage, duration, sound, extra } = value
+  const { refs, model, variant, aspect, stage, finalResolution, duration, sound, extra } = value
   const aspects = aspectRatiosFor(model, cfg.aspectRatios)
   const durations = durationOptions(model, cfg.videoDurations)
   const refName = (token: string) => {
@@ -289,7 +305,8 @@ export function GenerationSettings({
           {hasDraft(model) && (
             <QualityToggle
               value={stage}
-              onChange={(stage) => onChange({ stage })}
+              finalResolution={finalResolution}
+              onChange={(stage, finalResolution) => onChange({ stage, finalResolution })}
               cfg={cfg}
               model={model}
               duration={duration}

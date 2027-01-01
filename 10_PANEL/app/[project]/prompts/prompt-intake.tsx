@@ -30,7 +30,7 @@ import { ReferenceStudio, type StudioTarget } from '@/components/reference-studi
 import { groupOf, type Place } from '@/lib/ref-slots'
 import { ModelPicker } from '@/components/model-picker'
 import { ModelParamFields, extraFor } from '@/components/generation-settings'
-import { aspectRatiosFor, clampDuration, durationOptions, hasDraft, hasSound, modelInfo, modelLabel, refLimit, stageResolutionFor } from '@/lib/models'
+import { aspectRatiosFor, clampDuration, durationOptions, finalResolutionsFor, hasDraft, hasSound, modelInfo, modelLabel, refLimit, stageResolutionFor } from '@/lib/models'
 import { targetCandidates } from '@/lib/ref-suggest'
 import { useAssetUrls, useProject } from '@/components/project-context'
 import { episodeLabel, shortEpisode, type EpisodeInfo } from '@/lib/episodes'
@@ -673,6 +673,7 @@ export function PromptIntake({ catalog, cfg, knownShots, recentRefs, episodes }:
                         model: m,
                         aspect_ratio: a.includes(defaults.aspect_ratio) ? defaults.aspect_ratio : a[0] ?? defaults.aspect_ratio,
                         duration: d ?? defaults.duration,
+                        finalResolution: undefined,
                         extra: extraFor(m, defaults.extra ?? {}),
                       })
                     }}
@@ -698,10 +699,17 @@ export function PromptIntake({ catalog, cfg, knownShots, recentRefs, episodes }:
                     {hasDraft(defaults.model) && (
                     <Field label="First render" hint={defaults.stage === 'draft'
                       ? `Cheap ${stageResolutionFor(defaults.model, 'draft', cfg)}; approving it buys the ${stageResolutionFor(defaults.model, 'final', cfg)} final.`
-                      : `Straight to ${stageResolutionFor(defaults.model, 'final', cfg)}. Costs more per take.`}>
-                      <Select value={defaults.stage} onChange={(e) => setDefaults({ ...defaults, stage: e.target.value as 'draft' | 'final' })}>
+                      : `Straight to ${defaults.finalResolution ?? stageResolutionFor(defaults.model, 'final', cfg)}. Costs more per take.`}>
+                      <Select
+                        value={defaults.stage === 'final' ? defaults.finalResolution ?? 'final' : 'draft'}
+                        onChange={(e) => {
+                          const v = e.target.value
+                          setDefaults({ ...defaults, stage: v === 'draft' ? 'draft' : 'final', finalResolution: v === 'draft' || v === 'final' ? undefined : v })
+                        }}
+                      >
                         <option value="draft">draft</option>
                         <option value="final">final</option>
+                        {finalResolutionsFor(defaults.model, cfg).slice(1).map((r) => <option key={r} value={r}>final {r}</option>)}
                       </Select>
                     </Field>
                     )}

@@ -38,8 +38,8 @@ All under `https://docs.higgsfield.ai/docs/`; add `.md` to a page for its plain 
 | Money | plan credits | US dollars from a prepaid balance (funds expire a year after they are added) |
 | Price before spending | `generate cost` | `POST /estimate/<endpoint>`, same body, answers `{"usd":"0.094"}` |
 | Models | fetched from `model list` into `MODEL_CATALOG.json` | the committed `API_CATALOG.json`; no model-list endpoint is used |
-| Seedance 2.5 | up to 4k | 480p, 720p, 1080p |
-| Seedance 2.5 draft finished at 1080p | yes | yes, within seven days (see **Seedance 2.5 drafts**) |
+| Seedance 2.5 | up to 4k | up to 4k |
+| Seedance 2.5 draft finished at 1080p or 4k | yes | yes, within seven days (see **Seedance 2.5 drafts**) |
 | Nano Banana, Seedream, Veo, Gemini | yes | no page in the public docs |
 | Balance | `account status` | no balance endpoint documented; `GET /models/usage` gives estimated usage only |
 | Local reference files | the CLI uploads them | upload first, send the URL |
@@ -166,7 +166,7 @@ lists are sent.
 |---|---|---|---|---|
 | `prompt` | required for text | required for text | required | required |
 | `duration` | 4–30, default 5 | 4–15, default 5 | | |
-| `resolution` | 480p 720p 1080p | 480p 720p 1080p 4k | 1k 2k | 1k 2k |
+| `resolution` | 480p 720p 1080p 4k | 480p 720p 1080p 4k | 1k 2k | 1k 2k |
 | `aspect_ratio` | 16:9 4:3 1:1 3:4 9:16 21:9 | same | auto and nine others | auto and ten others, default 9:16 |
 | `generate_audio` | default true | default true | | |
 | `bitrate_mode` | standard or high, default **high** | | | |
@@ -176,9 +176,17 @@ lists are sent.
 | `audio_urls` | up to 10 | up to 3, never alone | | |
 
 Seedance 2.5 takes at most 50 reference items in all; its text endpoint also has `output_format`
-(mp4 or mov), and 2.0 can use `4k` here. Also documented and not used: Seedance
+(mp4 or mov). Also documented and not used: Seedance
 `image-to-video` (`image_url`, `end_image_url`), 2.5 `video-edit` and `video-extend`, and many
 other video and image families. Adding one is data in the catalogue plus its schema check.
+
+### Seedance 2.5 in 4k
+
+Read on 2027-01-01. The model's pages on `open.higgsfield.ai/models/bytedance/seedance-2.5/` list `4k`
+for both generation endpoints and for finishing a draft, at $1.1052 per second ($1.2309 with a video
+reference), against $0.6518 and $0.7858 at 1080p. The schemas on `docs.higgsfield.ai` still stop at
+`1080p`, so `build-api-catalog.mjs` reads the resolutions from the first. No 4k has been made with a
+real key yet; if the API refuses it, the price check before the job says so and nothing is bought.
 
 ### Seedance 2.5 drafts
 
@@ -188,8 +196,9 @@ The `docs.higgsfield.ai` pages did not mention it that day, so check both before
 - `draft: true` on a generation endpoint makes a real draft: always 480p, mp4, standard bitrate. Same
   price per second as an ordinary 480p. **Without it a 480p is an ordinary video and can never be finished.**
 - `POST /bytedance/seedance-2.5/finalize-draft` with `{ draft_id, resolution }` renders that same draft
-  (`draft_id` is the draft's `request_id`; `1080p` or `4k`; the worker asks for 1080p). Prompt,
-  references, sound, aspect ratio and length are the draft's. Priced like a 1080p generation of that length.
+  (`draft_id` is the draft's `request_id`; `1080p` or `4k`; the worker asks for 1080p unless 4k was chosen). Prompt,
+  references, sound, aspect ratio and length are the draft's. Priced like a new
+  generation of that length at that resolution.
 - Same account, a completed draft, and within seven days or before its `expires_at`, whichever is first
   (`draftExpiresAt` in the take's `job.json`). Later than that, a 1080p is a new generation.
 - Not for US accounts, according to Higgsfield's changelog.

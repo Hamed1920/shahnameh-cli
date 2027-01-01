@@ -259,12 +259,15 @@ export function toJobInput(row: DraftRow, defaults: BatchDefaults, code?: string
       params[k] = /integer|number/.test(String(p.type ?? '')) ? Number(v) : String(p.type ?? '').startsWith('boolean') ? v === 'true' : v
     }
   }
+  const stage = video && hasDraft(model) ? (row.stage || defaults.stage) : null
+  if (stage === 'final' && model === defaults.model && defaults.finalResolution && info?.stages?.options.includes(defaults.finalResolution)) {
+    params.resolution = defaults.finalResolution
+  }
   for (const [k, v] of Object.entries(row.params)) {
     if (k === 'generate_audio') params[k] = String(v) === 'true'
     else if (k === 'duration') params[k] = Number(v) || v
     else params[k] = v
   }
-  const stage = video && hasDraft(model) ? (row.stage || defaults.stage) : null
   return {
     key: row.key,
     label: row.label.trim() || null,

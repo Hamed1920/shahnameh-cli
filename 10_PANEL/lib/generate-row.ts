@@ -51,7 +51,7 @@ export function buildGenerateRow(
       const resolution = form.stage ? stageResolutionFor(model, stage, {
         videoDraftResolution: String(cfg.videoDraftResolution), videoFinalResolution: String(cfg.videoFinalResolution),
       }) : null
-      if (resolution) params.resolution = resolution
+      if (resolution) params.resolution ??= resolution
     }
 
     const job: BatchJobInput = {

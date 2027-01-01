@@ -24,6 +24,11 @@ test('versions: labels, summary, and the confirm wording', () => {
   assert.equal(finalLabel({ state: 'done', version: 2 }), '1080p v2 done')
   assert.equal(finalsSummary([]), '')
   assert.equal(finalsSummary([{ version: 1, state: 'done' }, { version: 2, state: 'generating' }]), '1080p v1 done, v2 generating')
+  assert.equal(
+    finalsSummary([{ version: 1, state: 'done', resolution: '1080p' }, { version: 2, state: 'generating', resolution: '4k' }]),
+    '1080p v1 done, 4k v2 generating',
+  )
+  assert.equal(finalLabel({ state: 'done', version: 2, resolution: '4k' }), '4k v2 done')
   assert.equal(makeAnotherLabel(6, 1), 'Make another 1080p of attempt 6 (1 already made)')
   assert.equal(makeAnotherLabel(6, 0), 'Send attempt 6 to 1080p')
 })

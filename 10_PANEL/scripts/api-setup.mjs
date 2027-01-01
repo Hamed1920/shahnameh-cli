@@ -83,6 +83,7 @@ async function prices(provider) {
   const asks = [
     ['Seedance 2.5, 15 s, 480p draft', 'seedance_2_5', { duration: 15, resolution: '480p' }],
     ['Seedance 2.5, 15 s, 1080p', 'seedance_2_5', { duration: 15, resolution: '1080p' }],
+    ['Seedance 2.5, 15 s, 4k', 'seedance_2_5', { duration: 15, resolution: '4k' }],
   ]
   return Promise.all(asks.map(async ([label, model, params]) => {
     const r = await provider.estimate(model, { prompt: 'a quiet hall', aspect_ratio: '16:9', ...params }, { entry: models[model] })

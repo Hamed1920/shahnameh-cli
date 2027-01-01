@@ -29,7 +29,7 @@ const DOCS = 'https://docs.higgsfield.ai/docs'
 // Which page describes which workflow. The ids are the CLI's, so a job's model means the same on both.
 // Grok has one endpoint for both: it edits when images are attached.
 const MODELS = [
-  { id: 'seedance_2_5', name: 'Seedance 2.5', type: 'video', text: 'seedance-2-5/text-to-video', refs: 'seedance-2-5/reference-to-video', finalize: 'bytedance/seedance-2.5/finalize-draft' },
+  { id: 'seedance_2_5', name: 'Seedance 2.5', type: 'video', text: 'seedance-2-5/text-to-video', refs: 'seedance-2-5/reference-to-video', finalize: 'bytedance/seedance-2.5/finalize-draft', resolutionsFrom: 'bytedance/seedance-2.5' },
   { id: 'seedance_2_0', name: 'Seedance 2.0', type: 'video', text: 'seedance-2/text-to-video', refs: 'seedance-2/reference-to-video' },
   { id: 'grok_image_2_0', name: 'Grok Image 2.0', type: 'image', text: 'grok-image-2/generate-and-edit', refs: 'grok-image-2/generate-and-edit' },
   { id: 'muse_image_2_0', name: 'Muse Image 2.0', type: 'image', text: 'muse-image-2-0/text-to-image', refs: 'muse-image-2-0/edit' },
@@ -67,18 +67,38 @@ async function fetchPage(slug) {
  * what is relied on here, and the build stops if it no longer says it.
  */
 async function fetchFinalize(id, endpoints) {
-  const url = `https://open.higgsfield.ai/models/${id}/api-reference`
-  const res = await fetch(url, { signal: AbortSignal.timeout(30_000) })
-  if (!res.ok) throw new Error(`${url} answered ${res.status}`)
-  const text = (await res.text()).replace(/<script[\s\S]*?<\/script>/g, ' ').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ')
+  const { url, text } = await fetchOpenPage(id)
   const drafts = text.slice(text.lastIndexOf('Supported draft endpoints'))
   for (const [what, ok] of [
     ['the finalize endpoint', text.includes(`https://api.higgsfield.ai/${id}`)],
     ['draft_id', /\bdraft_id string/.test(text)],
     ['draft: true', text.includes('draft: true')],
+    ['1080p and 4k', /supports 1080p and 4k/i.test(text)],
     ...endpoints.map((p) => [`drafts on ${p}`, drafts.includes(p.replace(/^\//, ''))]),
   ]) if (!ok) throw new Error(`${url} no longer states ${what}`)
   return { url, path: `/${id}`, idField: 'draft_id' }
+}
+
+/** A page of open.higgsfield.ai as plain text. */
+async function fetchOpenPage(id) {
+  const url = `https://open.higgsfield.ai/models/${id}/api-reference`
+  const res = await fetch(url, { signal: AbortSignal.timeout(30_000) })
+  if (!res.ok) throw new Error(`${url} answered ${res.status}`)
+  return { url, text: (await res.text()).replace(/<script[\s\S]*?<\/script>/g, ' ').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ') }
+}
+
+/**
+ * The resolutions of a model whose schema on docs.higgsfield.ai is behind its own page: Seedance 2.5 got
+ * 4k there first (seen 2027-01-01). Only ever adds to the schema's list, and the build stops if the page
+ * no longer states a list that holds all of it.
+ */
+async function widenResolutions(page, base) {
+  const { url, text } = await fetchOpenPage(`${base}/${page.path.split('/').at(-1)}`)
+  const stated = text.match(/\bresolution string .{0,40}?Options: ([0-9a-z, ]+)\./)?.[1].split(',').map((v) => v.trim())
+  const listed = page.schema.properties.resolution?.enum ?? []
+  if (!stated || !listed.every((v) => stated.includes(v))) throw new Error(`${url} no longer states the resolutions`)
+  page.schema.properties.resolution.enum = stated
+  return url
 }
 
 /** Names any branch of an if/else chain requires: what can satisfy "attach at least one of these". */
@@ -105,7 +125,7 @@ function mergeParam(name, props, required) {
   }
 }
 
-function buildEntry(model, text, refs, cliName, finalize = null) {
+function buildEntry(model, text, refs, cliName, finalize = null, openPages = []) {
   const textProps = text.schema.properties
   const refProps = refs.schema.properties
   const apiNames = [...new Set([...Object.keys(textProps), ...Object.keys(refProps)])]
@@ -158,7 +178,7 @@ function buildEntry(model, text, refs, cliName, finalize = null) {
       limits,
       // Some reference endpoints take audio only beside a picture or a video.
       ...(either.length && 'audio_urls' in refProps && !either.includes('audio_urls') && { audioNeedsVisual: true }),
-      sources: [...new Set([text.url, refs.url, ...(finalize ? [finalize.url] : [])])],
+      sources: [...new Set([text.url, refs.url, ...openPages, ...(finalize ? [finalize.url] : [])])],
     },
   }
 }
@@ -168,8 +188,9 @@ async function main() {
   const models = {}
   for (const m of [...MODELS].sort((a, b) => a.id.localeCompare(b.id))) {
     const [text, refs] = await Promise.all([fetchPage(m.text), fetchPage(m.refs)])
+    const openPages = m.resolutionsFrom ? await Promise.all([text, refs].map((p) => widenResolutions(p, m.resolutionsFrom))) : []
     const finalize = m.finalize ? await fetchFinalize(m.finalize, [text.path, refs.path]) : null
-    const entry = buildEntry(m, text, refs, cli.models?.[m.id]?.display_name, finalize)
+    const entry = buildEntry(m, text, refs, cli.models?.[m.id]?.display_name, finalize, openPages)
     if (!entry.usable) throw new Error(`${m.id} came out unusable: ${entry.why}`)
     models[m.id] = entry
   }

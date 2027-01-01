@@ -241,7 +241,7 @@ export default async function QueuePage({ params }: PageProps<'/[project]/queue'
                           <span className="font-medium text-fg">{q.jobId}</span>
                           {q.stage === 'final' && (
                             <Badge tone="good" className="ml-2">
-                              1080p{q.finalVersion ? ` v${q.finalVersion}` : ''} · {q.fromAttempt ? `from attempt ${q.fromAttempt}` : `of draft ${q.parentJobId ?? '?'}`}
+                              {q.params?.resolution ?? '1080p'}{q.finalVersion ? ` v${q.finalVersion}` : ''} · {q.fromAttempt ? `from attempt ${q.fromAttempt}` : `of draft ${q.parentJobId ?? '?'}`}
                             </Badge>
                           )}
                           {recordProvider(q) === 'api' && (

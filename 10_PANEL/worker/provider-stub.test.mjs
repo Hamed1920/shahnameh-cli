@@ -118,7 +118,7 @@ test('the upload PUT is refused with credentials or a missing header', async () 
 test('bodies are checked as strictly as the real schemas', async () => {
   const https = (n) => Array.from({ length: n }, (_, i) => `https://example.com/${i}.jpg`)
   const refused = [
-    [T2V, {}], [T2V, { prompt: '  ' }], [T2V, { prompt: 'x', sound: 'on' }], [T2V, { prompt: 'x', resolution: '4k' }],
+    [T2V, {}], [T2V, { prompt: '  ' }], [T2V, { prompt: 'x', sound: 'on' }], [T2V, { prompt: 'x', resolution: '8k' }],
     [T2V, { prompt: 'x', duration: 31 }], [T2V, { prompt: 'x', duration: '5' }], [T2V, { prompt: 'x', generate_audio: 'true' }],
     [T2V, { prompt: 'x', image_urls: https(1) }],
     [R2V, { prompt: 'x' }], [R2V, { image_urls: [] }], [R2V, { image_urls: https(31) }],
@@ -139,6 +139,7 @@ test('bodies are checked as strictly as the real schemas', async () => {
   const taken = [
     [R2V, { audio_urls: https(1) }], [R2V, { image_urls: https(30) }], [GROK, { prompt: 'x', image_urls: [] }],
     ['/bytedance/seedance-2.0/text-to-video', { prompt: 'x', resolution: '4k', duration: 15 }],
+    [T2V, { prompt: 'x', resolution: '4k', duration: 15 }],
     ['/meta/muse-image-2.0/edit', { prompt: 'x', image_urls: https(1) }],
     ['/meta/muse-image-2.0/text-to-image', { prompt: 'x', aspect_ratio: '21:9' }],
   ]

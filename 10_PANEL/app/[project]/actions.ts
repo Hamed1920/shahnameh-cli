@@ -4,10 +4,11 @@ import fs from 'node:fs/promises'
 import path from 'node:path'
 import { revalidatePath } from 'next/cache'
 import { splitTags } from '@/lib/indexing'
+import { finalResolutionsFor } from '@/lib/models'
 import { parseMentions } from '@/lib/mentions'
 import { requireProject } from '@/lib/projects'
 import { Invalid, parseJsonArray, readUploads, type PendingUpload } from '@/lib/uploads'
-import { getCandidates, getLearnings, resolveRefToken } from '@/lib/store'
+import { getCandidates, getLearnings, getWorkerConfig, resolveRefToken } from '@/lib/store'
 import { revalidateProject } from '@/lib/revalidate'
 import { gate, whoStamp } from '@/lib/actor'
 import { panelProvider, providerMismatch } from '@/lib/job-requests'
@@ -154,6 +155,14 @@ export async function decide(
       ? formData.get('regenStage') === 'final' ? 'final' : 'draft'
       : null
 
+  // A final at another resolution than the usual one (4k), on an accepted draft only.
+  const finalResolution = verdict === 'accepted' && candidate.sidecar.stage === 'draft' ? String(formData.get('finalResolution') ?? '') : ''
+  if (finalResolution) {
+    const cfg = await getWorkerConfig()
+    const offered = finalResolutionsFor(candidate.sidecar.model, { videoDraftResolution: String(cfg.videoDraftResolution ?? '480p'), videoFinalResolution: String(cfg.videoFinalResolution ?? '1080p') })
+    if (!offered.includes(finalResolution)) return { ok: false, error: `${candidate.sidecar.model} finals render at ${offered.join(' or ')}, not ${finalResolution}.` }
+  }
+
   // Read once: what is checked against the page is what the record is stamped with.
   const provider = panelProvider()
 
@@ -215,6 +224,7 @@ export async function decide(
     ...(verdict === 'accepted' && formData.get('convert') === 'off' && { convert: false }),
     // "No 1080p of this draft": convert:false alone means generate it again from scratch, which still spends.
     ...(verdict === 'accepted' && formData.get('final') === 'off' && { noFinal: true }),
+    ...(finalResolution && formData.get('final') !== 'off' && { finalResolution }),
   }
 
   // Files first, decision second: the worker must never see a decision whose

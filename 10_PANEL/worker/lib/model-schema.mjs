@@ -349,7 +349,7 @@ export function mapParams(entry, { refs = [], audio = [], params = {}, stage = n
     const p = byName.get(k)
     if (!p || INTERNAL_PARAMS.has(k)) { warnings.push(`${entry.job_type} has no ${k}; dropped`); continue }
     if (p.enum && !p.enum.map(String).includes(String(v))) {
-      // The API tops out lower than the CLI (no 4k on Seedance 2.5), and it charges per resolution: asking
+      // The API can top out lower than the CLI, and it charges per resolution: asking
       // for more than it has gets the most it has, not its default. The CLI keeps its own rule.
       const below = entry.api ? highestNotAbove(p.enum, v) : undefined
       const fallback = below ?? p.default ?? p.enum[0]

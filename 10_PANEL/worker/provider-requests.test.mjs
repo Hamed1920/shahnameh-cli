@@ -235,6 +235,17 @@ test('a 1080p sent from an earlier draft carries the provider of the request', a
   assert.deepEqual([final.provider, final.stage, final.params.resolution], ['api', 'final', '1080p'])
 })
 
+test('a draft is sent to 4k when asked, and never to another resolution than the one asked for', async () => {
+  const { P, appendJsonl } = lib.project
+  await appendJsonl(P.queue, { ...DONE, jobId: 'J-DRAFT4K', model: 'seedance_2_5', stage: 'draft', params: { resolution: '480p' } })
+  state.processedJobs.push('J-DRAFT4K')
+  await send({ type: 'finalize', jobId: 'J-DRAFT4K', provider: 'api', resolution: '4k' })
+  assert.deepEqual([queue().at(-1).stage, queue().at(-1).params.resolution], ['final', '4k'])
+  const before = queue().length
+  assert.match(refusal(await send({ type: 'finalize', jobId: 'J-DRAFT4K', provider: 'api', resolution: '8k', again: true })), /has no 8k/)
+  assert.equal(queue().length, before)
+})
+
 test('bringing in and importing takes are CLI only', async () => {
   const { P, appendJsonl } = lib.project
   await appendJsonl(P.queue, { ...DONE, jobId: 'J-APIFAIL', provider: 'api', model: 'grok_image_2_0' })

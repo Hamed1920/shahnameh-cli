@@ -6,7 +6,7 @@ import { requestRegenerate } from '@/app/[project]/decided/actions'
 import { useShownProvider } from '@/components/catalog-sync'
 import { useProject } from '@/components/project-context'
 import { useToast } from '@/components/toast'
-import { GenerationSettings, setExtra, settingsFrom, type GenerationConfig, type GenerationSettingsValue } from '@/components/generation-settings'
+import { GenerationSettings, setExtra, setFinalResolution, settingsFrom, type GenerationConfig, type GenerationSettingsValue } from '@/components/generation-settings'
 import { MentionTextarea } from '@/components/mention-textarea'
 import { ReferenceEditor, useMentionOptions, sameRefFor, useReferenceEdits } from '@/components/reference-editor'
 import { Button } from '@/components/ui/button'
@@ -72,7 +72,7 @@ export function RegenerateButton({
   const [settings, setSettings] = useState<GenerationSettingsValue>(() => startSettings(source, cfg))
   const [note, setNote] = useState('')
   const edits = useReferenceEdits(source?.refs ?? [])
-  const { model, stage, duration, sound } = settings
+  const { model, stage, finalResolution, duration, sound } = settings
 
   const mentionOptions = useMentionOptions(edits, catalog)
   const sameRef = sameRefFor(catalog)
@@ -83,7 +83,7 @@ export function RegenerateButton({
   const wasSilent = String(source?.params.generate_audio) === 'false'
   const priceStillValid = source
     && model === source.model
-    && (!video || (stage === (source.stage ?? 'draft') && String(duration) === String(source.params.duration ?? '') && sound === !wasSilent))
+    && (!video || (stage === (source.stage ?? 'draft') && finalResolution === startSettings(source, cfg).finalResolution && String(duration) === String(source.params.duration ?? '') && sound === !wasSilent))
 
   // Opened from outside: start from the attempt it was opened for, as the button would.
   useEffect(() => { if (openProp) reset() }, [openProp])
@@ -115,6 +115,7 @@ export function RegenerateButton({
     fd.set('aspect_ratio', settings.aspect)
     if (video) {
       fd.set('stage', stage)
+      setFinalResolution(fd, settings, cfg)
       fd.set('duration', duration)
       if (sound) fd.set('sound', 'on')
     }

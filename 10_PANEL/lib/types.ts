@@ -128,6 +128,8 @@ export interface ReviewDecision {
   convert?: boolean
   /** Only true is ever written: an accepted draft that queues NO 1080p (another attempt of the plan is the one going to 1080p). */
   noFinal?: boolean
+  /** The final of an accepted draft at another resolution than the usual one (4k). */
+  finalResolution?: string
 }
 
 export interface ReviewUpload {
@@ -297,6 +299,8 @@ export interface FinalOf {
   /** 1 for the first 1080p of this draft, 2 for the next... */
   version: number
   state: 'requested' | 'queued' | 'generating' | 'done' | 'failed'
+  /** What it renders at; absent on a record that does not say. */
+  resolution?: string
 }
 
 /** One earlier attempt at the same shot, for the review history. */
@@ -560,6 +564,8 @@ export interface BatchDefaults {
   aspect_ratio: string
   duration: number
   stage: 'draft' | 'final'
+  /** What final rows on the default model render at, when not the usual resolution (4k). */
+  finalResolution?: string
   generate_audio: boolean
   /** The default model's own settings (Kling's mode, ...), for rows that use that model. */
   extra?: Record<string, string>
@@ -624,7 +630,7 @@ export type JobRequest =
       uploads?: ReviewUpload[]
     })
   /** An earlier draft take sent to 1080p (worker/lib/job-requests.mjs 'finalize'). */
-  | (JobRequestBase & { type: 'finalize'; jobId: string; decisionId?: string; /** The attempt's number on Review, for naming its 1080p. */ attemptNumber?: number; /** Confirmed as "another 1080p" of a draft that already has one waiting. */ again?: boolean })
+  | (JobRequestBase & { type: 'finalize'; jobId: string; decisionId?: string; /** The attempt's number on Review, for naming its 1080p. */ attemptNumber?: number; /** Confirmed as "another 1080p" of a draft that already has one waiting. */ again?: boolean; /** Another resolution than the usual final (4k). */ resolution?: string })
   /** Fetch the Higgsfield model list again (worker/lib/models.mjs). */
   | (JobRequestBase & { type: 'models.refresh' })
   /** A generation that failed: run it again as queued, on the machine that asks... */

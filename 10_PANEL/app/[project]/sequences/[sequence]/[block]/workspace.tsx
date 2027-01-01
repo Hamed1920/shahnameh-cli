@@ -3,7 +3,7 @@
 import { useState, useTransition } from 'react'
 import { Check, Coins, LoaderCircle, Plus, Sparkles, X } from 'lucide-react'
 import { useAssetUrls, useProject } from '@/components/project-context'
-import { GenerationSettings, settingsFrom, setExtra, type GenerationConfig, type GenerationSettingsValue } from '@/components/generation-settings'
+import { GenerationSettings, settingsFrom, setExtra, setFinalResolution, type GenerationConfig, type GenerationSettingsValue } from '@/components/generation-settings'
 import { Button } from '@/components/ui/button'
 import { Field, Input, Select, Textarea } from '@/components/ui/field'
 import { Badge } from '@/components/ui/text'
@@ -179,6 +179,7 @@ export function GeneratePanel({
     fd.set('aspect_ratio', settings.aspect)
     if (isVideoModel(settings.model)) {
       fd.set('stage', settings.stage)
+      setFinalResolution(fd, settings, cfg)
       fd.set('duration', settings.duration)
       if (settings.sound) fd.set('sound', 'on')
     }

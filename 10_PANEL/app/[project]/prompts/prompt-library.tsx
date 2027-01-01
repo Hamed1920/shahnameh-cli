@@ -6,7 +6,7 @@ import { approveBatch, generateFromPrompt } from './actions'
 import { priceText } from '@/lib/finalize'
 import { useProject } from '@/components/project-context'
 import { useToast } from '@/components/toast'
-import { GenerationSettings, setExtra, settingsFrom, type GenerationConfig, type GenerationSettingsValue } from '@/components/generation-settings'
+import { GenerationSettings, setExtra, setFinalResolution, settingsFrom, type GenerationConfig, type GenerationSettingsValue } from '@/components/generation-settings'
 import { Button } from '@/components/ui/button'
 import { EmptyState } from '@/components/ui/card'
 import { Disclosure } from '@/components/ui/disclosure'
@@ -179,6 +179,7 @@ function GenerateDialog({
     fd.set('aspect_ratio', settings.aspect)
     if (isVideoModel(settings.model)) {
       fd.set('stage', settings.stage)
+      setFinalResolution(fd, settings, cfg)
       fd.set('duration', settings.duration)
       if (settings.sound) fd.set('sound', 'on')
     }

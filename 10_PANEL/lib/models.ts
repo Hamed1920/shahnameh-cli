@@ -161,6 +161,17 @@ export function stageResolutionFor(model: string | null | undefined, stage: 'dra
   return info.stages.options.includes(want) ? want : info.stages[stage]
 }
 
+/**
+ * What a final of this model can render at: the usual resolution first, then any higher one it offers
+ * (Seedance's 4k). One entry when there is nothing to choose, none when the model has no steps.
+ */
+export function finalResolutionsFor(model: string | null | undefined, cfg: { videoDraftResolution: string; videoFinalResolution: string }): string[] {
+  const usual = stageResolutionFor(model, 'final', cfg)
+  if (!usual) return []
+  const options = modelInfo(model)?.stages?.options ?? []
+  return [usual, ...options.slice(options.indexOf(usual) + 1).filter(() => options.includes(usual))]
+}
+
 /** Params already covered by their own controls (aspect, duration, draft/final). */
 export function extraParams(model: string | null | undefined): ModelParam[] {
   const info = modelInfo(model)
