@@ -1,0 +1,75 @@
+{
+  "jobId": "J-20270101-A9J",
+  "parentJobId": "J-20261229-B93",
+  "hfJobId": "5cfa2610-0ea2-4c8c-a9e3-33e1dee1721d",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 03A_v3",
+  "target": "PP-EP002-SC008-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "topaz_video",
+  "prompt": "PLAN 03A_v3 | THE LAST DOOR\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe main suspect, tan jacket — @CHR-012/V05\nThe second suspect — @CHR-013/V01\n\nPLACES\nThe corridor — @LOC-005/V01\n\nPROPS\nThe pink child shoes — @PRP-001/V01\nThe black bag — @PRP-007/V01\n\nSTART BLOCK\n\nSITUATION\nEvening, the electricity still works. A long narrow apartment corridor on the middle floor. The main suspect comes home like any tired neighbor: he walks SLOWLY and quietly, at an ordinary walking pace, one calm step after the other. He never runs, never hurries, never jogs. If he ran, everybody in the building would know. Only small things give him away: the hand holding the bag too tightly, a short look over his shoulder without stopping.\nGEOGRAPHY, very important: first, on the left side of the corridor, is the family door with one pair of small pink child shoes on the floor beside it. He walks PAST this door and does not stop. His own door is the NEXT door, further on, at the very END of the corridor. It is not opposite the family door. He goes in there. The bag stays in his right hand.\n\nCAMERA\nHandheld for the whole block, on the shoulder of an operator who follows him quietly at the same slow walking pace. The camera breathes and sways a little with the steps, it is always moving, it finds things and refocuses by itself. No tripod, no locked frame, no gimbal float, no slow motion, no rushing.\n\nACTING\nQuiet, controlled, real. He pretends to be normal and does it almost well. Slow even steps, closed mouth, breath through the nose, eyes that check the family door and the corridor behind him for half a second. No big gestures, no panic, no running, no looking into the lens.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nSHOTS\n3 shots, 2 hard cuts, in exactly this order and at these times.\n\nSHOT 03A-02 | 00–05s | PAST THE SHOES\n24mm, handheld very low, just behind his heels. His shoes walk slowly down the corridor, heel, sole, heel, the heavy black bag swings gently beside his leg. The pink child shoes beside the family door come into the picture on the left, close to the camera. He passes them without stopping, the bag almost touches them. The camera looks at the small shoes for a heartbeat while his feet walk on toward the end of the corridor, then follows him again.\n\nSHOT 03A-03 | 05–08s | THE LAST DOOR\n40mm, behind his shoulder. He arrives at the last door at the end of the corridor, looks back over his shoulder once, calmly, past the camera, knocks twice, softly. The door opens a little, half the face of the second suspect in the gap, they say nothing. He steps inside sideways with the bag, without hurry, and the door closes quietly.\n\nSHOT 03A-04 | 08–10s | THE CORRIDOR\n35mm, handheld low beside the pink shoes in the foreground, sharp, a line of warm light under the family door. Far behind, out of focus, the last door at the end of the corridor is closed and the corridor is empty. The camera creeps closer to the shoes.\n\nSOUND\nSlow steps on stone, cloth, the leather handle of the bag, two soft knocks, a lock. Then only the scratching of a pencil behind the family door. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 03A_v3 | THE LAST DOOR\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe main suspect, tan jacket — @CHR-012/V05\nThe second suspect — @CHR-013/V01\n\nPLACES\nThe corridor — @LOC-005/V01\n\nPROPS\nThe pink child shoes — @PRP-001/V01\nThe black bag — @PRP-007/V01\n\nSTART BLOCK\n\nSITUATION\nEvening, the electricity still works. A long narrow apartment corridor on the middle floor. The main suspect comes home like any tired neighbor: he walks SLOWLY and quietly, at an ordinary walking pace, one calm step after the other. He never runs, never hurries, never jogs. If he ran, everybody in the building would know. Only small things give him away: the hand holding the bag too tightly, a short look over his shoulder without stopping.\nGEOGRAPHY, very important: first, on the left side of the corridor, is the family door with one pair of small pink child shoes on the floor beside it. He walks PAST this door and does not stop. His own door is the NEXT door, further on, at the very END of the corridor. It is not opposite the family door. He goes in there. The bag stays in his right hand.\n\nCAMERA\nHandheld for the whole block, on the shoulder of an operator who follows him quietly at the same slow walking pace. The camera breathes and sways a little with the steps, it is always moving, it finds things and refocuses by itself. No tripod, no locked frame, no gimbal float, no slow motion, no rushing.\n\nACTING\nQuiet, controlled, real. He pretends to be normal and does it almost well. Slow even steps, closed mouth, breath through the nose, eyes that check the family door and the corridor behind him for half a second. No big gestures, no panic, no running, no looking into the lens.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nSHOTS\n3 shots, 2 hard cuts, in exactly this order and at these times.\n\nSHOT 03A-02 | 00–05s | PAST THE SHOES\n24mm, handheld very low, just behind his heels. His shoes walk slowly down the corridor, heel, sole, heel, the heavy black bag swings gently beside his leg. The pink child shoes beside the family door come into the picture on the left, close to the camera. He passes them without stopping, the bag almost touches them. The camera looks at the small shoes for a heartbeat while his feet walk on toward the end of the corridor, then follows him again.\n\nSHOT 03A-03 | 05–08s | THE LAST DOOR\n40mm, behind his shoulder. He arrives at the last door at the end of the corridor, looks back over his shoulder once, calmly, past the camera, knocks twice, softly. The door opens a little, half the face of the second suspect in the gap, they say nothing. He steps inside sideways with the bag, without hurry, and the door closes quietly.\n\nSHOT 03A-04 | 08–10s | THE CORRIDOR\n35mm, handheld low beside the pink shoes in the foreground, sharp, a line of warm light under the family door. Far behind, out of focus, the last door at the end of the corridor is closed and the corridor is empty. The camera creeps closer to the shoes.\n\nSOUND\nSlow steps on stone, cloth, the leather handle of the bag, two soft knocks, a lock. Then only the scratching of a pencil behind the family door. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "resolution": "4k",
+    "aspect_ratio": "16:9",
+    "duration": 10
+  },
+  "refs": [],
+  "sentRefs": [],
+  "upscale": {
+    "from": "1080p",
+    "hfJobId": "01a2c156-a628-78bb-988d-2307de8b6c62",
+    "take": "T01",
+    "tool": "topaz"
+  },
+  "createdAt": "2027-01-01T15:03:32.340Z",
+  "costCredits": 11,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_150300_5cfa2610-0ea2-4c8c-a9e3-33e1dee1721d.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2027-01-01T15:03:00.278984Z",
+      "display_name": "Topaz",
+      "id": "5cfa2610-0ea2-4c8c-a9e3-33e1dee1721d",
+      "job_type": "topaz_video",
+      "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_150300_5cfa2610-0ea2-4c8c-a9e3-33e1dee1721d_min.webp",
+      "params": {
+        "enhancement": {
+          "astra_params": null,
+          "model": "prob-4",
+          "params": {
+            "blur": 0,
+            "compression": 0,
+            "details": 0,
+            "grain": null,
+            "halo": 0,
+            "noise": 0,
+            "preblur": 0
+          }
+        },
+        "frame_interpolation": null,
+        "height": 1080,
+        "input_video": {
+          "id": "3589a372-347d-4dde-972b-98a2dc3a0b3c",
+          "type": "video_input",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/3589a372-347d-4dde-972b-98a2dc3a0b3c.mp4"
+        },
+        "output_height": 2160,
+        "output_width": 3840,
+        "width": 1920
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_150300_5cfa2610-0ea2-4c8c-a9e3-33e1dee1721d.mp4",
+      "status": "completed"
+    }
+  ]
+}

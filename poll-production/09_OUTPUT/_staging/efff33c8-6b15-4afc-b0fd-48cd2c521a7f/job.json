@@ -1,0 +1,75 @@
+{
+  "jobId": "J-20270101-X1G",
+  "parentJobId": "J-20261229-SCL",
+  "hfJobId": "efff33c8-6b15-4afc-b0fd-48cd2c521a7f",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 10A_v2",
+  "target": "PP-EP002-SC026-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "topaz_video",
+  "prompt": "PLAN 10A_v2 | I AM HERE\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe policewoman, black hair tied back, graphite sweater — @CHR-002/V02\nThe eight-year-old girl, cream pajamas — @CHR-003/V01\nThe girl's mother, burgundy cable-knit sweater, dark curly hair pinned up — @CHR-004/V01\nField officer A, navy jacket — @CHR-009/V02\nField officer B, charcoal jacket — @CHR-010/V02\n\nPLACES\nThe hallway of the family, only for its shape — @LOC-011/V01\nThe corridor, only for the position of the two doors — @LOC-005/V02\n\nSTART BLOCK\n\nSITUATION\nThe light has just gone out. Mother and girl stand inside their open door in total darkness and smoke, they do not know who is coming. The policewoman must win the child in a few seconds while the storm begins next door.\n\nCAMERA\nHandheld for the whole block, by an operator who is physically inside the scene and under the same stress as the people. The camera is on his shoulder, it breathes, walks, runs, bumps, arrives a moment late, loses a face and finds it again, reframes and refocuses by itself, pans quickly from one person to the other when something happens. It is always close, in the middle of the people, never watching from outside. No tripod, no locked frame, no gimbal float, no slow motion. Different lenses from shot to shot as written.\n\nACTING\nThis is a real secret police operation and everybody knows that people can die in the next minutes. Fast shallow breath, sweat, eyes that check doors and stairs, quick unfinished gestures, whispered or swallowed words, hands that are not quite steady. Everybody does something in every second. Nobody strolls, nobody poses, nobody stands and waits, nobody looks into the lens.\n\nDARKNESS\nIt is deep night, also outside. The electricity of the whole house has been cut. Not one lamp works: every ceiling lamp and wall lamp is dead glass, no window glows, no light under a door. The pictures of the place only tell where walls, stairs and doors are; the film is far darker than any of them. The ONLY light is the hand torches of the people, white, narrow and restless, with thin smoke in the beams. Everything outside the beam is really black. Faces appear and disappear as the beams move.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nSHOTS\n4 shots, 3 hard cuts, in exactly this order and at these times.\n\nSHOT 10A-01 | 00–04s | A LIGHT IN THE DARK\n35mm, behind the shoulder of the girl. Black. Fast breath. A white beam jumps through the smoke, hits the lens, the wall, the face of the girl; she cries out, the mother covers her with her body. The beam drops at once. The face of the policewoman comes out of the smoke, very close, a hand raised: calm.\n\nSHOT 10A-02 | 04–06s | THEY RUN PAST\n24mm, low. Officers A and B storm past the lens to the opposite door, two beams swinging, one shoulder hits the camera.\n\nSHOT 10A-03 | 06–11s | EYE TO EYE\n65mm, handheld, between two faces. The policewoman falls to her knees in front of the girl, the torch between them on the floor lights both from below. She is out of breath and makes her voice soft for one line. The camera pans to the girl: tears, she looks up to her mother; pan to the mother: she nods, shaking; back to the girl. The open hand of the policewoman waits in the picture; the small hand takes two of her fingers.\n\nSHOT 10A-05 | 11–15s | UP AND AWAY\n28mm. She sweeps the girl onto her arm, the mother grabs the torch from the floor and keeps one hand on her daughter's back. A crash from the other flat; they duck and run out into the black corridor, the camera behind them.\n\nSOUND\nTotal silence of a house without electricity, breath, a small cry, running boots, a torch laid on stone, a crash and shouts next door. NO MUSIC. NO DIALOGUE EXCEPT ONE LINE, in SHOT 10A-03: the policewoman says, breathless and tender, in Turkish: {Ben buradayım.}\n\nEND BLOCK",
+  "basePrompt": "PLAN 10A_v2 | I AM HERE\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe policewoman, black hair tied back, graphite sweater — @CHR-002/V02\nThe eight-year-old girl, cream pajamas — @CHR-003/V01\nThe girl's mother, burgundy cable-knit sweater, dark curly hair pinned up — @CHR-004/V01\nField officer A, navy jacket — @CHR-009/V02\nField officer B, charcoal jacket — @CHR-010/V02\n\nPLACES\nThe hallway of the family, only for its shape — @LOC-011/V01\nThe corridor, only for the position of the two doors — @LOC-005/V02\n\nSTART BLOCK\n\nSITUATION\nThe light has just gone out. Mother and girl stand inside their open door in total darkness and smoke, they do not know who is coming. The policewoman must win the child in a few seconds while the storm begins next door.\n\nCAMERA\nHandheld for the whole block, by an operator who is physically inside the scene and under the same stress as the people. The camera is on his shoulder, it breathes, walks, runs, bumps, arrives a moment late, loses a face and finds it again, reframes and refocuses by itself, pans quickly from one person to the other when something happens. It is always close, in the middle of the people, never watching from outside. No tripod, no locked frame, no gimbal float, no slow motion. Different lenses from shot to shot as written.\n\nACTING\nThis is a real secret police operation and everybody knows that people can die in the next minutes. Fast shallow breath, sweat, eyes that check doors and stairs, quick unfinished gestures, whispered or swallowed words, hands that are not quite steady. Everybody does something in every second. Nobody strolls, nobody poses, nobody stands and waits, nobody looks into the lens.\n\nDARKNESS\nIt is deep night, also outside. The electricity of the whole house has been cut. Not one lamp works: every ceiling lamp and wall lamp is dead glass, no window glows, no light under a door. The pictures of the place only tell where walls, stairs and doors are; the film is far darker than any of them. The ONLY light is the hand torches of the people, white, narrow and restless, with thin smoke in the beams. Everything outside the beam is really black. Faces appear and disappear as the beams move.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nSHOTS\n4 shots, 3 hard cuts, in exactly this order and at these times.\n\nSHOT 10A-01 | 00–04s | A LIGHT IN THE DARK\n35mm, behind the shoulder of the girl. Black. Fast breath. A white beam jumps through the smoke, hits the lens, the wall, the face of the girl; she cries out, the mother covers her with her body. The beam drops at once. The face of the policewoman comes out of the smoke, very close, a hand raised: calm.\n\nSHOT 10A-02 | 04–06s | THEY RUN PAST\n24mm, low. Officers A and B storm past the lens to the opposite door, two beams swinging, one shoulder hits the camera.\n\nSHOT 10A-03 | 06–11s | EYE TO EYE\n65mm, handheld, between two faces. The policewoman falls to her knees in front of the girl, the torch between them on the floor lights both from below. She is out of breath and makes her voice soft for one line. The camera pans to the girl: tears, she looks up to her mother; pan to the mother: she nods, shaking; back to the girl. The open hand of the policewoman waits in the picture; the small hand takes two of her fingers.\n\nSHOT 10A-05 | 11–15s | UP AND AWAY\n28mm. She sweeps the girl onto her arm, the mother grabs the torch from the floor and keeps one hand on her daughter's back. A crash from the other flat; they duck and run out into the black corridor, the camera behind them.\n\nSOUND\nTotal silence of a house without electricity, breath, a small cry, running boots, a torch laid on stone, a crash and shouts next door. NO MUSIC. NO DIALOGUE EXCEPT ONE LINE, in SHOT 10A-03: the policewoman says, breathless and tender, in Turkish: {Ben buradayım.}\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "resolution": "4k",
+    "aspect_ratio": "16:9",
+    "duration": 15
+  },
+  "refs": [],
+  "sentRefs": [],
+  "upscale": {
+    "from": "1080p",
+    "hfJobId": "01a2c160-e4e6-7b92-939d-6f51f9d53779",
+    "take": "T01",
+    "tool": "topaz"
+  },
+  "createdAt": "2027-01-01T15:11:50.344Z",
+  "costCredits": 16,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_151113_efff33c8-6b15-4afc-b0fd-48cd2c521a7f.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2027-01-01T15:11:13.481597Z",
+      "display_name": "Topaz",
+      "id": "efff33c8-6b15-4afc-b0fd-48cd2c521a7f",
+      "job_type": "topaz_video",
+      "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_151113_efff33c8-6b15-4afc-b0fd-48cd2c521a7f_min.webp",
+      "params": {
+        "enhancement": {
+          "astra_params": null,
+          "model": "prob-4",
+          "params": {
+            "blur": 0,
+            "compression": 0,
+            "details": 0,
+            "grain": null,
+            "halo": 0,
+            "noise": 0,
+            "preblur": 0
+          }
+        },
+        "frame_interpolation": null,
+        "height": 1080,
+        "input_video": {
+          "id": "a38122b1-689a-4119-a59d-85b118a20981",
+          "type": "video_input",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/a38122b1-689a-4119-a59d-85b118a20981.mp4"
+        },
+        "output_height": 2160,
+        "output_width": 3840,
+        "width": 1920
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_151113_efff33c8-6b15-4afc-b0fd-48cd2c521a7f.mp4",
+      "status": "completed"
+    }
+  ]
+}

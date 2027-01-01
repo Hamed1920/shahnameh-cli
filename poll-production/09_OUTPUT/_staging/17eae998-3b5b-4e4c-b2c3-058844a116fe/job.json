@@ -1,0 +1,75 @@
+{
+  "jobId": "J-20270101-XPG",
+  "parentJobId": "J-20261231-DWW",
+  "hfJobId": "17eae998-3b5b-4e4c-b2c3-058844a116fe",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN R1_v5",
+  "target": "PP-EP002-SC002-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "topaz_video",
+  "prompt": "PLAN R1_v5 | THE WATCHER\nDURATION 9 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe old man, seen only from behind. This picture is ONLY for hair, coat and age; his face is never shown — @CHR-001/V01\n\nVEHICLES\nInside his parked black sedan — @VEH-001/V03\n\nPLACES\nExactly this picture is the first frame and the framing of the whole shot: the man, the light on him, the window, the raindrops, the out-of-focus street and the parked van outside — @LOC-026/V06\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe old man sits in the back seat on frame left, his back to the camera in three-quarter, his head turned toward the side window. His face and eyes stay hidden. His hands are below frame, he holds nothing. The dark roof closes the top of the frame, the door panel closes the bottom. The side window fills the upper right part of the frame.\nOutside, across the street, a dark van is parked at the opposite curb. We see it from BEHIND: its high boxy back, the rear window, the back doors. It is parked and empty, engine off, all its lights off. It stands completely still at exactly the same place from the first frame to the last. Left of it the grey house with one warm lamp beside the door and one warm window. Right of it the dark street with a few round street lamps.\n\nFOCUS\n75mm lens at the widest aperture. Sharp are only the old man's hair, ear and shoulder and the raindrops on the glass. EVERYTHING outside the glass is far out of focus from the first frame to the last: soft melted shapes without edges, lamps as round soft discs of light. No house detail can be read, no windows frames, no signs, no number plate. Only the dark shape of the van from behind can still be recognized. The focus never moves to the outside, the background never becomes sharper.\n\nPERFORMANCE\nThe old man gave the order for everything that happens tonight and he knows the exact second. Nothing surprises him. He is calm, heavy and still. Head, neck and shoulders keep the same position. The only movement is slow, even breathing.\n\nLIGHT\nInside the car it is dark. The only light comes through the side window and draws a thin cool edge along his hair, ear and shoulder. Seat, roof and lower left of frame stay black. Outside dim neutral grey-brown. Real 35mm film footage: true blacks, restrained natural color, visible grain, real skin and cloth. Exposure fixed. No blue wash, no teal, no lens flare, no glow effects, no text, no captions.\n\nCAMERA\nLocked on a tripod, camera level, eye level. No movement, no zoom, no refocus, no cut.\n\nSHOTS\nOne unbroken shot.\n\nSHOT R1-01 | 00–09s | THE LIGHTS GO OUT\n00–04.5s: exactly the first picture. A few raindrops slide slowly down the glass. The warm lamp beside the door and the warm window glow as soft discs. He watches and breathes.\nAt 04.5s the power of the house is cut: the warm lamp beside the door AND the warm window go out in the same instant. No flicker, no fade.\n04.5–09s: the house on the left is one black mass, no warm light anywhere on it until the end. The round street lamps on the right stay on without any change, and against them the back of the parked van is still there, unchanged. The old man does nothing at all: no start, no turn, no held breath. Hold on this stillness.\nNobody walks outside, no other car drives past, no scooter.\n\nSOUND\nLight rain on the roof, his slow breath. When the lights go out one low distant electrical clunk, then only rain.\nNO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "basePrompt": "PLAN R1_v5 | THE WATCHER\nDURATION 9 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe old man, seen only from behind. This picture is ONLY for hair, coat and age; his face is never shown — @CHR-001/V01\n\nVEHICLES\nInside his parked black sedan — @VEH-001/V03\n\nPLACES\nExactly this picture is the first frame and the framing of the whole shot: the man, the light on him, the window, the raindrops, the out-of-focus street and the parked van outside — @LOC-026/V06\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe old man sits in the back seat on frame left, his back to the camera in three-quarter, his head turned toward the side window. His face and eyes stay hidden. His hands are below frame, he holds nothing. The dark roof closes the top of the frame, the door panel closes the bottom. The side window fills the upper right part of the frame.\nOutside, across the street, a dark van is parked at the opposite curb. We see it from BEHIND: its high boxy back, the rear window, the back doors. It is parked and empty, engine off, all its lights off. It stands completely still at exactly the same place from the first frame to the last. Left of it the grey house with one warm lamp beside the door and one warm window. Right of it the dark street with a few round street lamps.\n\nFOCUS\n75mm lens at the widest aperture. Sharp are only the old man's hair, ear and shoulder and the raindrops on the glass. EVERYTHING outside the glass is far out of focus from the first frame to the last: soft melted shapes without edges, lamps as round soft discs of light. No house detail can be read, no windows frames, no signs, no number plate. Only the dark shape of the van from behind can still be recognized. The focus never moves to the outside, the background never becomes sharper.\n\nPERFORMANCE\nThe old man gave the order for everything that happens tonight and he knows the exact second. Nothing surprises him. He is calm, heavy and still. Head, neck and shoulders keep the same position. The only movement is slow, even breathing.\n\nLIGHT\nInside the car it is dark. The only light comes through the side window and draws a thin cool edge along his hair, ear and shoulder. Seat, roof and lower left of frame stay black. Outside dim neutral grey-brown. Real 35mm film footage: true blacks, restrained natural color, visible grain, real skin and cloth. Exposure fixed. No blue wash, no teal, no lens flare, no glow effects, no text, no captions.\n\nCAMERA\nLocked on a tripod, camera level, eye level. No movement, no zoom, no refocus, no cut.\n\nSHOTS\nOne unbroken shot.\n\nSHOT R1-01 | 00–09s | THE LIGHTS GO OUT\n00–04.5s: exactly the first picture. A few raindrops slide slowly down the glass. The warm lamp beside the door and the warm window glow as soft discs. He watches and breathes.\nAt 04.5s the power of the house is cut: the warm lamp beside the door AND the warm window go out in the same instant. No flicker, no fade.\n04.5–09s: the house on the left is one black mass, no warm light anywhere on it until the end. The round street lamps on the right stay on without any change, and against them the back of the parked van is still there, unchanged. The old man does nothing at all: no start, no turn, no held breath. Hold on this stillness.\nNobody walks outside, no other car drives past, no scooter.\n\nSOUND\nLight rain on the roof, his slow breath. When the lights go out one low distant electrical clunk, then only rain.\nNO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "resolution": "4k",
+    "aspect_ratio": "16:9",
+    "duration": 9
+  },
+  "refs": [],
+  "sentRefs": [],
+  "upscale": {
+    "from": "1080p",
+    "hfJobId": "01a2cbb0-19fa-7558-8273-bf97a5cb6acf",
+    "take": "T01",
+    "tool": "topaz"
+  },
+  "createdAt": "2027-01-01T14:59:13.384Z",
+  "costCredits": 10,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_145846_17eae998-3b5b-4e4c-b2c3-058844a116fe.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2027-01-01T14:58:46.765685Z",
+      "display_name": "Topaz",
+      "id": "17eae998-3b5b-4e4c-b2c3-058844a116fe",
+      "job_type": "topaz_video",
+      "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_145846_17eae998-3b5b-4e4c-b2c3-058844a116fe_min.webp",
+      "params": {
+        "enhancement": {
+          "astra_params": null,
+          "model": "prob-4",
+          "params": {
+            "blur": 0,
+            "compression": 0,
+            "details": 0,
+            "grain": null,
+            "halo": 0,
+            "noise": 0,
+            "preblur": 0
+          }
+        },
+        "frame_interpolation": null,
+        "height": 1080,
+        "input_video": {
+          "id": "d7366f56-e5f3-4df8-b093-d7b14866fa40",
+          "type": "video_input",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/d7366f56-e5f3-4df8-b093-d7b14866fa40.mp4"
+        },
+        "output_height": 2160,
+        "output_width": 3840,
+        "width": 1920
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_145846_17eae998-3b5b-4e4c-b2c3-058844a116fe.mp4",
+      "status": "completed"
+    }
+  ]
+}

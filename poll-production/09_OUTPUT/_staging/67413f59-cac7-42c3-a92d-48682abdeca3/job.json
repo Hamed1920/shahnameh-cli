@@ -1,0 +1,75 @@
+{
+  "jobId": "J-20270101-OXU",
+  "parentJobId": "J-20261231-K48",
+  "hfJobId": "67413f59-cac7-42c3-a92d-48682abdeca3",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": "final",
+  "label": "FIRST 4",
+  "target": "PP-EP002-SC030-SH0040",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "topaz_video",
+  "prompt": "PLAN FIRST 4 | THE MAN IN THE SHADOW\nDURATION 12 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity: the place, the exact positions of all cars, the people and their clothes, the objects. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe chief, old man, white hair, dark coat, dark scarf. The picture is ONLY for hair, coat and age. His eyes are never seen and he must not be recognized — @CHR-001/V01\n\nVEHICLES\nInside his black sedan — @VEH-001/V03\n\nPLACES\nWhere his car stands and what is in front of it: side street, corner house with the lamp-lit iron door on the left, the parked van beyond the door — @LOC-026/V05\n\nLIGHT\nExactly this light on his face in shot 2: the roof of the car throws a black shadow down to BELOW the eyes — @REF-006/V01\n\nSTART BLOCK\n\nSITUATION\nThe chief sits alone in the back of his parked car and watches the house. We come closer to him from behind, then we see him from the side, but not who he is.\nTHE PLACE, exactly the same in every shot of this series: an old narrow alley at night after rain. On the LEFT first the opening of a small side street, then on its corner the old grey house with the short red awning over a shutter and the lamp-lit iron door, then a long row of old houses with parked cars in front of them. On the RIGHT a brick pavement, bare trees and a garden wall. The chief's black sedan has been parked for a long time at the RIGHT curb, near the side street, in front of it a silver parked car; it NEVER moves. The grey-blue garbage truck stands far away at the same RIGHT curb, beyond the house.\n\nLOOK\nReal 35mm film footage: night after rain, wet asphalt, white and warm street lamps, a few warm windows, true blacks, natural restrained color, visible grain, real skin and real dirt, uneven real light. Exposure fixed inside each shot. No clean digital picture, no glow effects, no lens flare effects, no text, no captions, no readable signs or number plates, no car badges.\n\nCAMERA\nOn the shoulder of an operator who is really there: the camera breathes, moves with intention, reframes and refocuses by itself, always moving a little. No locked frame, no slow motion, no rushing. No extra cuts.\n\nSHOTS\n2 shots, 1 hard cut, in exactly this order and at these times.\n\nSHOT F4-01 | 00–06s | FROM BEHIND\n50mm, eye height, behind the parked sedan. The picture begins close: only the wet roof edge and the rear window fill the frame, the trunk lid, lights and any badge are outside the picture. Behind the glass with rain drops the dark outline of the old man's head and shoulders in the back seat, thin rim of light on white hair. Beyond him, through the car, soft and out of focus: the wet alley, on the left the warm lamp over the iron door and the dark van beside it.\nThe camera moves in slowly and steadily until his head fills the middle of the window and the drops are large and soft in front. He turns his head a little to the LEFT, toward the house. His face stays black.\n\nSHOT F4-02 | 06–12s | EYES IN SHADOW\n85mm at the widest aperture, inside the car, very close: his profile in the left third, looking to the RIGHT toward the wet side window. The hard shadow of the car roof covers hair, forehead, brow, eye, temple and ear completely in black for the WHOLE shot; its straight edge lies below the eyes across the middle of the nose. Only the tip of the nose, the mouth, the grey stubble and the chin catch weak street light. No glint in the eye, no outline of the eye, the light never climbs higher, he never leans forward into the light. Behind the wet glass, far out of focus, the warm lamp and the iron door of the house; the street cannot be made out. The camera creeps a little nearer. He breathes out slowly, his jaw tightens once.\n\nSOUND\nClosed quiet of a car, slow breath, leather, single drops on the roof, far away the garbage press.\nNO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "basePrompt": "PLAN FIRST 4 | THE MAN IN THE SHADOW\nDURATION 12 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity: the place, the exact positions of all cars, the people and their clothes, the objects. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe chief, old man, white hair, dark coat, dark scarf. The picture is ONLY for hair, coat and age. His eyes are never seen and he must not be recognized — @CHR-001/V01\n\nVEHICLES\nInside his black sedan — @VEH-001/V03\n\nPLACES\nWhere his car stands and what is in front of it: side street, corner house with the lamp-lit iron door on the left, the parked van beyond the door — @LOC-026/V05\n\nLIGHT\nExactly this light on his face in shot 2: the roof of the car throws a black shadow down to BELOW the eyes — @REF-006/V01\n\nSTART BLOCK\n\nSITUATION\nThe chief sits alone in the back of his parked car and watches the house. We come closer to him from behind, then we see him from the side, but not who he is.\nTHE PLACE, exactly the same in every shot of this series: an old narrow alley at night after rain. On the LEFT first the opening of a small side street, then on its corner the old grey house with the short red awning over a shutter and the lamp-lit iron door, then a long row of old houses with parked cars in front of them. On the RIGHT a brick pavement, bare trees and a garden wall. The chief's black sedan has been parked for a long time at the RIGHT curb, near the side street, in front of it a silver parked car; it NEVER moves. The grey-blue garbage truck stands far away at the same RIGHT curb, beyond the house.\n\nLOOK\nReal 35mm film footage: night after rain, wet asphalt, white and warm street lamps, a few warm windows, true blacks, natural restrained color, visible grain, real skin and real dirt, uneven real light. Exposure fixed inside each shot. No clean digital picture, no glow effects, no lens flare effects, no text, no captions, no readable signs or number plates, no car badges.\n\nCAMERA\nOn the shoulder of an operator who is really there: the camera breathes, moves with intention, reframes and refocuses by itself, always moving a little. No locked frame, no slow motion, no rushing. No extra cuts.\n\nSHOTS\n2 shots, 1 hard cut, in exactly this order and at these times.\n\nSHOT F4-01 | 00–06s | FROM BEHIND\n50mm, eye height, behind the parked sedan. The picture begins close: only the wet roof edge and the rear window fill the frame, the trunk lid, lights and any badge are outside the picture. Behind the glass with rain drops the dark outline of the old man's head and shoulders in the back seat, thin rim of light on white hair. Beyond him, through the car, soft and out of focus: the wet alley, on the left the warm lamp over the iron door and the dark van beside it.\nThe camera moves in slowly and steadily until his head fills the middle of the window and the drops are large and soft in front. He turns his head a little to the LEFT, toward the house. His face stays black.\n\nSHOT F4-02 | 06–12s | EYES IN SHADOW\n85mm at the widest aperture, inside the car, very close: his profile in the left third, looking to the RIGHT toward the wet side window. The hard shadow of the car roof covers hair, forehead, brow, eye, temple and ear completely in black for the WHOLE shot; its straight edge lies below the eyes across the middle of the nose. Only the tip of the nose, the mouth, the grey stubble and the chin catch weak street light. No glint in the eye, no outline of the eye, the light never climbs higher, he never leans forward into the light. Behind the wet glass, far out of focus, the warm lamp and the iron door of the house; the street cannot be made out. The camera creeps a little nearer. He breathes out slowly, his jaw tightens once.\n\nSOUND\nClosed quiet of a car, slow breath, leather, single drops on the roof, far away the garbage press.\nNO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "resolution": "4k",
+    "aspect_ratio": "16:9",
+    "duration": 12
+  },
+  "refs": [],
+  "sentRefs": [],
+  "upscale": {
+    "from": "1080p",
+    "hfJobId": "01a2cba6-f3d7-767b-9892-ffb6d96b3771",
+    "take": "T01",
+    "tool": "topaz"
+  },
+  "createdAt": "2027-01-01T14:56:03.742Z",
+  "costCredits": 13,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_145519_67413f59-cac7-42c3-a92d-48682abdeca3.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2027-01-01T14:55:19.339121Z",
+      "display_name": "Topaz",
+      "id": "67413f59-cac7-42c3-a92d-48682abdeca3",
+      "job_type": "topaz_video",
+      "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_145519_67413f59-cac7-42c3-a92d-48682abdeca3_min.webp",
+      "params": {
+        "enhancement": {
+          "astra_params": null,
+          "model": "prob-4",
+          "params": {
+            "blur": 0,
+            "compression": 0,
+            "details": 0,
+            "grain": null,
+            "halo": 0,
+            "noise": 0,
+            "preblur": 0
+          }
+        },
+        "frame_interpolation": null,
+        "height": 1080,
+        "input_video": {
+          "id": "987788ef-2a74-4b68-b679-297b352a16e2",
+          "type": "video_input",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/987788ef-2a74-4b68-b679-297b352a16e2.mp4"
+        },
+        "output_height": 2160,
+        "output_width": 3840,
+        "width": 1920
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_145519_67413f59-cac7-42c3-a92d-48682abdeca3.mp4",
+      "status": "completed"
+    }
+  ]
+}

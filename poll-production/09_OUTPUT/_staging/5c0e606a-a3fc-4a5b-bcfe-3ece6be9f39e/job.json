@@ -1,0 +1,75 @@
+{
+  "jobId": "J-20270101-A1Y",
+  "parentJobId": "J-20261229-7GW",
+  "hfJobId": "5c0e606a-a3fc-4a5b-bcfe-3ece6be9f39e",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 14B_v2",
+  "target": "PP-EP002-SC039-SH0020",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "topaz_video",
+  "prompt": "PLAN 14B_v2 | LIFE GOES ON\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe greengrocer — @CHR-021/V01\nThe bread carrier — @CHR-022/V01\nNeighbors — @GRP-002/V01\n\nVEHICLES\nThe bread van — @VEH-005/V01\n\nALREADY FILMED, for continuity only\nThe alley in the morning, where house, shops and the black sedan are — @REF-005/V01\n\nSTART BLOCK\n\nSITUATION\nThe same alley, a peaceful morning. Nobody knows what happened in the night. The shops are open. One glance or one movement carries the camera from one person to the next. No readable signs.\n\nCAMERA AND LIGHT\nOne wide lens, 18 to 24 mm, kept a hand's width to one meter from the people, moving all the time in one soft unbroken flow: it glides around them, slips past a shoulder, goes from a face to the hands and to the sky and back, passes from one person to the next. Only natural light: the low early sun is behind or beside the people, warm rims in the hair, sun stars between leaves and roofs, soft bounced light on faces, haze and breath in the air. Deep focus, big sky, wind in hair, cloth and leaves. No tripod, no static frame, no zoom, no artificial light. Quiet, tender, alive.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nSHOTS\nOne unbroken shot.\n\nSHOT 14B-01 | 00–15s | FROM HAND TO HAND\n18mm, one unbroken floating shot very close to the people. It starts on two hands stacking oranges in the sun and rises to the greengrocer, who throws one orange to a boy; the camera flies with the orange, the boy catches it and runs; it passes the bread carrier who breaks a steaming loaf for an old woman; steam glows in the backlight; past a waiter with tea glasses on a swinging tray, over the shoulder of two old men laughing at a tiny table, a cat stretches in a sunbeam; a basket on a rope comes down in front of the lens, the old woman puts the bread in, and the camera rises with the basket along the sunny wall, laundry, balcony, hands that take it, and on into leaves and sky.\n\nSOUND\nOranges on wood, bread crust, tea glasses, soft laughter, a rope on a railing, wind, birds. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 14B_v2 | LIFE GOES ON\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe greengrocer — @CHR-021/V01\nThe bread carrier — @CHR-022/V01\nNeighbors — @GRP-002/V01\n\nVEHICLES\nThe bread van — @VEH-005/V01\n\nALREADY FILMED, for continuity only\nThe alley in the morning, where house, shops and the black sedan are — @REF-005/V01\n\nSTART BLOCK\n\nSITUATION\nThe same alley, a peaceful morning. Nobody knows what happened in the night. The shops are open. One glance or one movement carries the camera from one person to the next. No readable signs.\n\nCAMERA AND LIGHT\nOne wide lens, 18 to 24 mm, kept a hand's width to one meter from the people, moving all the time in one soft unbroken flow: it glides around them, slips past a shoulder, goes from a face to the hands and to the sky and back, passes from one person to the next. Only natural light: the low early sun is behind or beside the people, warm rims in the hair, sun stars between leaves and roofs, soft bounced light on faces, haze and breath in the air. Deep focus, big sky, wind in hair, cloth and leaves. No tripod, no static frame, no zoom, no artificial light. Quiet, tender, alive.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nSHOTS\nOne unbroken shot.\n\nSHOT 14B-01 | 00–15s | FROM HAND TO HAND\n18mm, one unbroken floating shot very close to the people. It starts on two hands stacking oranges in the sun and rises to the greengrocer, who throws one orange to a boy; the camera flies with the orange, the boy catches it and runs; it passes the bread carrier who breaks a steaming loaf for an old woman; steam glows in the backlight; past a waiter with tea glasses on a swinging tray, over the shoulder of two old men laughing at a tiny table, a cat stretches in a sunbeam; a basket on a rope comes down in front of the lens, the old woman puts the bread in, and the camera rises with the basket along the sunny wall, laundry, balcony, hands that take it, and on into leaves and sky.\n\nSOUND\nOranges on wood, bread crust, tea glasses, soft laughter, a rope on a railing, wind, birds. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "resolution": "4k",
+    "aspect_ratio": "16:9",
+    "duration": 15
+  },
+  "refs": [],
+  "sentRefs": [],
+  "upscale": {
+    "from": "1080p",
+    "hfJobId": "01a2c16a-aa79-7f17-b988-0ded3c06a34b",
+    "take": "T01",
+    "tool": "topaz"
+  },
+  "createdAt": "2027-01-01T15:36:44.093Z",
+  "costCredits": 16,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_153546_5c0e606a-a3fc-4a5b-bcfe-3ece6be9f39e.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2027-01-01T15:35:46.44655Z",
+      "display_name": "Topaz",
+      "id": "5c0e606a-a3fc-4a5b-bcfe-3ece6be9f39e",
+      "job_type": "topaz_video",
+      "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_153546_5c0e606a-a3fc-4a5b-bcfe-3ece6be9f39e_min.webp",
+      "params": {
+        "enhancement": {
+          "astra_params": null,
+          "model": "prob-4",
+          "params": {
+            "blur": 0,
+            "compression": 0,
+            "details": 0,
+            "grain": null,
+            "halo": 0,
+            "noise": 0,
+            "preblur": 0
+          }
+        },
+        "frame_interpolation": null,
+        "height": 1080,
+        "input_video": {
+          "id": "fc496f00-43a7-4520-abbf-0f016f5e23fa",
+          "type": "video_input",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/fc496f00-43a7-4520-abbf-0f016f5e23fa.mp4"
+        },
+        "output_height": 2160,
+        "output_width": 3840,
+        "width": 1920
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_153546_5c0e606a-a3fc-4a5b-bcfe-3ece6be9f39e.mp4",
+      "status": "completed"
+    }
+  ]
+}

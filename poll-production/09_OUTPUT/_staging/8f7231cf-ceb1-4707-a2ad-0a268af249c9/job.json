@@ -1,0 +1,75 @@
+{
+  "jobId": "J-20270101-YYU",
+  "parentJobId": "J-20261231-ODK",
+  "hfJobId": "8f7231cf-ceb1-4707-a2ad-0a268af249c9",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 12C_v1",
+  "target": "PP-EP002-SC035-SH0040",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "topaz_video",
+  "prompt": "PLAN 12C_v1 | SUN OVER ISTANBUL\nDURATION 8 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nPLACES AND FRAMES\nFirst frame: exactly this sun, this silhouette, this water — @LOC-037/V16\n\nSTART BLOCK\n\nSITUATION\nIstanbul in the first minute of the day.\n\nCAMERA\nLong telephoto lens on a high roof, almost still, only the air shimmers and the operator breathes; it tilts up a finger with the sun. No cut, no time-lapse.\n\nLOOK\nReal 35mm film footage: big orange-red sun with soft edges, heat shimmer, layers of mist, dark silhouettes, golden water, visible grain. No lens flare, no star rays, no postcard look, no text, no flag.\n\nSHOTS\nOne unbroken shot.\n00–08s: the sun rises slowly and steadily from behind the far hill, higher and brighter, above the dome and the minarets of the great mosque, seagulls cross in front of the disc, the ferry crosses the golden path of light on the water, its smoke drifts. The light on the roofs in front becomes warmer.\n\nSOUND\nSeagulls, a far ferry horn, wind, the waking city. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "basePrompt": "PLAN 12C_v1 | SUN OVER ISTANBUL\nDURATION 8 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nPLACES AND FRAMES\nFirst frame: exactly this sun, this silhouette, this water — @LOC-037/V16\n\nSTART BLOCK\n\nSITUATION\nIstanbul in the first minute of the day.\n\nCAMERA\nLong telephoto lens on a high roof, almost still, only the air shimmers and the operator breathes; it tilts up a finger with the sun. No cut, no time-lapse.\n\nLOOK\nReal 35mm film footage: big orange-red sun with soft edges, heat shimmer, layers of mist, dark silhouettes, golden water, visible grain. No lens flare, no star rays, no postcard look, no text, no flag.\n\nSHOTS\nOne unbroken shot.\n00–08s: the sun rises slowly and steadily from behind the far hill, higher and brighter, above the dome and the minarets of the great mosque, seagulls cross in front of the disc, the ferry crosses the golden path of light on the water, its smoke drifts. The light on the roofs in front becomes warmer.\n\nSOUND\nSeagulls, a far ferry horn, wind, the waking city. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "resolution": "4k",
+    "aspect_ratio": "16:9",
+    "duration": 8
+  },
+  "refs": [],
+  "sentRefs": [],
+  "upscale": {
+    "from": "1080p",
+    "hfJobId": "01a2cbb6-eea8-7bd9-86fb-3e438921accf",
+    "take": "T01",
+    "tool": "topaz"
+  },
+  "createdAt": "2027-01-01T15:24:19.669Z",
+  "costCredits": 9,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_152347_8f7231cf-ceb1-4707-a2ad-0a268af249c9.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2027-01-01T15:23:47.460153Z",
+      "display_name": "Topaz",
+      "id": "8f7231cf-ceb1-4707-a2ad-0a268af249c9",
+      "job_type": "topaz_video",
+      "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_152347_8f7231cf-ceb1-4707-a2ad-0a268af249c9_min.webp",
+      "params": {
+        "enhancement": {
+          "astra_params": null,
+          "model": "prob-4",
+          "params": {
+            "blur": 0,
+            "compression": 0,
+            "details": 0,
+            "grain": null,
+            "halo": 0,
+            "noise": 0,
+            "preblur": 0
+          }
+        },
+        "frame_interpolation": null,
+        "height": 1080,
+        "input_video": {
+          "id": "ef693251-1c97-460e-aaab-7bdae8f74c48",
+          "type": "video_input",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/ef693251-1c97-460e-aaab-7bdae8f74c48.mp4"
+        },
+        "output_height": 2160,
+        "output_width": 3840,
+        "width": 1920
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_152347_8f7231cf-ceb1-4707-a2ad-0a268af249c9.mp4",
+      "status": "completed"
+    }
+  ]
+}

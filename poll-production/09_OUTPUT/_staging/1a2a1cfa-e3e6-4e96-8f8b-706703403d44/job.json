@@ -1,0 +1,75 @@
+{
+  "jobId": "J-20270101-VSN",
+  "parentJobId": "J-20261229-BOS",
+  "hfJobId": "1a2a1cfa-e3e6-4e96-8f8b-706703403d44",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 09B_v1",
+  "target": "PP-EP002-SC025-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "topaz_video",
+  "prompt": "PLAN 09B_v1 | THE WIRE\nDURATION 4 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 09B-02 — @REF-002/V25\n\nLOCATION REFERENCES\nThe inside of the electrical cabinet, exactly as already filmed — @LOC-019/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe open grey electrical cabinet of the location image: two groups of white circuit breakers, terminal strips, bundles of red, yellow and black wires and, below the breakers, one thick grey cable hanging in a free loose curve in front of everything.\nThe cutter goes ONLY to the thick grey cable, at a place where it hangs free in the air, a hand's width below the breakers. The jaws never touch a circuit breaker, a switch or a terminal. The breakers stay untouched and whole.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nOne small work lamp from above on the metal and the wires. When the cable is cut the lamp dies and the picture is completely black.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field. Neutral, almost colorless night grade: no blue wash, no teal. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\nOne shot, no cuts.\n\nSHOT 09B-02 | 00–04s | THE CUT\nREFS: @REF-002/V25, @LOC-019/V01\nMacro on the free hanging grey cable, the breakers only soft shapes above and behind it. A cable cutter with orange handles comes in from the right, its open jaws go around the grey cable and close. At 02s the cable parts in two with a clean cut, bare copper shining at both ends, the ends spring apart with one tiny spark. At that exact moment the light goes out: from 02.2s to the end the whole picture is completely, absolutely black. Not dark, black. Nothing can be seen any more, no cable, no hand, no breakers.\nLIGHT: One small lamp from above until the cut. After the cut no light at all.\n\nSOUND\nA glove on metal, a cable pulled free, one hard snap, a short electric crack, then absolute silence. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 09B_v1 | THE WIRE\nDURATION 4 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 09B-02 — @REF-002/V25\n\nLOCATION REFERENCES\nThe inside of the electrical cabinet, exactly as already filmed — @LOC-019/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe open grey electrical cabinet of the location image: two groups of white circuit breakers, terminal strips, bundles of red, yellow and black wires and, below the breakers, one thick grey cable hanging in a free loose curve in front of everything.\nThe cutter goes ONLY to the thick grey cable, at a place where it hangs free in the air, a hand's width below the breakers. The jaws never touch a circuit breaker, a switch or a terminal. The breakers stay untouched and whole.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nOne small work lamp from above on the metal and the wires. When the cable is cut the lamp dies and the picture is completely black.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field. Neutral, almost colorless night grade: no blue wash, no teal. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\nOne shot, no cuts.\n\nSHOT 09B-02 | 00–04s | THE CUT\nREFS: @REF-002/V25, @LOC-019/V01\nMacro on the free hanging grey cable, the breakers only soft shapes above and behind it. A cable cutter with orange handles comes in from the right, its open jaws go around the grey cable and close. At 02s the cable parts in two with a clean cut, bare copper shining at both ends, the ends spring apart with one tiny spark. At that exact moment the light goes out: from 02.2s to the end the whole picture is completely, absolutely black. Not dark, black. Nothing can be seen any more, no cable, no hand, no breakers.\nLIGHT: One small lamp from above until the cut. After the cut no light at all.\n\nSOUND\nA glove on metal, a cable pulled free, one hard snap, a short electric crack, then absolute silence. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "resolution": "4k",
+    "aspect_ratio": "16:9",
+    "duration": 4
+  },
+  "refs": [],
+  "sentRefs": [],
+  "upscale": {
+    "from": "1080p",
+    "hfJobId": "01a2c160-d07d-7902-95b3-5818881eea49",
+    "take": "T01",
+    "tool": "topaz"
+  },
+  "createdAt": "2027-01-01T15:11:16.455Z",
+  "costCredits": 5,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_151048_1a2a1cfa-e3e6-4e96-8f8b-706703403d44.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2027-01-01T15:10:48.5905Z",
+      "display_name": "Topaz",
+      "id": "1a2a1cfa-e3e6-4e96-8f8b-706703403d44",
+      "job_type": "topaz_video",
+      "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_151048_1a2a1cfa-e3e6-4e96-8f8b-706703403d44_min.webp",
+      "params": {
+        "enhancement": {
+          "astra_params": null,
+          "model": "prob-4",
+          "params": {
+            "blur": 0,
+            "compression": 0,
+            "details": 0,
+            "grain": null,
+            "halo": 0,
+            "noise": 0,
+            "preblur": 0
+          }
+        },
+        "frame_interpolation": null,
+        "height": 1080,
+        "input_video": {
+          "id": "c05fdd0e-d9c3-4db3-ae20-77b4272e7b91",
+          "type": "video_input",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/c05fdd0e-d9c3-4db3-ae20-77b4272e7b91.mp4"
+        },
+        "output_height": 2160,
+        "output_width": 3840,
+        "width": 1920
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_151048_1a2a1cfa-e3e6-4e96-8f8b-706703403d44.mp4",
+      "status": "completed"
+    }
+  ]
+}

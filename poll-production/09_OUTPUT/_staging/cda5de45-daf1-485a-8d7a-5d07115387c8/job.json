@@ -1,0 +1,75 @@
+{
+  "jobId": "J-20270101-80A",
+  "parentJobId": "J-20261229-TSH",
+  "hfJobId": "cda5de45-daf1-485a-8d7a-5d07115387c8",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 02A_v3",
+  "target": "PP-EP002-SC006-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "topaz_video",
+  "prompt": "PLAN 02A_v3 | FOLLOW THE BAG\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe main suspect — @CHR-012/V05\n\nPLACES\nThe street door of the house at night — @LOC-002/V01\nThe stairs of the house — @LOC-004/V01\n\nPROPS\nThe black bag — @PRP-007/V01\n\nVEHICLES\nThe dark van — @VEH-002/V01\n\nALREADY FILMED, for continuity only\nThe alley with van and scooter in front of the house — @REF-005/V04\n\nSTART BLOCK\n\nSITUATION\nNight after rain. A wanted man arrives at his hiding place with a heavy black bag. The film shows him like a suspect: we hunt him. We get his shoes, his fist, the bag and his neck first and his face last. He is tense and dangerous: he looks back, he listens, he walks fast without running, his jaw works. The bag stays in his right hand all the time. The electricity still works.\n\nCAMERA\nHandheld for the whole block, by an operator who is physically inside the scene and under the same stress as the people. The camera is on his shoulder, it breathes, walks, runs, bumps, arrives a moment late, loses a face and finds it again, reframes and refocuses by itself, pans quickly from one person to the other when something happens. It is always close, in the middle of the people, never watching from outside. No tripod, no locked frame, no gimbal float, no slow motion. Different lenses from shot to shot as written.\n\nACTING\nThis is a real secret police operation and everybody knows that people can die in the next minutes. Fast shallow breath, sweat, eyes that check doors and stairs, quick unfinished gestures, whispered or swallowed words, hands that are not quite steady. Everybody does something in every second. Nobody strolls, nobody poses, nobody stands and waits, nobody looks into the lens.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nLIGHT\nWet asphalt, one warm lamp above the iron door, a cold street lamp behind him. Hard small pools of light, much black between them.\n\nSHOTS\n3 shots, 2 hard cuts, in exactly this order and at these times.\n\nSHOT 02A-01 | 00–08s | SHOES, BAG, FACE\n28mm, one unbroken move. We start on the ground: the van door is ripped open and two worn brown shoes hit the wet asphalt right in front of the lens. The camera runs backward and sideways with the shoes, a hand above the ground, water splashes. It climbs along his trouser leg to the black bag that swings heavily in his fist, holds on the white knuckles and the tight straps, then sweeps up from below, along the arm and the tan jacket, until we see his face from underneath against the black sky, sweating, eyes going left and right. He notices something, turns his head sharply back to the street, the camera whips with his look and back to him.\n\nSHOT 02A-02 | 08–11s | TO THE DOOR\n50mm, from behind, close at his neck. The camera follows on his heels to the lamp-lit iron door. He looks over his shoulder, almost at us, pushes the door with his shoulder and slips in sideways with the bag. The camera squeezes in after him before the door falls shut.\n\nSHOT 02A-03 | 11–15s | UP THE STAIRS\n35mm, low behind the bag. He climbs two steps at a time. The bag bangs against the railing. The camera chases it, tilts up to his back and to the landing above, where he stops for one breath and listens.\n\nSOUND\nA van door, shoes in water, straps creaking, hard tired breath, an iron door, quick steps on marble, one bang of the bag on the railing, then silence and his breath. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 02A_v3 | FOLLOW THE BAG\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe main suspect — @CHR-012/V05\n\nPLACES\nThe street door of the house at night — @LOC-002/V01\nThe stairs of the house — @LOC-004/V01\n\nPROPS\nThe black bag — @PRP-007/V01\n\nVEHICLES\nThe dark van — @VEH-002/V01\n\nALREADY FILMED, for continuity only\nThe alley with van and scooter in front of the house — @REF-005/V04\n\nSTART BLOCK\n\nSITUATION\nNight after rain. A wanted man arrives at his hiding place with a heavy black bag. The film shows him like a suspect: we hunt him. We get his shoes, his fist, the bag and his neck first and his face last. He is tense and dangerous: he looks back, he listens, he walks fast without running, his jaw works. The bag stays in his right hand all the time. The electricity still works.\n\nCAMERA\nHandheld for the whole block, by an operator who is physically inside the scene and under the same stress as the people. The camera is on his shoulder, it breathes, walks, runs, bumps, arrives a moment late, loses a face and finds it again, reframes and refocuses by itself, pans quickly from one person to the other when something happens. It is always close, in the middle of the people, never watching from outside. No tripod, no locked frame, no gimbal float, no slow motion. Different lenses from shot to shot as written.\n\nACTING\nThis is a real secret police operation and everybody knows that people can die in the next minutes. Fast shallow breath, sweat, eyes that check doors and stairs, quick unfinished gestures, whispered or swallowed words, hands that are not quite steady. Everybody does something in every second. Nobody strolls, nobody poses, nobody stands and waits, nobody looks into the lens.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nLIGHT\nWet asphalt, one warm lamp above the iron door, a cold street lamp behind him. Hard small pools of light, much black between them.\n\nSHOTS\n3 shots, 2 hard cuts, in exactly this order and at these times.\n\nSHOT 02A-01 | 00–08s | SHOES, BAG, FACE\n28mm, one unbroken move. We start on the ground: the van door is ripped open and two worn brown shoes hit the wet asphalt right in front of the lens. The camera runs backward and sideways with the shoes, a hand above the ground, water splashes. It climbs along his trouser leg to the black bag that swings heavily in his fist, holds on the white knuckles and the tight straps, then sweeps up from below, along the arm and the tan jacket, until we see his face from underneath against the black sky, sweating, eyes going left and right. He notices something, turns his head sharply back to the street, the camera whips with his look and back to him.\n\nSHOT 02A-02 | 08–11s | TO THE DOOR\n50mm, from behind, close at his neck. The camera follows on his heels to the lamp-lit iron door. He looks over his shoulder, almost at us, pushes the door with his shoulder and slips in sideways with the bag. The camera squeezes in after him before the door falls shut.\n\nSHOT 02A-03 | 11–15s | UP THE STAIRS\n35mm, low behind the bag. He climbs two steps at a time. The bag bangs against the railing. The camera chases it, tilts up to his back and to the landing above, where he stops for one breath and listens.\n\nSOUND\nA van door, shoes in water, straps creaking, hard tired breath, an iron door, quick steps on marble, one bang of the bag on the railing, then silence and his breath. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "resolution": "4k",
+    "aspect_ratio": "16:9",
+    "duration": 15
+  },
+  "refs": [],
+  "sentRefs": [],
+  "upscale": {
+    "from": "1080p",
+    "hfJobId": "01a2c14f-6fdd-705a-bb71-1d1858455483",
+    "take": "T01",
+    "tool": "topaz"
+  },
+  "createdAt": "2027-01-01T15:00:08.381Z",
+  "costCredits": 16,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_145919_cda5de45-daf1-485a-8d7a-5d07115387c8.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2027-01-01T14:59:19.702653Z",
+      "display_name": "Topaz",
+      "id": "cda5de45-daf1-485a-8d7a-5d07115387c8",
+      "job_type": "topaz_video",
+      "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_145919_cda5de45-daf1-485a-8d7a-5d07115387c8_min.webp",
+      "params": {
+        "enhancement": {
+          "astra_params": null,
+          "model": "prob-4",
+          "params": {
+            "blur": 0,
+            "compression": 0,
+            "details": 0,
+            "grain": null,
+            "halo": 0,
+            "noise": 0,
+            "preblur": 0
+          }
+        },
+        "frame_interpolation": null,
+        "height": 1080,
+        "input_video": {
+          "id": "b2f35eb1-df9e-405e-9de7-6174a31e019b",
+          "type": "video_input",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/b2f35eb1-df9e-405e-9de7-6174a31e019b.mp4"
+        },
+        "output_height": 2160,
+        "output_width": 3840,
+        "width": 1920
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_145919_cda5de45-daf1-485a-8d7a-5d07115387c8.mp4",
+      "status": "completed"
+    }
+  ]
+}

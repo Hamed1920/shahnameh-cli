@@ -1,0 +1,75 @@
+{
+  "jobId": "J-20270101-0BF",
+  "parentJobId": "J-20261229-7BT",
+  "hfJobId": "2ab2a282-5921-45fe-9520-215d1ff8f1db",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 09_v3",
+  "target": "PP-EP002-SC024-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "topaz_video",
+  "prompt": "PLAN 09_v3 | THE FLOOR IS TAKEN\nDURATION 13 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe door guard, leather jacket — @CHR-014/V01\nField officer A, navy jacket — @CHR-009/V02\nField officer B, charcoal jacket — @CHR-010/V02\nThe eight-year-old girl, cream pajamas — @CHR-003/V01\nThe girl's mother, burgundy cable-knit sweater, dark curly hair pinned up — @CHR-004/V01\n\nPLACES\nThe corridor — @LOC-005/V01\nHer desk at night — @LOC-009/V01\nThe hallway of the family — @LOC-011/V01\n\nPROPS\nThe pink child shoes — @PRP-001/V01\nThe sun drawing, one ray missing — @PRP-002/V01\n\nSTART BLOCK\n\nSITUATION\nThe policemen take the guard, fill the corridor with smoke and the family hears it. The electricity still works.\n\nCAMERA\nHandheld for the whole block, by an operator who is physically inside the scene and under the same stress as the people. The camera is on his shoulder, it breathes, walks, runs, bumps, arrives a moment late, loses a face and finds it again, reframes and refocuses by itself, pans quickly from one person to the other when something happens. It is always close, in the middle of the people, never watching from outside. No tripod, no locked frame, no gimbal float, no slow motion. Different lenses from shot to shot as written.\n\nACTING\nThis is a real secret police operation and everybody knows that people can die in the next minutes. Fast shallow breath, sweat, eyes that check doors and stairs, quick unfinished gestures, whispered or swallowed words, hands that are not quite steady. Everybody does something in every second. Nobody strolls, nobody poses, nobody stands and waits, nobody looks into the lens.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nSHOTS\n4 shots, 3 hard cuts, in exactly this order and at these times.\n\nSHOT 09-01 | 00–03s | DOWN WITH HIM\n35mm, in the middle of the three bodies. Officer A holds the guard's mouth, B locks his arms, the guard kicks against the wall, his heel slips, their faces pressed together, veins, teeth. They carry him backward into the dark stairs, the camera stumbles along.\n\nSHOT 09-01B | 03–06s | THE CAN\n24mm, on the floor. A glove rolls a small grey metal can over the marble, the camera races along the floor beside it, white smoke shoots out, it rolls past the pink child shoes and the smoke swallows them.\n\nSHOT 09-02 | 06–09s | SHE HEARS IT\n50mm. The camera drifts around the girl at her desk with the unfinished sun. A thud: her head flies up, she looks at the door, the camera pans with her look and back to her: big eyes.\n\nSHOT 09-03 | 09–13s | TO THE DOOR\n28mm, running behind mother and girl hand in hand down the narrow hallway. The mother pulls the door open: a white wall of smoke. They crash to a stop, the camera almost runs into them and goes around to their faces.\n\nSOUND\nScuffling shoes, a muffled voice behind a hand, a metal can on marble, hissing smoke, a thud through the wall, running bare feet, a door. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 09_v3 | THE FLOOR IS TAKEN\nDURATION 13 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe door guard, leather jacket — @CHR-014/V01\nField officer A, navy jacket — @CHR-009/V02\nField officer B, charcoal jacket — @CHR-010/V02\nThe eight-year-old girl, cream pajamas — @CHR-003/V01\nThe girl's mother, burgundy cable-knit sweater, dark curly hair pinned up — @CHR-004/V01\n\nPLACES\nThe corridor — @LOC-005/V01\nHer desk at night — @LOC-009/V01\nThe hallway of the family — @LOC-011/V01\n\nPROPS\nThe pink child shoes — @PRP-001/V01\nThe sun drawing, one ray missing — @PRP-002/V01\n\nSTART BLOCK\n\nSITUATION\nThe policemen take the guard, fill the corridor with smoke and the family hears it. The electricity still works.\n\nCAMERA\nHandheld for the whole block, by an operator who is physically inside the scene and under the same stress as the people. The camera is on his shoulder, it breathes, walks, runs, bumps, arrives a moment late, loses a face and finds it again, reframes and refocuses by itself, pans quickly from one person to the other when something happens. It is always close, in the middle of the people, never watching from outside. No tripod, no locked frame, no gimbal float, no slow motion. Different lenses from shot to shot as written.\n\nACTING\nThis is a real secret police operation and everybody knows that people can die in the next minutes. Fast shallow breath, sweat, eyes that check doors and stairs, quick unfinished gestures, whispered or swallowed words, hands that are not quite steady. Everybody does something in every second. Nobody strolls, nobody poses, nobody stands and waits, nobody looks into the lens.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nSHOTS\n4 shots, 3 hard cuts, in exactly this order and at these times.\n\nSHOT 09-01 | 00–03s | DOWN WITH HIM\n35mm, in the middle of the three bodies. Officer A holds the guard's mouth, B locks his arms, the guard kicks against the wall, his heel slips, their faces pressed together, veins, teeth. They carry him backward into the dark stairs, the camera stumbles along.\n\nSHOT 09-01B | 03–06s | THE CAN\n24mm, on the floor. A glove rolls a small grey metal can over the marble, the camera races along the floor beside it, white smoke shoots out, it rolls past the pink child shoes and the smoke swallows them.\n\nSHOT 09-02 | 06–09s | SHE HEARS IT\n50mm. The camera drifts around the girl at her desk with the unfinished sun. A thud: her head flies up, she looks at the door, the camera pans with her look and back to her: big eyes.\n\nSHOT 09-03 | 09–13s | TO THE DOOR\n28mm, running behind mother and girl hand in hand down the narrow hallway. The mother pulls the door open: a white wall of smoke. They crash to a stop, the camera almost runs into them and goes around to their faces.\n\nSOUND\nScuffling shoes, a muffled voice behind a hand, a metal can on marble, hissing smoke, a thud through the wall, running bare feet, a door. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "resolution": "4k",
+    "aspect_ratio": "16:9",
+    "duration": 13
+  },
+  "refs": [],
+  "sentRefs": [],
+  "upscale": {
+    "from": "1080p",
+    "hfJobId": "01a2c160-575a-718e-8fe6-a5f25ea86af6",
+    "take": "T01",
+    "tool": "topaz"
+  },
+  "createdAt": "2027-01-01T15:11:17.310Z",
+  "costCredits": 14,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_151030_2ab2a282-5921-45fe-9520-215d1ff8f1db.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2027-01-01T15:10:30.125066Z",
+      "display_name": "Topaz",
+      "id": "2ab2a282-5921-45fe-9520-215d1ff8f1db",
+      "job_type": "topaz_video",
+      "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_151030_2ab2a282-5921-45fe-9520-215d1ff8f1db_min.webp",
+      "params": {
+        "enhancement": {
+          "astra_params": null,
+          "model": "prob-4",
+          "params": {
+            "blur": 0,
+            "compression": 0,
+            "details": 0,
+            "grain": null,
+            "halo": 0,
+            "noise": 0,
+            "preblur": 0
+          }
+        },
+        "frame_interpolation": null,
+        "height": 1080,
+        "input_video": {
+          "id": "b7fd5385-f749-41f2-8ea7-b30121a05329",
+          "type": "video_input",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/b7fd5385-f749-41f2-8ea7-b30121a05329.mp4"
+        },
+        "output_height": 2160,
+        "output_width": 3840,
+        "width": 1920
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_151030_2ab2a282-5921-45fe-9520-215d1ff8f1db.mp4",
+      "status": "completed"
+    }
+  ]
+}

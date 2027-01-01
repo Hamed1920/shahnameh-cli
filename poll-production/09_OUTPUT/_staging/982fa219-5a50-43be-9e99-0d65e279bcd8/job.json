@@ -1,0 +1,75 @@
+{
+  "jobId": "J-20270101-B5Q",
+  "parentJobId": "J-20261231-A1W",
+  "hfJobId": "982fa219-5a50-43be-9e99-0d65e279bcd8",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 08C_v3",
+  "target": "PP-EP002-SC023-SH0020",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "topaz_video",
+  "prompt": "PLAN 08C_v3 | THE GUARD AT THE DOOR\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe guard of the criminals: stocky man, short dark hair, stubble, black leather jacket — @CHR-014/V01\n\nPLACES AND FRAMES\nFirst frame: exactly this long corridor, the CLOSED door at the left with the child shoes in front of it, toes to the door, the guard far away — @LOC-040/V06\n\nSTART BLOCK\n\nSITUATION\nNight. Behind the red-brown door at the end of the corridor the criminals make their exchange. One of them stands outside in front of the door and takes care that nobody comes. He has done this a hundred times. He is relaxed.\n\nCAMERA\nOne slow, steady push in along the whole corridor, on the shoulder of an operator who walks very quietly: the camera breathes, the walls slide past, the lamps pass above. No cut, no zoom, no slow motion.\n\nLOOK\nReal 35mm film footage, night: true blacks, underexposed, natural restrained color, visible grain, real skin with pores and sweat, creased worn cloth, uneven real light. No clean digital picture, no glow, no blue wash, no lens flare, no text, no captions.\n\nSHOTS\nOne unbroken shot. EVERY door of this corridor is a flat, solid red-brown wooden door, completely SHUT in its frame from the first to the last frame: the near door at the left, the doors along both walls, also the last door at the left beside the guard, and the door at the end. No gap, no room behind, no light from any flat. Doors do not move.\n00–03s: the first frame. The closed door and the small pink shoes in front of it at the left, far away the guard, his back leaned against the door frame, his face and front towards us and the corridor. He opens and closes the lid of his lighter.\n03–07s: the camera passes the closed door and comes nearer to him. He looks lazily to the left, to the right, at the stairs, rolls his neck, scratches his beard, yawns a little.\n07–10s: he is now seen from the knees up. He hears something small, stops playing with the lighter, looks along the corridor for a second; nothing. He relaxes again, leans his head back at the door frame.\nHe never turns his face to the door, he never leaves his place. Nobody else in the corridor.\n\nSOUND\nThe click of the lighter lid, again and again, the hum of the lamp, very low voices behind the door without words. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "basePrompt": "PLAN 08C_v3 | THE GUARD AT THE DOOR\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe guard of the criminals: stocky man, short dark hair, stubble, black leather jacket — @CHR-014/V01\n\nPLACES AND FRAMES\nFirst frame: exactly this long corridor, the CLOSED door at the left with the child shoes in front of it, toes to the door, the guard far away — @LOC-040/V06\n\nSTART BLOCK\n\nSITUATION\nNight. Behind the red-brown door at the end of the corridor the criminals make their exchange. One of them stands outside in front of the door and takes care that nobody comes. He has done this a hundred times. He is relaxed.\n\nCAMERA\nOne slow, steady push in along the whole corridor, on the shoulder of an operator who walks very quietly: the camera breathes, the walls slide past, the lamps pass above. No cut, no zoom, no slow motion.\n\nLOOK\nReal 35mm film footage, night: true blacks, underexposed, natural restrained color, visible grain, real skin with pores and sweat, creased worn cloth, uneven real light. No clean digital picture, no glow, no blue wash, no lens flare, no text, no captions.\n\nSHOTS\nOne unbroken shot. EVERY door of this corridor is a flat, solid red-brown wooden door, completely SHUT in its frame from the first to the last frame: the near door at the left, the doors along both walls, also the last door at the left beside the guard, and the door at the end. No gap, no room behind, no light from any flat. Doors do not move.\n00–03s: the first frame. The closed door and the small pink shoes in front of it at the left, far away the guard, his back leaned against the door frame, his face and front towards us and the corridor. He opens and closes the lid of his lighter.\n03–07s: the camera passes the closed door and comes nearer to him. He looks lazily to the left, to the right, at the stairs, rolls his neck, scratches his beard, yawns a little.\n07–10s: he is now seen from the knees up. He hears something small, stops playing with the lighter, looks along the corridor for a second; nothing. He relaxes again, leans his head back at the door frame.\nHe never turns his face to the door, he never leaves his place. Nobody else in the corridor.\n\nSOUND\nThe click of the lighter lid, again and again, the hum of the lamp, very low voices behind the door without words. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "resolution": "4k",
+    "aspect_ratio": "16:9",
+    "duration": 10
+  },
+  "refs": [],
+  "sentRefs": [],
+  "upscale": {
+    "from": "1080p",
+    "hfJobId": "01a2cbab-c5e5-7f59-8256-709a497e9337",
+    "take": "T01",
+    "tool": "topaz"
+  },
+  "createdAt": "2027-01-01T15:07:04.587Z",
+  "costCredits": 11,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_150532_982fa219-5a50-43be-9e99-0d65e279bcd8.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2027-01-01T15:05:32.981698Z",
+      "display_name": "Topaz",
+      "id": "982fa219-5a50-43be-9e99-0d65e279bcd8",
+      "job_type": "topaz_video",
+      "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_150532_982fa219-5a50-43be-9e99-0d65e279bcd8_min.webp",
+      "params": {
+        "enhancement": {
+          "astra_params": null,
+          "model": "prob-4",
+          "params": {
+            "blur": 0,
+            "compression": 0,
+            "details": 0,
+            "grain": null,
+            "halo": 0,
+            "noise": 0,
+            "preblur": 0
+          }
+        },
+        "frame_interpolation": null,
+        "height": 1080,
+        "input_video": {
+          "id": "86002922-8ebd-42d9-b7de-690d57e59265",
+          "type": "video_input",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/86002922-8ebd-42d9-b7de-690d57e59265.mp4"
+        },
+        "output_height": 2160,
+        "output_width": 3840,
+        "width": 1920
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_150532_982fa219-5a50-43be-9e99-0d65e279bcd8.mp4",
+      "status": "completed"
+    }
+  ]
+}

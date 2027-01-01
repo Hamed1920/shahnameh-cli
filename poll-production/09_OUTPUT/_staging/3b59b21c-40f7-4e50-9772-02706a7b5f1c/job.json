@@ -1,0 +1,75 @@
+{
+  "jobId": "J-20270101-GOX",
+  "parentJobId": "J-20261231-O5Z",
+  "hfJobId": "3b59b21c-40f7-4e50-9772-02706a7b5f1c",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 07E_v1",
+  "target": "PP-EP002-SC018-SH0040",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "topaz_video",
+  "prompt": "PLAN 07E_v1 | UP TO THE THIRD FLOOR\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe policewoman disguised as pizza courier: black open-face helmet, dark courier jacket with grey reflective stripes — @CHR-002/V01\n\nPLACES AND FRAMES\nFirst frame: exactly this staircase and the woman on it — @LOC-037/V01\nThe upper landing where she arrives — @LOC-006/V01\n\nSTART BLOCK\n\nSITUATION\nNight. A pizza courier climbs through a sleeping apartment house up to the third floor. Nobody would look at her twice. She is a policewoman and every sense is awake.\n\nCAMERA\nHandheld on the shoulder of an operator who is really there: the camera breathes, walks, reframes and refocuses by itself, always moving. No locked frame, no gimbal float, no slow motion, no extra cuts. The camera goes backward up the stairs in front of her.\n\nLOOK\nReal 35mm film footage, night: true blacks, underexposed, natural restrained color, visible grain, real skin with pores and sweat, creased worn cloth, uneven real light. No clean digital picture, no beauty light, no glow, no blue wash, no lens flare, no text, no captions.\n\nSHOTS\nOne unbroken shot.\n00–03.5s: exactly the first frame. She climbs towards us, steady courier pace, the pizza box level on one hand, the other hand on the rail. The camera walks backward up the stairs in front of her.\n03.5–06.5s: she passes close by the lens, the reflective stripes flash; the camera turns with her and follows behind her shoulder around the turn of the stairs, one more flight up. While she climbs, her eyes go up through the stairwell and to the doors.\n06.5–10s: she reaches the landing of the third floor: brown door, small dark window. She slows down, stops, looks back down the stairs, listens. Nobody.\n\nSOUND\nBoots on marble, cloth, her breath getting shorter, a television far behind a door. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "basePrompt": "PLAN 07E_v1 | UP TO THE THIRD FLOOR\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe policewoman disguised as pizza courier: black open-face helmet, dark courier jacket with grey reflective stripes — @CHR-002/V01\n\nPLACES AND FRAMES\nFirst frame: exactly this staircase and the woman on it — @LOC-037/V01\nThe upper landing where she arrives — @LOC-006/V01\n\nSTART BLOCK\n\nSITUATION\nNight. A pizza courier climbs through a sleeping apartment house up to the third floor. Nobody would look at her twice. She is a policewoman and every sense is awake.\n\nCAMERA\nHandheld on the shoulder of an operator who is really there: the camera breathes, walks, reframes and refocuses by itself, always moving. No locked frame, no gimbal float, no slow motion, no extra cuts. The camera goes backward up the stairs in front of her.\n\nLOOK\nReal 35mm film footage, night: true blacks, underexposed, natural restrained color, visible grain, real skin with pores and sweat, creased worn cloth, uneven real light. No clean digital picture, no beauty light, no glow, no blue wash, no lens flare, no text, no captions.\n\nSHOTS\nOne unbroken shot.\n00–03.5s: exactly the first frame. She climbs towards us, steady courier pace, the pizza box level on one hand, the other hand on the rail. The camera walks backward up the stairs in front of her.\n03.5–06.5s: she passes close by the lens, the reflective stripes flash; the camera turns with her and follows behind her shoulder around the turn of the stairs, one more flight up. While she climbs, her eyes go up through the stairwell and to the doors.\n06.5–10s: she reaches the landing of the third floor: brown door, small dark window. She slows down, stops, looks back down the stairs, listens. Nobody.\n\nSOUND\nBoots on marble, cloth, her breath getting shorter, a television far behind a door. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "resolution": "4k",
+    "aspect_ratio": "16:9",
+    "duration": 10
+  },
+  "refs": [],
+  "sentRefs": [],
+  "upscale": {
+    "from": "1080p",
+    "hfJobId": "01a2cbab-9cc6-7db8-935f-efb341150113",
+    "take": "T01",
+    "tool": "topaz"
+  },
+  "createdAt": "2027-01-01T15:07:09.445Z",
+  "costCredits": 11,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_150507_3b59b21c-40f7-4e50-9772-02706a7b5f1c.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2027-01-01T15:05:07.368732Z",
+      "display_name": "Topaz",
+      "id": "3b59b21c-40f7-4e50-9772-02706a7b5f1c",
+      "job_type": "topaz_video",
+      "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_150507_3b59b21c-40f7-4e50-9772-02706a7b5f1c_min.webp",
+      "params": {
+        "enhancement": {
+          "astra_params": null,
+          "model": "prob-4",
+          "params": {
+            "blur": 0,
+            "compression": 0,
+            "details": 0,
+            "grain": null,
+            "halo": 0,
+            "noise": 0,
+            "preblur": 0
+          }
+        },
+        "frame_interpolation": null,
+        "height": 1080,
+        "input_video": {
+          "id": "1e87f7c1-2d0d-4350-9bdc-935dae518bd7",
+          "type": "video_input",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/1e87f7c1-2d0d-4350-9bdc-935dae518bd7.mp4"
+        },
+        "output_height": 2160,
+        "output_width": 3840,
+        "width": 1920
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_150507_3b59b21c-40f7-4e50-9772-02706a7b5f1c.mp4",
+      "status": "completed"
+    }
+  ]
+}

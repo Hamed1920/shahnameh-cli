@@ -1,0 +1,55 @@
+{
+  "jobId": "J-20270101-1KT",
+  "parentJobId": null,
+  "hfJobId": "01a2d18c-a28c-7242-95ac-b4d4a8d0c9d8",
+  "provider": "api",
+  "attempt": 1,
+  "stage": "draft",
+  "label": "PLAN 11A_v4",
+  "target": "PP-EP002-SC032-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "seedance_2_5",
+  "prompt": "PLAN 11A_v4 | THE EVIDENCE PICTURE ON THE LITTLE SCREEN\nDURATION 4 SECONDS | HORIZONTAL 16:9 | LIVE ACTION | ONE CONTINUOUS SHOT, NO CUT\n\nFRAME REFERENCE\nA still from the approved version of this shot. Film it again as living film: the same camcorder, the same place of the little screen in the picture, the same portrait on it, the same cold light. One difference: the room behind the camcorder is dark neutral grey, out of focus, with no pink and no red tone. Never show the still as a photograph.\nThe shot — <<<image_3>>>\n\nIDENTITY REFERENCES (face and clothes only)\nThe man on the little screen: main suspect, buttoned tan jacket, dark green shirt — <<<image_1>>>\nThe police officer who holds the camcorder: charcoal field jacket — <<<image_2>>>\n\nSTART BLOCK\n\n00–04s. A police officer documents an arrest. Close-up of his small black digital camcorder; its flip-out screen fills the middle of the picture. On the little screen is the police portrait just recorded: the face and the jacket of the main suspect, frontal, in cold hard flash light in front of a dark blue curtain. He looks straight into the lens and does not blink. The officer's thumb rests at the lower left corner of the screen and moves a little up along its black frame; the cuff of his charcoal jacket is seen at the lower edge. The camcorder trembles slightly in his hand. At 02.5s the little screen switches off: it turns dark blue, then black, and the picture sinks into darkness.\nNo text, numbers, icons or brand on the device.\nCAMERA: handheld, a tiny slow push toward the little screen, which stays sharp.\nLIGHT: the cold light of the little screen on the black plastic and on the thumb. The dark grey room behind stays almost black.\n\nLOOK\nFilm look with deep blacks, fine grain, restrained natural color. No lens flare, no glow.\n\nSOUND\nThe faint whine of the camcorder, one slow breath, a small click. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 11A_v4 | THE EVIDENCE PICTURE ON THE LITTLE SCREEN\nDURATION 4 SECONDS | HORIZONTAL 16:9 | LIVE ACTION | ONE CONTINUOUS SHOT, NO CUT\n\nFRAME REFERENCE\nA still from the approved version of this shot. Film it again as living film: the same camcorder, the same place of the little screen in the picture, the same portrait on it, the same cold light. One difference: the room behind the camcorder is dark neutral grey, out of focus, with no pink and no red tone. Never show the still as a photograph.\nThe shot — @REF-008/V17\n\nIDENTITY REFERENCES (face and clothes only)\nThe man on the little screen: main suspect, buttoned tan jacket, dark green shirt — @CHR-012/V05\nThe police officer who holds the camcorder: charcoal field jacket — @CHR-010/V02\n\nSTART BLOCK\n\n00–04s. A police officer documents an arrest. Close-up of his small black digital camcorder; its flip-out screen fills the middle of the picture. On the little screen is the police portrait just recorded: the face and the jacket of the main suspect, frontal, in cold hard flash light in front of a dark blue curtain. He looks straight into the lens and does not blink. The officer's thumb rests at the lower left corner of the screen and moves a little up along its black frame; the cuff of his charcoal jacket is seen at the lower edge. The camcorder trembles slightly in his hand. At 02.5s the little screen switches off: it turns dark blue, then black, and the picture sinks into darkness.\nNo text, numbers, icons or brand on the device.\nCAMERA: handheld, a tiny slow push toward the little screen, which stays sharp.\nLIGHT: the cold light of the little screen on the black plastic and on the thumb. The dark grey room behind stays almost black.\n\nLOOK\nFilm look with deep blacks, fine grain, restrained natural color. No lens flare, no glow.\n\nSOUND\nThe faint whine of the camcorder, one slow breath, a small click. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "aspect_ratio": "16:9",
+    "duration": 4,
+    "generate_audio": true,
+    "resolution": "480p"
+  },
+  "refs": [
+    "@CHR-012/V05",
+    "@CHR-010/V02",
+    "@REF-008/V17"
+  ],
+  "sentRefs": [
+    "@CHR-012/V05",
+    "@CHR-010/V02",
+    "@REF-008/V17"
+  ],
+  "hfDraft": true,
+  "draftExpiresAt": "2027-01-08T14:00:53.651Z",
+  "createdAt": "2027-01-01T14:00:57.349Z",
+  "costCredits": null,
+  "costUsd": 0.4708,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2d18c-a28c-7242-95ac-b4d4a8d0c9d8/2e3c6875-7e81-45f1-ac5c-88b0259f96e9.mp4"
+    }
+  ],
+  "rawResponse": {
+    "status": "completed",
+    "request_id": "01a2d18c-a28c-7242-95ac-b4d4a8d0c9d8",
+    "status_url": "https://api.higgsfield.ai/requests/01a2d18c-a28c-7242-95ac-b4d4a8d0c9d8/status",
+    "cancel_url": "https://api.higgsfield.ai/requests/01a2d18c-a28c-7242-95ac-b4d4a8d0c9d8/cancel",
+    "expires_at": "2027-01-08T14:00:53.651191+00:00",
+    "video": {
+      "url": "https://d3u0tzju9qaucj.cloudfront.net/7fe81ca5-4b13-4ffa-a763-749ca073d2e1/01a2d18c-a28c-7242-95ac-b4d4a8d0c9d8/2e3c6875-7e81-45f1-ac5c-88b0259f96e9.mp4"
+    }
+  }
+}

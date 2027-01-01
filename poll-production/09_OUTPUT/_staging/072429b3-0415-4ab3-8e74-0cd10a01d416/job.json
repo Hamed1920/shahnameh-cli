@@ -1,0 +1,75 @@
+{
+  "jobId": "J-20270101-NAR",
+  "parentJobId": "J-20261229-8QD",
+  "hfJobId": "072429b3-0415-4ab3-8e74-0cd10a01d416",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 14 street_v4",
+  "target": "PP-EP002-SC039-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "topaz_video",
+  "prompt": "PLAN 14 street_v4 | THE STREET WAKES UP\nDURATION 12 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe shopkeeper — @CHR-021/V01\nThe bread carrier — @CHR-022/V01\nSchoolchildren — @GRP-001/V01\n\nVEHICLES\nThe bread van — @VEH-005/V01\n\nALREADY FILMED, for continuity only\nThe alley in the morning, where house, shops and the black sedan are — @REF-005/V01\n\nSTART BLOCK\n\nSITUATION\nThe same alley, an ordinary morning. The shopkeeper stands OUTSIDE on the pavement in front of his closed shop, his back to the street, and pushes the metal shutter UP from outside; the dark shop is empty behind it, nobody is inside. No readable signs.\n\nCAMERA AND LIGHT\nOne wide lens, 18 to 24 mm, kept a hand's width to one meter from the people, moving all the time in one soft unbroken flow: it glides around them, slips past a shoulder, goes from a face to the hands and to the sky and back, passes from one person to the next. Only natural light: the low early sun is behind or beside the people, warm rims in the hair, sun stars between leaves and roofs, soft bounced light on faces, haze and breath in the air. Deep focus, big sky, wind in hair, cloth and leaves. No tripod, no static frame, no zoom, no artificial light. Quiet, tender, alive.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nSHOTS\n3 shots, 2 hard cuts, in exactly this order and at these times.\n\nSHOT 14-04 | 00–05s | THE SHUTTER\n18mm. We see the shopkeeper from BEHIND, at an angle: his back is toward the camera and the street, his face and chest are toward the closed metal shutter, his nose half a meter from it. He stands on the pavement, outside. He bends down in front of the shutter, takes its bottom edge with both hands and pushes it up over his head, away from us, straightening his whole body. The camera floats in from the street behind him and rises with his arms over his shoulder. Behind the shutter there is only the dark empty shop, no person; sunlight falls past him into it, dust dances. Only when the shutter is fully open he turns around to the street, wipes his hands and greets someone. He never opens the shutter with his back to it.\n\nSHOT 14-04A | 05–08s | BREAD\n20mm. The camera takes over from him to the bread carrier passing with a crate of steaming loaves, glides in front of his laughing face, circles over the bread and hands us on to the children.\n\nSHOT 14-04B | 08–12s | CHILDREN\n18mm at child height. Four schoolchildren run past, the camera flies with them between jumping backpacks into the sun, one boy laughs at us and passes, the camera rises to leaves and sky.\n\nSOUND\nA rattling shutter, a greeting without words, bread crates, children laughing, running feet, birds. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 14 street_v4 | THE STREET WAKES UP\nDURATION 12 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe shopkeeper — @CHR-021/V01\nThe bread carrier — @CHR-022/V01\nSchoolchildren — @GRP-001/V01\n\nVEHICLES\nThe bread van — @VEH-005/V01\n\nALREADY FILMED, for continuity only\nThe alley in the morning, where house, shops and the black sedan are — @REF-005/V01\n\nSTART BLOCK\n\nSITUATION\nThe same alley, an ordinary morning. The shopkeeper stands OUTSIDE on the pavement in front of his closed shop, his back to the street, and pushes the metal shutter UP from outside; the dark shop is empty behind it, nobody is inside. No readable signs.\n\nCAMERA AND LIGHT\nOne wide lens, 18 to 24 mm, kept a hand's width to one meter from the people, moving all the time in one soft unbroken flow: it glides around them, slips past a shoulder, goes from a face to the hands and to the sky and back, passes from one person to the next. Only natural light: the low early sun is behind or beside the people, warm rims in the hair, sun stars between leaves and roofs, soft bounced light on faces, haze and breath in the air. Deep focus, big sky, wind in hair, cloth and leaves. No tripod, no static frame, no zoom, no artificial light. Quiet, tender, alive.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nSHOTS\n3 shots, 2 hard cuts, in exactly this order and at these times.\n\nSHOT 14-04 | 00–05s | THE SHUTTER\n18mm. We see the shopkeeper from BEHIND, at an angle: his back is toward the camera and the street, his face and chest are toward the closed metal shutter, his nose half a meter from it. He stands on the pavement, outside. He bends down in front of the shutter, takes its bottom edge with both hands and pushes it up over his head, away from us, straightening his whole body. The camera floats in from the street behind him and rises with his arms over his shoulder. Behind the shutter there is only the dark empty shop, no person; sunlight falls past him into it, dust dances. Only when the shutter is fully open he turns around to the street, wipes his hands and greets someone. He never opens the shutter with his back to it.\n\nSHOT 14-04A | 05–08s | BREAD\n20mm. The camera takes over from him to the bread carrier passing with a crate of steaming loaves, glides in front of his laughing face, circles over the bread and hands us on to the children.\n\nSHOT 14-04B | 08–12s | CHILDREN\n18mm at child height. Four schoolchildren run past, the camera flies with them between jumping backpacks into the sun, one boy laughs at us and passes, the camera rises to leaves and sky.\n\nSOUND\nA rattling shutter, a greeting without words, bread crates, children laughing, running feet, birds. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "resolution": "4k",
+    "aspect_ratio": "16:9",
+    "duration": 12
+  },
+  "refs": [],
+  "sentRefs": [],
+  "upscale": {
+    "from": "1080p",
+    "hfJobId": "01a2c169-0897-70f7-9fc7-1397e4cd36f3",
+    "take": "T01",
+    "tool": "topaz"
+  },
+  "createdAt": "2027-01-01T15:35:16.923Z",
+  "costCredits": 13,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_153439_072429b3-0415-4ab3-8e74-0cd10a01d416.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2027-01-01T15:34:39.502921Z",
+      "display_name": "Topaz",
+      "id": "072429b3-0415-4ab3-8e74-0cd10a01d416",
+      "job_type": "topaz_video",
+      "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_153439_072429b3-0415-4ab3-8e74-0cd10a01d416_min.webp",
+      "params": {
+        "enhancement": {
+          "astra_params": null,
+          "model": "prob-4",
+          "params": {
+            "blur": 0,
+            "compression": 0,
+            "details": 0,
+            "grain": null,
+            "halo": 0,
+            "noise": 0,
+            "preblur": 0
+          }
+        },
+        "frame_interpolation": null,
+        "height": 1080,
+        "input_video": {
+          "id": "81c28ad0-91f2-41c1-a556-1997a5b16eef",
+          "type": "video_input",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/81c28ad0-91f2-41c1-a556-1997a5b16eef.mp4"
+        },
+        "output_height": 2160,
+        "output_width": 3840,
+        "width": 1920
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_153439_072429b3-0415-4ab3-8e74-0cd10a01d416.mp4",
+      "status": "completed"
+    }
+  ]
+}

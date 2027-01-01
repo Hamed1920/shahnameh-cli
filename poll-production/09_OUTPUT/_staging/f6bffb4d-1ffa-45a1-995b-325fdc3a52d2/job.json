@@ -1,0 +1,75 @@
+{
+  "jobId": "J-20270101-ZEL",
+  "parentJobId": "J-20261231-ZB4",
+  "hfJobId": "f6bffb4d-1ffa-45a1-995b-325fdc3a52d2",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 07A_v4",
+  "target": "PP-EP002-SC019-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "topaz_video",
+  "prompt": "PLAN 07A_v4 | COME WITH ME\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe policewoman without disguise: dark hair tied back, graphite ribbed sweater, small black earpiece — @CHR-002/V02\nThe husband: round glasses, moustache, faded blue work jacket — @CHR-015/V01\nThe wife: floral headscarf, rust-brown cardigan — @CHR-016/V01\n\nPLACES AND FRAMES\nThe landing with the brown door — @LOC-006/V01\nThe staircase — @LOC-004/V01\n\nSTART BLOCK\n\nSITUATION\nNight. The policewoman has to bring an old couple out of the house without any noise. They are frightened. She shows no badge and no card and does not say who she is; only her calm voice and her hand convince them. Her hands are EMPTY: no badge, no wallet, no phone, no weapon.\n\nCAMERA\nHandheld on the shoulder of an operator who is really there: the camera breathes, walks, reframes and refocuses by itself, always moving. No locked frame, no gimbal float, no slow motion, no extra cuts. Very close, in the middle of the three.\n\nLOOK\nReal 35mm film footage, night: true blacks, underexposed, natural restrained color, visible grain, real skin with pores and sweat, creased worn cloth, uneven real light. No clean digital picture, no beauty light, no glow, no blue wash, no lens flare, no text, no captions.\n\nSHOTS\n3 shots, 2 hard cuts, in exactly this order.\nSHOT 1 | 00–04.5s: 40mm, at the open flat door, close on her face, warm and serious, fast breath. She raises one empty open hand softly, palm to them: calm. She says her line quietly. The camera slides to the husband and the wife: fear, then trust. The wife nods.\nSHOT 2 | 04.5–07s: 28mm, in the doorway. She takes the hand of the wife, the wife pulls her husband by the sleeve. They come out of the flat, so near that they brush the lens; the camera turns and follows them.\nSHOT 3 | 07–10s: 24mm on the stairs, the camera goes backward down in front of them. She leads, looks back to them again and again, one finger on her lips, holds the hand of the wife. The couple hurries down behind her in house slippers.\n\nSOUND\nFast breath, cloth, slippers and quick steps on marble. NO MUSIC. NO DIALOGUE EXCEPT ONE LINE in SHOT 1: the policewoman says softly in natural Istanbul Turkish: {Korkmayın. Benimle gelin, hadi.}\n\nEND BLOCK",
+  "basePrompt": "PLAN 07A_v4 | COME WITH ME\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe policewoman without disguise: dark hair tied back, graphite ribbed sweater, small black earpiece — @CHR-002/V02\nThe husband: round glasses, moustache, faded blue work jacket — @CHR-015/V01\nThe wife: floral headscarf, rust-brown cardigan — @CHR-016/V01\n\nPLACES AND FRAMES\nThe landing with the brown door — @LOC-006/V01\nThe staircase — @LOC-004/V01\n\nSTART BLOCK\n\nSITUATION\nNight. The policewoman has to bring an old couple out of the house without any noise. They are frightened. She shows no badge and no card and does not say who she is; only her calm voice and her hand convince them. Her hands are EMPTY: no badge, no wallet, no phone, no weapon.\n\nCAMERA\nHandheld on the shoulder of an operator who is really there: the camera breathes, walks, reframes and refocuses by itself, always moving. No locked frame, no gimbal float, no slow motion, no extra cuts. Very close, in the middle of the three.\n\nLOOK\nReal 35mm film footage, night: true blacks, underexposed, natural restrained color, visible grain, real skin with pores and sweat, creased worn cloth, uneven real light. No clean digital picture, no beauty light, no glow, no blue wash, no lens flare, no text, no captions.\n\nSHOTS\n3 shots, 2 hard cuts, in exactly this order.\nSHOT 1 | 00–04.5s: 40mm, at the open flat door, close on her face, warm and serious, fast breath. She raises one empty open hand softly, palm to them: calm. She says her line quietly. The camera slides to the husband and the wife: fear, then trust. The wife nods.\nSHOT 2 | 04.5–07s: 28mm, in the doorway. She takes the hand of the wife, the wife pulls her husband by the sleeve. They come out of the flat, so near that they brush the lens; the camera turns and follows them.\nSHOT 3 | 07–10s: 24mm on the stairs, the camera goes backward down in front of them. She leads, looks back to them again and again, one finger on her lips, holds the hand of the wife. The couple hurries down behind her in house slippers.\n\nSOUND\nFast breath, cloth, slippers and quick steps on marble. NO MUSIC. NO DIALOGUE EXCEPT ONE LINE in SHOT 1: the policewoman says softly in natural Istanbul Turkish: {Korkmayın. Benimle gelin, hadi.}\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "resolution": "4k",
+    "aspect_ratio": "16:9",
+    "duration": 10
+  },
+  "refs": [],
+  "sentRefs": [],
+  "upscale": {
+    "from": "1080p",
+    "hfJobId": "01a2cbae-244e-7532-b158-ad003a99077f",
+    "take": "T01",
+    "tool": "topaz"
+  },
+  "createdAt": "2027-01-01T15:08:37.108Z",
+  "costCredits": 11,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_150804_f6bffb4d-1ffa-45a1-995b-325fdc3a52d2.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2027-01-01T15:08:04.847908Z",
+      "display_name": "Topaz",
+      "id": "f6bffb4d-1ffa-45a1-995b-325fdc3a52d2",
+      "job_type": "topaz_video",
+      "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_150804_f6bffb4d-1ffa-45a1-995b-325fdc3a52d2_min.webp",
+      "params": {
+        "enhancement": {
+          "astra_params": null,
+          "model": "prob-4",
+          "params": {
+            "blur": 0,
+            "compression": 0,
+            "details": 0,
+            "grain": null,
+            "halo": 0,
+            "noise": 0,
+            "preblur": 0
+          }
+        },
+        "frame_interpolation": null,
+        "height": 1080,
+        "input_video": {
+          "id": "f139af53-3257-48c1-890e-b641caabfdf1",
+          "type": "video_input",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/f139af53-3257-48c1-890e-b641caabfdf1.mp4"
+        },
+        "output_height": 2160,
+        "output_width": 3840,
+        "width": 1920
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_150804_f6bffb4d-1ffa-45a1-995b-325fdc3a52d2.mp4",
+      "status": "completed"
+    }
+  ]
+}

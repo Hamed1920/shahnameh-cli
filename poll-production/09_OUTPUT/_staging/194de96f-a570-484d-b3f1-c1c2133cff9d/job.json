@@ -1,0 +1,75 @@
+{
+  "jobId": "J-20270101-OHX",
+  "parentJobId": "J-20261231-27L",
+  "hfJobId": "194de96f-a570-484d-b3f1-c1c2133cff9d",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 12E_v9",
+  "target": "PP-EP002-SC035-SH0060",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "topaz_video",
+  "prompt": "PLAN 12E_v9 | IS EVERYBODY SAFE\nDURATION 13 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nGENERAL GUIDES\nThe pictures are only guides for the two faces, the clothes and the look of the house opposite. No picture shows the framing of this film. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe chief: exactly this old face, silver-white hair, brown-grey wool coat, black scarf — @CHR-001/V01\nThe policewoman in the morning: EXACTLY this woman's face, a feminine face in her late thirties with soft full cheeks, dark hair tied back in a low ponytail, black field jacket. Same face in every frame, not thin, not hollow — @CHR-002/V03\n\nPLACE\nInside a black sedan with black leather seats and a dark fabric ceiling, parked at the kerb, doors closed. Through the left rear side window we see, directly on the other side of the narrow street, near and large but out of focus, the front of this grey five-storey house with its balconies and windows; it fills most of the window behind her, only a small piece of pale sky above — @LOC-040/V05\n\nSTART BLOCK\n\nSITUATION\nEarly morning. The chief waited the whole night in this car. He sits on the LEFT REAR SEAT, directly behind the driver's seat, beside the left rear window. For the first time we see his face, open and clear. The policewoman comes to his window. He asks one question, and SHE ANSWERS with one word.\n\nCAMERA\nLOW ANGLE, 21mm, very near, LUBEZKI style: one weightless, living, floating camera that NEVER stops moving, not for one second, until the last frame. It starts very low on the cushion of the empty RIGHT REAR SEAT and looks up and across to the chief and to the left window. During the whole film it travels: it floats over the armrest, comes nearer to him, and swings slowly around the front of his chest towards the back of the driver's seat, always lower than his chin, always looking UP. At the end his face from below, large at the left, and HER face in the open window at the right; both faces are completely in the picture while they speak. No cut, no zoom, no slow motion.\n\nLOOK\nNatural light ONLY: soft low early sun and open sky. His whole face is well lit by soft daylight. NO SHADOW on his face or eyes. Her face is in soft daylight too. Real skin with pores, creased wool, breath in cold air, natural restrained color, fine grain of real film. No clean digital picture, no beauty light, no text, no captions.\n\nSHOTS\nOne unbroken take. The backrest is at the LEFT of the picture, the driver's seat at the RIGHT.\n00–02.5s: the camera already floats low over the black leather towards him. He leans back, looks down at his own hands, very tired. The side window behind him is closed, tinted; outside the policewoman walks up to the car. He hears her steps and lifts his eyes.\n02.5–05s: his hand presses the button in the door. With the hum of the motor the glass sinks evenly down; she bends down, her face appears in the open window, she looks at HIM. The camera floats on, closer.\n05–08s: he turns his face to her. They look into EACH OTHER'S eyes, never at the camera. One breath, he is afraid of the answer. HE asks low, only his lips move, hers are closed.\n08–11s: silence for one second. She swallows, her eyes get wet. Then SHE answers him: her lips open and she says one word, quiet and sure; his lips are closed. A small tired smile comes to her mouth.\n11–13s: he closes his eyes for a moment, breathes out, his whole face lets go, he nods slowly, once. The camera still floats.\nOnly these two people. The car stands still.\n\nSOUND\nSteps on wet asphalt that stop, the hum of the window motor, birds, breath, leather. NO MUSIC. EXACTLY TWO LINES, in natural Istanbul Turkish, one after the other:\nfirst the old man, a low old male voice: {Herkes sağ salim mi?}\nthen, after one second of silence, the policewoman, a quiet warm female voice: {Herkes.}\n\nEND BLOCK",
+  "basePrompt": "PLAN 12E_v9 | IS EVERYBODY SAFE\nDURATION 13 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nGENERAL GUIDES\nThe pictures are only guides for the two faces, the clothes and the look of the house opposite. No picture shows the framing of this film. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe chief: exactly this old face, silver-white hair, brown-grey wool coat, black scarf — @CHR-001/V01\nThe policewoman in the morning: EXACTLY this woman's face, a feminine face in her late thirties with soft full cheeks, dark hair tied back in a low ponytail, black field jacket. Same face in every frame, not thin, not hollow — @CHR-002/V03\n\nPLACE\nInside a black sedan with black leather seats and a dark fabric ceiling, parked at the kerb, doors closed. Through the left rear side window we see, directly on the other side of the narrow street, near and large but out of focus, the front of this grey five-storey house with its balconies and windows; it fills most of the window behind her, only a small piece of pale sky above — @LOC-040/V05\n\nSTART BLOCK\n\nSITUATION\nEarly morning. The chief waited the whole night in this car. He sits on the LEFT REAR SEAT, directly behind the driver's seat, beside the left rear window. For the first time we see his face, open and clear. The policewoman comes to his window. He asks one question, and SHE ANSWERS with one word.\n\nCAMERA\nLOW ANGLE, 21mm, very near, LUBEZKI style: one weightless, living, floating camera that NEVER stops moving, not for one second, until the last frame. It starts very low on the cushion of the empty RIGHT REAR SEAT and looks up and across to the chief and to the left window. During the whole film it travels: it floats over the armrest, comes nearer to him, and swings slowly around the front of his chest towards the back of the driver's seat, always lower than his chin, always looking UP. At the end his face from below, large at the left, and HER face in the open window at the right; both faces are completely in the picture while they speak. No cut, no zoom, no slow motion.\n\nLOOK\nNatural light ONLY: soft low early sun and open sky. His whole face is well lit by soft daylight. NO SHADOW on his face or eyes. Her face is in soft daylight too. Real skin with pores, creased wool, breath in cold air, natural restrained color, fine grain of real film. No clean digital picture, no beauty light, no text, no captions.\n\nSHOTS\nOne unbroken take. The backrest is at the LEFT of the picture, the driver's seat at the RIGHT.\n00–02.5s: the camera already floats low over the black leather towards him. He leans back, looks down at his own hands, very tired. The side window behind him is closed, tinted; outside the policewoman walks up to the car. He hears her steps and lifts his eyes.\n02.5–05s: his hand presses the button in the door. With the hum of the motor the glass sinks evenly down; she bends down, her face appears in the open window, she looks at HIM. The camera floats on, closer.\n05–08s: he turns his face to her. They look into EACH OTHER'S eyes, never at the camera. One breath, he is afraid of the answer. HE asks low, only his lips move, hers are closed.\n08–11s: silence for one second. She swallows, her eyes get wet. Then SHE answers him: her lips open and she says one word, quiet and sure; his lips are closed. A small tired smile comes to her mouth.\n11–13s: he closes his eyes for a moment, breathes out, his whole face lets go, he nods slowly, once. The camera still floats.\nOnly these two people. The car stands still.\n\nSOUND\nSteps on wet asphalt that stop, the hum of the window motor, birds, breath, leather. NO MUSIC. EXACTLY TWO LINES, in natural Istanbul Turkish, one after the other:\nfirst the old man, a low old male voice: {Herkes sağ salim mi?}\nthen, after one second of silence, the policewoman, a quiet warm female voice: {Herkes.}\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "resolution": "4k",
+    "aspect_ratio": "16:9",
+    "duration": 13
+  },
+  "refs": [],
+  "sentRefs": [],
+  "upscale": {
+    "from": "1080p",
+    "hfJobId": "01a2cba6-8776-707a-a18b-449d075a5ddb",
+    "take": "T01",
+    "tool": "topaz"
+  },
+  "createdAt": "2027-01-01T15:25:45.677Z",
+  "costCredits": 14,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_152438_194de96f-a570-484d-b3f1-c1c2133cff9d.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2027-01-01T15:24:38.930675Z",
+      "display_name": "Topaz",
+      "id": "194de96f-a570-484d-b3f1-c1c2133cff9d",
+      "job_type": "topaz_video",
+      "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_152438_194de96f-a570-484d-b3f1-c1c2133cff9d_min.webp",
+      "params": {
+        "enhancement": {
+          "astra_params": null,
+          "model": "prob-4",
+          "params": {
+            "blur": 0,
+            "compression": 0,
+            "details": 0,
+            "grain": null,
+            "halo": 0,
+            "noise": 0,
+            "preblur": 0
+          }
+        },
+        "frame_interpolation": null,
+        "height": 1080,
+        "input_video": {
+          "id": "68508bdf-90a1-45d3-b3bd-483be6b98af6",
+          "type": "video_input",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/68508bdf-90a1-45d3-b3bd-483be6b98af6.mp4"
+        },
+        "output_height": 2160,
+        "output_width": 3840,
+        "width": 1920
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_152438_194de96f-a570-484d-b3f1-c1c2133cff9d.mp4",
+      "status": "completed"
+    }
+  ]
+}

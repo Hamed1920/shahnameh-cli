@@ -1,0 +1,75 @@
+{
+  "jobId": "J-20270101-H0B",
+  "parentJobId": "J-20261231-387",
+  "hfJobId": "7199cb0b-f4d7-4d98-97a0-df50a12e2dcf",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 05I_v2",
+  "target": "PP-EP002-SC014-SH0060",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "topaz_video",
+  "prompt": "PLAN 05I_v2 | THE EXCHANGE\nDURATION 12 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe main suspect: grey hair, tan-brown tweed jacket, olive shirt — @CHR-012/V05\nThe second suspect: young, curly dark hair, black ribbed sweater — @CHR-013/V01\n\nPLACES AND FRAMES\nFirst frame: exactly this room, this table, these men, these two bags — @LOC-037/V05\nThe black duffel bag — @PRP-007/V01\n\nSTART BLOCK\n\nSITUATION\nNight, in a dark flat. Two men and a visitor, whose face we never see, exchange two closed bags across the table: a black duffel bag against a brown leather briefcase. Quick, silent, nobody trusts anybody. Both bags stay CLOSED the whole time, we never see what is inside.\n\nCAMERA\nHandheld on the shoulder of an operator who is really there: the camera breathes, walks, reframes and refocuses by itself, always moving. No locked frame, no gimbal float, no slow motion, no extra cuts. Close to the table, in the middle of the men, it jumps with its look from hands to faces.\n\nLOOK\nReal 35mm film footage, night: true blacks, underexposed, natural restrained color, visible grain, real skin with pores and sweat, creased worn cloth, uneven real light. No clean digital picture, no beauty light, no glow, no blue wash, no lens flare, no text, no captions.\n\nSHOTS\nOne unbroken shot.\n00–03s: the main suspect pushes the heavy closed black duffel bag across the table. The visitor, only from behind, dark, out of focus, lays his hand flat on it, feels its weight, nods.\n03–06.5s: the visitor pushes the closed brown leather briefcase to the other side. The second suspect takes it by the handle, lifts it a little, weighs it in his hand and looks at the main suspect.\n06.5–09.5s: the camera goes up to the face of the main suspect: he looks at the briefcase, then hard at the visitor, one short nod.\n09.5–12s: both sides take their new bag from the table at the same moment. The main suspect looks to the window as if he had heard something.\n\nSOUND\nBreath, cloth, leather on wood, a chair, the tick of an old clock. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "basePrompt": "PLAN 05I_v2 | THE EXCHANGE\nDURATION 12 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe main suspect: grey hair, tan-brown tweed jacket, olive shirt — @CHR-012/V05\nThe second suspect: young, curly dark hair, black ribbed sweater — @CHR-013/V01\n\nPLACES AND FRAMES\nFirst frame: exactly this room, this table, these men, these two bags — @LOC-037/V05\nThe black duffel bag — @PRP-007/V01\n\nSTART BLOCK\n\nSITUATION\nNight, in a dark flat. Two men and a visitor, whose face we never see, exchange two closed bags across the table: a black duffel bag against a brown leather briefcase. Quick, silent, nobody trusts anybody. Both bags stay CLOSED the whole time, we never see what is inside.\n\nCAMERA\nHandheld on the shoulder of an operator who is really there: the camera breathes, walks, reframes and refocuses by itself, always moving. No locked frame, no gimbal float, no slow motion, no extra cuts. Close to the table, in the middle of the men, it jumps with its look from hands to faces.\n\nLOOK\nReal 35mm film footage, night: true blacks, underexposed, natural restrained color, visible grain, real skin with pores and sweat, creased worn cloth, uneven real light. No clean digital picture, no beauty light, no glow, no blue wash, no lens flare, no text, no captions.\n\nSHOTS\nOne unbroken shot.\n00–03s: the main suspect pushes the heavy closed black duffel bag across the table. The visitor, only from behind, dark, out of focus, lays his hand flat on it, feels its weight, nods.\n03–06.5s: the visitor pushes the closed brown leather briefcase to the other side. The second suspect takes it by the handle, lifts it a little, weighs it in his hand and looks at the main suspect.\n06.5–09.5s: the camera goes up to the face of the main suspect: he looks at the briefcase, then hard at the visitor, one short nod.\n09.5–12s: both sides take their new bag from the table at the same moment. The main suspect looks to the window as if he had heard something.\n\nSOUND\nBreath, cloth, leather on wood, a chair, the tick of an old clock. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "resolution": "4k",
+    "aspect_ratio": "16:9",
+    "duration": 12
+  },
+  "refs": [],
+  "sentRefs": [],
+  "upscale": {
+    "from": "1080p",
+    "hfJobId": "01a2cba8-4b0b-7ac2-8f2e-f3512c0449e8",
+    "take": "T01",
+    "tool": "topaz"
+  },
+  "createdAt": "2027-01-01T15:07:47.363Z",
+  "costCredits": 13,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_150600_7199cb0b-f4d7-4d98-97a0-df50a12e2dcf.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2027-01-01T15:06:00.655356Z",
+      "display_name": "Topaz",
+      "id": "7199cb0b-f4d7-4d98-97a0-df50a12e2dcf",
+      "job_type": "topaz_video",
+      "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_150600_7199cb0b-f4d7-4d98-97a0-df50a12e2dcf_min.webp",
+      "params": {
+        "enhancement": {
+          "astra_params": null,
+          "model": "prob-4",
+          "params": {
+            "blur": 0,
+            "compression": 0,
+            "details": 0,
+            "grain": null,
+            "halo": 0,
+            "noise": 0,
+            "preblur": 0
+          }
+        },
+        "frame_interpolation": null,
+        "height": 1080,
+        "input_video": {
+          "id": "4fcd44c4-d4ad-4e25-bc89-a7e8f537ea8b",
+          "type": "video_input",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/4fcd44c4-d4ad-4e25-bc89-a7e8f537ea8b.mp4"
+        },
+        "output_height": 2160,
+        "output_width": 3840,
+        "width": 1920
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_150600_7199cb0b-f4d7-4d98-97a0-df50a12e2dcf.mp4",
+      "status": "completed"
+    }
+  ]
+}

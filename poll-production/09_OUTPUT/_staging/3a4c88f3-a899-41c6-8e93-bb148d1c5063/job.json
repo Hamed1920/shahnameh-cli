@@ -1,0 +1,75 @@
+{
+  "jobId": "J-20270101-TB1",
+  "parentJobId": "J-20261231-BUU",
+  "hfJobId": "3a4c88f3-a899-41c6-8e93-bb148d1c5063",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 07D_v8",
+  "target": "PP-EP002-SC018-SH0030",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "topaz_video",
+  "prompt": "PLAN 07D_v8 | NOT GARBAGE MEN\nDURATION 12 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nGENERAL GUIDES\nThe pictures are only general guides for faces, clothes, vehicles and the layout of the place. NO picture is the first frame. Never begin with a picture, never freeze it, never copy its framing. The film finds its own framing with its own moving camera, already in motion in the very first frame.\n\nCHARACTERS\nThe OLDER man, weathered, short grey-brown hair, stubble: an orange work jacket over a plain navy field jacket and navy trousers — @CHR-009/V02\nThe YOUNGER man, short black hair: an orange work jacket over a plain charcoal field jacket and trousers — @CHR-010/V02\n\nPLACE\nThe street at night after rain, seen from above, only as a map: corner house at the LEFT with the red awning and the lamp-lit iron house door, parked cars, empty wet road, wall and trees at the RIGHT — @LOC-040/V17\nThe dull dark blue garbage truck, at the right kerb — @VEH-003/V02\n\nSTART BLOCK\n\nSITUATION\nNight after rain. The order has come. Two men who worked as garbage men all night are policemen. In a few seconds they cross the whole street to the house.\n\nCAMERA\nONLY A LONG SHOT, a wide open picture from the first to the last frame: the men are always completely visible and small, not higher than a third of the picture, with wet street, sky, truck and houses around them. NEVER a medium shot, never a close-up, the camera never comes near them. One long, precise, motorised TRACKING SHOT like in a big cinema thriller: the camera glides low over the wet asphalt sideways from the RIGHT to the LEFT, parallel to the running men, at exactly their speed, dark parked cars slide past very near in the foreground, strong parallax; at the end it rises on a crane only a little, to about three metres, still going on, and keeps BOTH men and the house door large enough in the picture. Smooth, heavy, unstoppable, already moving in the first frame, never still. No handheld, no cut, no zoom, no slow motion.\n\nLOOK\nReal 35mm film footage, night: true blacks, underexposed, sodium light and one warm lamp over the house door, reflections on wet asphalt, natural restrained color, visible grain. No clean digital picture, no glow, no blue wash, no lens flare, no text, no captions. Plain jackets without badges.\n\nSHOTS\nOne unbroken long shot. The two men never do the same thing at the same time, never run in step, always several metres apart.\n00–03s: the camera glides along the garbage truck. The OLDER man already walks away from it to the left, slips off the orange jacket while walking and lets it fall behind him. The YOUNGER one still stands at the truck, turned away, one arm stuck in his orange sleeve.\n03–06.5s: the older man runs alone over the wide wet street, small in the big picture, the camera glides with him. Behind him, at the right, the younger one drops the orange jacket and starts to run after him, late, slips, catches himself, runs on. He is always visible.\n06.5–09s: the older man reaches the lamp-lit iron door and presses his back to the wall beside it. The younger one comes nearer and nearer, running past the dark van and the scooter.\n09–12s: the camera rises a little. The younger man arrives, in his plain charcoal jacket, and ducks down on the other side of the door, breathless. The older one lifts a flat hand: quiet. BOTH men are at the door in the last frame, one left, one right of it.\nThere are exactly TWO men in this film and nobody else. After they dropped the orange jackets nobody wears orange any more, nobody is left at the truck. Truck, van, scooter and all parked cars stand completely still.\n\nSOUND\nWet cloth, a jacket falls on asphalt, single running steps, later the second steps, a slip, the idle hum of the truck, a far away dog. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "basePrompt": "PLAN 07D_v8 | NOT GARBAGE MEN\nDURATION 12 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nGENERAL GUIDES\nThe pictures are only general guides for faces, clothes, vehicles and the layout of the place. NO picture is the first frame. Never begin with a picture, never freeze it, never copy its framing. The film finds its own framing with its own moving camera, already in motion in the very first frame.\n\nCHARACTERS\nThe OLDER man, weathered, short grey-brown hair, stubble: an orange work jacket over a plain navy field jacket and navy trousers — @CHR-009/V02\nThe YOUNGER man, short black hair: an orange work jacket over a plain charcoal field jacket and trousers — @CHR-010/V02\n\nPLACE\nThe street at night after rain, seen from above, only as a map: corner house at the LEFT with the red awning and the lamp-lit iron house door, parked cars, empty wet road, wall and trees at the RIGHT — @LOC-040/V17\nThe dull dark blue garbage truck, at the right kerb — @VEH-003/V02\n\nSTART BLOCK\n\nSITUATION\nNight after rain. The order has come. Two men who worked as garbage men all night are policemen. In a few seconds they cross the whole street to the house.\n\nCAMERA\nONLY A LONG SHOT, a wide open picture from the first to the last frame: the men are always completely visible and small, not higher than a third of the picture, with wet street, sky, truck and houses around them. NEVER a medium shot, never a close-up, the camera never comes near them. One long, precise, motorised TRACKING SHOT like in a big cinema thriller: the camera glides low over the wet asphalt sideways from the RIGHT to the LEFT, parallel to the running men, at exactly their speed, dark parked cars slide past very near in the foreground, strong parallax; at the end it rises on a crane only a little, to about three metres, still going on, and keeps BOTH men and the house door large enough in the picture. Smooth, heavy, unstoppable, already moving in the first frame, never still. No handheld, no cut, no zoom, no slow motion.\n\nLOOK\nReal 35mm film footage, night: true blacks, underexposed, sodium light and one warm lamp over the house door, reflections on wet asphalt, natural restrained color, visible grain. No clean digital picture, no glow, no blue wash, no lens flare, no text, no captions. Plain jackets without badges.\n\nSHOTS\nOne unbroken long shot. The two men never do the same thing at the same time, never run in step, always several metres apart.\n00–03s: the camera glides along the garbage truck. The OLDER man already walks away from it to the left, slips off the orange jacket while walking and lets it fall behind him. The YOUNGER one still stands at the truck, turned away, one arm stuck in his orange sleeve.\n03–06.5s: the older man runs alone over the wide wet street, small in the big picture, the camera glides with him. Behind him, at the right, the younger one drops the orange jacket and starts to run after him, late, slips, catches himself, runs on. He is always visible.\n06.5–09s: the older man reaches the lamp-lit iron door and presses his back to the wall beside it. The younger one comes nearer and nearer, running past the dark van and the scooter.\n09–12s: the camera rises a little. The younger man arrives, in his plain charcoal jacket, and ducks down on the other side of the door, breathless. The older one lifts a flat hand: quiet. BOTH men are at the door in the last frame, one left, one right of it.\nThere are exactly TWO men in this film and nobody else. After they dropped the orange jackets nobody wears orange any more, nobody is left at the truck. Truck, van, scooter and all parked cars stand completely still.\n\nSOUND\nWet cloth, a jacket falls on asphalt, single running steps, later the second steps, a slip, the idle hum of the truck, a far away dog. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "resolution": "4k",
+    "aspect_ratio": "16:9",
+    "duration": 12
+  },
+  "refs": [],
+  "sentRefs": [],
+  "upscale": {
+    "from": "1080p",
+    "hfJobId": "01a2cba8-4bba-7f07-9115-38ba135b1687",
+    "take": "T01",
+    "tool": "topaz"
+  },
+  "createdAt": "2027-01-01T15:09:40.151Z",
+  "costCredits": 13,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_150857_3a4c88f3-a899-41c6-8e93-bb148d1c5063.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2027-01-01T15:08:57.752407Z",
+      "display_name": "Topaz",
+      "id": "3a4c88f3-a899-41c6-8e93-bb148d1c5063",
+      "job_type": "topaz_video",
+      "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_150857_3a4c88f3-a899-41c6-8e93-bb148d1c5063_min.webp",
+      "params": {
+        "enhancement": {
+          "astra_params": null,
+          "model": "prob-4",
+          "params": {
+            "blur": 0,
+            "compression": 0,
+            "details": 0,
+            "grain": null,
+            "halo": 0,
+            "noise": 0,
+            "preblur": 0
+          }
+        },
+        "frame_interpolation": null,
+        "height": 1080,
+        "input_video": {
+          "id": "ab1b6a0b-0896-488a-99fd-e48210d6ca3b",
+          "type": "video_input",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/ab1b6a0b-0896-488a-99fd-e48210d6ca3b.mp4"
+        },
+        "output_height": 2160,
+        "output_width": 3840,
+        "width": 1920
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_150857_3a4c88f3-a899-41c6-8e93-bb148d1c5063.mp4",
+      "status": "completed"
+    }
+  ]
+}

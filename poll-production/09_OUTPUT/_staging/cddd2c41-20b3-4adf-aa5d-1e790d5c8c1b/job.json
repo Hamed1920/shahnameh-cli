@@ -1,0 +1,75 @@
+{
+  "jobId": "J-20270101-LPG",
+  "parentJobId": "J-20261231-N0L",
+  "hfJobId": "cddd2c41-20b3-4adf-aa5d-1e790d5c8c1b",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 05H_v1",
+  "target": "PP-EP002-SC014-SH0050",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "topaz_video",
+  "prompt": "PLAN 05H_v1 | THE EXCHANGE IN HEAT\nDURATION 8 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nPLACES AND FRAMES\nFirst frame: exactly this thermal picture, this window, these three men, these two bags — @LOC-037/V06\n\nSTART BLOCK\n\nSITUATION\nNight. The thermal camera of the police drone looks through the window of the suspects. An exchange happens: one bag is given, another bag is taken.\n\nCAMERA\nThermal camera with a very long lens on a hovering drone: tiny drifting corrections, a slight search, a very slow zoom nearer to the window. One take, no cut.\n\nLOOK\nExactly the thermal picture of the reference: black, violet, purple, orange, yellow-white; soft heat blur, noise, fine scan lines. No faces, no real colors. No text, no numbers, no frame marks.\n\nSHOTS\nOne unbroken shot.\n00–03s: the man at the left lifts the big dark cold duffel bag with both arms and puts it on the table towards the other side. Where his hands were, orange prints stay on the cold cloth and fade slowly.\n03–05.5s: the man at the right pulls the duffel bag to himself and in the same moment holds out the smaller flat dark briefcase with a stretched arm.\n05.5–08s: the man at the left takes the briefcase with both hands and presses it to his body. The third man nods. They step apart. Both bags stay clearly readable as dark cold shapes against the bright bodies the whole time.\n\nSOUND\nA low electronic hum, soft static, far wind. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "basePrompt": "PLAN 05H_v1 | THE EXCHANGE IN HEAT\nDURATION 8 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nPLACES AND FRAMES\nFirst frame: exactly this thermal picture, this window, these three men, these two bags — @LOC-037/V06\n\nSTART BLOCK\n\nSITUATION\nNight. The thermal camera of the police drone looks through the window of the suspects. An exchange happens: one bag is given, another bag is taken.\n\nCAMERA\nThermal camera with a very long lens on a hovering drone: tiny drifting corrections, a slight search, a very slow zoom nearer to the window. One take, no cut.\n\nLOOK\nExactly the thermal picture of the reference: black, violet, purple, orange, yellow-white; soft heat blur, noise, fine scan lines. No faces, no real colors. No text, no numbers, no frame marks.\n\nSHOTS\nOne unbroken shot.\n00–03s: the man at the left lifts the big dark cold duffel bag with both arms and puts it on the table towards the other side. Where his hands were, orange prints stay on the cold cloth and fade slowly.\n03–05.5s: the man at the right pulls the duffel bag to himself and in the same moment holds out the smaller flat dark briefcase with a stretched arm.\n05.5–08s: the man at the left takes the briefcase with both hands and presses it to his body. The third man nods. They step apart. Both bags stay clearly readable as dark cold shapes against the bright bodies the whole time.\n\nSOUND\nA low electronic hum, soft static, far wind. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "resolution": "4k",
+    "aspect_ratio": "16:9",
+    "duration": 8
+  },
+  "refs": [],
+  "sentRefs": [],
+  "upscale": {
+    "from": "1080p",
+    "hfJobId": "01a2cbb6-c5a2-7553-8b25-791d3c25adf7",
+    "take": "T01",
+    "tool": "topaz"
+  },
+  "createdAt": "2027-01-01T15:07:41.043Z",
+  "costCredits": 9,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_150639_cddd2c41-20b3-4adf-aa5d-1e790d5c8c1b.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2027-01-01T15:06:39.597921Z",
+      "display_name": "Topaz",
+      "id": "cddd2c41-20b3-4adf-aa5d-1e790d5c8c1b",
+      "job_type": "topaz_video",
+      "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_150639_cddd2c41-20b3-4adf-aa5d-1e790d5c8c1b_min.webp",
+      "params": {
+        "enhancement": {
+          "astra_params": null,
+          "model": "prob-4",
+          "params": {
+            "blur": 0,
+            "compression": 0,
+            "details": 0,
+            "grain": null,
+            "halo": 0,
+            "noise": 0,
+            "preblur": 0
+          }
+        },
+        "frame_interpolation": null,
+        "height": 1080,
+        "input_video": {
+          "id": "87bf25d6-136b-4524-8429-6945ac0cbd5e",
+          "type": "video_input",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/87bf25d6-136b-4524-8429-6945ac0cbd5e.mp4"
+        },
+        "output_height": 2160,
+        "output_width": 3840,
+        "width": 1920
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_150639_cddd2c41-20b3-4adf-aa5d-1e790d5c8c1b.mp4",
+      "status": "completed"
+    }
+  ]
+}

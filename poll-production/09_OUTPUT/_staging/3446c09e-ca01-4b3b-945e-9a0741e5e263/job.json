@@ -1,0 +1,75 @@
+{
+  "jobId": "J-20270101-F60",
+  "parentJobId": "J-20261231-FT8",
+  "hfJobId": "3446c09e-ca01-4b3b-945e-9a0741e5e263",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": "final",
+  "label": "FIRST 3 v3",
+  "target": "PP-EP002-SC030-SH0030",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "topaz_video",
+  "prompt": "PLAN FIRST 3 v3 | THE VAN COMES\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity: the place, the exact positions of all cars, the people and their clothes, the objects. Never show a picture as a photograph, sheet or grid.\n\nVEHICLES\nThe delivery scooter with the orange box: PARKED and EMPTY, nobody on it, it never moves, not one centimeter — @VEH-006/V01\nThe black van of the suspect, the ONLY vehicle that drives — @VEH-002/V01\nThe black sedan of the chief, parked, lights off — @VEH-001/V01\nThe garbage truck: dull dark grey-blue body, white cab, dirty. It is NEVER orange — @VEH-003/V02\n\nPLACES\nHow the shot BEGINS, from behind the chief car: the EMPTY scooter is parked at the left curb five meters beyond the iron door, no van — @LOC-029/V02\nHow the shot ENDS, the same view: the van is parked just beyond the empty scooter, the scooter in exactly the same place — @LOC-029/V01\n\nSTART BLOCK\n\nSITUATION\nThe chief sits in his parked car and waits. The courier has already gone into the house; her scooter stands alone at the curb. Now the van of the man he is waiting for comes into the alley, passes him and stops in front of the house.\nTHE PLACE, exactly the same in every shot of this series: an old narrow alley at night after rain. On the LEFT first the opening of a small side street, then on its corner the old grey house with the short red awning over a shutter and the lamp-lit iron door, then a long row of old houses with parked cars in front of them. On the RIGHT a brick pavement, bare trees and a garden wall. The chief's black sedan has been parked for a long time at the RIGHT curb, near the side street, in front of it a silver parked car; it NEVER moves. The grey-blue garbage truck stands far away at the same RIGHT curb, beyond the house.\n\nLOOK\nReal 35mm film footage: night after rain, wet asphalt, white and warm street lamps, a few warm windows, true blacks, natural restrained color, visible grain, real skin and real dirt, uneven real light. Exposure fixed inside each shot. No clean digital picture, no glow effects, no lens flare effects, no text, no captions, no readable signs or number plates, no car badges.\n\nCAMERA\nOn the shoulder of an operator who is really there: the camera breathes, moves with intention, reframes and refocuses by itself, always moving a little. No locked frame, no slow motion, no rushing. No extra cuts.\n\nSHOTS\nOne unbroken shot.\n\nSHOT F3-01 | 00–10s | IT STOPS AT THE HOUSE\n35mm, eye height, behind the parked black sedan, looking down the alley as in the first picture. The sedan stands dark on the right, only the outline of an old man's head in its back seat.\nFrom the first to the last frame the scooter stands on its stand like a parked object, lights off, riderless, five meters beyond the lamp-lit iron door. It does not roll, slide, turn or lean. There is no courier and no other person anywhere.\n00–03s: nothing drives. From BEHIND the camera a pair of headlights grows: light slides over the wet asphalt, over the rear window and the roof of the sedan. The man in the car does not turn around.\n03–06s: the black van, high and boxy, enters the picture from the LEFT edge close to the camera, passes the parked sedan on the open road and rolls on down the alley, slowly, quietly. We see it from behind, its red tail lights on the wet ground.\n06–08.5s: it pulls over to the LEFT curb, passes the lamp-lit iron door and the parked empty scooter with a clear distance and stops at the curb a few steps beyond the scooter, parallel to the pavement, its back toward us, in front of the row of parked cars. It is far from the garbage truck. The brake lights glow and dip the van.\n08.5–10s: brake lights and headlights go out. Only its dark shape stands beside the lit door. Nobody gets out.\nThe camera moves half a step to the left with the van and comes to rest beside the sedan. No other cars driving, no other people. The scooter never moves.\n\nSOUND\nRain drops, tires on wet asphalt from behind, a low engine that passes and is switched off, then silence.\nNO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "basePrompt": "PLAN FIRST 3 v3 | THE VAN COMES\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity: the place, the exact positions of all cars, the people and their clothes, the objects. Never show a picture as a photograph, sheet or grid.\n\nVEHICLES\nThe delivery scooter with the orange box: PARKED and EMPTY, nobody on it, it never moves, not one centimeter — @VEH-006/V01\nThe black van of the suspect, the ONLY vehicle that drives — @VEH-002/V01\nThe black sedan of the chief, parked, lights off — @VEH-001/V01\nThe garbage truck: dull dark grey-blue body, white cab, dirty. It is NEVER orange — @VEH-003/V02\n\nPLACES\nHow the shot BEGINS, from behind the chief car: the EMPTY scooter is parked at the left curb five meters beyond the iron door, no van — @LOC-029/V02\nHow the shot ENDS, the same view: the van is parked just beyond the empty scooter, the scooter in exactly the same place — @LOC-029/V01\n\nSTART BLOCK\n\nSITUATION\nThe chief sits in his parked car and waits. The courier has already gone into the house; her scooter stands alone at the curb. Now the van of the man he is waiting for comes into the alley, passes him and stops in front of the house.\nTHE PLACE, exactly the same in every shot of this series: an old narrow alley at night after rain. On the LEFT first the opening of a small side street, then on its corner the old grey house with the short red awning over a shutter and the lamp-lit iron door, then a long row of old houses with parked cars in front of them. On the RIGHT a brick pavement, bare trees and a garden wall. The chief's black sedan has been parked for a long time at the RIGHT curb, near the side street, in front of it a silver parked car; it NEVER moves. The grey-blue garbage truck stands far away at the same RIGHT curb, beyond the house.\n\nLOOK\nReal 35mm film footage: night after rain, wet asphalt, white and warm street lamps, a few warm windows, true blacks, natural restrained color, visible grain, real skin and real dirt, uneven real light. Exposure fixed inside each shot. No clean digital picture, no glow effects, no lens flare effects, no text, no captions, no readable signs or number plates, no car badges.\n\nCAMERA\nOn the shoulder of an operator who is really there: the camera breathes, moves with intention, reframes and refocuses by itself, always moving a little. No locked frame, no slow motion, no rushing. No extra cuts.\n\nSHOTS\nOne unbroken shot.\n\nSHOT F3-01 | 00–10s | IT STOPS AT THE HOUSE\n35mm, eye height, behind the parked black sedan, looking down the alley as in the first picture. The sedan stands dark on the right, only the outline of an old man's head in its back seat.\nFrom the first to the last frame the scooter stands on its stand like a parked object, lights off, riderless, five meters beyond the lamp-lit iron door. It does not roll, slide, turn or lean. There is no courier and no other person anywhere.\n00–03s: nothing drives. From BEHIND the camera a pair of headlights grows: light slides over the wet asphalt, over the rear window and the roof of the sedan. The man in the car does not turn around.\n03–06s: the black van, high and boxy, enters the picture from the LEFT edge close to the camera, passes the parked sedan on the open road and rolls on down the alley, slowly, quietly. We see it from behind, its red tail lights on the wet ground.\n06–08.5s: it pulls over to the LEFT curb, passes the lamp-lit iron door and the parked empty scooter with a clear distance and stops at the curb a few steps beyond the scooter, parallel to the pavement, its back toward us, in front of the row of parked cars. It is far from the garbage truck. The brake lights glow and dip the van.\n08.5–10s: brake lights and headlights go out. Only its dark shape stands beside the lit door. Nobody gets out.\nThe camera moves half a step to the left with the van and comes to rest beside the sedan. No other cars driving, no other people. The scooter never moves.\n\nSOUND\nRain drops, tires on wet asphalt from behind, a low engine that passes and is switched off, then silence.\nNO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "resolution": "4k",
+    "aspect_ratio": "16:9",
+    "duration": 10
+  },
+  "refs": [],
+  "sentRefs": [],
+  "upscale": {
+    "from": "1080p",
+    "hfJobId": "01a2cbaa-0b1d-7e51-86a7-9b9fb52edfe7",
+    "take": "T01",
+    "tool": "topaz"
+  },
+  "createdAt": "2027-01-01T14:58:15.378Z",
+  "costCredits": 11,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_145728_3446c09e-ca01-4b3b-945e-9a0741e5e263.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2027-01-01T14:57:28.693786Z",
+      "display_name": "Topaz",
+      "id": "3446c09e-ca01-4b3b-945e-9a0741e5e263",
+      "job_type": "topaz_video",
+      "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_145728_3446c09e-ca01-4b3b-945e-9a0741e5e263_min.webp",
+      "params": {
+        "enhancement": {
+          "astra_params": null,
+          "model": "prob-4",
+          "params": {
+            "blur": 0,
+            "compression": 0,
+            "details": 0,
+            "grain": null,
+            "halo": 0,
+            "noise": 0,
+            "preblur": 0
+          }
+        },
+        "frame_interpolation": null,
+        "height": 1080,
+        "input_video": {
+          "id": "b461ce41-56bf-4bf6-a0a5-b37518fdd1f1",
+          "type": "video_input",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/b461ce41-56bf-4bf6-a0a5-b37518fdd1f1.mp4"
+        },
+        "output_height": 2160,
+        "output_width": 3840,
+        "width": 1920
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_145728_3446c09e-ca01-4b3b-945e-9a0741e5e263.mp4",
+      "status": "completed"
+    }
+  ]
+}

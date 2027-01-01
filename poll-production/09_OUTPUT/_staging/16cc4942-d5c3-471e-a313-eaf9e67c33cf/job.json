@@ -1,0 +1,75 @@
+{
+  "jobId": "J-20270101-AVZ",
+  "parentJobId": "J-20261229-AL4",
+  "hfJobId": "16cc4942-d5c3-471e-a313-eaf9e67c33cf",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 02C_v2",
+  "target": "PP-EP002-SC014-SH0020",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "topaz_video",
+  "prompt": "PLAN 02C_v2 | HUNTED FROM ABOVE\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nTHERMAL PICTURES OF OUR PLACE\nThese pictures show our real city, alley and house as this thermal camera sees them: buildings, positions, colors, texture. Film them as living, moving film with a moving camera. Never show them as still photographs, sheets or grids.\nShot 1, the city — @LOC-023/V06\nShot 2, the alley from steeply above, van, man — @LOC-023/V08\nShot 3, the alley from the roof line — @LOC-023/V07\nShot 4, the house door and how the glowing man looks — @LOC-023/V11\nShot 4, the facade above the door — @LOC-023/V09\n\nSTART BLOCK\n\nSITUATION\nNight. A police drone with a thermal camera hunts ONE man through the quarter from high above. He carries a bag that is colder and darker than his body. He does not know that he is watched. He walks calmly, like a man coming home. He is always small in the picture, a living point of heat in a huge cold city.\n\nTHERMAL STYLE\nFull-frame thermal surveillance image in an inferno heat palette. Cold areas are near-black indigo and deep violet. Warm areas go from magenta-red to burning orange, and the hottest cores are bright yellow. No other colors in the heat image.\nPeople are soft glowing heat silhouettes: hottest in the head and chest, cooler toward hands and feet, edges blurred and bleeding into the dark. No faces, no eyes, no hair detail, no skin tone, no fabric texture. Adult and child are told apart only by size and posture.\nBuildings: dark violet roofs, walls in dim orange, windows glowing yellow-orange, street lamps and car engines as small hot points, faint warm reflections on wet asphalt.\nImage texture: long-lens sensor softness, fine horizontal scan lines, light sensor noise, slight heat shimmer. Natural human movement, feet on the floor.\nOverlay: one very thin pale cyan frame line with small corner marks and tiny crosshair ticks. No box in the middle, no diagonal line, no text, no numbers, no logos.\nIt must look like a real image from a real military long-range camera on a police drone or a far roof, filmed in a real city.\n\nAVOID\nGrey or white-hot monochrome, green night vision, rainbow palette, visible faces, X-ray or skeleton look, flat vector silhouettes, hard cut-out edges, cartoon, diagram or infographic look, a wall cut open like a dolls' house, readable text.\nEVERY shot is a thermal picture from its first to its last frame. It never turns into a normal night picture.\n\nCAMERA\nA heavy stabilized long lens on a flying drone: slow orbit, small nervous corrections of the operator, he loses the man for a moment behind a roof and finds him again, short searching zooms, focus breathing. The camera never stands still.\n\nSHOTS\n4 shots, 3 hard cuts, in exactly this order and at these times.\n\nSHOT 02C-01 | 00–04s | THE CITY\nExtreme long shot from very high over the endless roofs. The drone flies forward over the glowing streets, chimneys slide by below, traffic crawls like warm blood in the veins. The lens searches and starts to zoom down into one dark narrow alley, where one tiny warm point moves alone.\n\nSHOT 02C-02 | 04–08s | THE VAN\nSteep high angle into the alley. The side door of the parked van slides open, warm air comes out, the man steps down, a soft glowing figure with a cold black bag in his right hand. He walks away from the van along the wall toward the lamp-lit door, his glow lies faintly on the wet asphalt. The drone orbits slowly around him. He stays small, about one eighth of the picture height.\n\nSHOT 02C-03 | 08–11s | LOST AND FOUND\nLong lens from the roof line down the whole alley. The man walks on the left pavement along the parked cold cars, very small. A chimney and bare branches slide through the foreground, he disappears behind the van, the camera jerks ahead and searches the empty pavement, he comes out again on the other side, stops, looks back once and walks on.\n\nSHOT 02C-04 | 11–15s | THE HOUSE\nHe reaches the house door from the pavement, seen from behind and above. The door opens, a breath of warm air spills out, he goes in, the door closes, a warm trace fades on the step. The camera climbs up the facade to the glowing windows on the top floor.\n\nSOUND\nWind at height, a very low distant drone hum, faint city. NO MUSIC. NO DIALOGUE, NO VOICES.\n\nEND BLOCK",
+  "basePrompt": "PLAN 02C_v2 | HUNTED FROM ABOVE\nDURATION 15 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nTHERMAL PICTURES OF OUR PLACE\nThese pictures show our real city, alley and house as this thermal camera sees them: buildings, positions, colors, texture. Film them as living, moving film with a moving camera. Never show them as still photographs, sheets or grids.\nShot 1, the city — @LOC-023/V06\nShot 2, the alley from steeply above, van, man — @LOC-023/V08\nShot 3, the alley from the roof line — @LOC-023/V07\nShot 4, the house door and how the glowing man looks — @LOC-023/V11\nShot 4, the facade above the door — @LOC-023/V09\n\nSTART BLOCK\n\nSITUATION\nNight. A police drone with a thermal camera hunts ONE man through the quarter from high above. He carries a bag that is colder and darker than his body. He does not know that he is watched. He walks calmly, like a man coming home. He is always small in the picture, a living point of heat in a huge cold city.\n\nTHERMAL STYLE\nFull-frame thermal surveillance image in an inferno heat palette. Cold areas are near-black indigo and deep violet. Warm areas go from magenta-red to burning orange, and the hottest cores are bright yellow. No other colors in the heat image.\nPeople are soft glowing heat silhouettes: hottest in the head and chest, cooler toward hands and feet, edges blurred and bleeding into the dark. No faces, no eyes, no hair detail, no skin tone, no fabric texture. Adult and child are told apart only by size and posture.\nBuildings: dark violet roofs, walls in dim orange, windows glowing yellow-orange, street lamps and car engines as small hot points, faint warm reflections on wet asphalt.\nImage texture: long-lens sensor softness, fine horizontal scan lines, light sensor noise, slight heat shimmer. Natural human movement, feet on the floor.\nOverlay: one very thin pale cyan frame line with small corner marks and tiny crosshair ticks. No box in the middle, no diagonal line, no text, no numbers, no logos.\nIt must look like a real image from a real military long-range camera on a police drone or a far roof, filmed in a real city.\n\nAVOID\nGrey or white-hot monochrome, green night vision, rainbow palette, visible faces, X-ray or skeleton look, flat vector silhouettes, hard cut-out edges, cartoon, diagram or infographic look, a wall cut open like a dolls' house, readable text.\nEVERY shot is a thermal picture from its first to its last frame. It never turns into a normal night picture.\n\nCAMERA\nA heavy stabilized long lens on a flying drone: slow orbit, small nervous corrections of the operator, he loses the man for a moment behind a roof and finds him again, short searching zooms, focus breathing. The camera never stands still.\n\nSHOTS\n4 shots, 3 hard cuts, in exactly this order and at these times.\n\nSHOT 02C-01 | 00–04s | THE CITY\nExtreme long shot from very high over the endless roofs. The drone flies forward over the glowing streets, chimneys slide by below, traffic crawls like warm blood in the veins. The lens searches and starts to zoom down into one dark narrow alley, where one tiny warm point moves alone.\n\nSHOT 02C-02 | 04–08s | THE VAN\nSteep high angle into the alley. The side door of the parked van slides open, warm air comes out, the man steps down, a soft glowing figure with a cold black bag in his right hand. He walks away from the van along the wall toward the lamp-lit door, his glow lies faintly on the wet asphalt. The drone orbits slowly around him. He stays small, about one eighth of the picture height.\n\nSHOT 02C-03 | 08–11s | LOST AND FOUND\nLong lens from the roof line down the whole alley. The man walks on the left pavement along the parked cold cars, very small. A chimney and bare branches slide through the foreground, he disappears behind the van, the camera jerks ahead and searches the empty pavement, he comes out again on the other side, stops, looks back once and walks on.\n\nSHOT 02C-04 | 11–15s | THE HOUSE\nHe reaches the house door from the pavement, seen from behind and above. The door opens, a breath of warm air spills out, he goes in, the door closes, a warm trace fades on the step. The camera climbs up the facade to the glowing windows on the top floor.\n\nSOUND\nWind at height, a very low distant drone hum, faint city. NO MUSIC. NO DIALOGUE, NO VOICES.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "resolution": "4k",
+    "aspect_ratio": "16:9",
+    "duration": 15
+  },
+  "refs": [],
+  "sentRefs": [],
+  "upscale": {
+    "from": "1080p",
+    "hfJobId": "01a2c150-528f-78a9-a8e6-51bd12152370",
+    "take": "T01",
+    "tool": "topaz"
+  },
+  "createdAt": "2027-01-01T15:00:56.474Z",
+  "costCredits": 16,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_150000_16cc4942-d5c3-471e-a313-eaf9e67c33cf.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2027-01-01T15:00:00.95636Z",
+      "display_name": "Topaz",
+      "id": "16cc4942-d5c3-471e-a313-eaf9e67c33cf",
+      "job_type": "topaz_video",
+      "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_150000_16cc4942-d5c3-471e-a313-eaf9e67c33cf_min.webp",
+      "params": {
+        "enhancement": {
+          "astra_params": null,
+          "model": "prob-4",
+          "params": {
+            "blur": 0,
+            "compression": 0,
+            "details": 0,
+            "grain": null,
+            "halo": 0,
+            "noise": 0,
+            "preblur": 0
+          }
+        },
+        "frame_interpolation": null,
+        "height": 1080,
+        "input_video": {
+          "id": "56838d66-25d4-4617-ab1f-215b9a7865c1",
+          "type": "video_input",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/56838d66-25d4-4617-ab1f-215b9a7865c1.mp4"
+        },
+        "output_height": 2160,
+        "output_width": 3840,
+        "width": 1920
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_150000_16cc4942-d5c3-471e-a313-eaf9e67c33cf.mp4",
+      "status": "completed"
+    }
+  ]
+}

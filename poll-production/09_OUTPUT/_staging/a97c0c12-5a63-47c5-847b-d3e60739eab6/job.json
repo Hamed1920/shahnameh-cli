@@ -1,0 +1,75 @@
+{
+  "jobId": "J-20270101-6Q1",
+  "parentJobId": "J-20261229-C26",
+  "hfJobId": "a97c0c12-5a63-47c5-847b-d3e60739eab6",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 07_v2",
+  "target": "PP-EP002-SC018-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "topaz_video",
+  "prompt": "PLAN 07_v2 | THE FAMILIES LEAVE IN SILENCE\nDURATION 6 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 07-01 — @REF-002/V03\nSHOT 07-05 — @REF-002/V04\nSHOT 07-06 — @REF-002/V05\n\nCHARACTER REFERENCES\nThe courier jacket that falls in shot 07-01, and the agent's hands and legs there — @CHR-002/V01\nThe eight-year-old girl; only her hands and pajama front — @CHR-003/V01\n\nLOCATION REFERENCES\nThe upper-floor landing — @LOC-006/V01\nThe table in the suspects' apartment — @LOC-014/V01\n\nPROP REFERENCES\nThe black bag — @PRP-007/V01\nThe pizza box — @PRP-005/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThree separate places in three hard cuts: the floor of the upper landing beside a closed apartment door, the wooden table in the suspects' apartment, the little girl's bed. No faces in this block.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nNight. The upper-floor landing is dark, with light only when the apartment door opens. The street has one lamp near the truck. The suspects' apartment has one weak ceiling lamp. The girl's bedroom has one small bedside lamp.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Neutral, almost colorless grade on the landing, the stairs, the street and in the suspects' apartment. Only the last shot is brown-amber. One hard-edged patch of light per shot, falling from above or through a door, everything beyond it black, so that each action reads at once. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\n3 shots, 2 hard cuts, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 07-01 | 00–02s | THE JACKET\nREFS: @REF-002/V03, @CHR-002/V01, @LOC-006/V01\nLow close shot near the floor beside the door. A plain brown cardboard pizza box is set down fast against the door frame. The empty courier jacket drops from above into frame and lands beside the box. Hard cut on the landing.\nLIGHT: A strip of weak light from under the door shows the floor, the box and the falling jacket.\n\nSHOT 07-05 | 02–04s | THE ZIPPER\nREFS: @REF-002/V04, @PRP-007/V01\nStraight down from above a dark reddish wooden table. The black bag fills the frame. An older man's right hand, in the sleeve of a tan jacket, rips the zipper open from left to right while the camera drops fast toward it and stops hard. Cut as the zipper reaches the end.\nLIGHT: One weak light from directly above, neutral. The bag stays almost black, the zipper is one bright line.\n\nSHOT 07-06 | 04–06s | THE BUTTON\nREFS: @REF-002/V05, @CHR-003/V01\nStraight down on her pajama front, a dark blanket around it, at exactly the same size, but this time the camera does not move at all. The eight-year-old girl's two hands push the last pajama button through its hole, in the center of frame where the zipper was. Her hands drop. Hold for half a second.\nLIGHT: The same height and the same size, but warm: soft lamp light from the side on the two hands.\n\nSOUND\nA jacket landing on a box, a loud zipper, then no sound at all. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 07_v2 | THE FAMILIES LEAVE IN SILENCE\nDURATION 6 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 07-01 — @REF-002/V03\nSHOT 07-05 — @REF-002/V04\nSHOT 07-06 — @REF-002/V05\n\nCHARACTER REFERENCES\nThe courier jacket that falls in shot 07-01, and the agent's hands and legs there — @CHR-002/V01\nThe eight-year-old girl; only her hands and pajama front — @CHR-003/V01\n\nLOCATION REFERENCES\nThe upper-floor landing — @LOC-006/V01\nThe table in the suspects' apartment — @LOC-014/V01\n\nPROP REFERENCES\nThe black bag — @PRP-007/V01\nThe pizza box — @PRP-005/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThree separate places in three hard cuts: the floor of the upper landing beside a closed apartment door, the wooden table in the suspects' apartment, the little girl's bed. No faces in this block.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nNight. The upper-floor landing is dark, with light only when the apartment door opens. The street has one lamp near the truck. The suspects' apartment has one weak ceiling lamp. The girl's bedroom has one small bedside lamp.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. Neutral, almost colorless grade on the landing, the stairs, the street and in the suspects' apartment. Only the last shot is brown-amber. One hard-edged patch of light per shot, falling from above or through a door, everything beyond it black, so that each action reads at once. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\n3 shots, 2 hard cuts, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 07-01 | 00–02s | THE JACKET\nREFS: @REF-002/V03, @CHR-002/V01, @LOC-006/V01\nLow close shot near the floor beside the door. A plain brown cardboard pizza box is set down fast against the door frame. The empty courier jacket drops from above into frame and lands beside the box. Hard cut on the landing.\nLIGHT: A strip of weak light from under the door shows the floor, the box and the falling jacket.\n\nSHOT 07-05 | 02–04s | THE ZIPPER\nREFS: @REF-002/V04, @PRP-007/V01\nStraight down from above a dark reddish wooden table. The black bag fills the frame. An older man's right hand, in the sleeve of a tan jacket, rips the zipper open from left to right while the camera drops fast toward it and stops hard. Cut as the zipper reaches the end.\nLIGHT: One weak light from directly above, neutral. The bag stays almost black, the zipper is one bright line.\n\nSHOT 07-06 | 04–06s | THE BUTTON\nREFS: @REF-002/V05, @CHR-003/V01\nStraight down on her pajama front, a dark blanket around it, at exactly the same size, but this time the camera does not move at all. The eight-year-old girl's two hands push the last pajama button through its hole, in the center of frame where the zipper was. Her hands drop. Hold for half a second.\nLIGHT: The same height and the same size, but warm: soft lamp light from the side on the two hands.\n\nSOUND\nA jacket landing on a box, a loud zipper, then no sound at all. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "resolution": "4k",
+    "aspect_ratio": "16:9",
+    "duration": 6
+  },
+  "refs": [],
+  "sentRefs": [],
+  "upscale": {
+    "from": "1080p",
+    "hfJobId": "01a2c15c-e6eb-7953-8a83-1a77019a4047",
+    "take": "T01",
+    "tool": "topaz"
+  },
+  "createdAt": "2027-01-01T15:10:32.698Z",
+  "costCredits": 7,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_150940_a97c0c12-5a63-47c5-847b-d3e60739eab6.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2027-01-01T15:09:40.9789Z",
+      "display_name": "Topaz",
+      "id": "a97c0c12-5a63-47c5-847b-d3e60739eab6",
+      "job_type": "topaz_video",
+      "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_150940_a97c0c12-5a63-47c5-847b-d3e60739eab6_min.webp",
+      "params": {
+        "enhancement": {
+          "astra_params": null,
+          "model": "prob-4",
+          "params": {
+            "blur": 0,
+            "compression": 0,
+            "details": 0,
+            "grain": null,
+            "halo": 0,
+            "noise": 0,
+            "preblur": 0
+          }
+        },
+        "frame_interpolation": null,
+        "height": 1080,
+        "input_video": {
+          "id": "8bb34f92-fec4-434e-81b4-965012b5c7cb",
+          "type": "video_input",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/8bb34f92-fec4-434e-81b4-965012b5c7cb.mp4"
+        },
+        "output_height": 2160,
+        "output_width": 3840,
+        "width": 1920
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_150940_a97c0c12-5a63-47c5-847b-d3e60739eab6.mp4",
+      "status": "completed"
+    }
+  ]
+}

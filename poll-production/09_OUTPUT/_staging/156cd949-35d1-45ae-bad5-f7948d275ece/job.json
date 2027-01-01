@@ -1,0 +1,75 @@
+{
+  "jobId": "J-20270101-URF",
+  "parentJobId": "J-20261231-CV9",
+  "hfJobId": "156cd949-35d1-45ae-bad5-f7948d275ece",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 16_v3",
+  "target": "PP-EP002-SC040-SH0020",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "topaz_video",
+  "prompt": "PLAN 16_v3 | OVER THE CITY\nDURATION 14 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nPLACES AND FRAMES\nFRAME A, exactly the first frame: the street against the morning sun — @LOC-038/V02\nFRAME B, the last frame: exactly this flag, this size, this pole, the sun behind it, the hill, the city — @LOC-037/V19\n\nSTART BLOCK\n\nSITUATION\nThe last picture of the film. From the small street, which was saved in the night, up into the morning over the city, always towards the sun. The sun stands behind the great flag.\n\nCAMERA\nA real drone, one unbroken flight, heavy and smooth, always looking towards the low sun: forward through the street, then climbing over the roofs, higher and higher, and at the end a slow float towards the flag. No cut, no speed ramp, no slow motion.\n\nLOOK\nReal 35mm film footage, bright glowing early morning AGAINST THE LIGHT from the first to the last frame: the low sun is always in front of us, golden haze, real soft god rays through the thin mist and between the houses, golden edges on the roofs, cool half shadows, visible grain. The light never changes its direction or color. The flag is backlit, its red cloth glows translucent. No artificial lens flare, no text.\n\nSHOTS\nOne unbroken shot.\n00–05s: FRAME A, the drone glides forward through the golden street towards the sun, a few people below, laundry glows on a line, long rays between the houses. No flag is seen yet.\n05–09s: it climbs along the facade over the edge of the roofs: the wide city opens, red roofs with golden rims, hills, mist, the light breaks between the chimneys in long soft rays. Far away on the green hill, still small, the tall slim pole with the flag in front of the sun.\n09–14s: the drone floats slowly nearer until FRAME B: the sun stands exactly behind the flag, the cloth moves in big slow folds, the white crescent and star are clear and correct, the light shines through the red. The pole is about four times as high as the flag, real proportions. A few birds cross. Hold.\nExactly one flag. The flag keeps its size and its form.\n\nSOUND\nWind that gets wider, birds, the waking city far below, the heavy cloth of the flag. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "basePrompt": "PLAN 16_v3 | OVER THE CITY\nDURATION 14 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nPLACES AND FRAMES\nFRAME A, exactly the first frame: the street against the morning sun — @LOC-038/V02\nFRAME B, the last frame: exactly this flag, this size, this pole, the sun behind it, the hill, the city — @LOC-037/V19\n\nSTART BLOCK\n\nSITUATION\nThe last picture of the film. From the small street, which was saved in the night, up into the morning over the city, always towards the sun. The sun stands behind the great flag.\n\nCAMERA\nA real drone, one unbroken flight, heavy and smooth, always looking towards the low sun: forward through the street, then climbing over the roofs, higher and higher, and at the end a slow float towards the flag. No cut, no speed ramp, no slow motion.\n\nLOOK\nReal 35mm film footage, bright glowing early morning AGAINST THE LIGHT from the first to the last frame: the low sun is always in front of us, golden haze, real soft god rays through the thin mist and between the houses, golden edges on the roofs, cool half shadows, visible grain. The light never changes its direction or color. The flag is backlit, its red cloth glows translucent. No artificial lens flare, no text.\n\nSHOTS\nOne unbroken shot.\n00–05s: FRAME A, the drone glides forward through the golden street towards the sun, a few people below, laundry glows on a line, long rays between the houses. No flag is seen yet.\n05–09s: it climbs along the facade over the edge of the roofs: the wide city opens, red roofs with golden rims, hills, mist, the light breaks between the chimneys in long soft rays. Far away on the green hill, still small, the tall slim pole with the flag in front of the sun.\n09–14s: the drone floats slowly nearer until FRAME B: the sun stands exactly behind the flag, the cloth moves in big slow folds, the white crescent and star are clear and correct, the light shines through the red. The pole is about four times as high as the flag, real proportions. A few birds cross. Hold.\nExactly one flag. The flag keeps its size and its form.\n\nSOUND\nWind that gets wider, birds, the waking city far below, the heavy cloth of the flag. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "resolution": "4k",
+    "aspect_ratio": "16:9",
+    "duration": 14
+  },
+  "refs": [],
+  "sentRefs": [],
+  "upscale": {
+    "from": "1080p",
+    "hfJobId": "01a2cba5-69f9-71e2-9896-c5b491dcca8e",
+    "take": "T01",
+    "tool": "topaz"
+  },
+  "createdAt": "2027-01-01T15:32:01.123Z",
+  "costCredits": 15,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_153044_156cd949-35d1-45ae-bad5-f7948d275ece.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2027-01-01T15:30:44.017893Z",
+      "display_name": "Topaz",
+      "id": "156cd949-35d1-45ae-bad5-f7948d275ece",
+      "job_type": "topaz_video",
+      "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_153044_156cd949-35d1-45ae-bad5-f7948d275ece_min.webp",
+      "params": {
+        "enhancement": {
+          "astra_params": null,
+          "model": "prob-4",
+          "params": {
+            "blur": 0,
+            "compression": 0,
+            "details": 0,
+            "grain": null,
+            "halo": 0,
+            "noise": 0,
+            "preblur": 0
+          }
+        },
+        "frame_interpolation": null,
+        "height": 1080,
+        "input_video": {
+          "id": "e5db2362-fa5b-41da-9e68-c87347437f73",
+          "type": "video_input",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/e5db2362-fa5b-41da-9e68-c87347437f73.mp4"
+        },
+        "output_height": 2160,
+        "output_width": 3840,
+        "width": 1920
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_153044_156cd949-35d1-45ae-bad5-f7948d275ece.mp4",
+      "status": "completed"
+    }
+  ]
+}

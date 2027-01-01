@@ -1,0 +1,75 @@
+{
+  "jobId": "J-20270101-JR2",
+  "parentJobId": "J-20261231-T8K",
+  "hfJobId": "eec64d7b-76b1-452d-8c22-360141438f0f",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 15_v7",
+  "target": "PP-EP002-SC040-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "topaz_video",
+  "prompt": "PLAN 15_v7 | HER SUN\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe girl, eight years old, dark shoulder-long hair, cream cardigan — @CHR-003/V01\nHer mother, dark hair pinned up, burgundy cable-knit sweater — @CHR-004/V01\n\nPLACES AND FRAMES\nThe last frame: exactly this window, the girl, the mother, the yellow sun drawing, the grey-beige wall — @LOC-039/V01\n\nSTART BLOCK\n\nSITUATION\nMorning. The girl has finished her sun. She sticks it to the window so that everybody in the street can see it.\n\nCAMERA\nHandheld outside in front of the window, 50mm. It begins close at the glass and goes slowly and steadily BACKWARD until the whole window and a piece of the wall are seen. No cut, no zoom jump, no slow motion.\n\nLOOK\nReal 35mm film footage, early morning: natural restrained color, visible grain, real skin with pores and tired eyes, creased worn cloth, real dirt, uneven real light. No clean digital picture, no beauty light, no glow effects, no text, no captions. Quiet colors: white paper, yellow crayon, old white wood, grey-beige wall, green reflections of trees in the glass. In the room behind them only dark quiet emptiness and a white curtain.\n\nSHOTS\nOne unbroken shot.\n00–03s: close: the white paper with the yellow sun is pressed against the inside of the glass by two small open hands. Above the paper her eyes and her smile.\n03–06.5s: the camera goes backward. She presses the paper flat, laughs. Her mother comes from behind, lays her arms around her and her cheek on her hair.\n06.5–10s: the last frame: the whole window with a piece of the wall, both behind the glass, the drawing completely seen, warm morning light on the old window frame. Both look out into the morning. Hold.\n\nSOUND\nPaper on glass, muffled laughing behind the glass, birds, the quiet street. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "basePrompt": "PLAN 15_v7 | HER SUN\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe girl, eight years old, dark shoulder-long hair, cream cardigan — @CHR-003/V01\nHer mother, dark hair pinned up, burgundy cable-knit sweater — @CHR-004/V01\n\nPLACES AND FRAMES\nThe last frame: exactly this window, the girl, the mother, the yellow sun drawing, the grey-beige wall — @LOC-039/V01\n\nSTART BLOCK\n\nSITUATION\nMorning. The girl has finished her sun. She sticks it to the window so that everybody in the street can see it.\n\nCAMERA\nHandheld outside in front of the window, 50mm. It begins close at the glass and goes slowly and steadily BACKWARD until the whole window and a piece of the wall are seen. No cut, no zoom jump, no slow motion.\n\nLOOK\nReal 35mm film footage, early morning: natural restrained color, visible grain, real skin with pores and tired eyes, creased worn cloth, real dirt, uneven real light. No clean digital picture, no beauty light, no glow effects, no text, no captions. Quiet colors: white paper, yellow crayon, old white wood, grey-beige wall, green reflections of trees in the glass. In the room behind them only dark quiet emptiness and a white curtain.\n\nSHOTS\nOne unbroken shot.\n00–03s: close: the white paper with the yellow sun is pressed against the inside of the glass by two small open hands. Above the paper her eyes and her smile.\n03–06.5s: the camera goes backward. She presses the paper flat, laughs. Her mother comes from behind, lays her arms around her and her cheek on her hair.\n06.5–10s: the last frame: the whole window with a piece of the wall, both behind the glass, the drawing completely seen, warm morning light on the old window frame. Both look out into the morning. Hold.\n\nSOUND\nPaper on glass, muffled laughing behind the glass, birds, the quiet street. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "resolution": "4k",
+    "aspect_ratio": "16:9",
+    "duration": 10
+  },
+  "refs": [],
+  "sentRefs": [],
+  "upscale": {
+    "from": "1080p",
+    "hfJobId": "01a2cbae-89b7-72ae-9841-9038d659da75",
+    "take": "T01",
+    "tool": "topaz"
+  },
+  "createdAt": "2027-01-01T15:31:51.109Z",
+  "costCredits": 11,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_153043_eec64d7b-76b1-452d-8c22-360141438f0f.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2027-01-01T15:30:43.722378Z",
+      "display_name": "Topaz",
+      "id": "eec64d7b-76b1-452d-8c22-360141438f0f",
+      "job_type": "topaz_video",
+      "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_153043_eec64d7b-76b1-452d-8c22-360141438f0f_min.webp",
+      "params": {
+        "enhancement": {
+          "astra_params": null,
+          "model": "prob-4",
+          "params": {
+            "blur": 0,
+            "compression": 0,
+            "details": 0,
+            "grain": null,
+            "halo": 0,
+            "noise": 0,
+            "preblur": 0
+          }
+        },
+        "frame_interpolation": null,
+        "height": 1080,
+        "input_video": {
+          "id": "36bcd367-78f0-409b-a6f8-926a6db3f947",
+          "type": "video_input",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/36bcd367-78f0-409b-a6f8-926a6db3f947.mp4"
+        },
+        "output_height": 2160,
+        "output_width": 3840,
+        "width": 1920
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_153043_eec64d7b-76b1-452d-8c22-360141438f0f.mp4",
+      "status": "completed"
+    }
+  ]
+}

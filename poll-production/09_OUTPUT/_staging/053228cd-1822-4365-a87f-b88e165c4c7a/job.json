@@ -1,0 +1,75 @@
+{
+  "jobId": "J-20270101-34Y",
+  "parentJobId": "J-20261231-75W",
+  "hfJobId": "053228cd-1822-4365-a87f-b88e165c4c7a",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 11C_v2",
+  "target": "PP-EP002-SC032-SH0020",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "topaz_video",
+  "prompt": "PLAN 11C_v2 | INTO THE LENS\nDURATION 6 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe photographer: young man, short black hair, stubble, charcoal field jacket — @CHR-010/V02\n\nPLACES AND FRAMES\nExactly this frontal view into the camera lens, this distance, this light — @LOC-037/V09\n\nSTART BLOCK\n\nSITUATION\nNight, after the arrest. We are the one who is photographed. The police photographer points his camera straight at us and fires the flash again and again.\n\nCAMERA\nWe stand still in front of him and look into the lens, 50mm, frontal; only our own breath moves the picture a little. No cut.\n\nLOOK\nReal 35mm film footage, night: dark room, visible grain. IMPORTANT: between the flashes the light is ALWAYS the same as in the picture: camera, lens, hands and face stay clearly visible the whole time, the picture never goes black. Each flash is a hard white burst from the flash unit on the camera towards us that lasts a tenth of a second and fades within three frames back to the normal light of the picture. No text, no brand names.\n\nSHOTS\nOne unbroken shot.\n00–01s: the lens rests on us. The focus ring turns a little, the reflection slides over the round glass, the aperture blades move inside.\n01s: FLASH straight into our eyes. The normal light is back at once.\n01.3–02.8s: he steps a hand nearer, the lens grows, his finger on the button.\n02.8s: FLASH.\n03.1–04.4s: he tilts the camera a little, the lens stays pointed exactly at us.\n04.4s: FLASH, and directly after it at 04.8s one more FLASH.\n05–06s: he lowers the camera a hand width and looks over it at us, cold and calm. The lens still points at us.\n\nSOUND\nFour hard camera shutters with the pop of the flash, the thin rising whine of the flash charging, breath. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "basePrompt": "PLAN 11C_v2 | INTO THE LENS\nDURATION 6 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe photographer: young man, short black hair, stubble, charcoal field jacket — @CHR-010/V02\n\nPLACES AND FRAMES\nExactly this frontal view into the camera lens, this distance, this light — @LOC-037/V09\n\nSTART BLOCK\n\nSITUATION\nNight, after the arrest. We are the one who is photographed. The police photographer points his camera straight at us and fires the flash again and again.\n\nCAMERA\nWe stand still in front of him and look into the lens, 50mm, frontal; only our own breath moves the picture a little. No cut.\n\nLOOK\nReal 35mm film footage, night: dark room, visible grain. IMPORTANT: between the flashes the light is ALWAYS the same as in the picture: camera, lens, hands and face stay clearly visible the whole time, the picture never goes black. Each flash is a hard white burst from the flash unit on the camera towards us that lasts a tenth of a second and fades within three frames back to the normal light of the picture. No text, no brand names.\n\nSHOTS\nOne unbroken shot.\n00–01s: the lens rests on us. The focus ring turns a little, the reflection slides over the round glass, the aperture blades move inside.\n01s: FLASH straight into our eyes. The normal light is back at once.\n01.3–02.8s: he steps a hand nearer, the lens grows, his finger on the button.\n02.8s: FLASH.\n03.1–04.4s: he tilts the camera a little, the lens stays pointed exactly at us.\n04.4s: FLASH, and directly after it at 04.8s one more FLASH.\n05–06s: he lowers the camera a hand width and looks over it at us, cold and calm. The lens still points at us.\n\nSOUND\nFour hard camera shutters with the pop of the flash, the thin rising whine of the flash charging, breath. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "resolution": "4k",
+    "aspect_ratio": "16:9",
+    "duration": 6
+  },
+  "refs": [],
+  "sentRefs": [],
+  "upscale": {
+    "from": "1080p",
+    "hfJobId": "01a2cbb8-1cd6-7764-9bc7-3b3130ef77fd",
+    "take": "T01",
+    "tool": "topaz"
+  },
+  "createdAt": "2027-01-01T15:32:11.572Z",
+  "costCredits": 7,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_153140_053228cd-1822-4365-a87f-b88e165c4c7a.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2027-01-01T15:31:40.326972Z",
+      "display_name": "Topaz",
+      "id": "053228cd-1822-4365-a87f-b88e165c4c7a",
+      "job_type": "topaz_video",
+      "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_153140_053228cd-1822-4365-a87f-b88e165c4c7a_min.webp",
+      "params": {
+        "enhancement": {
+          "astra_params": null,
+          "model": "prob-4",
+          "params": {
+            "blur": 0,
+            "compression": 0,
+            "details": 0,
+            "grain": null,
+            "halo": 0,
+            "noise": 0,
+            "preblur": 0
+          }
+        },
+        "frame_interpolation": null,
+        "height": 1080,
+        "input_video": {
+          "id": "277c58f6-2ee2-4ac5-a1bb-b1784436a7fb",
+          "type": "video_input",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/277c58f6-2ee2-4ac5-a1bb-b1784436a7fb.mp4"
+        },
+        "output_height": 2160,
+        "output_width": 3840,
+        "width": 1920
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_153140_053228cd-1822-4365-a87f-b88e165c4c7a.mp4",
+      "status": "completed"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "jobId": "J-20270101-FMQ",
+  "parentJobId": "J-20261229-L6E",
+  "hfJobId": "3941e9c4-f1d3-435f-ab2e-9a08096f0710",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 02_v2",
+  "target": "PP-EP002-SC005-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "topaz_video",
+  "prompt": "PLAN 02_v2 | A TIRED MAN WITH A HEAVY BAG\nDURATION 9 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 02-01 — @REF-001/V10\nSHOT 02-02 — @REF-001/V11\nSHOT 02-02A — @REF-001/V12\nSHOT 02-03 — @REF-001/V13\n\nCHARACTER REFERENCES\nThe rooftop lookout — @CHR-011/V01\nThe main suspect — @CHR-012/V05\nThe old man; only his right hand and knee are visible — @CHR-001/V01\n\nLOCATION REFERENCES\nThe roof terrace — @LOC-007/V01\nThe narrow street of the building at night — @LOC-018/V01\n\nPROP REFERENCES\nThe black bag — @PRP-007/V01\n\nVEHICLE REFERENCES\nThe dark van — @VEH-002/V01\nInside the parked car — @VEH-001/V03\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe van is parked at the curb, its side door open toward the pavement. The main suspect is inside the van with the black bag already in his right hand. The bag stays in his right hand from the first moment we see it until he leaves the frame. It never touches the ground and he never puts it down or picks it up. The lookout stands behind the low parapet of the roof, five floors above the street. The old man sits in the back of the car across the street.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nLate night, wet street, black sky. One street lamp stands between the van and the entrance and makes a narrow pool of light. The rest of the pavement is dark. Inside the car there is no light.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. The night keeps the cool undertone of the location, but almost drained of color: no blue wash, no teal, no moonlight. Most of the frame is black. One pool of light from above is the only bright area and the accent. People are read first by outline. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\n4 shots, 3 hard cuts, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 02-01 | 00–03s | SOMEONE ON THE ROOF\nREFS: @REF-001/V10, @CHR-011/V01, @LOC-007/V01, @VEH-002/V01\nOn the roof, close behind the lookout. His head and right shoulder fill the left third of frame, dark and life-size, seen from behind in three-quarter. Over his shoulder and over the low parapet the camera looks steeply down to the street far below: wet asphalt, one pool of lamp light, the dark van arriving at the curb, no bigger than a toy. He leans forward a little and turns his head to follow it. Real human scale, real height. Cut as the van stops.\nLIGHT: He is a black outline against the faint glow of the street below. The only bright spot is the small pool of lamp light around the van. The sky is not in frame.\n\nSHOT 02-02 | 03–05s | THE BAG\nREFS: @REF-001/V11, @CHR-012/V05, @PRP-007/V01, @VEH-002/V01\nLow beside the open van door, close, looking along the side of the van. One worn brown shoe comes down on the wet ground. In the same movement the black bag swings out of the van behind it, already in his right fist, and hangs heavily beside his knee, the straps pulled tight, a hand's width above the asphalt. A fast short push-in to the fist and the straps stops hard. The bag does not touch the ground. Cut as his second shoe lands.\nLIGHT: Light from high above catches the wet ground, the toe of the shoe and the knuckles. Everything else is black.\n\nSHOT 02-02A | 05–07s | HALF A FACE\nREFS: @REF-001/V12, @CHR-012/V05, @PRP-007/V01, @VEH-002/V01\nMedium shot in three-quarter view from the pavement, looking along the side of the van down the length of the dark street: parked cars, wet trees and small distant lamps, out of focus. No building facade behind him. The main suspect is already walking, the bag hanging from his right hand, its weight pulling that shoulder down. He is framed from the knees up. He walks toward camera and frame left. As he passes under the lamp, light crosses the left half of his face for one second, then he is dark again. The camera pans at exactly his speed and keeps him at the same place in frame, then stops dead and lets him leave frame left with the bag. Hard cut.\nLIGHT: The lamp stands above him, so his eyes stay in shadow even while half of his face is lit. He goes from outline to face to outline.\n\nSHOT 02-03 | 07–09s | THE SCREEN GOES DARK\nREFS: @REF-001/V13, @CHR-001/V01, @VEH-001/V03\nExtreme close-up from directly above, normal speed. The old man's right hand rests on his right knee, holding a phone. The screen lights his fingers, and its content is too bright to read. His thumb moves over the glass once.\nLIGHT: The phone is the only light.\n\nSOUND\nWind on the roof and a distant engine. A car door, two shoes on wet ground, bag straps creaking. During the walk only his tired breathing, his steps and the straps. One short phone vibration, one click. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 02_v2 | A TIRED MAN WITH A HEAVY BAG\nDURATION 9 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nFRAME REFERENCES\nEach picture is a still from the approved version of that shot. Film the same shot again as living, moving film: the same camera position, lens, framing, people, clothes, place, light and color. Never show them as photographs, never as a grid or a split screen.\nSHOT 02-01 — @REF-001/V10\nSHOT 02-02 — @REF-001/V11\nSHOT 02-02A — @REF-001/V12\nSHOT 02-03 — @REF-001/V13\n\nCHARACTER REFERENCES\nThe rooftop lookout — @CHR-011/V01\nThe main suspect — @CHR-012/V05\nThe old man; only his right hand and knee are visible — @CHR-001/V01\n\nLOCATION REFERENCES\nThe roof terrace — @LOC-007/V01\nThe narrow street of the building at night — @LOC-018/V01\n\nPROP REFERENCES\nThe black bag — @PRP-007/V01\n\nVEHICLE REFERENCES\nThe dark van — @VEH-002/V01\nInside the parked car — @VEH-001/V03\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe van is parked at the curb, its side door open toward the pavement. The main suspect is inside the van with the black bag already in his right hand. The bag stays in his right hand from the first moment we see it until he leaves the frame. It never touches the ground and he never puts it down or picks it up. The lookout stands behind the low parapet of the roof, five floors above the street. The old man sits in the back of the car across the street.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nLate night, wet street, black sky. One street lamp stands between the van and the entrance and makes a narrow pool of light. The rest of the pavement is dark. Inside the car there is no light.\nNormal 40mm-equivalent lens, no distortion, moderate depth of field, backgrounds dark but readable. The night keeps the cool undertone of the location, but almost drained of color: no blue wash, no teal, no moonlight. Most of the frame is black. One pool of light from above is the only bright area and the accent. People are read first by outline. Deep translucent blacks, restrained color, fine-to-medium film grain, soft slightly underexposed film texture. No lens flare, no glow.\nExposure stays fixed inside each shot. Light and color follow the frame references.\n\nCAMERA RHYTHM\n4 shots, 3 hard cuts, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 02-01 | 00–03s | SOMEONE ON THE ROOF\nREFS: @REF-001/V10, @CHR-011/V01, @LOC-007/V01, @VEH-002/V01\nOn the roof, close behind the lookout. His head and right shoulder fill the left third of frame, dark and life-size, seen from behind in three-quarter. Over his shoulder and over the low parapet the camera looks steeply down to the street far below: wet asphalt, one pool of lamp light, the dark van arriving at the curb, no bigger than a toy. He leans forward a little and turns his head to follow it. Real human scale, real height. Cut as the van stops.\nLIGHT: He is a black outline against the faint glow of the street below. The only bright spot is the small pool of lamp light around the van. The sky is not in frame.\n\nSHOT 02-02 | 03–05s | THE BAG\nREFS: @REF-001/V11, @CHR-012/V05, @PRP-007/V01, @VEH-002/V01\nLow beside the open van door, close, looking along the side of the van. One worn brown shoe comes down on the wet ground. In the same movement the black bag swings out of the van behind it, already in his right fist, and hangs heavily beside his knee, the straps pulled tight, a hand's width above the asphalt. A fast short push-in to the fist and the straps stops hard. The bag does not touch the ground. Cut as his second shoe lands.\nLIGHT: Light from high above catches the wet ground, the toe of the shoe and the knuckles. Everything else is black.\n\nSHOT 02-02A | 05–07s | HALF A FACE\nREFS: @REF-001/V12, @CHR-012/V05, @PRP-007/V01, @VEH-002/V01\nMedium shot in three-quarter view from the pavement, looking along the side of the van down the length of the dark street: parked cars, wet trees and small distant lamps, out of focus. No building facade behind him. The main suspect is already walking, the bag hanging from his right hand, its weight pulling that shoulder down. He is framed from the knees up. He walks toward camera and frame left. As he passes under the lamp, light crosses the left half of his face for one second, then he is dark again. The camera pans at exactly his speed and keeps him at the same place in frame, then stops dead and lets him leave frame left with the bag. Hard cut.\nLIGHT: The lamp stands above him, so his eyes stay in shadow even while half of his face is lit. He goes from outline to face to outline.\n\nSHOT 02-03 | 07–09s | THE SCREEN GOES DARK\nREFS: @REF-001/V13, @CHR-001/V01, @VEH-001/V03\nExtreme close-up from directly above, normal speed. The old man's right hand rests on his right knee, holding a phone. The screen lights his fingers, and its content is too bright to read. His thumb moves over the glass once.\nLIGHT: The phone is the only light.\n\nSOUND\nWind on the roof and a distant engine. A car door, two shoes on wet ground, bag straps creaking. During the walk only his tired breathing, his steps and the straps. One short phone vibration, one click. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "resolution": "4k",
+    "aspect_ratio": "16:9",
+    "duration": 9
+  },
+  "refs": [],
+  "sentRefs": [],
+  "upscale": {
+    "from": "1080p",
+    "hfJobId": "01a2c14e-2aaf-7d29-8aad-439ca1f0108f",
+    "take": "T01",
+    "tool": "topaz"
+  },
+  "createdAt": "2027-01-01T14:57:45.876Z",
+  "costCredits": 10,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_145659_3941e9c4-f1d3-435f-ab2e-9a08096f0710.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2027-01-01T14:56:59.328252Z",
+      "display_name": "Topaz",
+      "id": "3941e9c4-f1d3-435f-ab2e-9a08096f0710",
+      "job_type": "topaz_video",
+      "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_145659_3941e9c4-f1d3-435f-ab2e-9a08096f0710_min.webp",
+      "params": {
+        "enhancement": {
+          "astra_params": null,
+          "model": "prob-4",
+          "params": {
+            "blur": 0,
+            "compression": 0,
+            "details": 0,
+            "grain": null,
+            "halo": 0,
+            "noise": 0,
+            "preblur": 0
+          }
+        },
+        "frame_interpolation": null,
+        "height": 1080,
+        "input_video": {
+          "id": "094bfab8-93bb-4fa1-bd86-16481aee8061",
+          "type": "video_input",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/094bfab8-93bb-4fa1-bd86-16481aee8061.mp4"
+        },
+        "output_height": 2160,
+        "output_width": 3840,
+        "width": 1920
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_145659_3941e9c4-f1d3-435f-ab2e-9a08096f0710.mp4",
+      "status": "completed"
+    }
+  ]
+}

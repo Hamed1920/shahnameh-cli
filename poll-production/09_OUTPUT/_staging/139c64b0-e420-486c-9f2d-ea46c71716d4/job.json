@@ -1,0 +1,75 @@
+{
+  "jobId": "J-20270101-RKX",
+  "parentJobId": "J-20261229-FMR",
+  "hfJobId": "139c64b0-e420-486c-9f2d-ea46c71716d4",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 10_v2",
+  "target": "PP-EP002-SC030-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "topaz_video",
+  "prompt": "PLAN 10_v2 | IN THE STREET\nDURATION 12 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe policewoman, black hair tied back, graphite sweater — @CHR-002/V02\nThe eight-year-old girl, cream pajamas — @CHR-003/V01\nThe girl's mother, burgundy cable-knit sweater, dark curly hair pinned up — @CHR-004/V01\n\nPLACES\nThe front of the house without electricity — @LOC-002/V06\n\nVEHICLES\nThe ambulance — @VEH-004/V01\n\nSTART BLOCK\n\nSITUATION\nThey come out of the black house into the night alley. All windows and the lamp of the house are dead. The policewoman carries the girl, the mother runs beside them and holds on to the foot of her child. They are out, but nobody is calm yet.\n\nCAMERA\nHandheld for the whole block, by an operator who is physically inside the scene and under the same stress as the people. The camera is on his shoulder, it breathes, walks, runs, bumps, arrives a moment late, loses a face and finds it again, reframes and refocuses by itself, pans quickly from one person to the other when something happens. It is always close, in the middle of the people, never watching from outside. No tripod, no locked frame, no gimbal float, no slow motion. Different lenses from shot to shot as written.\n\nACTING\nThis is a real secret police operation and everybody knows that people can die in the next minutes. Fast shallow breath, sweat, eyes that check doors and stairs, quick unfinished gestures, whispered or swallowed words, hands that are not quite steady. Everybody does something in every second. Nobody strolls, nobody poses, nobody stands and waits, nobody looks into the lens.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nLIGHT\nCold weak street lamp from the front, the blue light of the ambulance turns slowly over wet asphalt, walls and faces. No red light. Deep blacks.\n\nSHOTS\nOne unbroken shot.\n\nSHOT 10-04 | 00–12s | ONE BREATH\n24mm to 35mm, one unbroken handheld take. The camera hurries backward in front of them, close to the faces, bumps, corrects. The policewoman looks over her shoulder for the mother; the camera pans to the mother: her eyes only on her daughter, her hand on the small back; pan to the girl: she looks at the blue light, at her mother, at the dark windows behind them. Halfway the camera lets them pass, turns and follows close behind their shoulders toward the ambulance. The policewoman stops, turns around to the house. The mother presses her forehead against the forehead of her child. The girl breathes out, white in the cold, and closes her eyes. The camera ends on the policewoman, who still listens to the house.\n\nSOUND\nSteps on wet stone, three breaths, a muffled alarm and shouts from the house, an idling engine, then one long breath. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 10_v2 | IN THE STREET\nDURATION 12 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe policewoman, black hair tied back, graphite sweater — @CHR-002/V02\nThe eight-year-old girl, cream pajamas — @CHR-003/V01\nThe girl's mother, burgundy cable-knit sweater, dark curly hair pinned up — @CHR-004/V01\n\nPLACES\nThe front of the house without electricity — @LOC-002/V06\n\nVEHICLES\nThe ambulance — @VEH-004/V01\n\nSTART BLOCK\n\nSITUATION\nThey come out of the black house into the night alley. All windows and the lamp of the house are dead. The policewoman carries the girl, the mother runs beside them and holds on to the foot of her child. They are out, but nobody is calm yet.\n\nCAMERA\nHandheld for the whole block, by an operator who is physically inside the scene and under the same stress as the people. The camera is on his shoulder, it breathes, walks, runs, bumps, arrives a moment late, loses a face and finds it again, reframes and refocuses by itself, pans quickly from one person to the other when something happens. It is always close, in the middle of the people, never watching from outside. No tripod, no locked frame, no gimbal float, no slow motion. Different lenses from shot to shot as written.\n\nACTING\nThis is a real secret police operation and everybody knows that people can die in the next minutes. Fast shallow breath, sweat, eyes that check doors and stairs, quick unfinished gestures, whispered or swallowed words, hands that are not quite steady. Everybody does something in every second. Nobody strolls, nobody poses, nobody stands and waits, nobody looks into the lens.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nLIGHT\nCold weak street lamp from the front, the blue light of the ambulance turns slowly over wet asphalt, walls and faces. No red light. Deep blacks.\n\nSHOTS\nOne unbroken shot.\n\nSHOT 10-04 | 00–12s | ONE BREATH\n24mm to 35mm, one unbroken handheld take. The camera hurries backward in front of them, close to the faces, bumps, corrects. The policewoman looks over her shoulder for the mother; the camera pans to the mother: her eyes only on her daughter, her hand on the small back; pan to the girl: she looks at the blue light, at her mother, at the dark windows behind them. Halfway the camera lets them pass, turns and follows close behind their shoulders toward the ambulance. The policewoman stops, turns around to the house. The mother presses her forehead against the forehead of her child. The girl breathes out, white in the cold, and closes her eyes. The camera ends on the policewoman, who still listens to the house.\n\nSOUND\nSteps on wet stone, three breaths, a muffled alarm and shouts from the house, an idling engine, then one long breath. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "resolution": "4k",
+    "aspect_ratio": "16:9",
+    "duration": 12
+  },
+  "refs": [],
+  "sentRefs": [],
+  "upscale": {
+    "from": "1080p",
+    "hfJobId": "01a2c164-2d19-7f27-9e86-5b3e367326e5",
+    "take": "T01",
+    "tool": "topaz"
+  },
+  "createdAt": "2027-01-01T15:22:13.151Z",
+  "costCredits": 13,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_152126_139c64b0-e420-486c-9f2d-ea46c71716d4.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2027-01-01T15:21:26.075702Z",
+      "display_name": "Topaz",
+      "id": "139c64b0-e420-486c-9f2d-ea46c71716d4",
+      "job_type": "topaz_video",
+      "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_152126_139c64b0-e420-486c-9f2d-ea46c71716d4_min.webp",
+      "params": {
+        "enhancement": {
+          "astra_params": null,
+          "model": "prob-4",
+          "params": {
+            "blur": 0,
+            "compression": 0,
+            "details": 0,
+            "grain": null,
+            "halo": 0,
+            "noise": 0,
+            "preblur": 0
+          }
+        },
+        "frame_interpolation": null,
+        "height": 1080,
+        "input_video": {
+          "id": "e6b17f2d-6408-4914-82a3-9ca3100ed85a",
+          "type": "video_input",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/e6b17f2d-6408-4914-82a3-9ca3100ed85a.mp4"
+        },
+        "output_height": 2160,
+        "output_width": 3840,
+        "width": 1920
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_152126_139c64b0-e420-486c-9f2d-ea46c71716d4.mp4",
+      "status": "completed"
+    }
+  ]
+}

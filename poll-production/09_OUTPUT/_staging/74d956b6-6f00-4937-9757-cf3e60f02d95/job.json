@@ -1,0 +1,75 @@
+{
+  "jobId": "J-20270101-BR7",
+  "parentJobId": "J-20261231-9QY",
+  "hfJobId": "74d956b6-6f00-4937-9757-cf3e60f02d95",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": "final",
+  "label": "FIRST 2",
+  "target": "PP-EP002-SC030-SH0020",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "topaz_video",
+  "prompt": "PLAN FIRST 2 | MEN AT WORK\nDURATION 12 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity: the place, the exact positions of all cars, the people and their clothes, the objects. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nField Officer A as garbage man: weathered man with short grey-brown hair and stubble; jacket with ORANGE shoulders and chest and DARK NAVY lower half, sleeves and collar, grey stripes; DARK NAVY trousers — @CHR-009/V01\nField Officer B as garbage man: younger man with short black hair; ORANGE VEST with silver stripes over a DARK GREY-GREEN jacket; DARK GREY-GREEN trousers — @CHR-010/V01\nCLOTHES RULE: dark trousers in every picture. No full orange suit, no orange trousers, no letters on the backs, no caps.\n\nVEHICLES\nThe garbage truck: dull dark grey-blue body, white cab, dirty. It is NEVER orange — @VEH-003/V02\n\nPLACES\nThe end of the alley where the truck works, exactly this place and light — @LOC-026/V02\n\nSTART BLOCK\n\nSITUATION\nTwo garbage men do their ordinary night work behind the truck. They do it well and routinely; nobody would think that they are policemen. Only for half a second worker B looks back up the alley toward the house, then he works on.\nTHE PLACE, exactly the same in every shot of this series: an old narrow alley at night after rain. On the LEFT first the opening of a small side street, then on its corner the old grey house with the short red awning over a shutter and the lamp-lit iron door, then a long row of old houses with parked cars in front of them. On the RIGHT a brick pavement, bare trees and a garden wall. The chief's black sedan has been parked for a long time at the RIGHT curb, near the side street, in front of it a silver parked car; it NEVER moves. The grey-blue garbage truck stands far away at the same RIGHT curb, beyond the house.\nThe black sedan is behind the camera and is not seen here.\n\nLOOK\nReal 35mm film footage: night after rain, wet asphalt, white and warm street lamps, a few warm windows, true blacks, natural restrained color, visible grain, real skin and real dirt, uneven real light. Exposure fixed inside each shot. No clean digital picture, no glow effects, no lens flare effects, no text, no captions, no readable signs or number plates, no car badges.\n\nCAMERA\nOn the shoulder of an operator who is really there: the camera breathes, moves with intention, reframes and refocuses by itself, always moving a little. No locked frame, no slow motion, no rushing. No extra cuts.\n\nACTING\nReal heavy work: tired bodies, breath in the cold air, weight in the arms, wet gloves. Nobody poses, nobody looks into the lens.\n\nSHOTS\n2 shots, 1 hard cut, in exactly this order and at these times.\n\nSHOT F2-01 | 00–06s | FROM BELOW\n18mm, very LOW ANGLE, the lens almost on the wet asphalt, a wide picture from the first frame on: the WHOLE back of the grey-blue truck at the right curb, its mouth open, red tail lights, an orange lamp turning on the roof; on the left the corner house with the lamp-lit door, the row of parked cars and the alley running deep into the distance. Worker A pushes a big wheeled bin to the truck, worker B swings a full black bag up into the mouth. Both are seen from head to foot. The camera creeps slowly toward them.\n\nSHOT F2-02 | 06–12s | CLOSE\n50mm, close, at the height of their chests, in neutral lamp light, so that navy stays navy and grey-green stays grey-green. In front, a little out of focus, worker A tips the bin with both hands, navy sleeves, orange shoulders. Behind him worker B grabs the next bag, orange vest over grey-green sleeves. The camera goes from the gloves to the bag and up to the face of worker B: sweat, breath, stubble. His eyes go up the alley for half a second, then he throws the bag. Behind them grey-blue dirty steel and the old houses, out of focus.\n\nSOUND\nEngine, hydraulic press, plastic wheels on asphalt, bags, metal, breath.\nNO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "basePrompt": "PLAN FIRST 2 | MEN AT WORK\nDURATION 12 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity: the place, the exact positions of all cars, the people and their clothes, the objects. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nField Officer A as garbage man: weathered man with short grey-brown hair and stubble; jacket with ORANGE shoulders and chest and DARK NAVY lower half, sleeves and collar, grey stripes; DARK NAVY trousers — @CHR-009/V01\nField Officer B as garbage man: younger man with short black hair; ORANGE VEST with silver stripes over a DARK GREY-GREEN jacket; DARK GREY-GREEN trousers — @CHR-010/V01\nCLOTHES RULE: dark trousers in every picture. No full orange suit, no orange trousers, no letters on the backs, no caps.\n\nVEHICLES\nThe garbage truck: dull dark grey-blue body, white cab, dirty. It is NEVER orange — @VEH-003/V02\n\nPLACES\nThe end of the alley where the truck works, exactly this place and light — @LOC-026/V02\n\nSTART BLOCK\n\nSITUATION\nTwo garbage men do their ordinary night work behind the truck. They do it well and routinely; nobody would think that they are policemen. Only for half a second worker B looks back up the alley toward the house, then he works on.\nTHE PLACE, exactly the same in every shot of this series: an old narrow alley at night after rain. On the LEFT first the opening of a small side street, then on its corner the old grey house with the short red awning over a shutter and the lamp-lit iron door, then a long row of old houses with parked cars in front of them. On the RIGHT a brick pavement, bare trees and a garden wall. The chief's black sedan has been parked for a long time at the RIGHT curb, near the side street, in front of it a silver parked car; it NEVER moves. The grey-blue garbage truck stands far away at the same RIGHT curb, beyond the house.\nThe black sedan is behind the camera and is not seen here.\n\nLOOK\nReal 35mm film footage: night after rain, wet asphalt, white and warm street lamps, a few warm windows, true blacks, natural restrained color, visible grain, real skin and real dirt, uneven real light. Exposure fixed inside each shot. No clean digital picture, no glow effects, no lens flare effects, no text, no captions, no readable signs or number plates, no car badges.\n\nCAMERA\nOn the shoulder of an operator who is really there: the camera breathes, moves with intention, reframes and refocuses by itself, always moving a little. No locked frame, no slow motion, no rushing. No extra cuts.\n\nACTING\nReal heavy work: tired bodies, breath in the cold air, weight in the arms, wet gloves. Nobody poses, nobody looks into the lens.\n\nSHOTS\n2 shots, 1 hard cut, in exactly this order and at these times.\n\nSHOT F2-01 | 00–06s | FROM BELOW\n18mm, very LOW ANGLE, the lens almost on the wet asphalt, a wide picture from the first frame on: the WHOLE back of the grey-blue truck at the right curb, its mouth open, red tail lights, an orange lamp turning on the roof; on the left the corner house with the lamp-lit door, the row of parked cars and the alley running deep into the distance. Worker A pushes a big wheeled bin to the truck, worker B swings a full black bag up into the mouth. Both are seen from head to foot. The camera creeps slowly toward them.\n\nSHOT F2-02 | 06–12s | CLOSE\n50mm, close, at the height of their chests, in neutral lamp light, so that navy stays navy and grey-green stays grey-green. In front, a little out of focus, worker A tips the bin with both hands, navy sleeves, orange shoulders. Behind him worker B grabs the next bag, orange vest over grey-green sleeves. The camera goes from the gloves to the bag and up to the face of worker B: sweat, breath, stubble. His eyes go up the alley for half a second, then he throws the bag. Behind them grey-blue dirty steel and the old houses, out of focus.\n\nSOUND\nEngine, hydraulic press, plastic wheels on asphalt, bags, metal, breath.\nNO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "resolution": "4k",
+    "aspect_ratio": "16:9",
+    "duration": 12
+  },
+  "refs": [],
+  "sentRefs": [],
+  "upscale": {
+    "from": "1080p",
+    "hfJobId": "01a2cba6-a166-750d-a7bf-ef65815a35cf",
+    "take": "T01",
+    "tool": "topaz"
+  },
+  "createdAt": "2027-01-01T14:55:31.189Z",
+  "costCredits": 13,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_145434_74d956b6-6f00-4937-9757-cf3e60f02d95.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2027-01-01T14:54:34.275546Z",
+      "display_name": "Topaz",
+      "id": "74d956b6-6f00-4937-9757-cf3e60f02d95",
+      "job_type": "topaz_video",
+      "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_145434_74d956b6-6f00-4937-9757-cf3e60f02d95_min.webp",
+      "params": {
+        "enhancement": {
+          "astra_params": null,
+          "model": "prob-4",
+          "params": {
+            "blur": 0,
+            "compression": 0,
+            "details": 0,
+            "grain": null,
+            "halo": 0,
+            "noise": 0,
+            "preblur": 0
+          }
+        },
+        "frame_interpolation": null,
+        "height": 1080,
+        "input_video": {
+          "id": "cc1d8766-b86b-4580-a93b-161879298610",
+          "type": "video_input",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/cc1d8766-b86b-4580-a93b-161879298610.mp4"
+        },
+        "output_height": 2160,
+        "output_width": 3840,
+        "width": 1920
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_145434_74d956b6-6f00-4937-9757-cf3e60f02d95.mp4",
+      "status": "completed"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "jobId": "J-20270101-X1K",
+  "parentJobId": "J-20261229-B8V",
+  "hfJobId": "55f4b2bc-7793-4be9-981a-e2fbaa08f5ac",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 10D_v1",
+  "target": "PP-EP002-SC027-SH0020",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "topaz_video",
+  "prompt": "PLAN 10D_v1 | IN THE DARK\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCES\nThe main suspect — @CHR-012/V05\nThe second suspect — @CHR-013/V01\nThe door guard — @CHR-014/V01\n\nLOCATION REFERENCES\nThe suspects' apartment, without electricity — @LOC-014/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe police take the men in their dark apartment. We feel the struggle and never understand exactly what happens. It is very dark and very fast: fragments, blur, beams of light, smoke. The policemen are never shown: only their light, a glove, a boot, a shadow. No face of a policeman, no uniform. No shooting, no weapon, no blood, nobody is hurt. The room: a dining table and chairs, curtains, a dark sofa.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nAlmost completely black. No lamp works. The only light is two or three hard white torch beams that swing, cross and go out, thin smoke in them, and a little grey from the window. Ninety percent of the picture is black. Colorless, coarse grain, heavy motion blur.\nExposure stays fixed inside each shot.\n\nCAMERA RHYTHM\n9 shots, 8 hard cuts, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 10D-01 | 00–01s | THE DOOR\nREFS: @LOC-014/V01\nHandheld, inside the struggle, very shaky. The black room. The door bursts inward, two white torch beams cut through smoke straight into the lens.\n\nSHOT 10D-02 | 01–02s | THE TABLE\nREFS: @LOC-014/V01\nHandheld, inside the struggle, very shaky. Low, close: the edge of the dining table tips over, a glass and papers slide off into the dark.\n\nSHOT 10D-03 | 02–03s | A FACE\nREFS: @CHR-012/V05, @LOC-014/V01\nHandheld, inside the struggle, very shaky. The main suspect's face for a few frames in a swinging beam, blinded, his arm before his eyes, then black.\n\nSHOT 10D-04 | 03–04s | THE FLOOR\nREFS: @LOC-014/V01\nHandheld, inside the struggle, very shaky. Floor level: boots and bare table legs, a chair falls across the picture, a beam sweeps over the boards.\n\nSHOT 10D-05 | 04–05s | THE CURTAIN\nREFS: @CHR-013/V01, @LOC-014/V01\nHandheld, inside the struggle, very shaky. A dark body stumbles into the curtain, the rail tears down, grey window light flashes once.\n\nSHOT 10D-06 | 05–06s | A HAND\nREFS: @CHR-014/V01, @LOC-014/V01\nHandheld, inside the struggle, very shaky. Extreme close: a gloved hand closes around a leather sleeve and turns it away. Whip blur.\n\nSHOT 10D-07 | 06–07s | SHADOWS\nREFS: @LOC-014/V01\nHandheld, inside the struggle, very shaky. Only the wall: huge torn shadows of struggling bodies, the beam shakes, dust falls through it.\n\nSHOT 10D-08 | 07–08s | THE TORCH\nREFS: @LOC-014/V01\nHandheld, inside the struggle, very shaky. A torch rolls over the floor boards, its light turns round and round, legs jump over it.\n\nSHOT 10D-09 | 08–10s | STILL\nREFS: @LOC-014/V01\nHandheld, inside the struggle, very shaky. The torch stops rolling. Its beam lies along the floor through slowly sinking smoke. Out of the dark one metal click of handcuffs. Nothing moves any more.\n\nSOUND\nA door breaking open, a table, glass, chairs, cloth, heavy breathing, bodies against a wall, a rail tearing down, short muffled shouts without words, a torch rolling on wood, then sudden silence and one click of handcuffs. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 10D_v1 | IN THE DARK\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCHARACTER REFERENCES\nThe main suspect — @CHR-012/V05\nThe second suspect — @CHR-013/V01\nThe door guard — @CHR-014/V01\n\nLOCATION REFERENCES\nThe suspects' apartment, without electricity — @LOC-014/V01\n\nSTART BLOCK\n\nCONTINUITY AND BLOCKING\nThe police take the men in their dark apartment. We feel the struggle and never understand exactly what happens. It is very dark and very fast: fragments, blur, beams of light, smoke. The policemen are never shown: only their light, a glove, a boot, a shadow. No face of a policeman, no uniform. No shooting, no weapon, no blood, nobody is hurt. The room: a dining table and chairs, curtains, a dark sofa.\nThe frame references decide the composition. All other reference images give identity, wardrobe, architecture, materials and color only. Do not show labels, captions, panels or layout sheets.\n\nLIGHTING\nAlmost completely black. No lamp works. The only light is two or three hard white torch beams that swing, cross and go out, thin smoke in them, and a little grey from the window. Ninety percent of the picture is black. Colorless, coarse grain, heavy motion blur.\nExposure stays fixed inside each shot.\n\nCAMERA RHYTHM\n9 shots, 8 hard cuts, in exactly this order and at exactly these times. No other pictures in between.\n\nSHOT 10D-01 | 00–01s | THE DOOR\nREFS: @LOC-014/V01\nHandheld, inside the struggle, very shaky. The black room. The door bursts inward, two white torch beams cut through smoke straight into the lens.\n\nSHOT 10D-02 | 01–02s | THE TABLE\nREFS: @LOC-014/V01\nHandheld, inside the struggle, very shaky. Low, close: the edge of the dining table tips over, a glass and papers slide off into the dark.\n\nSHOT 10D-03 | 02–03s | A FACE\nREFS: @CHR-012/V05, @LOC-014/V01\nHandheld, inside the struggle, very shaky. The main suspect's face for a few frames in a swinging beam, blinded, his arm before his eyes, then black.\n\nSHOT 10D-04 | 03–04s | THE FLOOR\nREFS: @LOC-014/V01\nHandheld, inside the struggle, very shaky. Floor level: boots and bare table legs, a chair falls across the picture, a beam sweeps over the boards.\n\nSHOT 10D-05 | 04–05s | THE CURTAIN\nREFS: @CHR-013/V01, @LOC-014/V01\nHandheld, inside the struggle, very shaky. A dark body stumbles into the curtain, the rail tears down, grey window light flashes once.\n\nSHOT 10D-06 | 05–06s | A HAND\nREFS: @CHR-014/V01, @LOC-014/V01\nHandheld, inside the struggle, very shaky. Extreme close: a gloved hand closes around a leather sleeve and turns it away. Whip blur.\n\nSHOT 10D-07 | 06–07s | SHADOWS\nREFS: @LOC-014/V01\nHandheld, inside the struggle, very shaky. Only the wall: huge torn shadows of struggling bodies, the beam shakes, dust falls through it.\n\nSHOT 10D-08 | 07–08s | THE TORCH\nREFS: @LOC-014/V01\nHandheld, inside the struggle, very shaky. A torch rolls over the floor boards, its light turns round and round, legs jump over it.\n\nSHOT 10D-09 | 08–10s | STILL\nREFS: @LOC-014/V01\nHandheld, inside the struggle, very shaky. The torch stops rolling. Its beam lies along the floor through slowly sinking smoke. Out of the dark one metal click of handcuffs. Nothing moves any more.\n\nSOUND\nA door breaking open, a table, glass, chairs, cloth, heavy breathing, bodies against a wall, a rail tearing down, short muffled shouts without words, a torch rolling on wood, then sudden silence and one click of handcuffs. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "resolution": "4k",
+    "aspect_ratio": "16:9",
+    "duration": 10
+  },
+  "refs": [],
+  "sentRefs": [],
+  "upscale": {
+    "from": "1080p",
+    "hfJobId": "01a2c162-c4ed-7009-92cc-72494e850acd",
+    "take": "T01",
+    "tool": "topaz"
+  },
+  "createdAt": "2027-01-01T15:32:09.898Z",
+  "costCredits": 11,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_153127_55f4b2bc-7793-4be9-981a-e2fbaa08f5ac.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2027-01-01T15:31:27.745306Z",
+      "display_name": "Topaz",
+      "id": "55f4b2bc-7793-4be9-981a-e2fbaa08f5ac",
+      "job_type": "topaz_video",
+      "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_153127_55f4b2bc-7793-4be9-981a-e2fbaa08f5ac_min.webp",
+      "params": {
+        "enhancement": {
+          "astra_params": null,
+          "model": "prob-4",
+          "params": {
+            "blur": 0,
+            "compression": 0,
+            "details": 0,
+            "grain": null,
+            "halo": 0,
+            "noise": 0,
+            "preblur": 0
+          }
+        },
+        "frame_interpolation": null,
+        "height": 1080,
+        "input_video": {
+          "id": "40a190fc-bbba-4799-ad8e-f99b2f2a7189",
+          "type": "video_input",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/40a190fc-bbba-4799-ad8e-f99b2f2a7189.mp4"
+        },
+        "output_height": 2160,
+        "output_width": 3840,
+        "width": 1920
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_153127_55f4b2bc-7793-4be9-981a-e2fbaa08f5ac.mp4",
+      "status": "completed"
+    }
+  ]
+}

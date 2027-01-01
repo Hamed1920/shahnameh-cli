@@ -1,0 +1,75 @@
+{
+  "jobId": "J-20270101-VNV",
+  "parentJobId": "J-20261231-WEG",
+  "hfJobId": "6707d033-4bd3-41ee-8b6e-367598e29855",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": "final",
+  "label": "FIRST 6 v4",
+  "target": "PP-EP002-SC030-SH0060",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "topaz_video",
+  "prompt": "PLAN FIRST 6 v4 | FROM THE SUN TO THE CAR\nDURATION 12 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity: the place, the exact positions of all cars, the people and their clothes, the objects. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe eight-year-old girl, only her hands and the sleeves of her cream pajamas — @CHR-003/V01\n\nPROPS\nHer drawing: a yellow crayon sun on white paper, one ray is missing — @PRP-002/V01\n\nPLACES\nThe table at the window in the living room of the corner house — @LOC-009/V01\nWhat is seen through this window from the FOURTH FLOOR, exactly how the shot ENDS: steep view down to the quiet street, the roof of the chief black sedan at the far curb, the curb in FRONT of it empty, one other car behind it — @LOC-029/V03\n\nVEHICLES\nThe black sedan of the chief, parked, lights off — @VEH-001/V01\n\nSTART BLOCK\n\nSITUATION\nThe flat is on the FOURTH FLOOR of the old house, thirteen meters above the street. Everything outside is seen from HIGH ABOVE, never from street level.\nThe girl lays her unfinished sun on the wooden table right in front of the window and goes away. The drawing stays there alone, and outside in the dark stands the black car with the man in it. The warm little world inside, the danger outside, in one movement.\n\nLOOK\nReal 35mm film footage: warm weak lamp light from inside on paper, wood and curtain, dark cold night outside, true blacks, natural color, visible grain, small imperfections. No glow effects, no text, no readable signs or number plates, no car badges.\n\nCAMERA\nHandheld and calm, it breathes, one continuous intentional movement, it refocuses by itself. No locked frame, no slow motion, no cut.\n\nSHOTS\nOne unbroken shot, one continuous movement from the drawing to the window and out into the alley.\n\nSHOT F6-01 | 00–12s | THE SUN AND THE CAR\n35mm.\n00–03.5s: very close, looking down at the table at a steep angle. Two small hands lay the paper down and smooth it once. The drawing fills more than half of the picture and the WHOLE yellow sun is visible, round, with all its crayon rays and the one gap; two crayon pencils beside it. The hands leave.\n03.5–7s: the camera slides slowly forward and up over the drawing toward the window: the sun goes out through the lower edge, the old wooden window frame comes, the lace curtain on the left, a small plant on the right. Outside only dark blur, deep down one soft cold reflection on wet ground.\n07–12s: the camera comes over the window sill close to the glass and tilts DOWN, about fifty degrees, while the focus goes outside: far below lies the wet street. In the middle of the picture, small and whole, seen from ABOVE, the black sedan becomes sharp at the far curb: its roof, hood and trunk, lights off, wet. The street is quiet: in FRONT of the sedan (left of it) the curb is completely EMPTY, no car there at any moment; only one light car stands behind it (right of it) with a free gap. The dark asphalt with long reflections fills the lower half, behind the cars the pavement, the top of the garden wall, and the bare tree crowns below us. No sky, no horizon, no view from street level. The window frame and the edge of the lace curtain stay dark and soft in front. The camera breathes and holds on the sedan. Nothing drives, nobody walks.\n\nSOUND\nPaper on wood, small steps on a carpet going away, a clock, drops on the window sill, far away the truck.\nNO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "basePrompt": "PLAN FIRST 6 v4 | FROM THE SUN TO THE CAR\nDURATION 12 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity: the place, the exact positions of all cars, the people and their clothes, the objects. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe eight-year-old girl, only her hands and the sleeves of her cream pajamas — @CHR-003/V01\n\nPROPS\nHer drawing: a yellow crayon sun on white paper, one ray is missing — @PRP-002/V01\n\nPLACES\nThe table at the window in the living room of the corner house — @LOC-009/V01\nWhat is seen through this window from the FOURTH FLOOR, exactly how the shot ENDS: steep view down to the quiet street, the roof of the chief black sedan at the far curb, the curb in FRONT of it empty, one other car behind it — @LOC-029/V03\n\nVEHICLES\nThe black sedan of the chief, parked, lights off — @VEH-001/V01\n\nSTART BLOCK\n\nSITUATION\nThe flat is on the FOURTH FLOOR of the old house, thirteen meters above the street. Everything outside is seen from HIGH ABOVE, never from street level.\nThe girl lays her unfinished sun on the wooden table right in front of the window and goes away. The drawing stays there alone, and outside in the dark stands the black car with the man in it. The warm little world inside, the danger outside, in one movement.\n\nLOOK\nReal 35mm film footage: warm weak lamp light from inside on paper, wood and curtain, dark cold night outside, true blacks, natural color, visible grain, small imperfections. No glow effects, no text, no readable signs or number plates, no car badges.\n\nCAMERA\nHandheld and calm, it breathes, one continuous intentional movement, it refocuses by itself. No locked frame, no slow motion, no cut.\n\nSHOTS\nOne unbroken shot, one continuous movement from the drawing to the window and out into the alley.\n\nSHOT F6-01 | 00–12s | THE SUN AND THE CAR\n35mm.\n00–03.5s: very close, looking down at the table at a steep angle. Two small hands lay the paper down and smooth it once. The drawing fills more than half of the picture and the WHOLE yellow sun is visible, round, with all its crayon rays and the one gap; two crayon pencils beside it. The hands leave.\n03.5–7s: the camera slides slowly forward and up over the drawing toward the window: the sun goes out through the lower edge, the old wooden window frame comes, the lace curtain on the left, a small plant on the right. Outside only dark blur, deep down one soft cold reflection on wet ground.\n07–12s: the camera comes over the window sill close to the glass and tilts DOWN, about fifty degrees, while the focus goes outside: far below lies the wet street. In the middle of the picture, small and whole, seen from ABOVE, the black sedan becomes sharp at the far curb: its roof, hood and trunk, lights off, wet. The street is quiet: in FRONT of the sedan (left of it) the curb is completely EMPTY, no car there at any moment; only one light car stands behind it (right of it) with a free gap. The dark asphalt with long reflections fills the lower half, behind the cars the pavement, the top of the garden wall, and the bare tree crowns below us. No sky, no horizon, no view from street level. The window frame and the edge of the lace curtain stay dark and soft in front. The camera breathes and holds on the sedan. Nothing drives, nobody walks.\n\nSOUND\nPaper on wood, small steps on a carpet going away, a clock, drops on the window sill, far away the truck.\nNO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "resolution": "4k",
+    "aspect_ratio": "16:9",
+    "duration": 12
+  },
+  "refs": [],
+  "sentRefs": [],
+  "upscale": {
+    "from": "1080p",
+    "hfJobId": "01a2cba7-fa0e-7420-ac22-c60d497aef3b",
+    "take": "T01",
+    "tool": "topaz"
+  },
+  "createdAt": "2027-01-01T15:05:27.861Z",
+  "costCredits": 13,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_150450_6707d033-4bd3-41ee-8b6e-367598e29855.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2027-01-01T15:04:50.400214Z",
+      "display_name": "Topaz",
+      "id": "6707d033-4bd3-41ee-8b6e-367598e29855",
+      "job_type": "topaz_video",
+      "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_150450_6707d033-4bd3-41ee-8b6e-367598e29855_min.webp",
+      "params": {
+        "enhancement": {
+          "astra_params": null,
+          "model": "prob-4",
+          "params": {
+            "blur": 0,
+            "compression": 0,
+            "details": 0,
+            "grain": null,
+            "halo": 0,
+            "noise": 0,
+            "preblur": 0
+          }
+        },
+        "frame_interpolation": null,
+        "height": 1080,
+        "input_video": {
+          "id": "f18e90ef-8a4d-4530-95ef-2abc4b4b6d06",
+          "type": "video_input",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/f18e90ef-8a4d-4530-95ef-2abc4b4b6d06.mp4"
+        },
+        "output_height": 2160,
+        "output_width": 3840,
+        "width": 1920
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_150450_6707d033-4bd3-41ee-8b6e-367598e29855.mp4",
+      "status": "completed"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "jobId": "J-20270101-B3B",
+  "parentJobId": "J-20261231-QWC",
+  "hfJobId": "69baebe9-988a-4d9d-9ebe-326385dbf51e",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 05G_v1",
+  "target": "PP-EP002-SC013-SH0020",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "topaz_video",
+  "prompt": "PLAN 05G_v1 | MOSCOW FROM THE THIRTEENTH FLOOR\nDURATION 7 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a sheet or grid.\n\nCHARACTERS\nThe man in Moscow: lean, in his fifties, grey wavy hair, olive-green parka — @CHR-012/V02\n\nFRAMES\nFRAME A, the first frame, exactly this view from the high window down onto the snowy square, the same kiosk, the same man beside it, the same people — @LOC-036/V02\nFRAME B, the frame on which the zoom stops: exactly this face, this extreme high angle, this crop, this snow and cobblestones behind him — @LOC-036/V03\n\nSTART BLOCK\n\nSITUATION\nSecret surveillance. A hidden photographer stands at an open window on the thirteenth floor above the square and takes the picture of one man far below with a very long lens. The man waits beside the kiosk with a paper cup and does not know it.\n\nCAMERA\nOne unbroken take from the same place high above, EXTREME HIGH ANGLE, the lens looks steeply down the whole time and never comes down to the ground. The camera is held in the hands: it trembles and breathes; when the lens gets long, the trembling gets stronger. It is an optical ZOOM of a telephoto lens, not a flight: the camera itself stays at the window.\n\nSHOT 05G-01 | 00–07s | FOUND FROM ABOVE\n00–02.3s: WIDE, FRAME A. The great height, the soft dark window frame and the snowy ledge near at the lower left. Snow falls down away from us. Small dark people walk over the square in different directions, real walking, footprints. He alone stands still beside the kiosk and drinks from the cup. The picture searches a little and finds him.\n02.3–03.6s: the lens zooms in fast and unevenly onto him from above, a first push to his whole figure, a very short stop, then a second harder push to his face. The window frame slides out of the picture, the snowy ground smears, people cross blurred below the lens, the focus hunts and snaps sharp. The zoom lands on FRAME B.\n03.6–05.8s: FRAME B, alive: his face from far above fills the picture and trembles with the long lens. Breath steams from his mouth, snowflakes land in his hair, his eyes move along the square to the left; he never looks at us.\nAt 05.8s one hard camera shutter: from one frame to the next the picture FREEZES completely, the same frame, same place, same size, still in color. It stands still until 07s. No black frame, no flash, no cut.\n\nLOOK\nReal 35mm film footage, overcast winter daylight, cold, natural restrained color, visible grain, air shimmer of the long lens, real skin with pores and cold red nose, damp cloth, dirty snow. No drone look, no miniature effect, no clean digital picture, no beauty light, no glow, no text, no graphics, no frame marks, no captions.\n\nSOUND\nWind at a high window, far city and voices deep below, very near the breath of the photographer and the motor of the lens, one hard camera shutter at the freeze. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "basePrompt": "PLAN 05G_v1 | MOSCOW FROM THE THIRTEENTH FLOOR\nDURATION 7 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a sheet or grid.\n\nCHARACTERS\nThe man in Moscow: lean, in his fifties, grey wavy hair, olive-green parka — @CHR-012/V02\n\nFRAMES\nFRAME A, the first frame, exactly this view from the high window down onto the snowy square, the same kiosk, the same man beside it, the same people — @LOC-036/V02\nFRAME B, the frame on which the zoom stops: exactly this face, this extreme high angle, this crop, this snow and cobblestones behind him — @LOC-036/V03\n\nSTART BLOCK\n\nSITUATION\nSecret surveillance. A hidden photographer stands at an open window on the thirteenth floor above the square and takes the picture of one man far below with a very long lens. The man waits beside the kiosk with a paper cup and does not know it.\n\nCAMERA\nOne unbroken take from the same place high above, EXTREME HIGH ANGLE, the lens looks steeply down the whole time and never comes down to the ground. The camera is held in the hands: it trembles and breathes; when the lens gets long, the trembling gets stronger. It is an optical ZOOM of a telephoto lens, not a flight: the camera itself stays at the window.\n\nSHOT 05G-01 | 00–07s | FOUND FROM ABOVE\n00–02.3s: WIDE, FRAME A. The great height, the soft dark window frame and the snowy ledge near at the lower left. Snow falls down away from us. Small dark people walk over the square in different directions, real walking, footprints. He alone stands still beside the kiosk and drinks from the cup. The picture searches a little and finds him.\n02.3–03.6s: the lens zooms in fast and unevenly onto him from above, a first push to his whole figure, a very short stop, then a second harder push to his face. The window frame slides out of the picture, the snowy ground smears, people cross blurred below the lens, the focus hunts and snaps sharp. The zoom lands on FRAME B.\n03.6–05.8s: FRAME B, alive: his face from far above fills the picture and trembles with the long lens. Breath steams from his mouth, snowflakes land in his hair, his eyes move along the square to the left; he never looks at us.\nAt 05.8s one hard camera shutter: from one frame to the next the picture FREEZES completely, the same frame, same place, same size, still in color. It stands still until 07s. No black frame, no flash, no cut.\n\nLOOK\nReal 35mm film footage, overcast winter daylight, cold, natural restrained color, visible grain, air shimmer of the long lens, real skin with pores and cold red nose, damp cloth, dirty snow. No drone look, no miniature effect, no clean digital picture, no beauty light, no glow, no text, no graphics, no frame marks, no captions.\n\nSOUND\nWind at a high window, far city and voices deep below, very near the breath of the photographer and the motor of the lens, one hard camera shutter at the freeze. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "resolution": "4k",
+    "aspect_ratio": "16:9",
+    "duration": 7
+  },
+  "refs": [],
+  "sentRefs": [],
+  "upscale": {
+    "from": "1080p",
+    "hfJobId": "01a2cbb7-cc29-76da-b654-6c5f01eb4267",
+    "take": "T01",
+    "tool": "topaz"
+  },
+  "createdAt": "2027-01-01T15:03:07.230Z",
+  "costCredits": 8,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_150235_69baebe9-988a-4d9d-9ebe-326385dbf51e.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2027-01-01T15:02:35.506656Z",
+      "display_name": "Topaz",
+      "id": "69baebe9-988a-4d9d-9ebe-326385dbf51e",
+      "job_type": "topaz_video",
+      "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_150235_69baebe9-988a-4d9d-9ebe-326385dbf51e_min.webp",
+      "params": {
+        "enhancement": {
+          "astra_params": null,
+          "model": "prob-4",
+          "params": {
+            "blur": 0,
+            "compression": 0,
+            "details": 0,
+            "grain": null,
+            "halo": 0,
+            "noise": 0,
+            "preblur": 0
+          }
+        },
+        "frame_interpolation": null,
+        "height": 1080,
+        "input_video": {
+          "id": "34d856c5-0ed1-4214-92b0-a2da70081a44",
+          "type": "video_input",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/34d856c5-0ed1-4214-92b0-a2da70081a44.mp4"
+        },
+        "output_height": 2160,
+        "output_width": 3840,
+        "width": 1920
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_150235_69baebe9-988a-4d9d-9ebe-326385dbf51e.mp4",
+      "status": "completed"
+    }
+  ]
+}

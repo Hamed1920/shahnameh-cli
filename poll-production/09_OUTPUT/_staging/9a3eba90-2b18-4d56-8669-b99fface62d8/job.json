@@ -1,0 +1,75 @@
+{
+  "jobId": "J-20270101-0U9",
+  "parentJobId": "J-20261231-BW1",
+  "hfJobId": "9a3eba90-2b18-4d56-8669-b99fface62d8",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 07G_v1",
+  "target": "PP-EP002-SC018-SH0060",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "topaz_video",
+  "prompt": "PLAN 07G_v1 | THE ORDER\nDURATION 9 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe policewoman disguised as pizza courier: black open-face helmet, dark courier jacket with grey reflective stripes — @CHR-002/V01\nUnder the jacket she wears the graphite ribbed sweater — @CHR-002/V02\n\nPLACES AND FRAMES\nExactly this landing and her place at the wall — @LOC-037/V02\n\nSTART BLOCK\n\nSITUATION\nNight, the same landing. The order comes through the earpiece: the operation begins. In one moment the courier is gone and the policewoman is there.\n\nCAMERA\nHandheld on the shoulder of an operator who is really there: the camera breathes, walks, reframes and refocuses by itself, always moving. No locked frame, no gimbal float, no slow motion, no extra cuts. It starts at her chest, goes down with the box to the floor and comes up again with her.\n\nLOOK\nReal 35mm film footage, night: true blacks, underexposed, natural restrained color, visible grain, real skin with pores and sweat, creased worn cloth, uneven real light. No clean digital picture, no beauty light, no glow, no blue wash, no lens flare, no text, no captions.\n\nSHOTS\nOne unbroken shot, medium close.\n00–01.5s: she stands with the box in both hands. The earpiece crackles, her eyes become hard, one short nod.\n01.5–04s: she goes down on one knee and sets the pizza box on the marble floor at the wall, without any sound, the camera goes down with her hands.\n04–06.5s: she takes off the helmet with both hands and puts it on the floor beside the box; dark tied hair, a strand sticks to her wet forehead.\n06.5–09s: she pulls the courier jacket off her shoulders, drops it over the box, stands up in the graphite sweater, looks to the stairs and goes, quick and silent, past the lens.\n\nSOUND\nA crackle in the ear, cardboard on marble, helmet, a zipper, cloth, one deep breath, quick soft steps. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "basePrompt": "PLAN 07G_v1 | THE ORDER\nDURATION 9 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe policewoman disguised as pizza courier: black open-face helmet, dark courier jacket with grey reflective stripes — @CHR-002/V01\nUnder the jacket she wears the graphite ribbed sweater — @CHR-002/V02\n\nPLACES AND FRAMES\nExactly this landing and her place at the wall — @LOC-037/V02\n\nSTART BLOCK\n\nSITUATION\nNight, the same landing. The order comes through the earpiece: the operation begins. In one moment the courier is gone and the policewoman is there.\n\nCAMERA\nHandheld on the shoulder of an operator who is really there: the camera breathes, walks, reframes and refocuses by itself, always moving. No locked frame, no gimbal float, no slow motion, no extra cuts. It starts at her chest, goes down with the box to the floor and comes up again with her.\n\nLOOK\nReal 35mm film footage, night: true blacks, underexposed, natural restrained color, visible grain, real skin with pores and sweat, creased worn cloth, uneven real light. No clean digital picture, no beauty light, no glow, no blue wash, no lens flare, no text, no captions.\n\nSHOTS\nOne unbroken shot, medium close.\n00–01.5s: she stands with the box in both hands. The earpiece crackles, her eyes become hard, one short nod.\n01.5–04s: she goes down on one knee and sets the pizza box on the marble floor at the wall, without any sound, the camera goes down with her hands.\n04–06.5s: she takes off the helmet with both hands and puts it on the floor beside the box; dark tied hair, a strand sticks to her wet forehead.\n06.5–09s: she pulls the courier jacket off her shoulders, drops it over the box, stands up in the graphite sweater, looks to the stairs and goes, quick and silent, past the lens.\n\nSOUND\nA crackle in the ear, cardboard on marble, helmet, a zipper, cloth, one deep breath, quick soft steps. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "resolution": "4k",
+    "aspect_ratio": "16:9",
+    "duration": 9
+  },
+  "refs": [],
+  "sentRefs": [],
+  "upscale": {
+    "from": "1080p",
+    "hfJobId": "01a2cbb0-4280-78d2-a08d-15f58aa6fc31",
+    "take": "T01",
+    "tool": "topaz"
+  },
+  "createdAt": "2027-01-01T15:08:25.663Z",
+  "costCredits": 10,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_150733_9a3eba90-2b18-4d56-8669-b99fface62d8.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2027-01-01T15:07:33.507098Z",
+      "display_name": "Topaz",
+      "id": "9a3eba90-2b18-4d56-8669-b99fface62d8",
+      "job_type": "topaz_video",
+      "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_150733_9a3eba90-2b18-4d56-8669-b99fface62d8_min.webp",
+      "params": {
+        "enhancement": {
+          "astra_params": null,
+          "model": "prob-4",
+          "params": {
+            "blur": 0,
+            "compression": 0,
+            "details": 0,
+            "grain": null,
+            "halo": 0,
+            "noise": 0,
+            "preblur": 0
+          }
+        },
+        "frame_interpolation": null,
+        "height": 1080,
+        "input_video": {
+          "id": "04981a0d-10e0-443a-8848-54e9e5022a6d",
+          "type": "video_input",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/04981a0d-10e0-443a-8848-54e9e5022a6d.mp4"
+        },
+        "output_height": 2160,
+        "output_width": 3840,
+        "width": 1920
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_150733_9a3eba90-2b18-4d56-8669-b99fface62d8.mp4",
+      "status": "completed"
+    }
+  ]
+}

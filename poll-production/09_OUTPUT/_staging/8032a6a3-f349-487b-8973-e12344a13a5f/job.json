@@ -1,0 +1,75 @@
+{
+  "jobId": "J-20270101-QNM",
+  "parentJobId": "J-20261229-3DS",
+  "hfJobId": "8032a6a3-f349-487b-8973-e12344a13a5f",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 10C_v3",
+  "target": "PP-EP002-SC027-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "topaz_video",
+  "prompt": "PLAN 10C_v3 | THEY GO IN\nDURATION 5 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nField officer A, navy jacket — @CHR-009/V02\nField officer B, charcoal jacket — @CHR-010/V02\n\nPLACES\nThe corridor, only for the position of the two doors — @LOC-005/V02\n\nSTART BLOCK\n\nCAMERA\nHandheld for the whole block, by an operator who is physically inside the scene and under the same stress as the people. The camera is on his shoulder, it breathes, walks, runs, bumps, arrives a moment late, loses a face and finds it again, reframes and refocuses by itself, pans quickly from one person to the other when something happens. It is always close, in the middle of the people, never watching from outside. No tripod, no locked frame, no gimbal float, no slow motion. Different lenses from shot to shot as written.\n\nACTING\nThis is a real secret police operation and everybody knows that people can die in the next minutes. Fast shallow breath, sweat, eyes that check doors and stairs, quick unfinished gestures, whispered or swallowed words, hands that are not quite steady. Everybody does something in every second. Nobody strolls, nobody poses, nobody stands and waits, nobody looks into the lens.\n\nDARKNESS\nIt is deep night, also outside. The electricity of the whole house has been cut. Not one lamp works: every ceiling lamp and wall lamp is dead glass, no window glows, no light under a door. The pictures of the place only tell where walls, stairs and doors are; the film is far darker than any of them. The ONLY light is the hand torches of the people, white, narrow and restless, with thin smoke in the beams. Everything outside the beam is really black. Faces appear and disappear as the beams move.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nSHOTS\nOne unbroken shot.\n\nSHOT 10C-01 | 00–05s | IN\n24mm, one unbroken run. The camera is the third man and carries NO light. In front of it run officer A and officer B, we see their backs all the time, each with a torch in his hand. The only light is what their torches hit: patches of light that jump over walls, floor and smoke, swing, cross, disappear. The beams start at their hands, never at the edge of the picture, never fixed to the camera. Everything else is black. At the last door at the end of the corridor A throws himself with his shoulder against it, it flies inward, B squeezes past him, the camera is pulled into the black flat behind them. Shouting, a beam hits a face, cut.\n\nSOUND\nRunning boots, a radio voice without words, wood bursting, shouts. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "basePrompt": "PLAN 10C_v3 | THEY GO IN\nDURATION 5 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nAll pictures are only for continuity: who the people are, what they wear, which objects they have, how the place is built. Do NOT copy their framing, camera position, lens, light, color or depth of field. Compose every shot new, as written below. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nField officer A, navy jacket — @CHR-009/V02\nField officer B, charcoal jacket — @CHR-010/V02\n\nPLACES\nThe corridor, only for the position of the two doors — @LOC-005/V02\n\nSTART BLOCK\n\nCAMERA\nHandheld for the whole block, by an operator who is physically inside the scene and under the same stress as the people. The camera is on his shoulder, it breathes, walks, runs, bumps, arrives a moment late, loses a face and finds it again, reframes and refocuses by itself, pans quickly from one person to the other when something happens. It is always close, in the middle of the people, never watching from outside. No tripod, no locked frame, no gimbal float, no slow motion. Different lenses from shot to shot as written.\n\nACTING\nThis is a real secret police operation and everybody knows that people can die in the next minutes. Fast shallow breath, sweat, eyes that check doors and stairs, quick unfinished gestures, whispered or swallowed words, hands that are not quite steady. Everybody does something in every second. Nobody strolls, nobody poses, nobody stands and waits, nobody looks into the lens.\n\nDARKNESS\nIt is deep night, also outside. The electricity of the whole house has been cut. Not one lamp works: every ceiling lamp and wall lamp is dead glass, no window glows, no light under a door. The pictures of the place only tell where walls, stairs and doors are; the film is far darker than any of them. The ONLY light is the hand torches of the people, white, narrow and restless, with thin smoke in the beams. Everything outside the beam is really black. Faces appear and disappear as the beams move.\n\nLOOK\nReal 35mm film footage of real people: pores, stubble, tired eyes, creased and damp cloth, uneven real light, true blacks, natural restrained color, visible grain, small imperfections of a real shoot. No clean digital picture, no smooth skin, no beauty light, no glow, no lens flare effects, no text, no captions.\n\nSHOTS\nOne unbroken shot.\n\nSHOT 10C-01 | 00–05s | IN\n24mm, one unbroken run. The camera is the third man and carries NO light. In front of it run officer A and officer B, we see their backs all the time, each with a torch in his hand. The only light is what their torches hit: patches of light that jump over walls, floor and smoke, swing, cross, disappear. The beams start at their hands, never at the edge of the picture, never fixed to the camera. Everything else is black. At the last door at the end of the corridor A throws himself with his shoulder against it, it flies inward, B squeezes past him, the camera is pulled into the black flat behind them. Shouting, a beam hits a face, cut.\n\nSOUND\nRunning boots, a radio voice without words, wood bursting, shouts. NO MUSIC. NO DIALOGUE.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "resolution": "4k",
+    "aspect_ratio": "16:9",
+    "duration": 5
+  },
+  "refs": [],
+  "sentRefs": [],
+  "upscale": {
+    "from": "1080p",
+    "hfJobId": "01a2c161-d46b-71c7-9e18-c8ab0ddddcaa",
+    "take": "T01",
+    "tool": "topaz"
+  },
+  "createdAt": "2027-01-01T15:12:12.342Z",
+  "costCredits": 6,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_151130_8032a6a3-f349-487b-8973-e12344a13a5f.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2027-01-01T15:11:30.784558Z",
+      "display_name": "Topaz",
+      "id": "8032a6a3-f349-487b-8973-e12344a13a5f",
+      "job_type": "topaz_video",
+      "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_151130_8032a6a3-f349-487b-8973-e12344a13a5f_min.webp",
+      "params": {
+        "enhancement": {
+          "astra_params": null,
+          "model": "prob-4",
+          "params": {
+            "blur": 0,
+            "compression": 0,
+            "details": 0,
+            "grain": null,
+            "halo": 0,
+            "noise": 0,
+            "preblur": 0
+          }
+        },
+        "frame_interpolation": null,
+        "height": 1080,
+        "input_video": {
+          "id": "32b9d8bc-1a8d-4230-aca3-d075593f1528",
+          "type": "video_input",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/32b9d8bc-1a8d-4230-aca3-d075593f1528.mp4"
+        },
+        "output_height": 2160,
+        "output_width": 3840,
+        "width": 1920
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_151130_8032a6a3-f349-487b-8973-e12344a13a5f.mp4",
+      "status": "completed"
+    }
+  ]
+}

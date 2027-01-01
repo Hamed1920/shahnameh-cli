@@ -1,0 +1,75 @@
+{
+  "jobId": "J-20270101-7WZ",
+  "parentJobId": "J-20261231-2XY",
+  "hfJobId": "46afc37f-dce4-4b98-a1a0-ab2b6ed4a8ed",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": "final",
+  "label": "FIRST 1 v3",
+  "target": "PP-EP002-SC030-SH0010",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "topaz_video",
+  "prompt": "PLAN FIRST 1 v3 | DRONE OVER THE WHOLE PLACE\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity: the place, the exact positions of all cars, the people and their clothes, the objects. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nField Officer A as garbage man: weathered man with short grey-brown hair and stubble; jacket with ORANGE shoulders and chest and DARK NAVY lower half, sleeves and collar, grey stripes; DARK NAVY trousers — @CHR-009/V01\nField Officer B as garbage man: younger man with short black hair; ORANGE VEST with silver stripes over a DARK GREY-GREEN jacket; DARK GREY-GREEN trousers — @CHR-010/V01\nCLOTHES RULE: dark trousers in every picture. No full orange suit, no orange trousers, no letters on the backs, no caps.\n\nVEHICLES\nThe black sedan of the chief, parked, lights off — @VEH-001/V01\nThe garbage truck: dull dark grey-blue body, white cab, dirty. It is NEVER orange — @VEH-003/V02\n\nPLACES\nThe whole place from the drone, the first frame and the one true layout of the shot — @LOC-030/V01\n\nSTART BLOCK\n\nSITUATION\nThe very first picture of the film. A drone hangs over a sleeping quarter and glides slowly forward. The viewer understands where everything is: the parked black sedan of the chief, the side street, the corner house with the lamp-lit iron door, far down the garbage truck with two working men.\nTHE PLACE, exactly the same in every shot of this series: an old narrow alley at night after rain. On the LEFT first the opening of a small side street, then on its corner the old grey house with the short red awning over a shutter and the lamp-lit iron door, then a long row of old houses with parked cars in front of them. On the RIGHT a brick pavement, bare trees and a garden wall. The chief's black sedan has been parked for a long time at the RIGHT curb, near the side street, in front of it a silver parked car; it NEVER moves. The grey-blue garbage truck stands far away at the same RIGHT curb, beyond the house.\nThe curb in front of the iron door is EMPTY during the whole shot. No van, no scooter.\n\nTHE WORLD IS SOLID\nThis is one real street filmed by one real drone. Only the CAMERA moves. Every house, window, wall, tree, lamp post, curb stone and parked car is fixed to the ground and keeps its place, its size in the world, its shape and its distance to its neighbors from the first to the last frame. The black sedan and the silver car directly in front of it stay bumper to bumper beside the same piece of garden wall. The truck stays far away beyond the house, at the same distance from the silver car. Nothing slides, stretches, bends, grows, appears or disappears. All changes in the picture come only from perspective.\n\nLOOK\nReal night drone footage on a film camera: after rain, wet asphalt, white and warm street lamps, a few warm windows, true blacks, natural restrained color, visible grain, uneven real light. Exposure fixed. No clean digital picture, no glow effects, no lens flare effects, no text, no readable signs or number plates, no car badges.\n\nCAMERA\nA real drone, 24mm, fixed focal length: ONE slow, smooth, straight flight forward along the alley with constant speed, sinking only a little, from about thirty-five to about twenty-five meters. The tilt of the camera stays the same. The whole way is short, about fifteen meters. No turn, no zoom, no cut, no speed change, no shaking.\n\nSHOTS\nOne unbroken shot.\n\nSHOT F1-01 | 00–10s | THE SLOW FLIGHT\nFrom the first frame the drone glides forward. The dark roof of the corner house passes slowly at the left with real parallax, the side street moves out at the lower left, the lamp over the iron door comes a little nearer, the two parked cars at the right curb move calmly down in the picture. In the distance the orange lamp of the truck turns and the two tiny men work behind it; the truck gets only a little larger and stays small in the picture until the end. The drone is still gliding at the last frame; it does not arrive anywhere.\nNothing drives, nobody else is in the street.\n\nSOUND\nWind, drops from the trees, a dog far away, far and small the garbage press and an idling engine.\nNO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "basePrompt": "PLAN FIRST 1 v3 | DRONE OVER THE WHOLE PLACE\nDURATION 10 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity: the place, the exact positions of all cars, the people and their clothes, the objects. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nField Officer A as garbage man: weathered man with short grey-brown hair and stubble; jacket with ORANGE shoulders and chest and DARK NAVY lower half, sleeves and collar, grey stripes; DARK NAVY trousers — @CHR-009/V01\nField Officer B as garbage man: younger man with short black hair; ORANGE VEST with silver stripes over a DARK GREY-GREEN jacket; DARK GREY-GREEN trousers — @CHR-010/V01\nCLOTHES RULE: dark trousers in every picture. No full orange suit, no orange trousers, no letters on the backs, no caps.\n\nVEHICLES\nThe black sedan of the chief, parked, lights off — @VEH-001/V01\nThe garbage truck: dull dark grey-blue body, white cab, dirty. It is NEVER orange — @VEH-003/V02\n\nPLACES\nThe whole place from the drone, the first frame and the one true layout of the shot — @LOC-030/V01\n\nSTART BLOCK\n\nSITUATION\nThe very first picture of the film. A drone hangs over a sleeping quarter and glides slowly forward. The viewer understands where everything is: the parked black sedan of the chief, the side street, the corner house with the lamp-lit iron door, far down the garbage truck with two working men.\nTHE PLACE, exactly the same in every shot of this series: an old narrow alley at night after rain. On the LEFT first the opening of a small side street, then on its corner the old grey house with the short red awning over a shutter and the lamp-lit iron door, then a long row of old houses with parked cars in front of them. On the RIGHT a brick pavement, bare trees and a garden wall. The chief's black sedan has been parked for a long time at the RIGHT curb, near the side street, in front of it a silver parked car; it NEVER moves. The grey-blue garbage truck stands far away at the same RIGHT curb, beyond the house.\nThe curb in front of the iron door is EMPTY during the whole shot. No van, no scooter.\n\nTHE WORLD IS SOLID\nThis is one real street filmed by one real drone. Only the CAMERA moves. Every house, window, wall, tree, lamp post, curb stone and parked car is fixed to the ground and keeps its place, its size in the world, its shape and its distance to its neighbors from the first to the last frame. The black sedan and the silver car directly in front of it stay bumper to bumper beside the same piece of garden wall. The truck stays far away beyond the house, at the same distance from the silver car. Nothing slides, stretches, bends, grows, appears or disappears. All changes in the picture come only from perspective.\n\nLOOK\nReal night drone footage on a film camera: after rain, wet asphalt, white and warm street lamps, a few warm windows, true blacks, natural restrained color, visible grain, uneven real light. Exposure fixed. No clean digital picture, no glow effects, no lens flare effects, no text, no readable signs or number plates, no car badges.\n\nCAMERA\nA real drone, 24mm, fixed focal length: ONE slow, smooth, straight flight forward along the alley with constant speed, sinking only a little, from about thirty-five to about twenty-five meters. The tilt of the camera stays the same. The whole way is short, about fifteen meters. No turn, no zoom, no cut, no speed change, no shaking.\n\nSHOTS\nOne unbroken shot.\n\nSHOT F1-01 | 00–10s | THE SLOW FLIGHT\nFrom the first frame the drone glides forward. The dark roof of the corner house passes slowly at the left with real parallax, the side street moves out at the lower left, the lamp over the iron door comes a little nearer, the two parked cars at the right curb move calmly down in the picture. In the distance the orange lamp of the truck turns and the two tiny men work behind it; the truck gets only a little larger and stays small in the picture until the end. The drone is still gliding at the last frame; it does not arrive anywhere.\nNothing drives, nobody else is in the street.\n\nSOUND\nWind, drops from the trees, a dog far away, far and small the garbage press and an idling engine.\nNO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "resolution": "4k",
+    "aspect_ratio": "16:9",
+    "duration": 10
+  },
+  "refs": [],
+  "sentRefs": [],
+  "upscale": {
+    "from": "1080p",
+    "hfJobId": "01a2cba9-ce8e-7932-8f13-c0995a0cc2e6",
+    "take": "T01",
+    "tool": "topaz"
+  },
+  "createdAt": "2027-01-01T14:54:46.432Z",
+  "costCredits": 11,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_145414_46afc37f-dce4-4b98-a1a0-ab2b6ed4a8ed.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2027-01-01T14:54:14.394477Z",
+      "display_name": "Topaz",
+      "id": "46afc37f-dce4-4b98-a1a0-ab2b6ed4a8ed",
+      "job_type": "topaz_video",
+      "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_145414_46afc37f-dce4-4b98-a1a0-ab2b6ed4a8ed_min.webp",
+      "params": {
+        "enhancement": {
+          "astra_params": null,
+          "model": "prob-4",
+          "params": {
+            "blur": 0,
+            "compression": 0,
+            "details": 0,
+            "grain": null,
+            "halo": 0,
+            "noise": 0,
+            "preblur": 0
+          }
+        },
+        "frame_interpolation": null,
+        "height": 1080,
+        "input_video": {
+          "id": "16514ae9-e948-474b-be64-ac0ad2ddd579",
+          "type": "video_input",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/16514ae9-e948-474b-be64-ac0ad2ddd579.mp4"
+        },
+        "output_height": 2160,
+        "output_width": 3840,
+        "width": 1920
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_145414_46afc37f-dce4-4b98-a1a0-ab2b6ed4a8ed.mp4",
+      "status": "completed"
+    }
+  ]
+}

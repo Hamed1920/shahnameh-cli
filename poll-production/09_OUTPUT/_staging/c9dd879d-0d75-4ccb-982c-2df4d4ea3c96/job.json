@@ -1,0 +1,75 @@
+{
+  "jobId": "J-20270101-9C3",
+  "parentJobId": "J-20261231-LQO",
+  "hfJobId": "c9dd879d-0d75-4ccb-982c-2df4d4ea3c96",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": "final",
+  "label": "FIRST 5 v2",
+  "target": "PP-EP002-SC030-SH0050",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "topaz_video",
+  "prompt": "PLAN FIRST 5 v2 | THE COURIER PASSES\nDURATION 8 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity: the place, the exact positions of all cars, the people and their clothes, the objects. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe pizza courier, a woman, black jacket with reflective stripes, black trousers, black helmet — @CHR-002/V01\n\nVEHICLES\nHer delivery scooter with the orange box — @VEH-006/V01\nThe black sedan of the chief, parked, lights off — @VEH-001/V01\n\nPLACES\nHow the shot BEGINS, the alley with every position, the curb in front of the house is EMPTY — @LOC-026/V03\nHow it ENDS: she has stopped with her scooter in front of the iron door — @LOC-027/V01\n\nSTART BLOCK\n\nSITUATION\nA pizza courier on a scooter comes from behind, races past the parked car of the chief and stops in front of the corner house.\nTHE PLACE, exactly the same in every shot of this series: an old narrow alley at night after rain. On the LEFT first the opening of a small side street, then on its corner the old grey house with the short red awning over a shutter and the lamp-lit iron door, then a long row of old houses with parked cars in front of them. On the RIGHT a brick pavement, bare trees and a garden wall. The chief's black sedan has been parked for a long time at the RIGHT curb, near the side street, in front of it a silver parked car; it NEVER moves. The grey-blue garbage truck stands far away at the same RIGHT curb, beyond the house.\n\nLOOK\nReal 35mm film footage: night after rain, wet asphalt, white and warm street lamps, a few warm windows, true blacks, natural restrained color, visible grain, real skin and real dirt, uneven real light. Exposure fixed inside each shot. No clean digital picture, no glow effects, no lens flare effects, no text, no captions, no readable signs or number plates, no car badges.\n\nCAMERA\nOn the shoulder of an operator who is really there: the camera breathes, moves with intention, reframes and refocuses by itself, always moving a little. No locked frame, no slow motion, no rushing. No extra cuts.\n\nSHOTS\nOne unbroken shot.\n\nSHOT F5-01 | 00–08s | PAST THE CHIEF\n28mm, low, close beside the left rear corner of the parked black sedan, looking down the alley as in the picture: the wet black flank and the dark side windows of the sedan large on the RIGHT, across the road on the LEFT the side street, the corner house, the lamp-lit iron door with the EMPTY curb in front of it, far down the grey-blue garbage truck.\n00–01.5s: stillness. The sound of a scooter from behind, a single beam of light grows on the wet road and flies over the black paint.\n01.5–4s: the scooter shoots into the picture from the LEFT edge, very near the lens, and races close along the whole side of the sedan, away from us; water sprays, her reflection runs over the dark windows. We see her from behind, the orange box. The camera swings with her.\n4–8s: she crosses the road to the left, brakes and stops at the curb directly in front of the lamp-lit iron door, small in the picture. She puts one foot down, the scooter dips, the red brake light lies on the wet ground. She stays on the scooter and looks at the door.\nThe sedan and the truck never move. There is NO VAN anywhere in this shot. No other people.\n\nSOUND\nA scooter engine from behind, very near, then away, water under tires, brakes, the engine idles.\nNO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "basePrompt": "PLAN FIRST 5 v2 | THE COURIER PASSES\nDURATION 8 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nCONTINUITY PICTURES\nThe pictures are for continuity: the place, the exact positions of all cars, the people and their clothes, the objects. Never show a picture as a photograph, sheet or grid.\n\nCHARACTERS\nThe pizza courier, a woman, black jacket with reflective stripes, black trousers, black helmet — @CHR-002/V01\n\nVEHICLES\nHer delivery scooter with the orange box — @VEH-006/V01\nThe black sedan of the chief, parked, lights off — @VEH-001/V01\n\nPLACES\nHow the shot BEGINS, the alley with every position, the curb in front of the house is EMPTY — @LOC-026/V03\nHow it ENDS: she has stopped with her scooter in front of the iron door — @LOC-027/V01\n\nSTART BLOCK\n\nSITUATION\nA pizza courier on a scooter comes from behind, races past the parked car of the chief and stops in front of the corner house.\nTHE PLACE, exactly the same in every shot of this series: an old narrow alley at night after rain. On the LEFT first the opening of a small side street, then on its corner the old grey house with the short red awning over a shutter and the lamp-lit iron door, then a long row of old houses with parked cars in front of them. On the RIGHT a brick pavement, bare trees and a garden wall. The chief's black sedan has been parked for a long time at the RIGHT curb, near the side street, in front of it a silver parked car; it NEVER moves. The grey-blue garbage truck stands far away at the same RIGHT curb, beyond the house.\n\nLOOK\nReal 35mm film footage: night after rain, wet asphalt, white and warm street lamps, a few warm windows, true blacks, natural restrained color, visible grain, real skin and real dirt, uneven real light. Exposure fixed inside each shot. No clean digital picture, no glow effects, no lens flare effects, no text, no captions, no readable signs or number plates, no car badges.\n\nCAMERA\nOn the shoulder of an operator who is really there: the camera breathes, moves with intention, reframes and refocuses by itself, always moving a little. No locked frame, no slow motion, no rushing. No extra cuts.\n\nSHOTS\nOne unbroken shot.\n\nSHOT F5-01 | 00–08s | PAST THE CHIEF\n28mm, low, close beside the left rear corner of the parked black sedan, looking down the alley as in the picture: the wet black flank and the dark side windows of the sedan large on the RIGHT, across the road on the LEFT the side street, the corner house, the lamp-lit iron door with the EMPTY curb in front of it, far down the grey-blue garbage truck.\n00–01.5s: stillness. The sound of a scooter from behind, a single beam of light grows on the wet road and flies over the black paint.\n01.5–4s: the scooter shoots into the picture from the LEFT edge, very near the lens, and races close along the whole side of the sedan, away from us; water sprays, her reflection runs over the dark windows. We see her from behind, the orange box. The camera swings with her.\n4–8s: she crosses the road to the left, brakes and stops at the curb directly in front of the lamp-lit iron door, small in the picture. She puts one foot down, the scooter dips, the red brake light lies on the wet ground. She stays on the scooter and looks at the door.\nThe sedan and the truck never move. There is NO VAN anywhere in this shot. No other people.\n\nSOUND\nA scooter engine from behind, very near, then away, water under tires, brakes, the engine idles.\nNO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "resolution": "4k",
+    "aspect_ratio": "16:9",
+    "duration": 8
+  },
+  "refs": [],
+  "sentRefs": [],
+  "upscale": {
+    "from": "1080p",
+    "hfJobId": "01a2cbb1-97d6-7bf5-bfa4-e6b6e4a22d85",
+    "take": "T01",
+    "tool": "topaz"
+  },
+  "createdAt": "2027-01-01T14:56:36.068Z",
+  "costCredits": 9,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_145604_c9dd879d-0d75-4ccb-982c-2df4d4ea3c96.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2027-01-01T14:56:04.377667Z",
+      "display_name": "Topaz",
+      "id": "c9dd879d-0d75-4ccb-982c-2df4d4ea3c96",
+      "job_type": "topaz_video",
+      "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_145604_c9dd879d-0d75-4ccb-982c-2df4d4ea3c96_min.webp",
+      "params": {
+        "enhancement": {
+          "astra_params": null,
+          "model": "prob-4",
+          "params": {
+            "blur": 0,
+            "compression": 0,
+            "details": 0,
+            "grain": null,
+            "halo": 0,
+            "noise": 0,
+            "preblur": 0
+          }
+        },
+        "frame_interpolation": null,
+        "height": 1080,
+        "input_video": {
+          "id": "43f4247f-c67e-4148-a74b-a114781437ea",
+          "type": "video_input",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/43f4247f-c67e-4148-a74b-a114781437ea.mp4"
+        },
+        "output_height": 2160,
+        "output_width": 3840,
+        "width": 1920
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_145604_c9dd879d-0d75-4ccb-982c-2df4d4ea3c96.mp4",
+      "status": "completed"
+    }
+  ]
+}

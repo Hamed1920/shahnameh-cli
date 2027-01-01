@@ -1,0 +1,75 @@
+{
+  "jobId": "J-20270101-SO8",
+  "parentJobId": "J-20261231-WYW",
+  "hfJobId": "4bda9e97-e722-441b-b3b2-13b8be3057c2",
+  "provider": "cli",
+  "attempt": 1,
+  "stage": "final",
+  "label": "PLAN 12D_v4",
+  "target": "PP-EP002-SC035-SH0050",
+  "isShot": true,
+  "outputFolder": "07_EPISODES/PP-EP002-FINAL-CUT/shots",
+  "variant": "V01",
+  "model": "topaz_video",
+  "prompt": "PLAN 12D_v4 | ACROSS THE STREET\nDURATION 12 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nGENERAL GUIDES\nThe pictures are only general guides for faces, clothes, vehicles and the layout of the place. NO picture is the first frame. Never begin with a picture, never freeze it, never copy its framing. The film finds its own framing with its own moving camera, already in motion in the very first frame.\n\nCHARACTERS\nThe policewoman in the morning: dark hair tied back, black field jacket — @CHR-002/V03\n\nPLACE\nThe street, seen from above, only as a map: corner house at the LEFT with the red awning, the shop with half open shutter and beside it the iron HOUSE DOOR; the wide street; exactly OPPOSITE the house, at the RIGHT kerb, the parked black sedan — @LOC-040/V05\nThe black sedan — @VEH-001/V01\n\nSTART BLOCK\n\nSITUATION\nEarly morning. A police officer finished her night shift. She comes out of an apartment house and crosses the street to the black car of her chief, which is parked opposite.\n\nCAMERA\nOne long floating take, 18mm lens, at a small distance from her: the camera is weightless, it follows her ALL THE WAY and never stands still. At first it floats backward in front of her out of the door, then it circles around her shoulder while she walks, until it floats behind her and we see over her shoulder where she goes: the car opposite. No static camera, no cut, no zoom, no slow motion.\n\nLOOK\nNatural light ONLY: low early sun and open sky, no artificial light. Soft haze, the sun itself may stand in the picture. Ultra wide lens, deep living space, real skin with pores and tired eyes, creased cloth, breath in cold air, natural restrained color, fine grain of real film. No clean digital picture, no beauty light, no text, no captions.\n\nSHOTS\nOne unbroken take.\n00–03.5s: the iron house door beside the red awning opens. She steps OUT OF THIS DOOR over the step onto the pavement, the first sun hits her face, she narrows her eyes in the sun. The camera floats backward before her. Behind her the house door, the awning, the warm light of the shop.\n03.5–08s: she looks left, steps down from the kerb and walks straight ACROSS the street, from the house at the left side to the opposite side. The camera circles around her while she walks; the house goes away behind her, and over her shoulder appears the black sedan at the opposite kerb, directly across from the house door. She closes her black jacket against the cold while she walks on.\n08–12s: she comes to the car from the side of the street, to the dark tinted REAR side window, slows down, stops, straightens herself. The camera floats past her shoulder nearer to the black glass, in which her reflection appears.\nThe car is parked PARALLEL and close to the kerb like all the others, with nobody around it, and never moves. The street is quiet, no traffic. She does not come from the end of the street, she comes out of the house.\n\nSOUND\nThe iron door falls shut, her steps on wet asphalt, birds, a shutter far away. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "basePrompt": "PLAN 12D_v4 | ACROSS THE STREET\nDURATION 12 SECONDS | HORIZONTAL 16:9 | LIVE ACTION\n\nGENERAL GUIDES\nThe pictures are only general guides for faces, clothes, vehicles and the layout of the place. NO picture is the first frame. Never begin with a picture, never freeze it, never copy its framing. The film finds its own framing with its own moving camera, already in motion in the very first frame.\n\nCHARACTERS\nThe policewoman in the morning: dark hair tied back, black field jacket — @CHR-002/V03\n\nPLACE\nThe street, seen from above, only as a map: corner house at the LEFT with the red awning, the shop with half open shutter and beside it the iron HOUSE DOOR; the wide street; exactly OPPOSITE the house, at the RIGHT kerb, the parked black sedan — @LOC-040/V05\nThe black sedan — @VEH-001/V01\n\nSTART BLOCK\n\nSITUATION\nEarly morning. A police officer finished her night shift. She comes out of an apartment house and crosses the street to the black car of her chief, which is parked opposite.\n\nCAMERA\nOne long floating take, 18mm lens, at a small distance from her: the camera is weightless, it follows her ALL THE WAY and never stands still. At first it floats backward in front of her out of the door, then it circles around her shoulder while she walks, until it floats behind her and we see over her shoulder where she goes: the car opposite. No static camera, no cut, no zoom, no slow motion.\n\nLOOK\nNatural light ONLY: low early sun and open sky, no artificial light. Soft haze, the sun itself may stand in the picture. Ultra wide lens, deep living space, real skin with pores and tired eyes, creased cloth, breath in cold air, natural restrained color, fine grain of real film. No clean digital picture, no beauty light, no text, no captions.\n\nSHOTS\nOne unbroken take.\n00–03.5s: the iron house door beside the red awning opens. She steps OUT OF THIS DOOR over the step onto the pavement, the first sun hits her face, she narrows her eyes in the sun. The camera floats backward before her. Behind her the house door, the awning, the warm light of the shop.\n03.5–08s: she looks left, steps down from the kerb and walks straight ACROSS the street, from the house at the left side to the opposite side. The camera circles around her while she walks; the house goes away behind her, and over her shoulder appears the black sedan at the opposite kerb, directly across from the house door. She closes her black jacket against the cold while she walks on.\n08–12s: she comes to the car from the side of the street, to the dark tinted REAR side window, slows down, stops, straightens herself. The camera floats past her shoulder nearer to the black glass, in which her reflection appears.\nThe car is parked PARALLEL and close to the kerb like all the others, with nobody around it, and never moves. The street is quiet, no traffic. She does not come from the end of the street, she comes out of the house.\n\nSOUND\nThe iron door falls shut, her steps on wet asphalt, birds, a shutter far away. NO MUSIC. NO DIALOGUE, NO WORDS.\n\nEND BLOCK",
+  "revisionNotes": [],
+  "params": {
+    "resolution": "4k",
+    "aspect_ratio": "16:9",
+    "duration": 12
+  },
+  "refs": [],
+  "sentRefs": [],
+  "upscale": {
+    "from": "1080p",
+    "hfJobId": "01a2cba8-6104-766e-b466-2e9703c7f9fc",
+    "take": "T01",
+    "tool": "topaz"
+  },
+  "createdAt": "2027-01-01T15:24:59.953Z",
+  "costCredits": 13,
+  "candidates": [
+    {
+      "file": "T01.mp4",
+      "take": "T01",
+      "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_152412_4bda9e97-e722-441b-b3b2-13b8be3057c2.mp4"
+    }
+  ],
+  "rawResponse": [
+    {
+      "created_at": "2027-01-01T15:24:12.662175Z",
+      "display_name": "Topaz",
+      "id": "4bda9e97-e722-441b-b3b2-13b8be3057c2",
+      "job_type": "topaz_video",
+      "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_152412_4bda9e97-e722-441b-b3b2-13b8be3057c2_min.webp",
+      "params": {
+        "enhancement": {
+          "astra_params": null,
+          "model": "prob-4",
+          "params": {
+            "blur": 0,
+            "compression": 0,
+            "details": 0,
+            "grain": null,
+            "halo": 0,
+            "noise": 0,
+            "preblur": 0
+          }
+        },
+        "frame_interpolation": null,
+        "height": 1080,
+        "input_video": {
+          "id": "bd7990ac-1b08-46b6-83fd-8146e7e2a1be",
+          "type": "video_input",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/bd7990ac-1b08-46b6-83fd-8146e7e2a1be.mp4"
+        },
+        "output_height": 2160,
+        "output_width": 3840,
+        "width": 1920
+      },
+      "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3M0YPgaZ0iysRmduZ3kvM2O8c74/hf_20270101_152412_4bda9e97-e722-441b-b3b2-13b8be3057c2.mp4",
+      "status": "completed"
+    }
+  ]
+}
